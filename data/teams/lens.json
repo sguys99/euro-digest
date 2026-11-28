@@ -14,23 +14,23 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-24T20:00:00.000Z"
+    "updated": "2026-11-28T16:15:00.000Z"
   },
   "topPlayers": [
     {
-      "name": "Florian Thauvin",
-      "goals": 5,
-      "assists": 8
+      "name": "Abdallah Sima",
+      "goals": 6,
+      "assists": 1
     },
     {
-      "name": "Franjo Ivanovic",
-      "goals": 2,
-      "assists": null
+      "name": "Florian Thauvin",
+      "goals": 5,
+      "assists": 9
     },
     {
       "name": "Matthieu Udol",
       "goals": 2,
-      "assists": null
+      "assists": 1
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1321449753",
-    "kickoff": "2026-11-21T19:45:00.000Z",
+    "match": "hl-1321457412",
+    "kickoff": "2026-11-28T16:15:00.000Z",
     "comp": "LIGUE1",
-    "side": "home",
-    "opponent": "toulouse",
+    "side": "away",
+    "opponent": "angers",
     "startXI": [
       {
         "name": "R. Risser",
@@ -62,8 +62,8 @@
         "grid": "1:1"
       },
       {
-        "name": "M. Udol",
-        "number": 14,
+        "name": "J. Todibo",
+        "number": 20,
         "pos": "D",
         "grid": "2:1"
       },
@@ -74,20 +74,20 @@
         "grid": "2:2"
       },
       {
-        "name": "J. Todibo",
-        "number": 20,
+        "name": "J. Chávez",
+        "number": 13,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "J. Chávez",
-        "number": 13,
+        "name": "M. Udol",
+        "number": 14,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Y. Titraoui",
-        "number": 8,
+        "name": "A. Haidara",
+        "number": 21,
         "pos": "M",
         "grid": "3:2"
       },
@@ -98,14 +98,14 @@
         "grid": "3:3"
       },
       {
-        "name": "R. Aguilar",
-        "number": 2,
+        "name": "Saud Abdulhamid",
+        "number": 23,
         "pos": "M",
         "grid": "3:4"
       },
       {
-        "name": "F. Thauvin",
-        "number": 10,
+        "name": "A. Sima",
+        "number": 19,
         "pos": "M",
         "grid": "4:1"
       },
@@ -116,22 +116,46 @@
         "grid": "4:2"
       },
       {
-        "name": "F. Sotoca",
-        "number": 7,
+        "name": "F. Thauvin",
+        "number": 10,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "K. Antonio",
-        "number": 32,
-        "pos": "D",
+        "name": "F. Ivanović",
+        "number": 29,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "I. Ganiou",
-        "number": 25,
+        "name": "J. Kadile",
+        "number": 28,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "M. Skóraś",
+        "number": 22,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "F. Sotoca",
+        "number": 7,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Y. Titraoui",
+        "number": 8,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Gradit",
+        "number": 24,
         "pos": "D",
         "grid": null
       },
@@ -142,39 +166,15 @@
         "grid": null
       },
       {
-        "name": "A. Haidara",
-        "number": 21,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "T. Hazard",
-        "number": 9,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "J. Kadile",
-        "number": 28,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Sima",
-        "number": 19,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Saud Abdulhamid",
-        "number": 23,
+        "name": "I. Ganiou",
+        "number": 25,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "M. Skóraś",
-        "number": 22,
-        "pos": "F",
+        "name": "A. Bulatović",
+        "number": 5,
+        "pos": "M",
         "grid": null
       }
     ]

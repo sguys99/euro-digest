@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-20T19:45:00.000Z"
+    "updated": "2026-11-28T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1321456561",
-    "kickoff": "2026-11-20T19:45:00.000Z",
+    "match": "hl-1321459965",
+    "kickoff": "2026-11-28T19:45:00.000Z",
     "comp": "LIGUE1",
-    "side": "away",
-    "opponent": "troyes",
+    "side": "home",
+    "opponent": "strasbourg",
     "startXI": [
       {
         "name": "A. Bodart",
@@ -66,20 +66,20 @@
         "grid": "2:1"
       },
       {
-        "name": "A. Seko",
-        "number": 15,
+        "name": "J. Mwanga",
+        "number": 6,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "V. Sasso",
-        "number": 23,
+        "name": "A. Seko",
+        "number": 15,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "J. Mwanga",
-        "number": 6,
+        "name": "E. Jelert",
+        "number": 12,
         "pos": "M",
         "grid": "3:1"
       },
@@ -90,26 +90,26 @@
         "grid": "3:2"
       },
       {
-        "name": "S. Ebonog",
-        "number": 26,
+        "name": "K. Mizuta",
+        "number": 17,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "E. Koffi Vinette",
-        "number": 27,
+        "name": "D. Ouziad",
+        "number": 20,
         "pos": "M",
         "grid": "3:4"
       },
       {
-        "name": "K. Mizuta",
-        "number": 17,
+        "name": "M. Samatta",
+        "number": 25,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "R. Fofana",
-        "number": 38,
+        "name": "Hakim Dongopandji",
+        "number": 33,
         "pos": "M",
         "grid": "4:2"
       },
@@ -122,8 +122,14 @@
     ],
     "substitutes": [
       {
-        "name": "Hakim Dongopandji",
-        "number": 33,
+        "name": "I. Bouneb",
+        "number": 44,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "R. Fofana",
+        "number": 38,
         "pos": "F",
         "grid": null
       },
@@ -134,9 +140,15 @@
         "grid": null
       },
       {
-        "name": "E. Jelert",
-        "number": 12,
-        "pos": "D",
+        "name": "R. Ndiaye",
+        "number": 14,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "S. Nakamura",
+        "number": 30,
+        "pos": "F",
         "grid": null
       },
       {
@@ -146,21 +158,15 @@
         "grid": null
       },
       {
-        "name": "D. Ouziad",
-        "number": 20,
+        "name": "V. Sasso",
+        "number": 23,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "M. Samatta",
-        "number": 25,
+        "name": "J. Tincres",
+        "number": 19,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "I. Bouneb",
-        "number": 44,
-        "pos": "M",
         "grid": null
       },
       {

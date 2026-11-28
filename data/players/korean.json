@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "since": "2026-10-19",
-  "generatedAt": "2026-11-27T22:16:12.241Z",
+  "generatedAt": "2026-11-28T22:17:17.222Z",
   "players": [
     {
       "slug": "kim-ji-soo",
@@ -18,6 +18,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-560655",
+          "comp": "EPL",
+          "kickoff": "2026-11-28T15:00:00.000Z",
+          "opponent": {
+            "slug": "manchester-united",
+            "name": "Manchester United"
+          },
+          "home": false,
+          "result": {
+            "for": 4,
+            "against": 0
+          },
+          "status": "absent",
+          "started": false,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-560649",
           "comp": "EPL",
@@ -58,16 +77,16 @@
         }
       ],
       "next": {
-        "matchId": "fd-560655",
+        "matchId": "fd-560667",
         "comp": "EPL",
-        "kickoff": "2026-11-28T15:00:00Z",
+        "kickoff": "2026-12-02T20:15:00Z",
         "opponent": {
-          "slug": "manchester-united",
-          "name": "Manchester United FC"
+          "slug": "arsenal",
+          "name": "Arsenal FC"
         },
-        "home": false
+        "home": true
       },
-      "updatedAt": "2026-11-23T22:15:35.692Z"
+      "updatedAt": "2026-11-28T22:17:17.222Z"
     },
     {
       "slug": "park-seung-soo",
@@ -162,9 +181,9 @@
       "season": [
         {
           "comp": "LALIGA",
-          "apps": 4,
-          "minutes": 239,
-          "goals": 0,
+          "apps": 5,
+          "minutes": 309,
+          "goals": 1,
           "assists": 0
         },
         {
@@ -176,6 +195,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-564759",
+          "comp": "LALIGA",
+          "kickoff": "2026-11-28T17:30:00.000Z",
+          "opponent": {
+            "slug": "elche",
+            "name": "Elche"
+          },
+          "home": false,
+          "result": {
+            "for": 3,
+            "against": 2
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 70,
+          "goals": 1,
+          "assists": 0
+        },
         {
           "matchId": "fd-575407",
           "comp": "UCL",
@@ -251,38 +289,19 @@
           "minutes": 31,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-564730",
-          "comp": "LALIGA",
-          "kickoff": "2026-10-31T13:00:00.000Z",
-          "opponent": {
-            "slug": "levante",
-            "name": "Levante"
-          },
-          "home": false,
-          "result": {
-            "for": 2,
-            "against": 0
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 67,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-564759",
+        "matchId": "fd-564857",
         "comp": "LALIGA",
-        "kickoff": "2026-11-28T17:30:00Z",
+        "kickoff": "2026-12-02T20:30:00Z",
         "opponent": {
-          "slug": "elche",
-          "name": "Elche CF"
+          "slug": "barcelona",
+          "name": "FC Barcelona"
         },
         "home": false
       },
-      "updatedAt": "2026-11-25T22:16:22.530Z"
+      "updatedAt": "2026-11-28T22:17:17.222Z"
     },
     {
       "slug": "kim-min-jae",
@@ -292,8 +311,8 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 2,
-          "minutes": 110,
+          "apps": 3,
+          "minutes": 200,
           "goals": 0,
           "assists": 0
         },
@@ -314,6 +333,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565874",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-11-28T14:30:00.000Z",
+          "opponent": {
+            "slug": "hamburg",
+            "name": "Hamburger SV"
+          },
+          "home": false,
+          "result": {
+            "for": 0,
+            "against": 0
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-575410",
           "comp": "UCL",
@@ -389,38 +427,19 @@
           "minutes": 11,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-565845",
-          "comp": "BUNDESLIGA",
-          "kickoff": "2026-10-31T17:30:00.000Z",
-          "opponent": {
-            "slug": "borussia-dortmund",
-            "name": "Borussia Dortmund"
-          },
-          "home": true,
-          "result": {
-            "for": 2,
-            "against": 2
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565874",
+        "matchId": "fd-565882",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-11-28T14:30:00Z",
+        "kickoff": "2026-12-04T19:30:00Z",
         "opponent": {
-          "slug": "hamburg",
-          "name": "Hamburger SV"
+          "slug": "paderborn",
+          "name": "SC Paderborn 07"
         },
-        "home": false
+        "home": true
       },
-      "updatedAt": "2026-11-25T22:16:22.530Z"
+      "updatedAt": "2026-11-28T22:17:17.222Z"
     },
     {
       "slug": "jeong-woo-yeong",
@@ -430,8 +449,8 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 4,
-          "minutes": 166,
+          "apps": 5,
+          "minutes": 249,
           "goals": 0,
           "assists": 0
         },
@@ -445,6 +464,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565867",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-11-28T14:30:00.000Z",
+          "opponent": {
+            "slug": "mainz",
+            "name": "FSV Mainz 05"
+          },
+          "home": false,
+          "result": {
+            "for": 1,
+            "against": 2
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 83,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-565858",
           "comp": "BUNDESLIGA",
@@ -521,38 +559,19 @@
           "minutes": 75,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-565838",
-          "comp": "BUNDESLIGA",
-          "kickoff": "2026-10-24T13:30:00.000Z",
-          "opponent": {
-            "slug": "augsburg",
-            "name": "FC Augsburg"
-          },
-          "home": false,
-          "result": {
-            "for": 1,
-            "against": 1
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 76,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565867",
+        "matchId": "fd-565875",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-11-28T14:30:00Z",
+        "kickoff": "2026-12-05T14:30:00Z",
         "opponent": {
-          "slug": "mainz",
-          "name": "1. FSV Mainz 05"
+          "slug": "hamburg",
+          "name": "Hamburger SV"
         },
-        "home": false
+        "home": true
       },
-      "updatedAt": "2026-11-21T22:17:16.098Z"
+      "updatedAt": "2026-11-28T22:17:17.222Z"
     },
     {
       "slug": "lee-jae-sung",
@@ -562,8 +581,8 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 2,
-          "minutes": 138,
+          "apps": 3,
+          "minutes": 149,
           "goals": 1,
           "assists": 0
         },
@@ -577,6 +596,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565867",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-11-28T14:30:00.000Z",
+          "opponent": {
+            "slug": "union-berlin",
+            "name": "Union Berlin"
+          },
+          "home": true,
+          "result": {
+            "for": 2,
+            "against": 1
+          },
+          "status": "sub",
+          "started": false,
+          "minutes": 11,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-565864",
           "comp": "BUNDESLIGA",
@@ -653,38 +691,19 @@
           "minutes": 63,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-565830",
-          "comp": "BUNDESLIGA",
-          "kickoff": "2026-10-24T13:30:00.000Z",
-          "opponent": {
-            "slug": "werder-bremen",
-            "name": "Werder Bremen"
-          },
-          "home": true,
-          "result": {
-            "for": 2,
-            "against": 3
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 75,
-          "goals": 1,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565867",
+        "matchId": "fd-565879",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-11-28T14:30:00Z",
+        "kickoff": "2026-12-05T14:30:00Z",
         "opponent": {
-          "slug": "union-berlin",
-          "name": "1. FC Union Berlin"
+          "slug": "rb-leipzig",
+          "name": "RB Leipzig"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-11-22T22:16:31.476Z"
+      "updatedAt": "2026-11-28T22:17:17.222Z"
     },
     {
       "slug": "jens-castrop",
@@ -958,8 +977,8 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 4,
-          "minutes": 329,
+          "apps": 5,
+          "minutes": 350,
           "goals": 0,
           "assists": 0
         },
@@ -973,6 +992,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565868",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-11-28T14:30:00.000Z",
+          "opponent": {
+            "slug": "paderborn",
+            "name": "SC Paderborn 07"
+          },
+          "home": false,
+          "result": {
+            "for": 1,
+            "against": 8
+          },
+          "status": "sub",
+          "started": false,
+          "minutes": 21,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-565861",
           "comp": "BUNDESLIGA",
@@ -1049,38 +1087,19 @@
           "minutes": 77,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-565831",
-          "comp": "BUNDESLIGA",
-          "kickoff": "2026-10-24T13:30:00.000Z",
-          "opponent": {
-            "slug": "koln",
-            "name": "1. FC Köln"
-          },
-          "home": false,
-          "result": {
-            "for": 0,
-            "against": 0
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565868",
+        "matchId": "fd-565876",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-11-28T14:30:00Z",
+        "kickoff": "2026-12-06T14:30:00Z",
         "opponent": {
-          "slug": "paderborn",
-          "name": "SC Paderborn 07"
+          "slug": "borussia-dortmund",
+          "name": "Borussia Dortmund"
         },
-        "home": false
+        "home": true
       },
-      "updatedAt": "2026-11-21T22:17:16.098Z"
+      "updatedAt": "2026-11-28T22:17:17.222Z"
     },
     {
       "slug": "hong-hyun-seok",

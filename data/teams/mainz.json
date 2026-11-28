@@ -12,17 +12,17 @@
   "formation": {
     "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-11-22T14:30:00.000Z"
+    "updated": "2026-11-28T14:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Phillip Tietz",
-      "goals": 6,
+      "goals": 7,
       "assists": null
     },
     {
       "name": "Anthony Caci",
-      "goals": 3,
+      "goals": 4,
       "assists": 3
     },
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-5-2",
-    "match": "af-1575211",
-    "kickoff": "2026-10-30T19:30:00.000Z",
+    "match": "hl-1340524918",
+    "kickoff": "2026-11-28T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "elversberg",
+    "side": "home",
+    "opponent": "union-berlin",
     "startXI": [
       {
         "name": "R. Zentner",
@@ -62,40 +62,28 @@
         "grid": "1:1"
       },
       {
-        "name": "D. da Costa",
-        "number": 21,
-        "pos": "D",
-        "grid": "2:3"
-      },
-      {
-        "name": "S. Posch",
-        "number": 4,
-        "pos": "D",
-        "grid": "2:2"
-      },
-      {
         "name": "K. Potulski",
         "number": 48,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "A. Caci",
-        "number": 19,
-        "pos": "M",
-        "grid": "3:5"
+        "name": "F. Gruber",
+        "number": 3,
+        "pos": "D",
+        "grid": "2:2"
       },
       {
-        "name": "P. Nebel",
-        "number": 8,
-        "pos": "M",
-        "grid": "3:4"
+        "name": "S. Posch",
+        "number": 4,
+        "pos": "D",
+        "grid": "2:3"
       },
       {
-        "name": "K. Sano",
-        "number": 6,
+        "name": "S. Widmer",
+        "number": 30,
         "pos": "M",
-        "grid": "3:3"
+        "grid": "3:1"
       },
       {
         "name": "N. Amiri",
@@ -104,29 +92,41 @@
         "grid": "3:2"
       },
       {
-        "name": "P. Mwene",
-        "number": 2,
+        "name": "K. Sano",
+        "number": 6,
         "pos": "M",
-        "grid": "3:1"
+        "grid": "3:3"
+      },
+      {
+        "name": "E. Martel",
+        "number": 5,
+        "pos": "M",
+        "grid": "3:4"
+      },
+      {
+        "name": "A. Caci",
+        "number": 19,
+        "pos": "M",
+        "grid": "3:5"
+      },
+      {
+        "name": "R. Königsdörffer",
+        "number": 11,
+        "pos": "F",
+        "grid": "4:1"
       },
       {
         "name": "S. Becker",
         "number": 23,
         "pos": "F",
         "grid": "4:2"
-      },
-      {
-        "name": "P. Tietz",
-        "number": 9,
-        "pos": "F",
-        "grid": "4:1"
       }
     ],
     "substitutes": [
       {
-        "name": "S. Widmer",
-        "number": 30,
-        "pos": "D",
+        "name": "P. Tietz",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
@@ -136,9 +136,15 @@
         "grid": null
       },
       {
-        "name": "E. Martel",
-        "number": 5,
+        "name": "P. Nebel",
+        "number": 8,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "R. Nakuzola",
+        "number": 47,
+        "pos": "D",
         "grid": null
       },
       {
@@ -155,9 +161,9 @@
         "korean": "lee-jae-sung"
       },
       {
-        "name": "R. Königsdörffer",
-        "number": 11,
-        "pos": "F",
+        "name": "S. Kawasaki",
+        "number": 24,
+        "pos": "M",
         "grid": null
       },
       {
@@ -167,14 +173,8 @@
         "grid": null
       },
       {
-        "name": "F. Gruber",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "S. Bell",
-        "number": 16,
+        "name": "D. da Costa",
+        "number": 21,
         "pos": "D",
         "grid": null
       }

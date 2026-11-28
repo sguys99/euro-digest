@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-25T20:00:00.000Z"
+    "updated": "2026-11-28T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -23,14 +23,14 @@
       "assists": 2
     },
     {
+      "name": "Ayase Ueda",
+      "goals": 3,
+      "assists": null
+    },
+    {
       "name": "Dilane Bakwa",
       "goals": 2,
       "assists": 1
-    },
-    {
-      "name": "Ayase Ueda",
-      "goals": 2,
-      "assists": null
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1391966166",
-    "kickoff": "2026-11-25T20:00:00.000Z",
-    "comp": "UCL",
-    "side": "home",
-    "opponent": "bayern-munchen",
+    "match": "hl-1321460816",
+    "kickoff": "2026-11-28T19:45:00.000Z",
+    "comp": "LIGUE1",
+    "side": "away",
+    "opponent": "le-mans",
     "startXI": [
       {
         "name": "B. Özer",
@@ -62,14 +62,14 @@
         "grid": "1:1"
       },
       {
-        "name": "C. Verdonk",
-        "number": 24,
+        "name": "R. Perraud",
+        "number": 15,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "Alexsandro Ribeiro",
-        "number": 4,
+        "name": "I. Cossier",
+        "number": 26,
         "pos": "D",
         "grid": "2:2"
       },
@@ -98,14 +98,14 @@
         "grid": "3:2"
       },
       {
-        "name": "N. Mukau",
-        "number": 17,
+        "name": "H. Haraldsson",
+        "number": 10,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "H. Haraldsson",
-        "number": 10,
+        "name": "S. Diaoune",
+        "number": 35,
         "pos": "F",
         "grid": "4:1"
       },
@@ -124,33 +124,15 @@
     ],
     "substitutes": [
       {
-        "name": "G. Perrin",
-        "number": 28,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "R. Perraud",
-        "number": 15,
+        "name": "Alexsandro Ribeiro",
+        "number": 4,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Thomas Sajous",
-        "number": 50,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "L. Srdanovic",
-        "number": 2,
+        "name": "C. Verdonk",
+        "number": 24,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "O. Sahraoui",
-        "number": 11,
-        "pos": "F",
         "grid": null
       },
       {
@@ -160,21 +142,21 @@
         "grid": null
       },
       {
-        "name": "I. Cossier",
-        "number": 26,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "S. Diaoune",
-        "number": 35,
+        "name": "G. Perrin",
+        "number": 28,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "O. Gill",
-        "number": 12,
-        "pos": "G",
+        "name": "N. Mukau",
+        "number": 17,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Kjærgaard",
+        "number": 14,
+        "pos": "M",
         "grid": null
       },
       {
@@ -184,9 +166,9 @@
         "grid": null
       },
       {
-        "name": "M. Kjærgaard",
-        "number": 14,
-        "pos": "M",
+        "name": "O. Gill",
+        "number": 12,
+        "pos": "G",
         "grid": null
       },
       {

@@ -10,11 +10,17 @@
     "#FFFFFF"
   ],
   "formation": {
-    "shape": "3-5-2",
+    "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-21T17:30:00.000Z"
+    "updated": "2026-11-28T14:30:00.000Z"
   },
-  "topPlayers": [],
+  "topPlayers": [
+    {
+      "name": "Adil Aouchiche",
+      "goals": 2,
+      "assists": null
+    }
+  ],
   "profile": {
     "oneLiner": "리그 16위로 강등권에 있으며 승점 7을 기록했다.",
     "strengths": [
@@ -32,12 +38,12 @@
   ],
   "reading": [],
   "lineup": {
-    "formation": "3-5-2",
-    "match": "hl-1340519812",
-    "kickoff": "2026-11-21T17:30:00.000Z",
+    "formation": "4-2-3-1",
+    "match": "hl-1340528322",
+    "kickoff": "2026-11-28T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "stuttgart",
+    "side": "away",
+    "opponent": "paderborn",
     "startXI": [
       {
         "name": "L. Karius",
@@ -64,53 +70,89 @@
         "grid": "2:3"
       },
       {
-        "name": "A. Aouchiche",
-        "number": 24,
-        "pos": "M",
-        "grid": "3:1"
-      },
-      {
-        "name": "K. Karaman",
-        "number": 19,
-        "pos": "M",
-        "grid": "3:2"
-      },
-      {
-        "name": "S. El-Faouzi",
-        "number": 23,
-        "pos": "M",
-        "grid": "3:3"
+        "name": "J. Dina Ebimbe",
+        "number": 29,
+        "pos": "D",
+        "grid": "2:4"
       },
       {
         "name": "D. Ljubičić",
         "number": 21,
         "pos": "M",
-        "grid": "3:4"
+        "grid": "3:1"
       },
       {
-        "name": "J. Dina Ebimbe",
-        "number": 29,
+        "name": "S. El-Faouzi",
+        "number": 23,
         "pos": "M",
-        "grid": "3:5"
+        "grid": "3:2"
+      },
+      {
+        "name": "A. Aouchiche",
+        "number": 24,
+        "pos": "M",
+        "grid": "4:1"
+      },
+      {
+        "name": "K. Karaman",
+        "number": 19,
+        "pos": "M",
+        "grid": "4:2"
       },
       {
         "name": "J. Adamu",
         "number": 20,
+        "pos": "M",
+        "grid": "4:3"
+      },
+      {
+        "name": "E. Džeko",
+        "number": 10,
         "pos": "F",
-        "grid": "4:1"
+        "grid": "5:1"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "S. Tanaka",
+        "number": 13,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Sylla",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "F. Porath",
+        "number": 27,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "K. Müller",
+        "number": 22,
+        "pos": "G",
+        "grid": null
       },
       {
         "name": "Hwang Hee-Chan",
         "number": 7,
         "pos": "F",
-        "grid": "4:2",
+        "grid": null,
         "korean": "hwang-hee-chan"
-      }
-    ],
-    "substitutes": [
+      },
       {
-        "name": "M. Ayhan",
-        "number": 43,
+        "name": "R. Gosens",
+        "number": 8,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Gantenbein",
+        "number": 17,
         "pos": "D",
         "grid": null
       },
@@ -121,45 +163,9 @@
         "grid": null
       },
       {
-        "name": "E. Džeko",
-        "number": 10,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Gantenbein",
-        "number": 17,
+        "name": "M. Ayhan",
+        "number": 43,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "R. Gosens",
-        "number": 8,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "B. Lasme",
-        "number": 11,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "K. Müller",
-        "number": 22,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "M. Sylla",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "S. Tanaka",
-        "number": 13,
-        "pos": "M",
         "grid": null
       }
     ]

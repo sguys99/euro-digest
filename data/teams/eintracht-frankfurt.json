@@ -12,18 +12,18 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-11-21T14:30:00.000Z"
+    "updated": "2026-11-28T17:30:00.000Z"
   },
   "topPlayers": [
     {
-      "name": "Jonathan Burkardt",
-      "goals": 6,
+      "name": "Younes Ebnoutalib",
+      "goals": 7,
       "assists": 1
     },
     {
-      "name": "Younes Ebnoutalib",
+      "name": "Jonathan Burkardt",
       "goals": 6,
-      "assists": 1
+      "assists": 2
     },
     {
       "name": "Can Uzun",
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1340515557",
-    "kickoff": "2026-11-21T14:30:00.000Z",
+    "match": "hl-1340522365",
+    "kickoff": "2026-11-28T17:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "hoffenheim",
+    "side": "away",
+    "opponent": "stuttgart",
     "startXI": [
       {
         "name": "N. Atubolu",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "K. Kosugi",
-        "number": 26,
+        "name": "Elias Baum",
+        "number": 2,
         "pos": "D",
         "grid": "2:1"
       },
@@ -90,8 +90,8 @@
         "grid": "3:1"
       },
       {
-        "name": "N. Aséko Nkili",
-        "number": 15,
+        "name": "M. Götze",
+        "number": 27,
         "pos": "M",
         "grid": "3:2"
       },
@@ -122,45 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "O. HÃ¸jlund",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "T. Chandler",
-        "number": 22,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Amaimouni",
-        "number": 29,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "N. Collins",
-        "number": 34,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "M. Pimpong",
         "number": 35,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "M. Götze",
-        "number": 27,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "N. Ilicevic",
-        "number": 23,
-        "pos": "M",
         "grid": null
       },
       {
@@ -170,9 +134,45 @@
         "grid": null
       },
       {
+        "name": "K. Kosugi",
+        "number": 26,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "Kauã Santos",
         "number": 40,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "N. Ilicevic",
+        "number": 23,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "N. Collins",
+        "number": 34,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "N. Aséko Nkili",
+        "number": 15,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "L. Arrhov",
+        "number": 31,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Amaimouni",
+        "number": 29,
+        "pos": "F",
         "grid": null
       }
     ]

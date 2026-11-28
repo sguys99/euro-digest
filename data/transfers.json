@@ -21,7 +21,7 @@
     "status": "rumor",
     "bestTier": 3,
     "updated": "2026-10-29T07:15:00.000Z",
-    "quiet": false,
+    "quiet": true,
     "history": [
       {
         "at": "2026-10-17T09:35:00.000Z",

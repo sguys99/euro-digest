@@ -10,15 +10,20 @@
     "#ED1C24"
   ],
   "formation": {
-    "shape": "3-5-2",
+    "shape": "3-1-4-2",
     "source": "api",
-    "updated": "2026-11-20T19:30:00.000Z"
+    "updated": "2026-11-28T14:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Said El Mala",
+      "goals": 5,
+      "assists": 2
+    },
+    {
+      "name": "Marius Bülter",
       "goals": 3,
-      "assists": 1
+      "assists": null
     },
     {
       "name": "Thijs Dallinga",
@@ -41,12 +46,12 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "3-5-2",
-    "match": "hl-1340513855",
-    "kickoff": "2026-11-20T19:30:00.000Z",
+    "formation": "3-1-4-2",
+    "match": "hl-1340526620",
+    "kickoff": "2026-11-28T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "bayern-munchen",
+    "side": "home",
+    "opponent": "elversberg",
     "startXI": [
       {
         "name": "M. Schwäbe",
@@ -55,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "L. Lochoshvili",
-        "number": 24,
+        "name": "T. Krauß",
+        "number": 5,
         "pos": "D",
         "grid": "2:1"
       },
@@ -73,71 +78,53 @@
         "grid": "2:3"
       },
       {
+        "name": "Paul Michael Junior Okon-Engstler",
+        "number": 23,
+        "pos": "M",
+        "grid": "3:1"
+      },
+      {
         "name": "B. Sosa",
         "number": 3,
         "pos": "M",
-        "grid": "3:1"
+        "grid": "4:1"
       },
       {
         "name": "M. Moore",
         "number": 47,
         "pos": "M",
-        "grid": "3:2"
+        "grid": "4:2"
       },
       {
-        "name": "T. Krauß",
-        "number": 5,
+        "name": "L. Maina",
+        "number": 37,
         "pos": "M",
-        "grid": "3:3"
-      },
-      {
-        "name": "Paul Michael Junior Okon-Engstler",
-        "number": 23,
-        "pos": "M",
-        "grid": "3:4"
+        "grid": "4:3"
       },
       {
         "name": "S. Sebulonsen",
         "number": 28,
         "pos": "M",
-        "grid": "3:5"
+        "grid": "4:4"
       },
       {
         "name": "S. El Mala",
         "number": 10,
         "pos": "F",
-        "grid": "4:1"
-      },
-      {
-        "name": "L. Maina",
-        "number": 37,
-        "pos": "F",
-        "grid": "4:2"
-      }
-    ],
-    "substitutes": [
-      {
-        "name": "R. Zieler",
-        "number": 20,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "R. Ache",
-        "number": 9,
-        "pos": "F",
-        "grid": null
+        "grid": "5:1"
       },
       {
         "name": "M. Bülter",
         "number": 30,
         "pos": "F",
-        "grid": null
-      },
+        "grid": "5:2"
+      }
+    ],
+    "substitutes": [
       {
-        "name": "A. Castro-Montes",
-        "number": 17,
-        "pos": "M",
+        "name": "R. Ache",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
@@ -153,6 +140,18 @@
         "grid": null
       },
       {
+        "name": "L. Lochoshvili",
+        "number": 24,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "G. Mensah",
+        "number": 14,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "J. Thielmann",
         "number": 29,
         "pos": "M",
@@ -162,6 +161,12 @@
         "name": "L. Waldschmidt",
         "number": 7,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "R. Zieler",
+        "number": 20,
+        "pos": "G",
         "grid": null
       },
       {

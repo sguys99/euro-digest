@@ -1,0 +1,1289 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-28T22:12:54.114Z",
+  "runId": "collect-prod-20261128T221248Z-28a6",
+  "cards": [
+    {
+      "id": "c_484949a206",
+      "t": "[라리가 REVIEW] 바르셀로나 딱 기다려!...'이강인 PK 기점→시즌 3호 골' 아틀레티코, 엘체에 3-2 아슬아슬 승리",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "barcelona",
+        "atletico-madrid",
+        "elche"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 5,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699465",
+          "at": "2026-11-28T19:25:27.000Z",
+          "tier": 3
+        },
+        {
+          "n": "풋볼리스트",
+          "u": "http://www.footballist.co.kr/news/articleView.html?idxno=217390",
+          "at": "2026-11-28T19:24:57.000Z",
+          "tier": 3
+        },
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314433",
+          "at": "2026-11-28T19:24:52.000Z",
+          "tier": 3
+        },
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699461",
+          "at": "2026-11-28T18:20:35.000Z",
+          "tier": 3
+        },
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314432",
+          "at": "2026-11-28T18:20:12.000Z",
+          "tier": 3
+        },
+        {
+          "n": "풋볼리스트",
+          "u": "http://www.footballist.co.kr/news/articleView.html?idxno=217389",
+          "at": "2026-11-28T17:42:09.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_36cc890b37",
+      "t": "[라리가 REVIEW] 이강인의 ATM 단독 2위 됐다! '하위선 대형 실수' 레알, 알라베스에 1-2 충격패...공식전 10연승 행진 마감→바르셀로나 추격 제동",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid",
+        "real-madrid",
+        "alaves",
+        "barcelona"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699471",
+          "at": "2026-11-28T21:54:47.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_f5c5e388c5",
+      "t": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "chelsea",
+        "barcelona"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T21:26:08.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_c695af14cb",
+      "t": "주장이 퇴장당하고 김민재에게 독박축구 시켰다...\"내가 왜 그랬는지 이해할 수 없어, 팀 동료들에게 사과해야\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699469",
+          "at": "2026-11-28T21:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_f77ebc59ee",
+      "t": "[오피셜] 이강인 초대형 악재! 로메로 없는데 '아틀레티코 수비 핵심'까지 빠진다...푸빌, 경고 누적으로 바르셀로나전 출전 불가",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid",
+        "barcelona"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699467",
+          "at": "2026-11-28T20:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_4504dedfdc",
+      "t": "\"득점 감각 되찾았다\"...'대한민국 국가대표' 이강인, 바르셀로나전 앞두고 3호 골 폭발→호평 쏟아졌다 \"슈팅 능력, 골 결정력 전부 갖췄다\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "barcelona"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699468",
+          "at": "2026-11-28T20:20:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_cea64d08ae",
+      "t": "Pochettino's Man Utd in crisis after Brentford battering",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "brentford"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T20:00:15.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T17:42:12.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_3632de42fc",
+      "t": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T19:36:59.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_5c093cd43b",
+      "t": "[분데스 STAR] '필드 플레이어 평점 1위' 김민재 없으면 어쩔 뻔했나...\"가장 눈에 띄었다, 수비에서 타협 없는 모습\" 호평 일색",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699460",
+          "at": "2026-11-28T19:10:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_a940e31d7a",
+      "t": "‘韓 국대 공격수’ 황희찬 어쩌나…샬케, 파더보른 원정서 1-8 대참사…분데스리가 16위→강등 가능성",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "paderborn"
+      ],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699459",
+          "at": "2026-11-28T17:53:31.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_605dd5e72b",
+      "t": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T17:49:50.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_e5c32de2c2",
+      "t": "Whose Man Utd days look numbered? Player ratings v Brentford",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "brentford"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T17:04:43.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_0bfe273fc9",
+      "t": "“조금씩 적응하고 있다” 아직 부족함 느끼는 이강인, 입단식 104일 만에 라리가 3호 골 폭발!… “더 발전해 팀을 돕겠다”",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314434",
+          "at": "2026-11-28T22:08:26.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_f41ae87974",
+      "t": "Il Var beffa il Real Madrid: rigore revocato e secondo giallo a Bellingham per simulazione",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "real-madrid"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/real-madrid-alaves-espulsione-bellingham-cosa-e-successo-500066",
+          "at": "2026-11-28T21:48:34.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_7a91f03235",
+      "t": "Inter-Genoa, i nerazzurri segnano il 3-0... due volte: il motivo",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "inter",
+        "genoa"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/inter-genoa-var-rigore-primo-tempo-500064",
+          "at": "2026-11-28T20:39:52.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_1221f006d3",
+      "t": "Longstaff scores twice as Leeds stay in hunt for Europe",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "leeds-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T20:00:12.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_cf9e136994",
+      "t": "Ipswich and Villa extend winless runs with draw",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "ipswich-town"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T20:00:03.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_3679ae722e",
+      "t": "Lens striker Sima scores five goals in 38 minutes",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T19:56:58.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_c0094e1281",
+      "t": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "brentford"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T19:39:15.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_419b69a436",
+      "t": "From jeers to European dreams - how Farke transformed Leeds",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "leeds-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T18:51:44.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T17:23:45.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_4e9cfaab9e",
+      "t": "Martinez non ce la fa: salta Inter-Genoa per un problema alla coscia",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "inter",
+        "genoa"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/josep-martinez-inter-genoa-infortunio-500058",
+          "at": "2026-11-28T18:46:17.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_2da726697e",
+      "t": "Inter-Genoa, le formazioni ufficiali: torna Lautaro Martinez titolare",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "inter",
+        "genoa"
+      ],
+      "players": [
+        "lautaro-martinez"
+      ],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/inter-genoa-formazioni-ufficiali-torna-lautaro-martinez-500059",
+          "at": "2026-11-28T18:45:14.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_82b1cd585d",
+      "t": "두 달 반을 기다린 끝에 드디어 터졌다!… 韓 축구 에이스 이강인, 날카로운 왼발 슈팅으로 시즌 3호골 작렬(전반 진행 중)",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314431",
+          "at": "2026-11-28T17:51:13.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_d9a8685da3",
+      "t": "Lampard credits high-flying Leeds after 3-0 loss",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "leeds-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cm36gj95y3kgo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T17:45:10.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_798417833d",
+      "t": "韓 축구 자존심 지켰다! 이강인, 한일 축구선수 랭킹 2위 등극→“급격한 상승세 증명, 시메오네 요구에 기대 이상으로 부응”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699449",
+          "at": "2026-11-28T14:30:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_f72d39ef1d",
+      "t": "Work in progress but Liverpool find belief again with Iraola",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T12:36:26.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_b9722bfea0",
+      "t": "이강인 라이벌은 무슨! ‘日 최고 재능’ 쿠보 초비상…“옷장 가장 깊숙한 곳에 남겨졌어, 감독이 특정 상황에서만 활용 중”",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699445",
+          "at": "2026-11-28T12:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_453111c02f",
+      "t": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "chelsea"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T11:53:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_c799a5815d",
+      "t": "I watched every Brighton game at Dortmund - Gross",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL",
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "brighton",
+        "borussia-dortmund"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cw5y1e747375o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T07:29:50.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_6675c0940f",
+      "t": "Il Palmeiras è campione del Sudamerica: ottava Libertadores consecutiva per un club brasiliano",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/palmeiras-campione-sudamerica-ottava-libertadores-consecutiva-club-brasiliano-500067",
+          "at": "2026-11-28T22:03:36.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_1fe28e3437",
+      "t": "'우리가 이기면 맨유가 꼴찌라고?'...'前 토트넘 사령탑' 토마스 프랭크, 팰리스서 PL 첫승→18위까지 상승 노린다 \"헐 시티전 매우 중요한 경기, 쉽지 않을 것\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "tottenham-hotspur",
+        "hull-city"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699470",
+          "at": "2026-11-28T21:15:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_53f8de4135",
+      "t": "Premier League Forum: Could Manchester United go down?",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7819240/2026/11/28/manchester-united-premier-league-down-chelsea/",
+          "at": "2026-11-28T20:54:14.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_17e14c6c32",
+      "t": "‘바르셀로나 꼼짝마!’ 73일 만 시즌 3호골 넣은 이강인, 오른쪽 아닌 왼쪽에서 득점으로도 담기지 않는 맹활약",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "barcelona"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "풋볼리스트",
+          "u": "http://www.footballist.co.kr/news/articleView.html?idxno=217391",
+          "at": "2026-11-28T20:30:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_d8ddf44f0d",
+      "t": "O'Neil praises goalscorer Davis after draw with Villa",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cqe9k3lxxy7po?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T20:29:39.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_c2524075ad",
+      "t": "Emery 'frustrated' as Aston Villa draw again",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "aston-villa"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/crq5v8n3993vo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-28T20:28:30.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_4412ea0339",
+      "t": "La Juve Stabia ha deciso l'esonero di Pietro De Giorgio",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/juve-stabia-deciso-esonero-pietro-de-giorgio-castori-500063",
+          "at": "2026-11-28T20:27:51.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_ce35a9aeb0",
+      "t": "Genoa, De Rossi: \"Ostigard? Ne parleranno i dottori. I nostri difensori faranno gli straordinari\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "genoa"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/ostigard-genoa-condizioni-de-rossi-intervista-500062",
+          "at": "2026-11-28T19:40:32.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_292e22eecc",
+      "t": "“솔직히 말하면” 89년 만에 올드 트래포드에서 맨유 잡고 신났다! 브렌트포드 사령탑 “비현실적으로 느껴져”",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "brentford"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699464",
+          "at": "2026-11-28T19:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_7eef773130",
+      "t": "Lazio, Gattuso: \"Non ci snaturiamo. Sono curioso di vedere l'Olimpico pieno\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "lazio"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/gattuso-intervista-torino-lazio-serie-a-28-novembre-2026-500061",
+          "at": "2026-11-28T19:25:10.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_16ccf429cb",
+      "t": "Johnsen-Vavassori, numeri da top d'Europa: solo Yamal e Raphinha meglio del duo rosanero",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [
+        "raphinha"
+      ],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/interviste-e-storie/palermo-benevento-johnsen-vavassori-500065",
+          "at": "2026-11-28T19:00:44.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_6ac9b6bb22",
+      "t": "Zaccagni ispira, Provstgaard e Isaksen colpiscono: la Lazio sbanca Torino",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "lazio",
+        "torino"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/lazio-torino-vittoria-gattuso-record-serie-a-news-500060",
+          "at": "2026-11-28T18:40:57.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_39c0bb4ec7",
+      "t": "'김민재 뮌헨 탈출해야 하나'...부상 병동+무시알라 대우 문제! 뮌헨 내홍 폭발→콤파니는 \"관련 질문 답할 수 없어\" 회피",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "bayern-munchen"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699403",
+          "at": "2026-11-28T02:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_bda7e758d7",
+      "t": "Glasner praises 'smart' Igor Jesus after Chelsea win",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "chelsea"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/ck7v2lpe2rpgo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-27T22:47:57.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_420e9a3b67",
+      "t": "Chelsea must stick together in 'difficult moment' - Alonso",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "chelsea"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cq3dgpj5xn0do?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-27T22:45:22.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    },
+    {
+      "id": "c_7c3b23dd14",
+      "t": "Gibbs-White scores twice as Forest beat struggling Chelsea",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "chelsea"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-27T22:30:22.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-28T22:12:48.766Z"
+    }
+  ]
+}

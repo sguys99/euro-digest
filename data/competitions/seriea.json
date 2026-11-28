@@ -2,19 +2,19 @@
   "comp": "SERIEA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-11-27T22:14:58.673Z",
+  "updatedAt": "2026-11-28T22:16:10.181Z",
   "standings": [
     {
       "pos": 1,
       "prevPos": 1,
       "team": "lazio",
-      "played": 12,
-      "w": 10,
+      "played": 13,
+      "w": 11,
       "d": 2,
       "l": 0,
-      "gf": 28,
-      "ga": 9,
-      "pts": 32,
+      "gf": 30,
+      "ga": 10,
+      "pts": 35,
       "form": [
         "W",
         "W",
@@ -26,6 +26,26 @@
     },
     {
       "pos": 2,
+      "prevPos": 3,
+      "team": "inter",
+      "played": 13,
+      "w": 10,
+      "d": 2,
+      "l": 1,
+      "gf": 36,
+      "ga": 17,
+      "pts": 32,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "D"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 3,
       "prevPos": 2,
       "team": "roma",
       "played": 12,
@@ -41,26 +61,6 @@
         "W",
         "W",
         "W"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 3,
-      "prevPos": 3,
-      "team": "inter",
-      "played": 12,
-      "w": 9,
-      "d": 2,
-      "l": 1,
-      "gf": 32,
-      "ga": 17,
-      "pts": 29,
-      "form": [
-        "W",
-        "W",
-        "L",
-        "W",
-        "D"
       ],
       "zone": "none"
     },
@@ -106,6 +106,26 @@
     },
     {
       "pos": 6,
+      "prevPos": 7,
+      "team": "frosinone",
+      "played": 13,
+      "w": 7,
+      "d": 2,
+      "l": 4,
+      "gf": 28,
+      "ga": 20,
+      "pts": 23,
+      "form": [
+        "D",
+        "W",
+        "W",
+        "L",
+        "L"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 7,
       "prevPos": 6,
       "team": "juventus",
       "played": 12,
@@ -125,28 +145,8 @@
       "zone": "none"
     },
     {
-      "pos": 7,
-      "prevPos": 7,
-      "team": "frosinone",
-      "played": 12,
-      "w": 6,
-      "d": 2,
-      "l": 4,
-      "gf": 25,
-      "ga": 20,
-      "pts": 20,
-      "form": [
-        "D",
-        "W",
-        "W",
-        "L",
-        "L"
-      ],
-      "zone": "none"
-    },
-    {
       "pos": 8,
-      "prevPos": 9,
+      "prevPos": 8,
       "team": "bologna",
       "played": 13,
       "w": 5,
@@ -166,7 +166,7 @@
     },
     {
       "pos": 9,
-      "prevPos": 8,
+      "prevPos": 9,
       "team": "napoli",
       "played": 12,
       "w": 5,
@@ -188,12 +188,12 @@
       "pos": 10,
       "prevPos": 10,
       "team": "genoa",
-      "played": 12,
+      "played": 13,
       "w": 5,
       "d": 1,
-      "l": 6,
+      "l": 7,
       "gf": 13,
-      "ga": 16,
+      "ga": 20,
       "pts": 16,
       "form": [
         "W",
@@ -248,12 +248,12 @@
       "pos": 13,
       "prevPos": 13,
       "team": "torino",
-      "played": 12,
+      "played": 13,
       "w": 4,
       "d": 2,
-      "l": 6,
-      "gf": 15,
-      "ga": 18,
+      "l": 7,
+      "gf": 16,
+      "ga": 20,
       "pts": 14,
       "form": [
         "W",
@@ -326,26 +326,6 @@
     },
     {
       "pos": 17,
-      "prevPos": 17,
-      "team": "parma",
-      "played": 12,
-      "w": 2,
-      "d": 2,
-      "l": 8,
-      "gf": 10,
-      "ga": 22,
-      "pts": 8,
-      "form": [
-        "L",
-        "D",
-        "W",
-        "L",
-        "L"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 18,
       "prevPos": 18,
       "team": "sassuolo",
       "played": 12,
@@ -362,11 +342,31 @@
         "L",
         "L"
       ],
+      "zone": "none"
+    },
+    {
+      "pos": 18,
+      "prevPos": 17,
+      "team": "parma",
+      "played": 13,
+      "w": 2,
+      "d": 2,
+      "l": 9,
+      "gf": 10,
+      "ga": 25,
+      "pts": 8,
+      "form": [
+        "L",
+        "D",
+        "W",
+        "L",
+        "L"
+      ],
       "zone": "relegation"
     },
     {
       "pos": 19,
-      "prevPos": 20,
+      "prevPos": 19,
       "team": "venezia",
       "played": 13,
       "w": 2,
@@ -386,7 +386,7 @@
     },
     {
       "pos": 20,
-      "prevPos": 19,
+      "prevPos": 20,
       "team": "udinese",
       "played": 12,
       "w": 1,
@@ -4783,7 +4783,15 @@
       "goals": 8,
       "assists": null,
       "penalties": null,
-      "played": 10
+      "played": 11
+    },
+    {
+      "player": "Marcus Thuram-Ulien",
+      "team": "inter",
+      "goals": 8,
+      "assists": 3,
+      "penalties": null,
+      "played": 13
     },
     {
       "player": "Nikola Krstović",
@@ -4799,7 +4807,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Alphadjo Cisse",
@@ -4815,14 +4823,6 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "played": 11
-    },
-    {
-      "player": "Marcus Thuram-Ulien",
-      "team": "inter",
-      "goals": 6,
-      "assists": 3,
-      "penalties": null,
       "played": 12
     },
     {
@@ -4831,7 +4831,7 @@
       "goals": 6,
       "assists": 4,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Anastasios Douvikas",
@@ -4850,12 +4850,20 @@
       "played": 10
     },
     {
+      "player": "Che Adams",
+      "team": "torino",
+      "goals": 5,
+      "assists": null,
+      "penalties": null,
+      "played": 11
+    },
+    {
       "player": "Davide Frattesi",
       "team": "lazio",
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Rodrigo Mora",
@@ -4864,6 +4872,14 @@
       "assists": null,
       "penalties": null,
       "played": 12
+    },
+    {
+      "player": "Lautaro Martínez",
+      "team": "inter",
+      "goals": 5,
+      "assists": 1,
+      "penalties": null,
+      "played": 8
     },
     {
       "player": "Daniel Maldini",
@@ -4879,7 +4895,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 1,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Christian Pulisic",
@@ -4890,6 +4906,14 @@
       "played": 12
     },
     {
+      "player": "Gustav Isaksen",
+      "team": "lazio",
+      "goals": 5,
+      "assists": 2,
+      "penalties": null,
+      "played": 13
+    },
+    {
       "player": "Kevin De Bruyne",
       "team": "napoli",
       "goals": 4,
@@ -4898,28 +4922,12 @@
       "played": 12
     },
     {
-      "player": "Che Adams",
-      "team": "torino",
-      "goals": 4,
-      "assists": null,
-      "penalties": null,
-      "played": 10
-    },
-    {
       "player": "Mateo Pellegrino",
       "team": "fiorentina",
       "goals": 4,
       "assists": null,
       "penalties": null,
       "played": 12
-    },
-    {
-      "player": "Lautaro Martínez",
-      "team": "inter",
-      "goals": 4,
-      "assists": null,
-      "penalties": null,
-      "played": 7
     },
     {
       "player": "Franco Mastantuono",
@@ -4936,14 +4944,6 @@
       "assists": 4,
       "penalties": null,
       "played": 10
-    },
-    {
-      "player": "Gustav Isaksen",
-      "team": "lazio",
-      "goals": 4,
-      "assists": 2,
-      "penalties": null,
-      "played": 12
     },
     {
       "player": "Hakan Çalhanoğlu",
@@ -5031,7 +5031,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Giorgi Kvernadze",
@@ -5039,7 +5039,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Vasilije Adzic",
@@ -5060,6 +5060,14 @@
     {
       "player": "Federico Bernardeschi",
       "team": "bologna",
+      "goals": 3,
+      "assists": null,
+      "penalties": 2,
+      "played": 13
+    },
+    {
+      "player": "Petar Sucic",
+      "team": "inter",
       "goals": 3,
       "assists": null,
       "penalties": 2,
@@ -5098,6 +5106,14 @@
       "played": 12
     },
     {
+      "player": "Tomáš Bobček",
+      "team": "frosinone",
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "played": 11
+    },
+    {
       "player": "Hassane Kamara",
       "team": "udinese",
       "goals": 2,
@@ -5111,7 +5127,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": 1,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Tiago Gabriel",
@@ -5231,7 +5247,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Ange-Yoan Bonny",
@@ -5247,7 +5263,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Manu Koné",
@@ -5261,9 +5277,9 @@
       "player": "Mattia Zaccagni",
       "team": "lazio",
       "goals": 2,
-      "assists": 5,
+      "assists": 7,
       "penalties": 1,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Álex Jiménez",
@@ -5279,15 +5295,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 12
-    },
-    {
-      "player": "Petar Sucic",
-      "team": "inter",
-      "goals": 2,
-      "assists": null,
-      "penalties": 1,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Riccardo Orsolini",
@@ -5303,7 +5311,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Randal Kolo Muani",
@@ -5354,12 +5362,20 @@
       "played": 12
     },
     {
+      "player": "Oliver Nielsen",
+      "team": "lazio",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played": 13
+    },
+    {
       "player": "Giovanni Simeone",
       "team": "torino",
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Leonardo Balerdi",
@@ -5383,7 +5399,7 @@
       "goals": 2,
       "assists": 4,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Eljif Elmas",
@@ -5399,7 +5415,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "M'Bala Nzola",
@@ -5455,7 +5471,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Antonio Vergara",
@@ -5503,7 +5519,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Jakub Piotrowski",
@@ -5527,7 +5543,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Nicolás González",
@@ -5544,22 +5560,6 @@
       "assists": null,
       "penalties": null,
       "played": 12
-    },
-    {
-      "player": "Rolando Mandragora",
-      "team": "torino",
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "played": 10
-    },
-    {
-      "player": "John Yeboah",
-      "team": "venezia",
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "played": 13
     }
   ]
 }

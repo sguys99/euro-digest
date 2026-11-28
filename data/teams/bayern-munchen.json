@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-25T20:00:00.000Z"
+    "updated": "2026-11-28T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -51,11 +51,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1391966166",
-    "kickoff": "2026-11-25T20:00:00.000Z",
-    "comp": "UCL",
+    "match": "hl-1340525769",
+    "kickoff": "2026-11-28T14:30:00.000Z",
+    "comp": "BUNDESLIGA",
     "side": "away",
-    "opponent": "lille",
+    "opponent": "hamburg",
     "startXI": [
       {
         "name": "J. Urbig",
@@ -64,8 +64,8 @@
         "grid": "1:1"
       },
       {
-        "name": "H. Ito",
-        "number": 21,
+        "name": "J. Stanišić",
+        "number": 44,
         "pos": "D",
         "grid": "2:1"
       },
@@ -77,14 +77,14 @@
         "korean": "kim-min-jae"
       },
       {
-        "name": "D. Upamecano",
-        "number": 2,
+        "name": "J. Tah",
+        "number": 4,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "J. Stanišić",
-        "number": 44,
+        "name": "S. Boey",
+        "number": 23,
         "pos": "D",
         "grid": "2:4"
       },
@@ -101,8 +101,8 @@
         "grid": "3:2"
       },
       {
-        "name": "N. Brown",
-        "number": 11,
+        "name": "Bara Ndiaye",
+        "number": 39,
         "pos": "M",
         "grid": "4:1"
       },
@@ -113,19 +113,31 @@
         "grid": "4:2"
       },
       {
-        "name": "K. Laimer",
-        "number": 27,
+        "name": "L. Karl",
+        "number": 42,
         "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "L. Karl",
-        "number": 42,
+        "name": "Noah Codjo-Evora",
+        "number": 36,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
+      {
+        "name": "D. Upamecano",
+        "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "K. Laimer",
+        "number": 27,
+        "pos": "M",
+        "grid": null
+      },
       {
         "name": "S. Ulreich",
         "number": 26,
@@ -133,21 +145,9 @@
         "grid": null
       },
       {
-        "name": "Bara Ndiaye",
-        "number": 39,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "D. Podar-Stiube",
-        "number": 38,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "J. Musiala",
-        "number": 10,
-        "pos": "M",
+        "name": "H. Ito",
+        "number": 21,
+        "pos": "D",
         "grid": null
       },
       {
@@ -157,15 +157,15 @@
         "grid": null
       },
       {
-        "name": "Noah Codjo-Evora",
-        "number": 36,
-        "pos": "F",
+        "name": "N. Brown",
+        "number": 11,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "S. Boey",
-        "number": 23,
-        "pos": "D",
+        "name": "B. Assomo",
+        "number": 33,
+        "pos": "F",
         "grid": null
       },
       {
@@ -175,9 +175,9 @@
         "grid": null
       },
       {
-        "name": "J. Tah",
-        "number": 4,
-        "pos": "D",
+        "name": "M. Cardozo",
+        "number": 49,
+        "pos": "M",
         "grid": null
       }
     ]

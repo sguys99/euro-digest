@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-25T20:00:00.000Z"
+    "updated": "2026-11-28T15:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -50,11 +50,11 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325410307",
-    "kickoff": "2026-11-22T16:30:00.000Z",
+    "match": "hl-1325419668",
+    "kickoff": "2026-11-28T15:00:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "liverpool",
+    "side": "home",
+    "opponent": "brentford",
     "startXI": [
       {
         "name": "S. Lammens",
@@ -75,8 +75,8 @@
         "grid": "2:2"
       },
       {
-        "name": "M. de Ligt",
-        "number": 4,
+        "name": "H. Maguire",
+        "number": 5,
         "pos": "D",
         "grid": "2:3"
       },
@@ -99,8 +99,8 @@
         "grid": "3:2"
       },
       {
-        "name": "Matheus Cunha",
-        "number": 10,
+        "name": "P. Dorgu",
+        "number": 13,
         "pos": "M",
         "grid": "4:1"
       },
@@ -111,46 +111,28 @@
         "grid": "4:2"
       },
       {
-        "name": "P. Dorgu",
-        "number": 13,
+        "name": "A. Diallo",
+        "number": 16,
         "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "B. Mbeumo",
-        "number": 19,
+        "name": "J. Zirkzee",
+        "number": 11,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "S. Lacey",
-        "number": 31,
+        "name": "Matheus Cunha",
+        "number": 10,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "J. Zirkzee",
-        "number": 11,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "T. Heaton",
-        "number": 22,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "A. Heaven",
-        "number": 26,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "H. Maguire",
-        "number": 5,
+        "name": "L. Shaw",
+        "number": 23,
         "pos": "D",
         "grid": null
       },
@@ -158,6 +140,24 @@
         "name": "N. Mazraoui",
         "number": 3,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. de Ligt",
+        "number": 4,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "K. Darlow",
+        "number": 12,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "B. Mbeumo",
+        "number": 19,
+        "pos": "F",
         "grid": null
       },
       {
@@ -173,8 +173,8 @@
         "grid": null
       },
       {
-        "name": "A. Diallo",
-        "number": 16,
+        "name": "S. Lacey",
+        "number": 31,
         "pos": "F",
         "grid": null
       }

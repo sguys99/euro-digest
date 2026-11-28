@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-21T15:15:00.000Z"
+    "updated": "2026-11-28T13:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -21,13 +21,13 @@
       "assists": 2
     },
     {
-      "name": "Álvaro García",
+      "name": "Jorge de Frutos",
       "goals": 3,
       "assists": 2
     },
     {
-      "name": "Jorge de Frutos",
-      "goals": 2,
+      "name": "Álvaro García",
+      "goals": 3,
       "assists": 2
     }
   ],
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1336462244",
-    "kickoff": "2026-11-21T15:15:00.000Z",
+    "match": "hl-1336464797",
+    "kickoff": "2026-11-28T13:00:00.000Z",
     "comp": "LALIGA",
-    "side": "home",
-    "opponent": "valencia",
+    "side": "away",
+    "opponent": "real-betis",
     "startXI": [
       {
         "name": "E. Audero",
@@ -60,14 +60,14 @@
         "grid": "1:1"
       },
       {
-        "name": "G. Tsitaishvili",
-        "number": 14,
+        "name": "Adrià Pedrosa",
+        "number": 17,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "Mujaid Sadick",
-        "number": 15,
+        "name": "P. Ciss",
+        "number": 6,
         "pos": "D",
         "grid": "2:2"
       },
@@ -90,20 +90,20 @@
         "grid": "3:1"
       },
       {
-        "name": "P. Ciss",
-        "number": 6,
+        "name": "G. Bouare",
+        "number": 36,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "R. Nteka",
-        "number": 11,
+        "name": "Isi Palazón",
+        "number": 7,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "Isi Palazón",
-        "number": 7,
+        "name": "Álvaro García",
+        "number": 18,
         "pos": "F",
         "grid": "4:1"
       },
@@ -122,57 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "J. Vertrouwd",
-        "number": 33,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Fran Pérez",
-        "number": 21,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "M. Kumbulla",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Álvaro García",
-        "number": 18,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Alemão",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Adrià Pedrosa",
-        "number": 17,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "G. Bouare",
-        "number": 36,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "Rayane Belid",
         "number": 37,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "I. Balliu",
-        "number": 20,
-        "pos": "D",
         "grid": null
       },
       {
@@ -188,8 +140,56 @@
         "grid": null
       },
       {
-        "name": "Pelayo Fernández",
-        "number": 22,
+        "name": "M. Kumbulla",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "R. Nteka",
+        "number": 11,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Fran Pérez",
+        "number": 21,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Mujaid Sadick",
+        "number": 15,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "G. Tsitaishvili",
+        "number": 14,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Óscar Valentín",
+        "number": 23,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Vertrouwd",
+        "number": 33,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Alemão",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "I. Balliu",
+        "number": 20,
         "pos": "D",
         "grid": null
       }

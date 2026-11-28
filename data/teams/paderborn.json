@@ -12,18 +12,18 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-21T14:30:00.000Z"
+    "updated": "2026-11-28T14:30:00.000Z"
   },
   "topPlayers": [
     {
-      "name": "Steffen Tigges",
-      "goals": 2,
-      "assists": 1
+      "name": "Stefano Marino",
+      "goals": 5,
+      "assists": null
     },
     {
-      "name": "Stefano Marino",
-      "goals": 2,
-      "assists": null
+      "name": "Steffen Tigges",
+      "goals": 3,
+      "assists": 2
     }
   ],
   "profile": {
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1340514706",
-    "kickoff": "2026-11-21T14:30:00.000Z",
+    "match": "hl-1340528322",
+    "kickoff": "2026-11-28T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "leverkusen",
+    "side": "home",
+    "opponent": "schalke",
     "startXI": [
       {
         "name": "N. Noll",
@@ -97,8 +97,8 @@
         "grid": "3:4"
       },
       {
-        "name": "G. Vidović",
-        "number": 40,
+        "name": "S. Marino",
+        "number": 30,
         "pos": "M",
         "grid": "4:1"
       },
@@ -109,17 +109,35 @@
         "grid": "4:2"
       },
       {
-        "name": "S. Marino",
-        "number": 30,
+        "name": "S. Tigges",
+        "number": 27,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "C. Lippmann",
-        "number": 29,
+        "name": "F. Götze",
+        "number": 20,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "S. Michel",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "N. Mohr",
+        "number": 24,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "R. Philippe",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
@@ -141,32 +159,14 @@
         "grid": null
       },
       {
-        "name": "S. Tigges",
-        "number": 27,
+        "name": "G. Vidović",
+        "number": 40,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "L. Ulrich",
-        "number": 28,
-        "pos": "M",
         "grid": null
       },
       {
         "name": "D. Zeitler",
         "number": 38,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "F. Götze",
-        "number": 20,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "R. Philippe",
-        "number": 9,
         "pos": "F",
         "grid": null
       }

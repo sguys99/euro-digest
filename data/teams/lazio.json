@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-21T14:00:00.000Z"
+    "updated": "2026-11-28T17:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -21,14 +21,14 @@
       "assists": 4
     },
     {
+      "name": "Gustav Isaksen",
+      "goals": 5,
+      "assists": 2
+    },
+    {
       "name": "Davide Frattesi",
       "goals": 5,
       "assists": null
-    },
-    {
-      "name": "Gustav Isaksen",
-      "goals": 4,
-      "assists": 2
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1319222686",
-    "kickoff": "2026-11-21T14:00:00.000Z",
+    "match": "hl-1319232898",
+    "kickoff": "2026-11-28T17:00:00.000Z",
     "comp": "SERIEA",
-    "side": "home",
-    "opponent": "lecce",
+    "side": "away",
+    "opponent": "torino",
     "startXI": [
       {
         "name": "C. Mandas",
@@ -66,8 +66,8 @@
         "grid": "2:1"
       },
       {
-        "name": "Diogo Leite",
-        "number": 2,
+        "name": "O. Provstgaard",
+        "number": 25,
         "pos": "D",
         "grid": "2:2"
       },
@@ -84,8 +84,8 @@
         "grid": "2:4"
       },
       {
-        "name": "K. Taylor",
-        "number": 24,
+        "name": "D. Frattesi",
+        "number": 16,
         "pos": "M",
         "grid": "3:1"
       },
@@ -96,20 +96,20 @@
         "grid": "3:2"
       },
       {
-        "name": "D. Frattesi",
-        "number": 16,
+        "name": "F. Dele-Bashiru",
+        "number": 7,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "T. Noslin",
-        "number": 14,
+        "name": "M. Zaccagni",
+        "number": 10,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "A. Pinamonti",
-        "number": 9,
+        "name": "T. Noslin",
+        "number": 14,
         "pos": "F",
         "grid": "4:2"
       },
@@ -121,6 +121,36 @@
       }
     ],
     "substitutes": [
+      {
+        "name": "A. Przyborek",
+        "number": 28,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "D. Renzetti",
+        "number": 47,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "N. Rovella",
+        "number": 6,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "F. Serra",
+        "number": 63,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Pinamonti",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
       {
         "name": "L. Pellegrini",
         "number": 3,
@@ -134,39 +164,15 @@
         "grid": null
       },
       {
+        "name": "Diogo Leite",
+        "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "M. Lazzari",
         "number": 29,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Filipe Bordon",
-        "number": 76,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "F. Dele-Bashiru",
-        "number": 7,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "O. Provstgaard",
-        "number": 25,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Przyborek",
-        "number": 28,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "D. Renzetti",
-        "number": 47,
-        "pos": "G",
         "grid": null
       },
       {
@@ -182,9 +188,9 @@
         "grid": null
       },
       {
-        "name": "M. Cancellieri",
-        "number": 22,
-        "pos": "F",
+        "name": "D. Cataldi",
+        "number": 32,
+        "pos": "M",
         "grid": null
       },
       {
@@ -194,20 +200,14 @@
         "grid": null
       },
       {
-        "name": "N. Rovella",
-        "number": 6,
-        "pos": "M",
+        "name": "Filipe Bordon",
+        "number": 76,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "D. Cataldi",
-        "number": 32,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "F. Serra",
-        "number": 63,
+        "name": "M. Cancellieri",
+        "number": 22,
         "pos": "F",
         "grid": null
       }

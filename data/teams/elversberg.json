@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-21T14:30:00.000Z"
+    "updated": "2026-11-28T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340520663",
-    "kickoff": "2026-11-21T14:30:00.000Z",
+    "match": "hl-1340526620",
+    "kickoff": "2026-11-28T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "freiburg",
+    "side": "away",
+    "opponent": "koln",
     "startXI": [
       {
         "name": "N. Kristof",
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "William Cole Campbell",
-        "number": 39,
+        "name": "M. Krattenmacher",
+        "number": 7,
         "pos": "M",
         "grid": "4:1"
       },
@@ -122,9 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "T. Boss",
-        "number": 28,
-        "pos": "G",
+        "name": "William Cole Campbell",
+        "number": 39,
+        "pos": "F",
         "grid": null
       },
       {
@@ -137,12 +137,6 @@
         "name": "N. Futkeu",
         "number": 9,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "M. Krattenmacher",
-        "number": 7,
-        "pos": "M",
         "grid": null
       },
       {
@@ -164,14 +158,20 @@
         "grid": null
       },
       {
-        "name": "R. Adam",
-        "number": 15,
+        "name": "T. Zimmerschied",
+        "number": 29,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "T. Zimmerschied",
-        "number": 29,
+        "name": "T. Boss",
+        "number": 28,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "R. Adam",
+        "number": 15,
         "pos": "F",
         "grid": null
       }

@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-22T16:15:00.000Z"
+    "updated": "2026-11-28T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -37,11 +37,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1321451455",
-    "kickoff": "2026-11-22T16:15:00.000Z",
+    "match": "hl-1321463369",
+    "kickoff": "2026-11-28T19:45:00.000Z",
     "comp": "LIGUE1",
-    "side": "home",
-    "opponent": "rennes",
+    "side": "away",
+    "opponent": "paris-saint-germain",
     "startXI": [
       {
         "name": "Y. Mvogo",
@@ -92,8 +92,8 @@
         "grid": "3:4"
       },
       {
-        "name": "G. Bernardeau",
-        "number": 33,
+        "name": "S. Faye",
+        "number": 19,
         "pos": "M",
         "grid": "4:1"
       },
@@ -104,8 +104,8 @@
         "grid": "4:2"
       },
       {
-        "name": "A. Tosin",
-        "number": 15,
+        "name": "M. Kone",
+        "number": 42,
         "pos": "F",
         "grid": "5:1"
       }
@@ -118,39 +118,9 @@
         "grid": null
       },
       {
-        "name": "I. Baldé",
-        "number": 18,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "S. Faye",
-        "number": 19,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Georgen",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "I. Jensen",
-        "number": 10,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "B. Kamara",
-        "number": 21,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "M. Kone",
-        "number": 42,
-        "pos": "F",
+        "name": "T. Le Bris",
+        "number": 11,
+        "pos": "M",
         "grid": null
       },
       {
@@ -160,9 +130,39 @@
         "grid": null
       },
       {
-        "name": "T. Le Bris",
-        "number": 11,
+        "name": "B. Kamara",
+        "number": 21,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "A. Georgen",
+        "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "G. Bernardeau",
+        "number": 33,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "I. Baldé",
+        "number": 18,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Tosin",
+        "number": 15,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "F. Mendy",
+        "number": 5,
+        "pos": "D",
         "grid": null
       }
     ]

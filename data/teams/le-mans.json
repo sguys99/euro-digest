@@ -12,12 +12,12 @@
   "formation": {
     "shape": "3-1-4-2",
     "source": "api",
-    "updated": "2026-11-22T19:45:00.000Z"
+    "updated": "2026-11-28T19:45:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Louis Mafouta",
-      "goals": 5,
+      "goals": 6,
       "assists": null
     },
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-1-4-2",
-    "match": "hl-1321452306",
-    "kickoff": "2026-11-22T19:45:00.000Z",
+    "match": "hl-1321460816",
+    "kickoff": "2026-11-28T19:45:00.000Z",
     "comp": "LIGUE1",
-    "side": "away",
-    "opponent": "marseille",
+    "side": "home",
+    "opponent": "lille",
     "startXI": [
       {
         "name": "N. Kocik",
@@ -90,8 +90,8 @@
         "grid": "4:1"
       },
       {
-        "name": "A. Rabillard",
-        "number": 9,
+        "name": "J. Vercruysse",
+        "number": 10,
         "pos": "M",
         "grid": "4:2"
       },
@@ -122,26 +122,20 @@
     ],
     "substitutes": [
       {
-        "name": "Raúl Torrente",
-        "number": 16,
+        "name": "N. Boissé",
+        "number": 15,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "A. Lauray",
-        "number": 8,
-        "pos": "M",
+        "name": "E. Colas",
+        "number": 28,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "Y. Larouci",
-        "number": 76,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Adnane Kharroubi",
-        "number": 37,
+        "name": "W. Harhouz",
+        "number": 20,
         "pos": "F",
         "grid": null
       },
@@ -152,27 +146,33 @@
         "grid": null
       },
       {
-        "name": "W. Harhouz",
-        "number": 20,
+        "name": "Adnane Kharroubi",
+        "number": 37,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "E. Colas",
-        "number": 28,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "N. Boissé",
-        "number": 15,
+        "name": "Y. Larouci",
+        "number": 76,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "J. Vercruysse",
-        "number": 10,
+        "name": "A. Lauray",
+        "number": 8,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Rabillard",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Raúl Torrente",
+        "number": 16,
+        "pos": "D",
         "grid": null
       }
     ]

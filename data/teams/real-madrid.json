@@ -14,18 +14,18 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-24T20:00:00.000Z"
+    "updated": "2026-11-28T20:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Kylian Mbappé",
-      "goals": 13,
+      "goals": 14,
       "assists": 3
     },
     {
       "name": "Jude Bellingham",
       "goals": 5,
-      "assists": 3
+      "assists": 4
     },
     {
       "name": "Arda Guler",
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "af-1570440",
-    "kickoff": "2026-11-01T15:15:00.000Z",
+    "match": "hl-1336470754",
+    "kickoff": "2026-11-28T20:00:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "racing-santander",
+    "side": "home",
+    "opponent": "alaves",
     "startXI": [
       {
         "name": "T. Courtois",
@@ -62,38 +62,32 @@
         "grid": "1:1"
       },
       {
-        "name": "T. Alexander-Arnold",
-        "number": 12,
-        "pos": "D",
-        "grid": "2:4"
-      },
-      {
-        "name": "D. Huijsen",
-        "number": 4,
-        "pos": "D",
-        "grid": "2:3"
-      },
-      {
-        "name": "I. Konaté",
-        "number": 16,
-        "pos": "D",
-        "grid": "2:2"
-      },
-      {
         "name": "Marc Cucurella",
         "number": 17,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "A. Tchouaméni",
-        "number": 14,
-        "pos": "M",
-        "grid": "3:2"
+        "name": "D. Huijsen",
+        "number": 4,
+        "pos": "D",
+        "grid": "2:2"
       },
       {
-        "name": "Bernardo Silva",
-        "number": 20,
+        "name": "I. Konaté",
+        "number": 16,
+        "pos": "D",
+        "grid": "2:3"
+      },
+      {
+        "name": "F. Valverde",
+        "number": 8,
+        "pos": "D",
+        "grid": "2:4"
+      },
+      {
+        "name": "A. Tchouaméni",
+        "number": 14,
         "pos": "M",
         "grid": "3:1"
       },
@@ -101,7 +95,13 @@
         "name": "A. Güler",
         "number": 15,
         "pos": "M",
-        "grid": "4:3"
+        "grid": "3:2"
+      },
+      {
+        "name": "Vinícius Júnior",
+        "number": 7,
+        "pos": "M",
+        "grid": "4:1"
       },
       {
         "name": "J. Bellingham",
@@ -110,10 +110,10 @@
         "grid": "4:2"
       },
       {
-        "name": "Y. Diomande",
-        "number": 25,
+        "name": "Brahim Díaz",
+        "number": 21,
         "pos": "M",
-        "grid": "4:1"
+        "grid": "4:3"
       },
       {
         "name": "Kylian Mbappé",
@@ -124,15 +124,27 @@
     ],
     "substitutes": [
       {
+        "name": "Bernardo Silva",
+        "number": 20,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "E. Camavinga",
+        "number": 6,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "Álvaro Fernández",
         "number": 18,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Brahim Díaz",
-        "number": 21,
-        "pos": "M",
+        "name": "Y. Diomande",
+        "number": 25,
+        "pos": "F",
         "grid": null
       },
       {
@@ -148,12 +160,6 @@
         "grid": null
       },
       {
-        "name": "Endrick",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "Carlos Espí",
         "number": 19,
         "pos": "F",
@@ -163,6 +169,12 @@
         "name": "A. Lunin",
         "number": 13,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "F. Mendy",
+        "number": 23,
+        "pos": "D",
         "grid": null
       },
       {
@@ -181,12 +193,6 @@
         "name": "A. Rüdiger",
         "number": 22,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "E. Camavinga",
-        "number": 6,
-        "pos": "M",
         "grid": null
       }
     ]

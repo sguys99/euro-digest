@@ -12,23 +12,23 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-21T15:00:00.000Z"
+    "updated": "2026-11-28T17:30:00.000Z"
   },
   "topPlayers": [
     {
+      "name": "Emersonn",
+      "goals": 3,
+      "assists": 1
+    },
+    {
+      "name": "Leif Davis",
+      "goals": 3,
+      "assists": 1
+    },
+    {
       "name": "Julio Enciso",
       "goals": 2,
-      "assists": 2
-    },
-    {
-      "name": "Emersonn",
-      "goals": 2,
-      "assists": 1
-    },
-    {
-      "name": "Jack Clarke",
-      "goals": 2,
-      "assists": 1
+      "assists": 3
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325412860",
-    "kickoff": "2026-11-21T15:00:00.000Z",
+    "match": "hl-1325417966",
+    "kickoff": "2026-11-28T17:30:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "tottenham-hotspur",
+    "side": "home",
+    "opponent": "aston-villa",
     "startXI": [
       {
         "name": "C. Walton",
@@ -78,8 +78,8 @@
         "grid": "2:3"
       },
       {
-        "name": "D. Furlong",
-        "number": 2,
+        "name": "A. Ouattara",
+        "number": 42,
         "pos": "D",
         "grid": "2:4"
       },
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "D. Maeda",
-        "number": 38,
+        "name": "J. Clarke",
+        "number": 47,
         "pos": "M",
         "grid": "4:1"
       },
@@ -108,29 +108,35 @@
         "grid": "4:2"
       },
       {
-        "name": "A. Ouattara",
-        "number": 42,
+        "name": "A. Fatawu",
+        "number": 7,
         "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "Z. Flemming",
-        "number": 9,
+        "name": "Emersonn",
+        "number": 19,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "K. Scherpen",
-        "number": 37,
-        "pos": "G",
+        "name": "J. Philogene",
+        "number": 11,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "J. Greaves",
-        "number": 24,
-        "pos": "D",
+        "name": "D. Maeda",
+        "number": 38,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Z. Flemming",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
@@ -140,15 +146,21 @@
         "grid": null
       },
       {
-        "name": "Florentino",
-        "number": 12,
-        "pos": "M",
+        "name": "K. Scherpen",
+        "number": 37,
+        "pos": "G",
         "grid": null
       },
       {
-        "name": "J. Philogene",
-        "number": 11,
-        "pos": "F",
+        "name": "D. Furlong",
+        "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "J. Greaves",
+        "number": 24,
+        "pos": "D",
         "grid": null
       },
       {
@@ -158,21 +170,9 @@
         "grid": null
       },
       {
-        "name": "A. Fatawu",
-        "number": 7,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "J. Clarke",
-        "number": 47,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Emersonn",
-        "number": 19,
-        "pos": "F",
+        "name": "Florentino",
+        "number": 12,
+        "pos": "M",
         "grid": null
       }
     ]

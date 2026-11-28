@@ -12,23 +12,23 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-21T19:45:00.000Z"
+    "updated": "2026-11-28T19:45:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Gessime Yassine",
       "goals": 4,
-      "assists": 3
+      "assists": 4
+    },
+    {
+      "name": "Conrad Harder",
+      "goals": 3,
+      "assists": 1
     },
     {
       "name": "Gio Reyna",
       "goals": 3,
       "assists": null
-    },
-    {
-      "name": "Conrad Harder",
-      "goals": 2,
-      "assists": 1
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1321455710",
-    "kickoff": "2026-11-21T19:45:00.000Z",
+    "match": "hl-1321459965",
+    "kickoff": "2026-11-28T19:45:00.000Z",
     "comp": "LIGUE1",
-    "side": "home",
-    "opponent": "brest",
+    "side": "away",
+    "opponent": "le-havre",
     "startXI": [
       {
         "name": "F. Jörgensen",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "L. Høgsberg",
-        "number": 24,
+        "name": "M. Del Blanco",
+        "number": 15,
         "pos": "D",
         "grid": "2:1"
       },
@@ -78,20 +78,20 @@
         "grid": "2:3"
       },
       {
-        "name": "G. Antwi",
-        "number": 16,
+        "name": "L. Høgsberg",
+        "number": 24,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "S. El Mourabet",
-        "number": 29,
+        "name": "P. Diop",
+        "number": 21,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Dário Essugo",
-        "number": 14,
+        "name": "S. El Mourabet",
+        "number": 29,
         "pos": "M",
         "grid": "3:2"
       },
@@ -114,22 +114,46 @@
         "grid": "4:3"
       },
       {
-        "name": "J. Ortega",
-        "number": 30,
+        "name": "C. Harder",
+        "number": 40,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "M. Del Blanco",
-        "number": 15,
-        "pos": "D",
+        "name": "M. Piekutowski",
+        "number": 12,
+        "pos": "G",
         "grid": null
       },
       {
-        "name": "P. Diop",
-        "number": 21,
+        "name": "J. Ortega",
+        "number": 30,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Tyrese Noubissie",
+        "number": 28,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Diogo Sousa",
+        "number": 23,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "O. Kellyman",
+        "number": 26,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "B. Brantlind",
+        "number": 45,
         "pos": "M",
         "grid": null
       },
@@ -146,33 +170,9 @@
         "grid": null
       },
       {
-        "name": "C. Harder",
-        "number": 40,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "O. Kellyman",
-        "number": 26,
+        "name": "G. Reyna",
+        "number": 10,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Diogo Sousa",
-        "number": 23,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Tyrese Noubissie",
-        "number": 28,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Piekutowski",
-        "number": 12,
-        "pos": "G",
         "grid": null
       }
     ]

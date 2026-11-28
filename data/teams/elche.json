@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-23T20:00:00.000Z"
+    "updated": "2026-11-28T17:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -23,7 +23,12 @@
     {
       "name": "Germán Valera",
       "goals": 2,
-      "assists": 1
+      "assists": 2
+    },
+    {
+      "name": "Buba",
+      "goals": 2,
+      "assists": null
     }
   ],
   "profile": {
@@ -42,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1336459691",
-    "kickoff": "2026-11-23T20:00:00.000Z",
+    "match": "hl-1336467350",
+    "kickoff": "2026-11-28T17:30:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "levante",
+    "side": "home",
+    "opponent": "atletico-madrid",
     "startXI": [
       {
         "name": "M. Dituro",
@@ -79,8 +84,8 @@
         "grid": "2:4"
       },
       {
-        "name": "A. Osorio",
-        "number": 24,
+        "name": "Gonzalo Villar",
+        "number": 12,
         "pos": "M",
         "grid": "3:1"
       },
@@ -91,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "Gonzalo Villar",
-        "number": 12,
+        "name": "Martim Neto",
+        "number": 16,
         "pos": "M",
         "grid": "3:3"
       },
@@ -123,8 +128,8 @@
         "grid": null
       },
       {
-        "name": "E. Ponce",
-        "number": 9,
+        "name": "Tete Morente",
+        "number": 20,
         "pos": "F",
         "grid": null
       },
@@ -132,12 +137,6 @@
         "name": "Bigas",
         "number": 6,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Tete Morente",
-        "number": 20,
-        "pos": "F",
         "grid": null
       },
       {
@@ -153,14 +152,20 @@
         "grid": null
       },
       {
+        "name": "Ali Houary",
+        "number": 29,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "Alejandro Iturbe",
         "number": 13,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "Martim Neto",
-        "number": 16,
+        "name": "Josan",
+        "number": 17,
         "pos": "M",
         "grid": null
       },
@@ -171,21 +176,21 @@
         "grid": null
       },
       {
-        "name": "Josan",
-        "number": 17,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "T. Lemar",
-        "number": 18,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Alvaro Padilla",
-        "number": 30,
+        "name": "A. Osorio",
+        "number": 24,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "E. Ponce",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Marc Aguado",
+        "number": 8,
+        "pos": "M",
         "grid": null
       }
     ]

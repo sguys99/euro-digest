@@ -12,12 +12,12 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-21T15:00:00.000Z"
+    "updated": "2026-11-28T15:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Dominic Calvert-Lewin",
-      "goals": 4,
+      "goals": 5,
       "assists": 2
     },
     {
@@ -26,9 +26,9 @@
       "assists": null
     },
     {
-      "name": "Jayden Bogle",
+      "name": "Sean Longstaff",
       "goals": 2,
-      "assists": null
+      "assists": 1
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1325407754",
-    "kickoff": "2026-11-21T15:00:00.000Z",
+    "match": "hl-1325418817",
+    "kickoff": "2026-11-28T15:00:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "chelsea",
+    "side": "home",
+    "opponent": "coventry-city",
     "startXI": [
       {
         "name": "J. Trafford",

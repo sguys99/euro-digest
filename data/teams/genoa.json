@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-22T14:00:00.000Z"
+    "updated": "2026-11-28T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1319226090",
-    "kickoff": "2026-11-22T14:00:00.000Z",
+    "match": "hl-1319230345",
+    "kickoff": "2026-11-28T19:45:00.000Z",
     "comp": "SERIEA",
     "side": "away",
-    "opponent": "sassuolo",
+    "opponent": "inter",
     "startXI": [
       {
         "name": "J. Bijlow",
@@ -66,8 +66,8 @@
         "grid": "2:1"
       },
       {
-        "name": "L. Østigård",
-        "number": 5,
+        "name": "S. Otoa",
+        "number": 34,
         "pos": "D",
         "grid": "2:2"
       },
@@ -78,8 +78,8 @@
         "grid": "2:3"
       },
       {
-        "name": "M. Ellertsson",
-        "number": 77,
+        "name": "M. Mitaj",
+        "number": 2,
         "pos": "M",
         "grid": "3:1"
       },
@@ -90,8 +90,8 @@
         "grid": "3:2"
       },
       {
-        "name": "Alexsandro Amorim",
-        "number": 4,
+        "name": "S. Wiafe",
+        "number": 71,
         "pos": "M",
         "grid": "3:3"
       },
@@ -102,14 +102,14 @@
         "grid": "3:4"
       },
       {
-        "name": "Junior Messias",
-        "number": 10,
+        "name": "M. Ellertsson",
+        "number": 77,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "T. Baldanzi",
-        "number": 8,
+        "name": "Junior Messias",
+        "number": 10,
         "pos": "M",
         "grid": "4:2"
       },
@@ -122,9 +122,27 @@
     ],
     "substitutes": [
       {
-        "name": "F. Stolz",
-        "number": 99,
-        "pos": "G",
+        "name": "Vítinha",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Alexsandro Amorim",
+        "number": 4,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "C. Drameh",
+        "number": 16,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "S. El Shaarawy",
+        "number": 92,
+        "pos": "F",
         "grid": null
       },
       {
@@ -134,15 +152,9 @@
         "grid": null
       },
       {
-        "name": "Vítinha",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "S. Wiafe",
-        "number": 71,
-        "pos": "M",
+        "name": "F. Stolz",
+        "number": 99,
+        "pos": "G",
         "grid": null
       },
       {
@@ -170,21 +182,15 @@
         "grid": null
       },
       {
-        "name": "S. Otoa",
-        "number": 34,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "M. Mitaj",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "E. Meichtry",
         "number": 11,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "E. Havel",
+        "number": 17,
+        "pos": "F",
         "grid": null
       },
       {
@@ -194,21 +200,9 @@
         "grid": null
       },
       {
-        "name": "C. Drameh",
-        "number": 16,
+        "name": "M. Doucoure",
+        "number": 74,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "L. Colombo",
-        "number": 29,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "S. El Shaarawy",
-        "number": 92,
-        "pos": "F",
         "grid": null
       }
     ]

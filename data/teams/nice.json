@@ -12,23 +12,23 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-21T16:15:00.000Z"
+    "updated": "2026-11-28T19:45:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Sepe Elye Wahi",
-      "goals": 6,
+      "goals": 9,
       "assists": 2
     },
     {
       "name": "Jonathan Clauss",
       "goals": 3,
-      "assists": 3
+      "assists": 4
     },
     {
       "name": "Mohammed Amoura",
       "goals": 3,
-      "assists": 2
+      "assists": 3
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1321454008",
-    "kickoff": "2026-11-21T16:15:00.000Z",
+    "match": "hl-1321462518",
+    "kickoff": "2026-11-28T19:45:00.000Z",
     "comp": "LIGUE1",
     "side": "home",
-    "opponent": "paris-saint-germain",
+    "opponent": "troyes",
     "startXI": [
       {
         "name": "Y. Diouf",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "X. Mandza Tsiendi",
-        "number": 35,
+        "name": "Mohamed Abdelmonem",
+        "number": 5,
         "pos": "D",
         "grid": "2:1"
       },
@@ -84,14 +84,14 @@
         "grid": "3:1"
       },
       {
-        "name": "A. Witsel",
-        "number": 28,
+        "name": "H. Boudaoui",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "H. Boudaoui",
-        "number": 6,
+        "name": "A. Witsel",
+        "number": 28,
         "pos": "M",
         "grid": "3:3"
       },
@@ -122,8 +122,8 @@
     ],
     "substitutes": [
       {
-        "name": "A. Camara",
-        "number": 38,
+        "name": "D. Coulibaly",
+        "number": 39,
         "pos": "M",
         "grid": null
       },
@@ -131,12 +131,6 @@
         "name": "T. Boulhendi",
         "number": 77,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "D. Coulibaly",
-        "number": 39,
-        "pos": "M",
         "grid": null
       },
       {
@@ -152,15 +146,21 @@
         "grid": null
       },
       {
+        "name": "I. Jansson",
+        "number": 21,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "H. Koutoune",
         "number": 84,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "D. Morana",
-        "number": 41,
-        "pos": "F",
+        "name": "X. Mandza Tsiendi",
+        "number": 35,
+        "pos": "M",
         "grid": null
       },
       {

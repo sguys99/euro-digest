@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-24T17:45:00.000Z"
+    "updated": "2026-11-28T17:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -23,14 +23,14 @@
       "assists": 1
     },
     {
-      "name": "John McGinn",
-      "goals": 2,
-      "assists": 4
+      "name": "Alysson",
+      "goals": 3,
+      "assists": null
     },
     {
       "name": "Johan Manzambi",
       "goals": 2,
-      "assists": 3
+      "assists": 4
     }
   ],
   "profile": {
@@ -49,38 +49,38 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1391953401",
-    "kickoff": "2026-11-24T17:45:00.000Z",
-    "comp": "UCL",
+    "match": "hl-1325417966",
+    "kickoff": "2026-11-28T17:30:00.000Z",
+    "comp": "EPL",
     "side": "away",
-    "opponent": "galatasaray",
+    "opponent": "ipswich-town",
     "startXI": [
       {
-        "name": "Zion Suzuki",
+        "name": "Z. Suzuki",
         "number": 1,
         "pos": "G",
         "grid": "1:1"
       },
       {
-        "name": "Ian Maatsen",
+        "name": "I. Maatsen",
         "number": 22,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "Tyrone Mings",
-        "number": 5,
+        "name": "Pau Torres",
+        "number": 14,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "Victor Lindelöf",
+        "name": "V. Lindelöf",
         "number": 3,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Taylor Harwood-Bellis",
+        "name": "T. Harwood-Bellis",
         "number": 4,
         "pos": "D",
         "grid": "2:4"
@@ -92,31 +92,31 @@
         "grid": "3:1"
       },
       {
-        "name": "Boubacar Kamara",
+        "name": "B. Kamara",
         "number": 8,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "John McGinn",
-        "number": 7,
+        "name": "J. Manzambi",
+        "number": 44,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "Johan Manzambi",
-        "number": 44,
+        "name": "J.  McGinn",
+        "number": 7,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "Alysson",
+        "name": "Alysson Edward",
         "number": 47,
         "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "Nicolas Jackson",
+        "name": "N. Jackson",
         "number": 11,
         "pos": "F",
         "grid": "5:1"
@@ -124,63 +124,51 @@
     ],
     "substitutes": [
       {
-        "name": "Marco Bizot",
-        "number": 40,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "James Wright",
-        "number": 42,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Pau Torres",
-        "number": 14,
+        "name": "M. Cash",
+        "number": 2,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Aaron Wan-Bissaka",
-        "number": 29,
+        "name": "T. Mings",
+        "number": 5,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Ross Barkley",
+        "name": "R. Barkley",
         "number": 6,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Emiliano Buendía",
+        "name": "E. Buendía",
         "number": 10,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Lamare Bogarde",
-        "number": 26,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Leon Goretzka",
+        "name": "L. Goretzka",
         "number": 27,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Tammy Abraham",
-        "number": 18,
+        "name": "I. Mbaye",
+        "number": 19,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Ibrahim Mbaye",
-        "number": 19,
+        "name": "Brian Madjo",
+        "number": 39,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "M. Bizot",
+        "number": 40,
+        "pos": "G",
         "grid": null
       },
       {

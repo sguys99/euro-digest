@@ -14,12 +14,12 @@
   "formation": {
     "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-11-25T20:00:00.000Z"
+    "updated": "2026-11-28T19:45:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Marcus Thuram-Ulien",
-      "goals": 6,
+      "goals": 8,
       "assists": 3
     },
     {
@@ -29,8 +29,8 @@
     },
     {
       "name": "Lautaro Martínez",
-      "goals": 4,
-      "assists": null
+      "goals": 5,
+      "assists": 1
     }
   ],
   "profile": {
@@ -49,21 +49,21 @@
   "reading": [],
   "lineup": {
     "formation": "3-5-2",
-    "match": "hl-1391958507",
-    "kickoff": "2026-11-25T20:00:00.000Z",
-    "comp": "UCL",
+    "match": "hl-1319230345",
+    "kickoff": "2026-11-28T19:45:00.000Z",
+    "comp": "SERIEA",
     "side": "home",
-    "opponent": "stuttgart",
+    "opponent": "genoa",
     "startXI": [
       {
-        "name": "Josep Martínez",
-        "number": 1,
+        "name": "I. Provedel",
+        "number": 49,
         "pos": "G",
         "grid": "1:1"
       },
       {
-        "name": "A. Bastoni",
-        "number": 95,
+        "name": "Carlos Augusto",
+        "number": 30,
         "pos": "D",
         "grid": "2:1"
       },
@@ -80,20 +80,20 @@
         "grid": "2:3"
       },
       {
-        "name": "Carlos Augusto",
-        "number": 30,
+        "name": "F. Dimarco",
+        "number": 32,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "H. Mkhitaryan",
-        "number": 22,
+        "name": "P. Sučić",
+        "number": 8,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "P. Sučić",
-        "number": 8,
+        "name": "C. Jones",
+        "number": 21,
         "pos": "M",
         "grid": "3:3"
       },
@@ -104,20 +104,20 @@
         "grid": "3:4"
       },
       {
-        "name": "D. Spence",
-        "number": 99,
+        "name": "A. Diouf",
+        "number": 17,
         "pos": "M",
         "grid": "3:5"
       },
       {
-        "name": "M. Thuram",
-        "number": 9,
+        "name": "Lautaro Martínez",
+        "number": 10,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "F. Esposito",
-        "number": 94,
+        "name": "M. Thuram",
+        "number": 9,
         "pos": "F",
         "grid": "4:2"
       }
@@ -130,45 +130,15 @@
         "grid": null
       },
       {
-        "name": "I. Provedel",
-        "number": 49,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "A. Stanković",
-        "number": 5,
+        "name": "P. Zieliński",
+        "number": 7,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Leonardo Bovo",
-        "number": 44,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "F. Dimarco",
-        "number": 32,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Diouf",
-        "number": 17,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "J. Stones",
-        "number": 6,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "C. Jones",
-        "number": 21,
-        "pos": "M",
+        "name": "F. Esposito",
+        "number": 94,
+        "pos": "F",
         "grid": null
       },
       {
@@ -184,14 +154,44 @@
         "grid": null
       },
       {
-        "name": "Lautaro Martínez",
-        "number": 10,
-        "pos": "F",
+        "name": "H. Mkhitaryan",
+        "number": 22,
+        "pos": "M",
         "grid": null
       },
       {
         "name": "B. Pavard",
         "number": 28,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "D. Spence",
+        "number": 99,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Stanković",
+        "number": 5,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Stones",
+        "number": 6,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Taho",
+        "number": 40,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "L. Bovio",
+        "number": 46,
         "pos": "D",
         "grid": null
       }

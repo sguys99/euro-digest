@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-23T20:00:00.000Z"
+    "updated": "2026-11-28T15:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "name": "Kevin Schade",
-      "goals": 3,
+      "goals": 4,
       "assists": null
     },
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325406903",
-    "kickoff": "2026-11-23T20:00:00.000Z",
+    "match": "hl-1325419668",
+    "kickoff": "2026-11-28T15:00:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "everton",
+    "side": "away",
+    "opponent": "manchester-united",
     "startXI": [
       {
         "name": "C. Kelleher",
@@ -92,8 +92,8 @@
         "grid": "3:1"
       },
       {
-        "name": "Y. Yarmolyuk",
-        "number": 6,
+        "name": "M. Sangaré",
+        "number": 18,
         "pos": "M",
         "grid": "3:2"
       },
@@ -124,42 +124,6 @@
     ],
     "substitutes": [
       {
-        "name": "Gustavo Gomes",
-        "number": 39,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Fábio Carvalho",
-        "number": 14,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Sangaré",
-        "number": 18,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Jensen",
-        "number": 8,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "K. Schade",
-        "number": 7,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "B. Fredrick",
-        "number": 48,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "E. Diouf",
         "number": 25,
         "pos": "D",
@@ -172,9 +136,45 @@
         "grid": null
       },
       {
+        "name": "B. Fredrick",
+        "number": 48,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "K. Schade",
+        "number": 7,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Jensen",
+        "number": 8,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Dasilva",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Fábio Carvalho",
+        "number": 14,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "H. Valdimarsson",
         "number": 12,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Gustavo Gomes",
+        "number": 39,
+        "pos": "F",
         "grid": null
       }
     ]

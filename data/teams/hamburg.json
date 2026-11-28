@@ -10,9 +10,9 @@
     "#E3000F"
   ],
   "formation": {
-    "shape": "5-3-2",
+    "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-11-22T16:30:00.000Z"
+    "updated": "2026-11-28T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -46,12 +46,12 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "5-3-2",
-    "match": "hl-1340518961",
-    "kickoff": "2026-11-22T16:30:00.000Z",
+    "formation": "3-5-2",
+    "match": "hl-1340525769",
+    "kickoff": "2026-11-28T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "werder-bremen",
+    "side": "home",
+    "opponent": "bayern-munchen",
     "startXI": [
       {
         "name": "Daniel Heuer Fernandes",
@@ -60,44 +60,32 @@
         "grid": "1:1"
       },
       {
-        "name": "D. Møller Wolfe",
-        "number": 3,
-        "pos": "D",
-        "grid": "2:1"
-      },
-      {
         "name": "W. Omari",
         "number": 17,
         "pos": "D",
-        "grid": "2:2"
+        "grid": "2:1"
       },
       {
         "name": "S. Bornauw",
         "number": 33,
         "pos": "D",
+        "grid": "2:2"
+      },
+      {
+        "name": "Mario Vušković",
+        "number": 44,
+        "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "N. Capaldo",
-        "number": 24,
-        "pos": "D",
-        "grid": "2:4"
-      },
-      {
-        "name": "Z. El Ouahdi",
-        "number": 7,
-        "pos": "D",
-        "grid": "2:5"
-      },
-      {
-        "name": "A. Grønbæk",
-        "number": 11,
+        "name": "L. Lemke",
+        "number": 37,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "M. Muheim",
-        "number": 28,
+        "name": "D. Møller Wolfe",
+        "number": 3,
         "pos": "M",
         "grid": "3:2"
       },
@@ -106,6 +94,18 @@
         "number": 5,
         "pos": "M",
         "grid": "3:3"
+      },
+      {
+        "name": "A. Grønbæk",
+        "number": 11,
+        "pos": "M",
+        "grid": "3:4"
+      },
+      {
+        "name": "Z. El Ouahdi",
+        "number": 7,
+        "pos": "M",
+        "grid": "3:5"
       },
       {
         "name": "Alexander Røssing-Lelesiit",
@@ -122,14 +122,8 @@
     ],
     "substitutes": [
       {
-        "name": "B. Jatta",
-        "number": 18,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "L. Lemke",
-        "number": 37,
+        "name": "S. Nandja",
+        "number": 43,
         "pos": "D",
         "grid": null
       },
@@ -140,9 +134,21 @@
         "grid": null
       },
       {
-        "name": "Otto Emerson Stange",
-        "number": 19,
-        "pos": "F",
+        "name": "B. Jatta",
+        "number": 18,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Bissi Mouelle",
+        "number": 48,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "I. Pherai",
+        "number": 10,
+        "pos": "M",
         "grid": null
       },
       {
@@ -158,21 +164,15 @@
         "grid": null
       },
       {
-        "name": "Mario Vušković",
-        "number": 44,
-        "pos": "D",
+        "name": "J. von Diczelski",
+        "number": 47,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "J. Bissi Mouelle",
-        "number": 48,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Kofi Jeremy Amoako",
-        "number": 22,
-        "pos": "M",
+        "name": "Otto Emerson Stange",
+        "number": 19,
+        "pos": "F",
         "grid": null
       }
     ]
