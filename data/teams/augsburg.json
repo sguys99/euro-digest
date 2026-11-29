@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-22T14:30:00.000Z"
+    "updated": "2026-11-29T16:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -21,14 +21,14 @@
       "assists": null
     },
     {
+      "name": "Fabian Rieder",
+      "goals": 3,
+      "assists": 6
+    },
+    {
       "name": "Robin Fellhauer",
       "goals": 3,
       "assists": null
-    },
-    {
-      "name": "Fabian Rieder",
-      "goals": 2,
-      "assists": 5
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1340516408",
-    "kickoff": "2026-11-22T14:30:00.000Z",
+    "match": "hl-1340523216",
+    "kickoff": "2026-11-29T16:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "mainz",
+    "side": "away",
+    "opponent": "hoffenheim",
     "startXI": [
       {
         "name": "F. Dahmen",
@@ -62,26 +62,26 @@
         "grid": "1:1"
       },
       {
-        "name": "Hennes Behrens",
-        "number": 16,
+        "name": "C. Brackelmann",
+        "number": 2,
         "pos": "D",
         "grid": "2:1"
-      },
-      {
-        "name": "Abdulay Bah",
-        "number": 35,
-        "pos": "D",
-        "grid": "2:2"
       },
       {
         "name": "Y. Keitel",
         "number": 14,
         "pos": "D",
+        "grid": "2:2"
+      },
+      {
+        "name": "Abdulay Bah",
+        "number": 35,
+        "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "M. Wolf",
-        "number": 27,
+        "name": "Hennes Behrens",
+        "number": 16,
         "pos": "M",
         "grid": "3:1"
       },
@@ -92,14 +92,14 @@
         "grid": "3:2"
       },
       {
-        "name": "T. Schnitzer",
-        "number": 37,
+        "name": "R. Fellhauer",
+        "number": 19,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "R. Fellhauer",
-        "number": 19,
+        "name": "M. Wolf",
+        "number": 27,
         "pos": "M",
         "grid": "3:4"
       },
@@ -124,39 +124,8 @@
     ],
     "substitutes": [
       {
-        "name": "U. Ogundu",
-        "number": 39,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Rodrigo Ribeiro",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Seol Young-Woo",
-        "number": 7,
-        "pos": "D",
-        "grid": null,
-        "korean": "seol-young-woo"
-      },
-      {
-        "name": "T. Breithaupt",
-        "number": 18,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "Loris Husic",
         "number": 38,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "K. Suso",
-        "number": 8,
         "pos": "M",
         "grid": null
       },
@@ -176,6 +145,37 @@
         "name": "N. Labrović",
         "number": 22,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "U. Ogundu",
+        "number": 39,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Rodrigo Ribeiro",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "T. Schnitzer",
+        "number": 37,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Seol Young-Woo",
+        "number": 7,
+        "pos": "D",
+        "grid": null,
+        "korean": "seol-young-woo"
+      },
+      {
+        "name": "K. Suso",
+        "number": 8,
+        "pos": "M",
         "grid": null
       }
     ]

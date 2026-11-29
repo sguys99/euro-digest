@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-22T14:00:00.000Z"
+    "updated": "2026-11-29T14:05:00.000Z"
   },
   "topPlayers": [
     {
@@ -53,11 +53,11 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325409456",
-    "kickoff": "2026-11-22T14:00:00.000Z",
+    "match": "hl-1325414562",
+    "kickoff": "2026-11-29T14:05:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "hull-city",
+    "side": "home",
+    "opponent": "newcastle-united",
     "startXI": [
       {
         "name": "B. Verbruggen",
@@ -66,38 +66,38 @@
         "grid": "1:1"
       },
       {
-        "name": "O. Boscagli",
-        "number": 21,
+        "name": "F. Kadıoğlu",
+        "number": 24,
         "pos": "D",
         "grid": "2:1"
-      },
-      {
-        "name": "L. Dunk",
-        "number": 5,
-        "pos": "D",
-        "grid": "2:2"
       },
       {
         "name": "L. Vušković",
         "number": 44,
         "pos": "D",
+        "grid": "2:2"
+      },
+      {
+        "name": "M. Svoboda",
+        "number": 30,
+        "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Costinha",
-        "number": 20,
+        "name": "O. Boscagli",
+        "number": 21,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "José María Andrés Baixauli",
-        "number": 14,
+        "name": "P. Groß",
+        "number": 13,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "P. Groß",
-        "number": 13,
+        "name": "José María Andrés Baixauli",
+        "number": 14,
         "pos": "M",
         "grid": "3:2"
       },
@@ -128,21 +128,15 @@
     ],
     "substitutes": [
       {
-        "name": "C. Kostoulas",
-        "number": 19,
-        "pos": "F",
+        "name": "J. Hadjam",
+        "number": 3,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "M. O&apos;Riley",
-        "number": 33,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "I. Osman",
-        "number": 15,
-        "pos": "F",
+        "name": "P. Struijk",
+        "number": 4,
+        "pos": "D",
         "grid": null
       },
       {
@@ -158,27 +152,33 @@
         "grid": null
       },
       {
-        "name": "M. Svoboda",
-        "number": 30,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "M. Wieffer",
         "number": 27,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "F. Kadıoğlu",
-        "number": 24,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "J. Steele",
         "number": 23,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "I. Osman",
+        "number": 15,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "O. Azeez",
+        "number": 39,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "C. Kostoulas",
+        "number": 19,
+        "pos": "F",
         "grid": null
       }
     ]

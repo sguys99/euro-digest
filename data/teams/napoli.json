@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-24T20:00:00.000Z"
+    "updated": "2026-11-29T14:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,35 +49,17 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "af-1550182",
-    "kickoff": "2026-11-01T19:45:00.000Z",
+    "match": "hl-1319232047",
+    "kickoff": "2026-11-29T14:00:00.000Z",
     "comp": "SERIEA",
     "side": "away",
-    "opponent": "juventus",
+    "opponent": "sassuolo",
     "startXI": [
       {
-        "name": "A. Meret",
-        "number": 1,
+        "name": "V. Milinković-Savić",
+        "number": 32,
         "pos": "G",
         "grid": "1:1"
-      },
-      {
-        "name": "G. Di Lorenzo",
-        "number": 22,
-        "pos": "D",
-        "grid": "2:4"
-      },
-      {
-        "name": "Luca Marianucci",
-        "number": 35,
-        "pos": "D",
-        "grid": "2:3"
-      },
-      {
-        "name": "Rafa Marín",
-        "number": 16,
-        "pos": "D",
-        "grid": "2:2"
       },
       {
         "name": "M. Olivera",
@@ -86,16 +68,22 @@
         "grid": "2:1"
       },
       {
-        "name": "K. De Bruyne",
-        "number": 11,
-        "pos": "M",
-        "grid": "3:3"
+        "name": "Amir Rrahmani",
+        "number": 13,
+        "pos": "D",
+        "grid": "2:2"
       },
       {
-        "name": "A. Zambo Anguissa",
-        "number": 99,
-        "pos": "M",
-        "grid": "3:2"
+        "name": "S. Beukema",
+        "number": 31,
+        "pos": "D",
+        "grid": "2:3"
+      },
+      {
+        "name": "L. Spinazzola",
+        "number": 37,
+        "pos": "D",
+        "grid": "2:4"
       },
       {
         "name": "S. McTominay",
@@ -104,41 +92,53 @@
         "grid": "3:1"
       },
       {
-        "name": "M. Politano",
-        "number": 21,
-        "pos": "F",
-        "grid": "4:3"
+        "name": "B. Gilmour",
+        "number": 6,
+        "pos": "M",
+        "grid": "3:2"
       },
       {
-        "name": "L. Lucca",
-        "number": 20,
-        "pos": "F",
-        "grid": "4:2"
+        "name": "A. Zambo Anguissa",
+        "number": 99,
+        "pos": "M",
+        "grid": "3:3"
       },
       {
         "name": "N. Lang",
         "number": 70,
         "pos": "F",
         "grid": "4:1"
+      },
+      {
+        "name": "R. Højlund",
+        "number": 19,
+        "pos": "F",
+        "grid": "4:2"
+      },
+      {
+        "name": "M. Politano",
+        "number": 21,
+        "pos": "F",
+        "grid": "4:3"
       }
     ],
     "substitutes": [
       {
-        "name": "A. Vergara",
-        "number": 26,
-        "pos": "M",
+        "name": "Rafa Marín",
+        "number": 16,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "N. Contini",
-        "number": 14,
-        "pos": "G",
+        "name": "Luca Marianucci",
+        "number": 35,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "B. Gilmour",
-        "number": 6,
-        "pos": "M",
+        "name": "L. Lucca",
+        "number": 20,
+        "pos": "F",
         "grid": null
       },
       {
@@ -148,51 +148,27 @@
         "grid": null
       },
       {
-        "name": "Amir Rrahmani",
-        "number": 13,
+        "name": "C. Favasuli",
+        "number": 2,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "S. Beukema",
-        "number": 31,
-        "pos": "D",
+        "name": "David Neres",
+        "number": 7,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "D. Spinelli",
-        "number": 41,
+        "name": "N. Contini",
+        "number": 14,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "F. Barido",
-        "number": 18,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Chiummariello",
-        "number": 38,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "C. Lieto",
-        "number": 40,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Nikita Melnyk",
-        "number": 39,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Milton Agustín Pereyra",
-        "number": 36,
-        "pos": "F",
+        "name": "C. Pugliese",
+        "number": 12,
+        "pos": "G",
         "grid": null
       }
     ]

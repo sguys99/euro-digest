@@ -10,25 +10,25 @@
     "#D81920"
   ],
   "formation": {
-    "shape": "4-4-2",
+    "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-21T17:30:00.000Z"
+    "updated": "2026-11-29T20:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Isaac",
-      "goals": 3,
+      "goals": 4,
       "assists": 2
     },
     {
       "name": "Félix Correia",
-      "goals": 2,
+      "goals": 3,
       "assists": 2
     },
     {
-      "name": "Kike Salas",
+      "name": "Youssouf Fofana",
       "goals": 2,
-      "assists": null
+      "assists": 3
     }
   ],
   "profile": {
@@ -46,12 +46,12 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "4-4-2",
-    "match": "af-1570438",
-    "kickoff": "2026-11-01T13:00:00.000Z",
+    "formation": "4-2-3-1",
+    "match": "hl-1336471605",
+    "kickoff": "2026-11-29T20:00:00.000Z",
     "comp": "LALIGA",
     "side": "away",
-    "opponent": "getafe",
+    "opponent": "real-sociedad",
     "startXI": [
       {
         "name": "O. Vlachodimos",
@@ -60,16 +60,10 @@
         "grid": "1:1"
       },
       {
-        "name": "Juan Iglesias",
-        "number": 2,
+        "name": "G. Suazo",
+        "number": 17,
         "pos": "D",
-        "grid": "2:4"
-      },
-      {
-        "name": "Andrés Castrín",
-        "number": 5,
-        "pos": "D",
-        "grid": "2:3"
+        "grid": "2:1"
       },
       {
         "name": "Kike Salas",
@@ -78,26 +72,26 @@
         "grid": "2:2"
       },
       {
-        "name": "G. Suazo",
-        "number": 17,
+        "name": "Andrés Castrín",
+        "number": 5,
         "pos": "D",
-        "grid": "2:1"
+        "grid": "2:3"
       },
       {
-        "name": "C. Ejuke",
-        "number": 21,
-        "pos": "M",
-        "grid": "3:4"
-      },
-      {
-        "name": "L. Agoumé",
-        "number": 6,
-        "pos": "M",
-        "grid": "3:3"
+        "name": "Juan Iglesias",
+        "number": 2,
+        "pos": "D",
+        "grid": "2:4"
       },
       {
         "name": "Y. Fofana",
         "number": 24,
+        "pos": "M",
+        "grid": "3:1"
+      },
+      {
+        "name": "L. Agoumé",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
@@ -105,28 +99,28 @@
         "name": "Félix Correia",
         "number": 20,
         "pos": "M",
-        "grid": "3:1"
+        "grid": "4:1"
+      },
+      {
+        "name": "Jon Guridi",
+        "number": 18,
+        "pos": "M",
+        "grid": "4:2"
+      },
+      {
+        "name": "R. Vargas",
+        "number": 11,
+        "pos": "M",
+        "grid": "4:3"
       },
       {
         "name": "L. Stassin",
         "number": 19,
         "pos": "F",
-        "grid": "4:2"
-      },
-      {
-        "name": "Isaac",
-        "number": 16,
-        "pos": "F",
-        "grid": "4:1"
+        "grid": "5:1"
       }
     ],
     "substitutes": [
-      {
-        "name": "R. Vargas",
-        "number": 11,
-        "pos": "M",
-        "grid": null
-      },
       {
         "name": "R. Ure",
         "number": 9,
@@ -134,9 +128,27 @@
         "grid": null
       },
       {
+        "name": "Fran González",
+        "number": 13,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Marc Scuri Martí",
+        "number": 46,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "A. Sangante",
         "number": 12,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Isaac",
+        "number": 16,
+        "pos": "F",
         "grid": null
       },
       {
@@ -152,21 +164,9 @@
         "grid": null
       },
       {
-        "name": "Jon Guridi",
-        "number": 18,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Alfon González",
-        "number": 7,
+        "name": "C. Ejuke",
+        "number": 21,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Fran González",
-        "number": 13,
-        "pos": "G",
         "grid": null
       },
       {
@@ -176,8 +176,8 @@
         "grid": null
       },
       {
-        "name": "José Ángel Carmona",
-        "number": 22,
+        "name": "Fábio Cardoso",
+        "number": 15,
         "pos": "D",
         "grid": null
       },
@@ -185,12 +185,6 @@
         "name": "Manu Bueno",
         "number": 14,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Fábio Cardoso",
-        "number": 15,
-        "pos": "D",
         "grid": null
       }
     ]

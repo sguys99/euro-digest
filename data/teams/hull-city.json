@@ -12,13 +12,13 @@
   "formation": {
     "shape": "5-4-1",
     "source": "api",
-    "updated": "2026-11-22T14:00:00.000Z"
+    "updated": "2026-11-29T14:05:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Oliver McBurnie",
-      "goals": 4,
-      "assists": 2
+      "goals": 5,
+      "assists": 3
     },
     {
       "name": "Mohamed Belloumi",
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "5-4-1",
-    "match": "af-1557452",
-    "kickoff": "2026-10-31T15:00:00.000Z",
+    "match": "hl-1325415413",
+    "kickoff": "2026-11-29T14:05:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "ipswich-town",
+    "side": "away",
+    "opponent": "crystal-palace",
     "startXI": [
       {
         "name": "K. Tzolakis",
@@ -55,22 +55,10 @@
         "grid": "1:1"
       },
       {
-        "name": "L. Coyle",
-        "number": 2,
+        "name": "E. Stroud",
+        "number": 21,
         "pos": "D",
-        "grid": "2:5"
-      },
-      {
-        "name": "S. Ajayi",
-        "number": 6,
-        "pos": "D",
-        "grid": "2:4"
-      },
-      {
-        "name": "J. Egan",
-        "number": 15,
-        "pos": "D",
-        "grid": "2:3"
+        "grid": "2:1"
       },
       {
         "name": "N. Mendy",
@@ -79,22 +67,28 @@
         "grid": "2:2"
       },
       {
-        "name": "R. Giles",
-        "number": 3,
+        "name": "S. Ajayi",
+        "number": 6,
         "pos": "D",
-        "grid": "2:1"
+        "grid": "2:3"
       },
       {
-        "name": "M. Belloumi",
-        "number": 10,
-        "pos": "M",
-        "grid": "3:4"
+        "name": "J. Egan",
+        "number": 15,
+        "pos": "D",
+        "grid": "2:4"
       },
       {
-        "name": "T. Iroegbunam",
-        "number": 42,
+        "name": "B. Norton-Cuffy",
+        "number": 18,
+        "pos": "D",
+        "grid": "2:5"
+      },
+      {
+        "name": "S. Thomas",
+        "number": 7,
         "pos": "M",
-        "grid": "3:3"
+        "grid": "3:1"
       },
       {
         "name": "R. Slater",
@@ -103,10 +97,16 @@
         "grid": "3:2"
       },
       {
-        "name": "E. Stroud",
-        "number": 21,
+        "name": "L. Gourna-Douath",
+        "number": 29,
         "pos": "M",
-        "grid": "3:1"
+        "grid": "3:3"
+      },
+      {
+        "name": "M. Belloumi",
+        "number": 10,
+        "pos": "M",
+        "grid": "3:4"
       },
       {
         "name": "O. McBurnie",
@@ -117,38 +117,20 @@
     ],
     "substitutes": [
       {
-        "name": "M. Cho",
-        "number": 50,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "C. Mouzakitis",
         "number": 36,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "M. Crooks",
-        "number": 25,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "B. Norton-Cuffy",
-        "number": 18,
+        "name": "P. McNair",
+        "number": 17,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "J. Gelhardt",
-        "number": 11,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "H. Morita",
-        "number": 5,
+        "name": "J. Hjertø-Dahl",
+        "number": 14,
         "pos": "M",
         "grid": null
       },
@@ -159,15 +141,33 @@
         "grid": null
       },
       {
-        "name": "P. McNair",
-        "number": 17,
+        "name": "R. Giles",
+        "number": 3,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "D. Phillips",
-        "number": 12,
+        "name": "M. Crooks",
+        "number": 25,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Cho",
+        "number": 50,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Butland",
+        "number": 1,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Ilyas  Ansah",
+        "number": 28,
+        "pos": "F",
         "grid": null
       }
     ]

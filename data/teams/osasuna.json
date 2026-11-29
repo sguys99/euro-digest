@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-22T17:30:00.000Z"
+    "updated": "2026-11-29T13:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -37,11 +37,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "af-1570436",
-    "kickoff": "2026-11-02T20:00:00.000Z",
+    "match": "hl-1336472456",
+    "kickoff": "2026-11-29T13:00:00.000Z",
     "comp": "LALIGA",
     "side": "away",
-    "opponent": "deportivo-la-coruna",
+    "opponent": "valencia",
     "startXI": [
       {
         "name": "Sergio Herrera",
@@ -50,40 +50,28 @@
         "grid": "1:1"
       },
       {
-        "name": "V. Rosier",
-        "number": 19,
+        "name": "Diego Rico",
+        "number": 15,
         "pos": "D",
-        "grid": "2:4"
+        "grid": "2:1"
       },
       {
-        "name": "Catena",
-        "number": 24,
+        "name": "Jorge Herrando",
+        "number": 5,
         "pos": "D",
-        "grid": "2:3"
+        "grid": "2:2"
       },
       {
         "name": "F. Boyomo",
         "number": 22,
         "pos": "D",
-        "grid": "2:2"
+        "grid": "2:3"
       },
       {
-        "name": "Abel Bretones",
-        "number": 23,
+        "name": "V. Rosier",
+        "number": 19,
         "pos": "D",
-        "grid": "2:1"
-      },
-      {
-        "name": "Moncayola",
-        "number": 7,
-        "pos": "M",
-        "grid": "3:3"
-      },
-      {
-        "name": "Iker Muñoz",
-        "number": 8,
-        "pos": "M",
-        "grid": "3:2"
+        "grid": "2:4"
       },
       {
         "name": "Moi Gómez",
@@ -92,10 +80,22 @@
         "grid": "3:1"
       },
       {
-        "name": "Jonathan Dubasin",
-        "number": 21,
+        "name": "Moncayola",
+        "number": 7,
+        "pos": "M",
+        "grid": "3:2"
+      },
+      {
+        "name": "Aimar Oroz",
+        "number": 10,
+        "pos": "M",
+        "grid": "3:3"
+      },
+      {
+        "name": "Raul Moro",
+        "number": 18,
         "pos": "F",
-        "grid": "4:3"
+        "grid": "4:1"
       },
       {
         "name": "A. Budimir",
@@ -104,22 +104,22 @@
         "grid": "4:2"
       },
       {
-        "name": "Raul Moro",
-        "number": 18,
+        "name": "Jonathan Dubasin",
+        "number": 21,
         "pos": "F",
-        "grid": "4:1"
+        "grid": "4:3"
       }
     ],
     "substitutes": [
       {
-        "name": "Diego Rico",
-        "number": 15,
-        "pos": "D",
+        "name": "Iker Muñoz",
+        "number": 8,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "Asier Osambela",
-        "number": 29,
+        "name": "Rubén García",
+        "number": 14,
         "pos": "M",
         "grid": null
       },
@@ -130,27 +130,15 @@
         "grid": null
       },
       {
-        "name": "Rubén García",
-        "number": 14,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Rafa Fernández",
-        "number": 31,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Aitor Fernández",
-        "number": 13,
-        "pos": "G",
-        "grid": null
-      },
-      {
         "name": "Mauro Echegoyen",
         "number": 26,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "R. Del Castillo",
+        "number": 20,
+        "pos": "F",
         "grid": null
       },
       {
@@ -166,6 +154,12 @@
         "grid": null
       },
       {
+        "name": "Rafa Fernández",
+        "number": 31,
+        "pos": "G",
+        "grid": null
+      },
+      {
         "name": "U. Santos",
         "number": 35,
         "pos": "D",
@@ -178,9 +172,9 @@
         "grid": null
       },
       {
-        "name": "R. Yeboah",
-        "number": 48,
-        "pos": "D",
+        "name": "Asier Osambela",
+        "number": 29,
+        "pos": "M",
         "grid": null
       }
     ]

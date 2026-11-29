@@ -12,12 +12,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-21T14:30:00.000Z"
+    "updated": "2026-11-29T18:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Patrik Schick",
-      "goals": 9,
+      "goals": 10,
       "assists": 2
     },
     {
@@ -26,9 +26,9 @@
       "assists": 3
     },
     {
-      "name": "Afonso Moreira",
-      "goals": 2,
-      "assists": 2
+      "name": "Nicolás Ezequiel Fernández",
+      "goals": 3,
+      "assists": null
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340514706",
-    "kickoff": "2026-11-21T14:30:00.000Z",
+    "match": "hl-1340521514",
+    "kickoff": "2026-11-29T18:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "paderborn",
+    "side": "away",
+    "opponent": "borussia-dortmund",
     "startXI": [
       {
         "name": "M. Flekken",
@@ -66,8 +66,8 @@
         "grid": "2:1"
       },
       {
-        "name": "L. Badé",
-        "number": 5,
+        "name": "F. Medina",
+        "number": 2,
         "pos": "D",
         "grid": "2:2"
       },
@@ -96,20 +96,20 @@
         "grid": "3:2"
       },
       {
-        "name": "N. Tella",
-        "number": 23,
+        "name": "Afonso Moreira",
+        "number": 9,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "M. Tillman",
-        "number": 10,
+        "name": "I. Maza",
+        "number": 30,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "Afonso Moreira",
-        "number": 9,
+        "name": "N. Tella",
+        "number": 23,
         "pos": "M",
         "grid": "4:3"
       },
@@ -122,20 +122,8 @@
     ],
     "substitutes": [
       {
-        "name": "M. Diaby",
-        "number": 19,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "F. Medina",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "T. Oermann",
-        "number": 15,
+        "name": "G. Doué",
+        "number": 20,
         "pos": "D",
         "grid": null
       },
@@ -146,20 +134,32 @@
         "grid": null
       },
       {
-        "name": "I. Maza",
-        "number": 30,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "Christian Kofane",
         "number": 35,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "R. Andrich",
-        "number": 8,
+        "name": "T. Oermann",
+        "number": 15,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Tillman",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Diaby",
+        "number": 19,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "M. Culbreath",
+        "number": 42,
         "pos": "M",
         "grid": null
       },
@@ -170,9 +170,9 @@
         "grid": null
       },
       {
-        "name": "M. Culbreath",
-        "number": 42,
-        "pos": "M",
+        "name": "L. Badé",
+        "number": 5,
+        "pos": "D",
         "grid": null
       }
     ]

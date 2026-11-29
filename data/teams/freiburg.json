@@ -12,12 +12,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-21T14:30:00.000Z"
+    "updated": "2026-11-29T14:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Igor Matanovic",
-      "goals": 5,
+      "goals": 6,
       "assists": 1
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "name": "Maximilian Eggestein",
-      "goals": 3,
+      "goals": 4,
       "assists": null
     }
   ],
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340520663",
-    "kickoff": "2026-11-21T14:30:00.000Z",
+    "match": "hl-1340524067",
+    "kickoff": "2026-11-29T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "elversberg",
+    "side": "home",
+    "opponent": "rb-leipzig",
     "startXI": [
       {
         "name": "M. Backhaus",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "J. Makengo",
-        "number": 33,
+        "name": "P. Treu",
+        "number": 29,
         "pos": "D",
         "grid": "2:1"
       },
@@ -78,8 +78,8 @@
         "grid": "2:3"
       },
       {
-        "name": "P. Treu",
-        "number": 29,
+        "name": "L. Kübler",
+        "number": 17,
         "pos": "D",
         "grid": "2:4"
       },
@@ -102,8 +102,8 @@
         "grid": "4:1"
       },
       {
-        "name": "L. Höler",
-        "number": 9,
+        "name": "Y. Suzuki",
+        "number": 14,
         "pos": "M",
         "grid": "4:2"
       },
@@ -122,8 +122,14 @@
     ],
     "substitutes": [
       {
-        "name": "R. Yamamoto",
-        "number": 20,
+        "name": "K. Goto",
+        "number": 42,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "V. Grifo",
+        "number": 32,
         "pos": "M",
         "grid": null
       },
@@ -134,14 +140,8 @@
         "grid": null
       },
       {
-        "name": "V. Grifo",
-        "number": 32,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "K. Goto",
-        "number": 42,
+        "name": "L. Höler",
+        "number": 9,
         "pos": "F",
         "grid": null
       },
@@ -152,8 +152,8 @@
         "grid": null
       },
       {
-        "name": "L. Kübler",
-        "number": 17,
+        "name": "A. Jung",
+        "number": 5,
         "pos": "D",
         "grid": null
       },
@@ -170,8 +170,8 @@
         "grid": null
       },
       {
-        "name": "Y. Suzuki",
-        "number": 14,
+        "name": "R. Yamamoto",
+        "number": 20,
         "pos": "M",
         "grid": null
       }

@@ -12,9 +12,14 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-21T15:00:00.000Z"
+    "updated": "2026-11-29T14:05:00.000Z"
   },
   "topPlayers": [
+    {
+      "name": "James Maddison",
+      "goals": 3,
+      "assists": null
+    },
     {
       "name": "Dominic Solanke",
       "goals": 2,
@@ -42,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325412860",
-    "kickoff": "2026-11-21T15:00:00.000Z",
+    "match": "hl-1325421370",
+    "kickoff": "2026-11-29T14:05:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "ipswich-town",
+    "side": "away",
+    "opponent": "sunderland",
     "startXI": [
       {
         "name": "A. Kinský",
@@ -55,14 +60,14 @@
         "grid": "1:1"
       },
       {
-        "name": "D. Udogie",
-        "number": 13,
+        "name": "A. Robertson",
+        "number": 3,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "M. Senesi",
-        "number": 5,
+        "name": "M. van de Ven",
+        "number": 37,
         "pos": "D",
         "grid": "2:2"
       },
@@ -73,26 +78,26 @@
         "grid": "2:3"
       },
       {
-        "name": "Pedro Porro",
-        "number": 23,
+        "name": "A. Gray",
+        "number": 14,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "Mateus Fernandes",
-        "number": 18,
+        "name": "R. Bentancur",
+        "number": 30,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "C. Gallagher",
-        "number": 8,
+        "name": "S. Tonali",
+        "number": 16,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "L. Williams-Barnett",
-        "number": 68,
+        "name": "Omar Marmoush",
+        "number": 22,
         "pos": "M",
         "grid": "4:1"
       },
@@ -123,33 +128,39 @@
         "grid": null
       },
       {
-        "name": "A. Robertson",
-        "number": 3,
+        "name": "M. Senesi",
+        "number": 5,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "M. van de Ven",
-        "number": 37,
+        "name": "D. Udogie",
+        "number": 13,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "A. Gray",
-        "number": 14,
+        "name": "Pedro Porro",
+        "number": 23,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "B. Davies",
+        "number": 33,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "C. Gallagher",
+        "number": 8,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "L. Bergvall",
-        "number": 15,
+        "name": "Mateus Fernandes",
+        "number": 18,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Sávio",
-        "number": 17,
-        "pos": "F",
         "grid": null
       },
       {
@@ -159,15 +170,9 @@
         "grid": null
       },
       {
-        "name": "R. Bentancur",
-        "number": 30,
+        "name": "L. Williams-Barnett",
+        "number": 68,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Omar Marmoush",
-        "number": 22,
-        "pos": "F",
         "grid": null
       }
     ]

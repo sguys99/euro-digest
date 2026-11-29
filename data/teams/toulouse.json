@@ -12,17 +12,17 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-11-21T19:45:00.000Z"
+    "updated": "2026-11-29T16:15:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Casper Tengstedt",
-      "goals": 5,
-      "assists": 1
+      "goals": 6,
+      "assists": 2
     },
     {
       "name": "Thomas Jørgensen",
-      "goals": 3,
+      "goals": 4,
       "assists": 1
     },
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1321449753",
-    "kickoff": "2026-11-21T19:45:00.000Z",
+    "match": "hl-1321464220",
+    "kickoff": "2026-11-29T16:15:00.000Z",
     "comp": "LIGUE1",
-    "side": "away",
-    "opponent": "lens",
+    "side": "home",
+    "opponent": "rennes",
     "startXI": [
       {
         "name": "G. Restes",
@@ -84,8 +84,8 @@
         "grid": "2:4"
       },
       {
-        "name": "J. Russell-Rowe",
-        "number": 13,
+        "name": "S. Oppong",
+        "number": 11,
         "pos": "M",
         "grid": "3:1"
       },
@@ -114,22 +114,16 @@
         "grid": "4:1"
       },
       {
-        "name": "S. Hidalgo",
-        "number": 9,
+        "name": "J. Russell-Rowe",
+        "number": 13,
         "pos": "F",
         "grid": "4:2"
       }
     ],
     "substitutes": [
       {
-        "name": "A. Vossah",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Dønnum",
-        "number": 15,
+        "name": "M. Amougou",
+        "number": 18,
         "pos": "M",
         "grid": null
       },
@@ -140,15 +134,15 @@
         "grid": null
       },
       {
-        "name": "M. Amougou",
-        "number": 18,
+        "name": "A. Dønnum",
+        "number": 15,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "A. Francis",
-        "number": 17,
-        "pos": "M",
+        "name": "S. Hidalgo",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
@@ -164,15 +158,21 @@
         "grid": null
       },
       {
-        "name": "S. Oppong",
-        "number": 11,
-        "pos": "F",
+        "name": "N. Schmidt",
+        "number": 31,
+        "pos": "M",
         "grid": null
       },
       {
         "name": "Julián Vignolo",
         "number": 7,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Vossah",
+        "number": 6,
+        "pos": "M",
         "grid": null
       }
     ]

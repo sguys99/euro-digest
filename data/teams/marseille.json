@@ -12,23 +12,23 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-22T19:45:00.000Z"
+    "updated": "2026-11-29T14:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Amine Gouiri",
-      "goals": 8,
+      "goals": 9,
       "assists": 4
+    },
+    {
+      "name": "Igor Paixão",
+      "goals": 4,
+      "assists": 1
     },
     {
       "name": "Amine Harit",
       "goals": 3,
-      "assists": 1
-    },
-    {
-      "name": "Igor Paixão",
-      "goals": 3,
-      "assists": 1
+      "assists": 2
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1321452306",
-    "kickoff": "2026-11-22T19:45:00.000Z",
+    "match": "hl-1321458263",
+    "kickoff": "2026-11-29T14:00:00.000Z",
     "comp": "LIGUE1",
-    "side": "home",
-    "opponent": "le-mans",
+    "side": "away",
+    "opponent": "auxerre",
     "startXI": [
       {
         "name": "J. de Lange",
@@ -90,14 +90,14 @@
         "grid": "3:1"
       },
       {
-        "name": "G. Kondogbia",
-        "number": 19,
+        "name": "P. Højbjerg",
+        "number": 23,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Igor Paixão",
-        "number": 14,
+        "name": "A. Harit",
+        "number": 77,
         "pos": "M",
         "grid": "4:1"
       },
@@ -108,8 +108,8 @@
         "grid": "4:2"
       },
       {
-        "name": "A. Harit",
-        "number": 77,
+        "name": "Igor Paixão",
+        "number": 14,
         "pos": "M",
         "grid": "4:3"
       },
@@ -158,14 +158,14 @@
         "grid": null
       },
       {
-        "name": "N. Maupay",
-        "number": 11,
+        "name": "U. Lamare El Kadmiri",
+        "number": 84,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "T. Mmadi",
-        "number": 43,
+        "name": "N. Maupay",
+        "number": 11,
         "pos": "F",
         "grid": null
       },

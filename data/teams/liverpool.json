@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-25T20:00:00.000Z"
+    "updated": "2026-11-29T12:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -23,14 +23,14 @@
       "assists": null
     },
     {
+      "name": "Dominik Szoboszlai",
+      "goals": 3,
+      "assists": 1
+    },
+    {
       "name": "Víctor Muñoz",
       "goals": 3,
       "assists": null
-    },
-    {
-      "name": "Florian Wirtz",
-      "goals": 2,
-      "assists": 4
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1391932126",
-    "kickoff": "2026-11-25T20:00:00.000Z",
-    "comp": "UCL",
+    "match": "hl-1325416264",
+    "kickoff": "2026-11-29T12:00:00.000Z",
+    "comp": "EPL",
     "side": "away",
-    "opponent": "club-brugge",
+    "opponent": "everton",
     "startXI": [
       {
         "name": "Alisson Becker",
@@ -68,8 +68,8 @@
         "grid": "2:1"
       },
       {
-        "name": "R. Araújo",
-        "number": 33,
+        "name": "V. van Dijk",
+        "number": 4,
         "pos": "D",
         "grid": "2:2"
       },
@@ -86,20 +86,20 @@
         "grid": "2:4"
       },
       {
-        "name": "D. Szoboszlai",
-        "number": 8,
+        "name": "A. Mac Allister",
+        "number": 10,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "T. Nyoni",
-        "number": 42,
+        "name": "D. Szoboszlai",
+        "number": 8,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "B. Barcola",
-        "number": 29,
+        "name": "R. Ngumoha",
+        "number": 73,
         "pos": "M",
         "grid": "4:1"
       },
@@ -110,8 +110,8 @@
         "grid": "4:2"
       },
       {
-        "name": "Víctor Muñoz",
-        "number": 23,
+        "name": "B. Barcola",
+        "number": 29,
         "pos": "M",
         "grid": "4:3"
       },
@@ -124,26 +124,14 @@
     ],
     "substitutes": [
       {
-        "name": "F. Woodman",
-        "number": 28,
-        "pos": "G",
+        "name": "T. Nyoni",
+        "number": 42,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "V. van Dijk",
-        "number": 4,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "K. Tsimikas",
-        "number": 21,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "R. Ngumoha",
-        "number": 73,
+        "name": "Víctor Muñoz",
+        "number": 23,
         "pos": "F",
         "grid": null
       },
@@ -172,21 +160,21 @@
         "grid": null
       },
       {
-        "name": "J. Danns",
-        "number": 76,
+        "name": "F. Chiesa",
+        "number": 14,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "L. Chambers",
-        "number": 44,
+        "name": "R. Araújo",
+        "number": 33,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "A. Mac Allister",
-        "number": 10,
-        "pos": "M",
+        "name": "K. Tsimikas",
+        "number": 21,
+        "pos": "D",
         "grid": null
       }
     ]

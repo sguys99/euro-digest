@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-21T15:00:00.000Z"
+    "updated": "2026-11-29T14:05:00.000Z"
   },
   "topPlayers": [
     {
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325405201",
-    "kickoff": "2026-11-21T15:00:00.000Z",
+    "match": "hl-1325421370",
+    "kickoff": "2026-11-29T14:05:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "aston-villa",
+    "side": "home",
+    "opponent": "tottenham-hotspur",
     "startXI": [
       {
         "name": "R. Roefs",
@@ -73,8 +73,8 @@
         "grid": "2:3"
       },
       {
-        "name": "T. Hume",
-        "number": 32,
+        "name": "T. Meunier",
+        "number": 12,
         "pos": "D",
         "grid": "2:4"
       },
@@ -103,8 +103,8 @@
         "grid": "4:2"
       },
       {
-        "name": "T. Meunier",
-        "number": 12,
+        "name": "T. Hume",
+        "number": 32,
         "pos": "M",
         "grid": "4:3"
       },
@@ -117,38 +117,14 @@
     ],
     "substitutes": [
       {
-        "name": "M. Ellborg",
-        "number": 31,
-        "pos": "G",
+        "name": "J. Angulo",
+        "number": 50,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "O. Alderete",
-        "number": 15,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "K. Danso",
-        "number": 4,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "D. Methalie",
-        "number": 6,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Browne",
-        "number": 8,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Fofana",
-        "number": 39,
+        "name": "N. Angulo",
+        "number": 10,
         "pos": "F",
         "grid": null
       },
@@ -159,15 +135,39 @@
         "grid": null
       },
       {
-        "name": "N. Angulo",
-        "number": 10,
+        "name": "M. Fofana",
+        "number": 39,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Bi",
+        "number": 37,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "D. Methalie",
+        "number": 6,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Ellborg",
+        "number": 31,
+        "pos": "G",
         "grid": null
       },
       {
         "name": "Timur Tuterov",
         "number": 57,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "T. Proctor",
+        "number": 77,
+        "pos": "M",
         "grid": null
       }
     ]

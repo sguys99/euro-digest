@@ -1,7 +1,7 @@
 {
   "date": "2026-11-24",
-  "generatedAt": "2026-11-23T22:12:40.540Z",
-  "runId": "collect-prod-20261123T221234Z-6eb5",
+  "generatedAt": "2026-11-29T22:12:34.758Z",
+  "runId": "collect-prod-20261129T221234Z-ca1b",
   "cards": [
     {
       "id": "c_b6f4f65782",
@@ -637,33 +637,6 @@
       "created": "2026-11-23T22:12:34.929Z"
     },
     {
-      "id": "c_7a32856fbe",
-      "t": "Minnesota United to name ex-Leeds director Gretar Steinsson new sporting director: Sources",
-      "s": [],
-      "cat": "club",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "leeds-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7806666/2026/11/23/minnesota-united-sporting-director-gretar-steinsson/",
-          "at": "2026-11-23T17:54:48.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-11-23T22:12:34.929Z"
-    },
-    {
       "id": "c_f259d386d4",
       "t": "Van der Sar: “Donnarumma? No, è Courtois il portiere più simile a me”",
       "s": [],
@@ -762,33 +735,6 @@
       "created": "2026-11-23T22:12:34.929Z"
     },
     {
-      "id": "c_001891fa80",
-      "t": "Gary Neville is slapping himself. Where do Manchester United Football Club go from here?",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7805801/2026/11/23/gary-neville-man-utd-liverpool-slap/",
-          "at": "2026-11-23T15:00:41.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-11-23T22:12:34.929Z"
-    },
-    {
       "id": "c_098d301397",
       "t": "“레알 마드리드가 두 번 전화했다” 단장이 직접 ‘올리세 이적설’ 언급…“어떤 접촉도 없다고 하더라”",
       "s": [],
@@ -812,58 +758,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-11-23T22:12:34.929Z"
-    },
-    {
-      "id": "c_58c7ea6c4f",
-      "t": "Premier League Briefing: How bad is Man Utd's defence? Are Alonso and Maresca ready for pressure?",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7803845/2026/11/23/premier-league-briefing-manchester-united-chelsea-leeds/",
-          "at": "2026-11-23T11:00:42.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-11-23T22:12:34.929Z"
-    },
-    {
-      "id": "c_1a9c51711d",
-      "t": "Is the UEFA Champions League too 'Americanized'? - The Soccer Weekender",
-      "s": [],
-      "cat": "ucl",
-      "comp": [
-        "UCL"
-      ],
-      "teams": [],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7800699/2026/11/23/uefa-champions-league-format-americanized/",
-          "at": "2026-11-23T11:00:36.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-11-23T22:12:34.929Z"
     },

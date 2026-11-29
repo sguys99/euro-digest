@@ -12,12 +12,12 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-11-22T15:15:00.000Z"
+    "updated": "2026-11-29T20:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Luka Sučić",
-      "goals": 4,
+      "goals": 5,
       "assists": null
     },
     {
@@ -28,7 +28,7 @@
     {
       "name": "Mikel Oyarzabal",
       "goals": 3,
-      "assists": 2
+      "assists": 4
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1336461393",
-    "kickoff": "2026-11-22T15:15:00.000Z",
+    "match": "hl-1336471605",
+    "kickoff": "2026-11-29T20:00:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "racing-santander",
+    "side": "home",
+    "opponent": "sevilla",
     "startXI": [
       {
         "name": "Álex Remiro",
@@ -72,14 +72,14 @@
         "grid": "2:2"
       },
       {
-        "name": "Zubeldia",
-        "number": 5,
+        "name": "Jon Martín",
+        "number": 6,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Héctor Fort",
-        "number": 22,
+        "name": "J. Aramburu",
+        "number": 2,
         "pos": "D",
         "grid": "2:4"
       },
@@ -102,8 +102,8 @@
         "grid": "3:3"
       },
       {
-        "name": "L. Sučić",
-        "number": 24,
+        "name": "T. Kubo",
+        "number": 14,
         "pos": "M",
         "grid": "3:4"
       },
@@ -114,23 +114,29 @@
         "grid": "4:1"
       },
       {
-        "name": "Mikel Oyarzabal",
-        "number": 10,
+        "name": "L. Sučić",
+        "number": 24,
         "pos": "F",
         "grid": "4:2"
       }
     ],
     "substitutes": [
       {
-        "name": "Aitor Fraga",
-        "number": 32,
-        "pos": "G",
+        "name": "Héctor Fort",
+        "number": 22,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "T. Kubo",
-        "number": 14,
-        "pos": "F",
+        "name": "A. Zakharyan",
+        "number": 23,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "K. Kita",
+        "number": 33,
+        "pos": "D",
         "grid": null
       },
       {
@@ -152,12 +158,6 @@
         "grid": null
       },
       {
-        "name": "Jon Martín",
-        "number": 6,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "Aihen Muñoz",
         "number": 3,
         "pos": "D",
@@ -166,6 +166,12 @@
       {
         "name": "J. Ochieng",
         "number": 12,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Mikel Oyarzabal",
+        "number": 10,
         "pos": "F",
         "grid": null
       },
@@ -182,15 +188,9 @@
         "grid": null
       },
       {
-        "name": "A. Zakharyan",
-        "number": 23,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "J. Aramburu",
-        "number": 2,
-        "pos": "D",
+        "name": "Dani Díaz",
+        "number": 30,
+        "pos": "F",
         "grid": null
       }
     ]

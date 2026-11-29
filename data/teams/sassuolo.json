@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-22T14:00:00.000Z"
+    "updated": "2026-11-29T14:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,35 +47,17 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "af-1550185",
-    "kickoff": "2026-11-02T17:30:00.000Z",
+    "match": "hl-1319232047",
+    "kickoff": "2026-11-29T14:00:00.000Z",
     "comp": "SERIEA",
     "side": "home",
-    "opponent": "fiorentina",
+    "opponent": "napoli",
     "startXI": [
       {
-        "name": "S. Turati",
-        "number": 80,
+        "name": "A. Murić",
+        "number": 49,
         "pos": "G",
         "grid": "1:1"
-      },
-      {
-        "name": "S. Walukiewicz",
-        "number": 6,
-        "pos": "D",
-        "grid": "2:4"
-      },
-      {
-        "name": "J. Idzes",
-        "number": 21,
-        "pos": "D",
-        "grid": "2:3"
-      },
-      {
-        "name": "Fali Candé",
-        "number": 5,
-        "pos": "D",
-        "grid": "2:2"
       },
       {
         "name": "J. Doig",
@@ -84,16 +66,22 @@
         "grid": "2:1"
       },
       {
-        "name": "Vasilije Adžić",
-        "number": 17,
-        "pos": "M",
-        "grid": "3:3"
+        "name": "D. Ćaleta-Car",
+        "number": 15,
+        "pos": "D",
+        "grid": "2:2"
       },
       {
-        "name": "N. Matić",
-        "number": 18,
-        "pos": "M",
-        "grid": "3:2"
+        "name": "J. Idzes",
+        "number": 21,
+        "pos": "D",
+        "grid": "2:3"
+      },
+      {
+        "name": "S. Walukiewicz",
+        "number": 6,
+        "pos": "D",
+        "grid": "2:4"
       },
       {
         "name": "I. Sulemana",
@@ -102,25 +90,49 @@
         "grid": "3:1"
       },
       {
-        "name": "D. Berardi",
-        "number": 10,
-        "pos": "F",
-        "grid": "4:3"
+        "name": "N. Matić",
+        "number": 18,
+        "pos": "M",
+        "grid": "3:2"
       },
       {
-        "name": "S. Esposito",
-        "number": 94,
-        "pos": "F",
-        "grid": "4:2"
+        "name": "K. Thorstvedt",
+        "number": 42,
+        "pos": "M",
+        "grid": "3:3"
       },
       {
         "name": "A. Laurienté",
         "number": 45,
         "pos": "F",
         "grid": "4:1"
+      },
+      {
+        "name": "K. Bowie",
+        "number": 9,
+        "pos": "F",
+        "grid": "4:2"
+      },
+      {
+        "name": "D. Berardi",
+        "number": 10,
+        "pos": "F",
+        "grid": "4:3"
       }
     ],
     "substitutes": [
+      {
+        "name": "D. Bakola",
+        "number": 50,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "S. Turati",
+        "number": 80,
+        "pos": "G",
+        "grid": null
+      },
       {
         "name": "I. Van der Brempt",
         "number": 20,
@@ -128,9 +140,9 @@
         "grid": null
       },
       {
-        "name": "K. Bowie",
-        "number": 9,
-        "pos": "F",
+        "name": "C. Volpato",
+        "number": 7,
+        "pos": "M",
         "grid": null
       },
       {
@@ -140,14 +152,8 @@
         "grid": null
       },
       {
-        "name": "D. Bakola",
-        "number": 50,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "D. Ćaleta-Car",
-        "number": 15,
+        "name": "Fali Candé",
+        "number": 5,
         "pos": "D",
         "grid": null
       },
@@ -164,27 +170,21 @@
         "grid": null
       },
       {
+        "name": "S. Esposito",
+        "number": 94,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "A. Ghion",
         "number": 8,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "G. Kulla",
-        "number": 14,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "L. Lipani",
         "number": 35,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Murić",
-        "number": 49,
-        "pos": "G",
         "grid": null
       },
       {

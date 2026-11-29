@@ -14,12 +14,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-24T20:00:00.000Z"
+    "updated": "2026-11-29T16:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Erling Haaland",
-      "goals": 9,
+      "goals": 10,
       "assists": null
     },
     {
@@ -49,33 +49,33 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1391974676",
-    "kickoff": "2026-11-24T20:00:00.000Z",
-    "comp": "UCL",
-    "side": "home",
-    "opponent": "napoli",
+    "match": "hl-1325413711",
+    "kickoff": "2026-11-29T16:30:00.000Z",
+    "comp": "EPL",
+    "side": "away",
+    "opponent": "arsenal",
     "startXI": [
       {
-        "name": "Gianluigi Donnarumma",
+        "name": "G. Donnarumma",
         "number": 1,
         "pos": "G",
         "grid": "1:1"
       },
       {
-        "name": "Nico O'Reilly",
-        "number": 33,
+        "name": "J. Gvardiol",
+        "number": 24,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "Marc Guéhi",
+        "name": "M. Guéhi",
         "number": 6,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "Joško Gvardiol",
-        "number": 24,
+        "name": "A. Khusanov",
+        "number": 45,
         "pos": "D",
         "grid": "2:3"
       },
@@ -86,37 +86,37 @@
         "grid": "2:4"
       },
       {
-        "name": "Ayyoub Bouaddi",
+        "name": "A. Bouaddi",
         "number": 32,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Elliot Anderson",
+        "name": "E. Anderson",
         "number": 5,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Enzo Fernández",
-        "number": 17,
+        "name": "J. Doku",
+        "number": 11,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "Rayan Cherki",
-        "number": 10,
+        "name": "E. Fernández",
+        "number": 17,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "Allan",
-        "number": 37,
+        "name": "I. Ndiaye",
+        "number": 7,
         "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "Erling Haaland",
+        "name": "E. Haaland",
         "number": 9,
         "pos": "F",
         "grid": "5:1"
@@ -124,7 +124,7 @@
     ],
     "substitutes": [
       {
-        "name": "Gerónimo Rulli",
+        "name": "G. Rulli",
         "number": 28,
         "pos": "G",
         "grid": null
@@ -136,63 +136,45 @@
         "grid": null
       },
       {
-        "name": "Rayan Aït-Nouri",
-        "number": 21,
+        "name": "N. O&apos;Reilly",
+        "number": 33,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Abdukodir Khusanov",
-        "number": 45,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Rico Lewis",
+        "name": "R. Lewis",
         "number": 82,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Vitor Reis",
-        "number": 22,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Floyd Samba",
-        "number": 75,
+        "name": "M. Kovačić",
+        "number": 8,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Iliman Ndiaye",
-        "number": 7,
+        "name": "Allan",
+        "number": 37,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Jérémy Doku",
-        "number": 11,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Phil Foden",
+        "name": "P. Foden",
         "number": 47,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Ryan McAidoo",
-        "number": 56,
-        "pos": "F",
+        "name": "F. Samba",
+        "number": 75,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "Mateo Kovačić",
-        "number": 8,
-        "pos": "M",
+        "name": "Vitor Nunes",
+        "number": 22,
+        "pos": "D",
         "grid": null
       }
     ]

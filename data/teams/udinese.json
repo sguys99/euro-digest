@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-22T14:00:00.000Z"
+    "updated": "2026-11-29T11:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -28,7 +28,7 @@
     {
       "name": "Nicolò Zaniolo",
       "goals": 2,
-      "assists": null
+      "assists": 1
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1319220133",
-    "kickoff": "2026-11-22T14:00:00.000Z",
+    "match": "hl-1319233749",
+    "kickoff": "2026-11-29T11:30:00.000Z",
     "comp": "SERIEA",
-    "side": "away",
-    "opponent": "bologna",
+    "side": "home",
+    "opponent": "fiorentina",
     "startXI": [
       {
         "name": "M. Okoye",
@@ -72,33 +72,33 @@
         "grid": "2:2"
       },
       {
-        "name": "M. Palma",
-        "number": 16,
+        "name": "J. Abankwah",
+        "number": 14,
         "pos": "D",
         "grid": "2:3"
       },
       {
         "name": "H. Kamara",
         "number": 11,
-        "pos": "D",
+        "pos": "M",
         "grid": "3:1"
+      },
+      {
+        "name": "Oier Zarraga",
+        "number": 6,
+        "pos": "M",
+        "grid": "3:2"
       },
       {
         "name": "J. Karlström",
         "number": 8,
         "pos": "M",
-        "grid": "3:2"
-      },
-      {
-        "name": "J. Piotrowski",
-        "number": 24,
-        "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "J. Abankwah",
-        "number": 14,
-        "pos": "D",
+        "name": "M. Vojvoda",
+        "number": 23,
+        "pos": "M",
         "grid": "3:4"
       },
       {
@@ -108,15 +108,15 @@
         "grid": "4:1"
       },
       {
-        "name": "N. Zaniolo",
-        "number": 10,
+        "name": "S. Lovrić",
+        "number": 4,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "S. Lovrić",
-        "number": 4,
-        "pos": "M",
+        "name": "N. Zaniolo",
+        "number": 10,
+        "pos": "F",
         "grid": "5:1"
       }
     ],
@@ -125,6 +125,12 @@
         "name": "J. Arizala",
         "number": 20,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Zanoli",
+        "number": 59,
+        "pos": "D",
         "grid": null
       },
       {
@@ -148,7 +154,7 @@
       {
         "name": "L. JovanoviÄ",
         "number": 91,
-        "pos": "M",
+        "pos": "F",
         "grid": null
       },
       {
@@ -170,27 +176,15 @@
         "grid": null
       },
       {
+        "name": "M. Palma",
+        "number": 16,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "G. Vinciati",
         "number": 45,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "M. Vojvoda",
-        "number": 23,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Zanoli",
-        "number": 59,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Oier Zarraga",
-        "number": 6,
-        "pos": "M",
         "grid": null
       },
       {

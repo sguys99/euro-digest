@@ -14,18 +14,18 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-24T20:00:00.000Z"
+    "updated": "2026-11-29T19:45:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Anastasios Douvikas",
-      "goals": 5,
+      "goals": 7,
       "assists": null
     },
     {
       "name": "Nico Paz",
-      "goals": 3,
-      "assists": 3
+      "goals": 4,
+      "assists": 4
     },
     {
       "name": "Martin Baturina",
@@ -49,15 +49,15 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1391938083",
-    "kickoff": "2026-11-24T20:00:00.000Z",
-    "comp": "UCL",
+    "match": "hl-1319228643",
+    "kickoff": "2026-11-29T19:45:00.000Z",
+    "comp": "SERIEA",
     "side": "home",
-    "opponent": "aek-athens",
+    "opponent": "juventus",
     "startXI": [
       {
-        "name": "Robert Sánchez",
-        "number": 97,
+        "name": "J. Butez",
+        "number": 1,
         "pos": "G",
         "grid": "1:1"
       },
@@ -68,13 +68,13 @@
         "grid": "2:1"
       },
       {
-        "name": "Trevoh Chalobah",
+        "name": "T. Chalobah",
         "number": 99,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "Jacobo Ramón",
+        "name": "Jacobo Ramón Naveros",
         "number": 4,
         "pos": "D",
         "grid": "2:3"
@@ -86,37 +86,37 @@
         "grid": "2:4"
       },
       {
-        "name": "Luis Milla",
-        "number": 6,
+        "name": "M. Perrone",
+        "number": 5,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Máximo Perrone",
-        "number": 5,
+        "name": "Luis Milla",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Martin Baturina",
+        "name": "M. Baturina",
         "number": 20,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "Nico Paz",
+        "name": "N. Paz",
         "number": 10,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "Lucas Da Cunha",
+        "name": "L. da Cunha",
         "number": 7,
         "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "Anastasios Douvikas",
+        "name": "T. Douvikas",
         "number": 9,
         "pos": "F",
         "grid": "5:1"
@@ -124,26 +124,68 @@
     ],
     "substitutes": [
       {
-        "name": "Jean Butez",
-        "number": 1,
+        "name": "Assane Diao",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "M. Vigorito",
+        "number": 22,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "Lorenzo Ginelli",
-        "number": 12,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Marc Oliver Kempf",
-        "number": 2,
+        "name": "I. Smolčić",
+        "number": 28,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Alberto Dossena",
+        "name": "Robert Sánchez",
+        "number": 97,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "S. Ricci",
+        "number": 21,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Liberali",
+        "number": 30,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Lahdo",
+        "number": 15,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Addai",
+        "number": 42,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "M. Caqueret",
+        "number": 8,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Dossena",
         "number": 13,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "E. Goldaniga",
+        "number": 18,
         "pos": "D",
         "grid": null
       },
@@ -154,32 +196,14 @@
         "grid": null
       },
       {
-        "name": "Ivan Smolčić",
-        "number": 28,
+        "name": "M. Kempf",
+        "number": 2,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Samuele Ricci",
-        "number": 21,
-        "pos": "M",
         "grid": null
       },
       {
         "name": "Matteo Papaccioli",
         "number": 54,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Cristian Mazzara",
-        "number": 57,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Mattia Liberali",
-        "number": 30,
         "pos": "M",
         "grid": null
       }

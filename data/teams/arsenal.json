@@ -14,12 +14,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-24T20:00:00.000Z"
+    "updated": "2026-11-29T16:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Kai Havertz",
-      "goals": 3,
+      "goals": 4,
       "assists": 1
     },
     {
@@ -55,21 +55,21 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1391905745",
-    "kickoff": "2026-11-24T20:00:00.000Z",
-    "comp": "UCL",
+    "match": "hl-1325413711",
+    "kickoff": "2026-11-29T16:30:00.000Z",
+    "comp": "EPL",
     "side": "home",
-    "opponent": "borussia-dortmund",
+    "opponent": "manchester-city",
     "startXI": [
       {
-        "name": "Kepa Arrizabalaga",
-        "number": 13,
+        "name": "David Raya",
+        "number": 1,
         "pos": "G",
         "grid": "1:1"
       },
       {
-        "name": "Piero Hincapié",
-        "number": 5,
+        "name": "R. Calafiori",
+        "number": 33,
         "pos": "D",
         "grid": "2:1"
       },
@@ -80,70 +80,82 @@
         "grid": "2:2"
       },
       {
-        "name": "Ezri Konsa",
+        "name": "E. Konsa",
         "number": 15,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Ben White",
-        "number": 4,
+        "name": "J. Timber",
+        "number": 12,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "Declan Rice",
-        "number": 41,
+        "name": "Mikel Merino",
+        "number": 23,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Myles Lewis-Skelly",
-        "number": 49,
+        "name": "Bruno Guimarães",
+        "number": 39,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Christos Tzolis",
+        "name": "C. Tzolis",
         "number": 17,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "Martin Ødegaard",
+        "name": "M. Ødegaard",
         "number": 8,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "Noni Madueke",
+        "name": "N. Madueke",
         "number": 20,
         "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "Viktor Gyökeres",
-        "number": 14,
+        "name": "K. Havertz",
+        "number": 29,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "Jack Porter",
-        "number": 55,
-        "pos": "G",
+        "name": "M. Dowman",
+        "number": 56,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "Illan Meslier",
-        "number": 30,
-        "pos": "G",
+        "name": "E. Eze",
+        "number": 10,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "William Saliba",
-        "number": 2,
+        "name": "M. Lewis-Skelly",
+        "number": 49,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "P. Hincapié",
+        "number": 5,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "B. White",
+        "number": 4,
         "pos": "D",
         "grid": null
       },
@@ -154,44 +166,20 @@
         "grid": null
       },
       {
-        "name": "Jurriën Timber",
-        "number": 12,
+        "name": "W. Saliba",
+        "number": 2,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Riccardo Calafiori",
-        "number": 33,
-        "pos": "D",
+        "name": "Kepa",
+        "number": 13,
+        "pos": "G",
         "grid": null
       },
       {
-        "name": "Eberechi Eze",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Mikel Merino",
-        "number": 23,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Bruno Guimarães",
-        "number": 39,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Max Dowman",
-        "number": 56,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Kai Havertz",
-        "number": 29,
+        "name": "V. Gyökeres",
+        "number": 14,
         "pos": "F",
         "grid": null
       }

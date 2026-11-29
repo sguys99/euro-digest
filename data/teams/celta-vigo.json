@@ -12,17 +12,17 @@
   "formation": {
     "shape": "3-4-3",
     "source": "api",
-    "updated": "2026-11-21T20:00:00.000Z"
+    "updated": "2026-11-29T17:30:00.000Z"
   },
   "topPlayers": [
     {
-      "name": "Pablo Duran",
+      "name": "Ferran Jutglà",
       "goals": 3,
       "assists": null
     },
     {
-      "name": "Ferran Jutglà",
-      "goals": 2,
+      "name": "Pablo Duran",
+      "goals": 3,
       "assists": null
     }
   ],
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-3",
-    "match": "hl-1336463095",
-    "kickoff": "2026-11-21T20:00:00.000Z",
+    "match": "hl-1336465648",
+    "kickoff": "2026-11-29T17:30:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "real-madrid",
+    "side": "home",
+    "opponent": "villarreal",
     "startXI": [
       {
         "name": "I. Radu",
@@ -61,14 +61,14 @@
         "grid": "2:1"
       },
       {
-        "name": "Yoel Lago",
-        "number": 18,
+        "name": "S. Cáceres",
+        "number": 21,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "Javi Rodríguez",
-        "number": 20,
+        "name": "Álvaro Núñez",
+        "number": 15,
         "pos": "D",
         "grid": "2:3"
       },
@@ -79,20 +79,20 @@
         "grid": "3:1"
       },
       {
-        "name": "I. Moriba",
-        "number": 6,
+        "name": "Andrés Antañón",
+        "number": 28,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "H. Burcio",
-        "number": 30,
+        "name": "I. Moriba",
+        "number": 6,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "Sergio Carreira",
-        "number": 5,
+        "name": "Javi Rueda",
+        "number": 17,
         "pos": "M",
         "grid": "3:4"
       },
@@ -103,8 +103,8 @@
         "grid": "4:1"
       },
       {
-        "name": "Pablo Durán",
-        "number": 11,
+        "name": "Ferran Jutglà",
+        "number": 9,
         "pos": "F",
         "grid": "4:2"
       },
@@ -117,26 +117,8 @@
     ],
     "substitutes": [
       {
-        "name": "Iago Aspas",
-        "number": 10,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Andrés Antañón",
-        "number": 28,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Bayındır",
-        "number": 1,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "S. Cáceres",
-        "number": 21,
+        "name": "C. Starfelt",
+        "number": 2,
         "pos": "D",
         "grid": null
       },
@@ -147,15 +129,45 @@
         "grid": null
       },
       {
-        "name": "J. El Abdellaoui",
-        "number": 39,
+        "name": "Ángel Arcos",
+        "number": 31,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "A. Faye",
-        "number": 4,
+        "name": "Iago Aspas",
+        "number": 10,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Bayındır",
+        "number": 1,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "H. Burcio",
+        "number": 30,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Sergio Carreira",
+        "number": 5,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Pablo Durán",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. El Abdellaoui",
+        "number": 39,
+        "pos": "F",
         "grid": null
       },
       {
@@ -165,27 +177,15 @@
         "grid": null
       },
       {
-        "name": "Ferran Jutglà",
-        "number": 9,
+        "name": "Borja Iglesias",
+        "number": 7,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Álvaro Núñez",
-        "number": 15,
+        "name": "Javi Rodríguez",
+        "number": 20,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Javi Rueda",
-        "number": 17,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Hugo González",
-        "number": 16,
-        "pos": "F",
         "grid": null
       }
     ]

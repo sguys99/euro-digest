@@ -14,18 +14,18 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-25T17:45:00.000Z"
+    "updated": "2026-11-29T15:15:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Raphinha",
-      "goals": 15,
+      "goals": 18,
       "assists": 2
     },
     {
       "name": "Lamine Yamal",
-      "goals": 10,
-      "assists": 9
+      "goals": 11,
+      "assists": 11
     },
     {
       "name": "Fermín López",
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1391996802",
-    "kickoff": "2026-11-25T17:45:00.000Z",
-    "comp": "UCL",
+    "match": "hl-1336466499",
+    "kickoff": "2026-11-29T15:15:00.000Z",
+    "comp": "LALIGA",
     "side": "away",
-    "opponent": "sabah",
+    "opponent": "deportivo-la-coruna",
     "startXI": [
       {
         "name": "Joan García",
@@ -62,8 +62,8 @@
         "grid": "1:1"
       },
       {
-        "name": "Alejandro Balde",
-        "number": 3,
+        "name": "João Cancelo",
+        "number": 2,
         "pos": "D",
         "grid": "2:1"
       },
@@ -74,32 +74,32 @@
         "grid": "2:2"
       },
       {
-        "name": "F. de Jong",
-        "number": 21,
+        "name": "Pau Cubarsí Paredes",
+        "number": 5,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "J. Koundé",
-        "number": 23,
+        "name": "Eric García",
+        "number": 24,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "Pedri",
-        "number": 8,
+        "name": "Dani Olmo",
+        "number": 20,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Gavi",
-        "number": 6,
+        "name": "F. de Jong",
+        "number": 21,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Fermín",
-        "number": 7,
+        "name": "Pedri",
+        "number": 8,
         "pos": "M",
         "grid": "3:3"
       },
@@ -110,14 +110,14 @@
         "grid": "4:1"
       },
       {
-        "name": "Gabriel Jesus",
-        "number": 9,
+        "name": "Raphinha",
+        "number": 11,
         "pos": "F",
         "grid": "4:2"
       },
       {
-        "name": "K. Adeyemi",
-        "number": 14,
+        "name": "Lamine Yamal",
+        "number": 10,
         "pos": "F",
         "grid": "4:3"
       }
@@ -130,33 +130,9 @@
         "grid": null
       },
       {
-        "name": "João Cancelo",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Pau Cubarsí Paredes",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "B. Farinas",
-        "number": 4,
+        "name": "Rodri",
+        "number": 16,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Eric García",
-        "number": 24,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Òscar Gistau",
-        "number": 42,
-        "pos": "F",
         "grid": null
       },
       {
@@ -166,33 +142,51 @@
         "grid": null
       },
       {
-        "name": "Dani Olmo",
-        "number": 20,
+        "name": "J. Koundé",
+        "number": 23,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "O. Goren",
+        "number": 32,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Raphinha",
-        "number": 11,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "J. Bisiwu",
-        "number": 27,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Marc Bernal",
-        "number": 22,
+        "name": "Gavi",
+        "number": 6,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Gabriel Jesus",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "B. Farinas",
+        "number": 4,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Christensen",
+        "number": 15,
+        "pos": "D",
         "grid": null
       },
       {
         "name": "A. Campos",
         "number": 41,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "K. Adeyemi",
+        "number": 14,
+        "pos": "F",
         "grid": null
       }
     ]

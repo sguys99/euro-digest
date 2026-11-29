@@ -12,22 +12,22 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-21T15:00:00.000Z"
+    "updated": "2026-11-29T14:05:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Evanilson",
       "goals": 6,
-      "assists": 4
+      "assists": 5
     },
     {
       "name": "Marcus Tavernier",
-      "goals": 5,
+      "goals": 6,
       "assists": 1
     },
     {
       "name": "Justin Kluivert",
-      "goals": 2,
+      "goals": 3,
       "assists": 2
     }
   ],
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325406052",
-    "kickoff": "2026-11-21T15:00:00.000Z",
+    "match": "hl-1325417115",
+    "kickoff": "2026-11-29T14:05:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "nottingham-forest",
+    "side": "away",
+    "opponent": "fulham",
     "startXI": [
       {
         "name": "Đ. Petrović",
@@ -102,8 +102,8 @@
         "grid": "4:1"
       },
       {
-        "name": "J. Kluivert",
-        "number": 19,
+        "name": "E. Kroupi",
+        "number": 22,
         "pos": "M",
         "grid": "4:2"
       },
@@ -122,8 +122,8 @@
     ],
     "substitutes": [
       {
-        "name": "E. Kroupi",
-        "number": 22,
+        "name": "Á. Rodríguez",
+        "number": 30,
         "pos": "F",
         "grid": null
       },
@@ -164,8 +164,8 @@
         "grid": null
       },
       {
-        "name": "B. Doak",
-        "number": 11,
+        "name": "J. Kluivert",
+        "number": 19,
         "pos": "F",
         "grid": null
       },

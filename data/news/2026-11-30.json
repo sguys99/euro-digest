@@ -1,0 +1,1264 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-29T22:12:41.132Z",
+  "runId": "collect-prod-20261129T221234Z-ca1b",
+  "cards": [
+    {
+      "id": "c_c4acbe3967",
+      "t": "Maddison stars in Spurs victory over 10-man Sunderland",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur",
+        "sunderland"
+      ],
+      "players": [],
+      "imp": 5,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T20:00:07.000Z",
+          "tier": 2
+        },
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7814594/2026/11/29/sunderland-tottenham-james-maddison/",
+          "at": "2026-11-29T16:01:13.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_26804e4a3c",
+      "t": "Richarlison on Man Utd's radar for January - Monday's gossip",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T21:16:24.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_00a40673f6",
+      "t": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city",
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T20:44:18.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_b733831abd",
+      "t": "Arsenal not at their best - but do they have realistic title rivals?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T20:30:23.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_8737febf46",
+      "t": "Raphinha scores hat-trick in five-star Barcelona win",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "barcelona"
+      ],
+      "players": [
+        "raphinha"
+      ],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T20:12:13.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_181c20de83",
+      "t": "Impressive Bournemouth emerging as Champions League contenders",
+      "s": [],
+      "cat": "ucl",
+      "comp": [
+        "EPL",
+        "UCL"
+      ],
+      "teams": [
+        "bournemouth"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T20:00:30.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_813c0eef49",
+      "t": "Everton hold Liverpool in entertaining Merseyside derby",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "everton",
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T20:00:29.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_7ad39f8a6c",
+      "t": "Arsenal and Man City play out controversy-filled draw",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal",
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T20:00:10.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_95c761c33f",
+      "t": "Brilliant Bouaddi and Anderson impress - Arsenal v Man City player ratings",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal",
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T18:34:56.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_b7e9ccbe06",
+      "t": "Bayern keeper Neuer to retire at end of season",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "bayern-munchen"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T17:58:44.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_e2711a484c",
+      "t": "Police at Man Utd training ground over fan protest",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T14:59:24.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_10cdd986cd",
+      "t": "Point not good enough for Liverpool - Iraola",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cqd01d9k4k0zo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T14:45:28.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_7f7375bb74",
+      "t": "이강인 ‘독박 축구’ 안 해도 된다…‘이적설 잡음’ 알바레스 부활, 최근 4경기 5개 공격포인트 폭발→시메오네 “오늘도 훌륭한 경기 펼쳤고 환상적인 골 터뜨렸다”",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699527",
+          "at": "2026-11-29T14:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_bd96d8a588",
+      "t": "Who had a game to forget? - player ratings for Everton v Liverpool",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "everton",
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T13:53:50.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_2bc421afbc",
+      "t": "뮌헨에 김민재 없었으면 어쩔 뻔했나…핵심 선수 줄부상에 키미히마저 퇴장→홀로 최고 평점 1점 “후방에서 모든 것을 걷어냈다”",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "bayern-munchen"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699518",
+          "at": "2026-11-29T10:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_2521563c66",
+      "t": "Juventus, Spalletti: \"Kolo Muani? Gesto non ammissibile, ha compromesso il lavoro settimanale\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "juventus"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/juventus-spalletti-como-intervista-news-500107",
+          "at": "2026-11-29T21:50:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_10197bcfc1",
+      "t": "Bundesliga",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/iplayer/episode/l00594rz?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T21:42:57.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_629b326178",
+      "t": "Who has made Troy's Premier League team of the week?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T21:32:07.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_9c14c5c910",
+      "t": "Juve, contestazione dei tifosi: la situazione al Sinigaglia",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "juventus"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/como-juventus-contestazione-tifosi-500116",
+          "at": "2026-11-29T21:27:17.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_fce0501889",
+      "t": "Il Manchester City dopo gli episodi arbitrali contro l'Arsenal: \"Chiederemo chiarimenti alla Pro Ref\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city",
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/manchester-city-arsenal-comunicato-episodi-arbitrali-500113",
+          "at": "2026-11-29T20:45:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_e76609a6c6",
+      "t": "Bournemouth continue incredible run with win at Fulham",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "bournemouth",
+        "fulham"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T20:00:05.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c39w9yzx1dj7o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T16:48:06.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_7fb7a0c958",
+      "t": "Hull hold off late Palace push for back-to-back wins",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T20:00:02.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_44110a3adb",
+      "t": "Newcastle earn needed win against high-flying Brighton",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "newcastle-united",
+        "brighton"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T19:59:57.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_28ef348352",
+      "t": "Juve in 10, rosso diretto a Kolo Muani: il motivo",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "juventus",
+        "como"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/como-juvekolo-muani-espulsione-cosa-successo-500111",
+          "at": "2026-11-29T19:53:11.000Z",
+          "tier": 2
+        },
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/como-juventus-formazioni-ufficiali-dove-vedere-serie-a-news-500087",
+          "at": "2026-11-29T18:35:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_ccdda0a98b",
+      "t": "'We made life very difficult for ourselves' - Arteta",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cmd71yq0e71qo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T19:46:05.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_8b8cb91a4e",
+      "t": "Palace 'embarrassing' in defeat but can they turn it around?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T18:08:47.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_0220a4c60f",
+      "t": "Wasteful, ill-disciplined Sunderland are own worst enemies",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "sunderland"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T17:33:55.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_4a5216ec7d",
+      "t": "Crystal Palace need to strengthen in January - Frank",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "crystal-palace"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c65y13nqyx1jo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T17:06:28.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_01d77febfe",
+      "t": "A privilege to have 'special' Maddison - De Zerbi",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cqdj12vmg1vxo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T16:54:41.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_ff178239f0",
+      "t": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
+      "s": [],
+      "cat": "national",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "everton"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T15:43:50.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T13:02:40.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_cc6ce3a3eb",
+      "t": "'100% sure there was contact' - Bellingham denies diving",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T15:11:52.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_eb5d808602",
+      "t": "“분데스리가에서 경쟁할 수준 아니다”…‘韓 국가대표’ 황희찬도 고개 숙였다! 충격의 1-8 대참사에 결국 폭발한 샬케 감독",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699521",
+          "at": "2026-11-29T12:05:00.000Z",
+          "tier": 3
+        },
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699502",
+          "at": "2026-11-29T08:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_7bc5e343b0",
+      "t": "대한민국 국가대표 풀백인데 어쩌다…설영우, 수비진 줄부상에도 좁아지는 입지→리그 6G 연속 선발 제외 전망",
+      "s": [],
+      "cat": "national",
+      "comp": [],
+      "teams": [],
+      "players": [
+        "seol-young-woo"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699519",
+          "at": "2026-11-29T11:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_4b2e17258d",
+      "t": "'Duran committed to Celtic despite Premier League interest' - gossip",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cjwy5ng0y6rqo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-29T08:43:24.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_b7fab416d7",
+      "t": "김민재 압도적 수비력에 평점 1 받아...뮌헨은 키미히 퇴장+라이머 부상 극복! 함부르크와 0-0 무→콤파니 \"언젠가는 다시 압도적 모습 보일 수 있어\"",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "bayern-munchen",
+        "hamburg"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699509",
+          "at": "2026-11-29T08:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_95f6c53756",
+      "t": "‘12경기 1승+19위 추락에 결국 팬심 폭발!’ 맨유 팬들 기습 시위에 훈련장 정문 봉쇄하고 경찰 긴급 출동... 구단 보드진 향한 욕설까지 빗발쳐",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699537",
+          "at": "2026-11-29T20:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_ac82555a33",
+      "t": "“무릎과 허벅지에 분명히 닿았다”… 분노한 레알 MF 벨링엄, 알라베스전 다이빙 퇴장에 판정 정면 비판",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "real-madrid",
+        "alaves"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314473",
+          "at": "2026-11-29T20:12:30.000Z",
+          "tier": 3
+        },
+        {
+          "n": "풋볼리스트",
+          "u": "http://www.footballist.co.kr/news/articleView.html?idxno=217397",
+          "at": "2026-11-29T00:38:12.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_946cd8e8cb",
+      "t": "[EPL REVIEW] ‘역시 라이벌답다!' 두 번 끌려가고 두 번 따라붙은 아스널... 맨시티와 2-2 치열한 혈투 끝 '승점 6점 차' 선두 유지!",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal",
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699535",
+          "at": "2026-11-29T19:52:57.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_05b2db0bdc",
+      "t": "[라리가 REVIEW] ’선두 독주 체제 굳힌다!‘ 바르셀로나, 데포르티보에 5-1 대승...하피냐 해트트릭+2위 레알과 승점 6점차",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "barcelona",
+        "real-madrid"
+      ],
+      "players": [
+        "raphinha"
+      ],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699534",
+          "at": "2026-11-29T19:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_8a723fa4e2",
+      "t": "맨유 부임하자마자 칼 빼든 포체티노…리그 2경기 연속 4실점에 수비진 개편 착수→풀럼 주장 영입 정조준",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "fulham"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699524",
+          "at": "2026-11-29T13:10:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_5aa155933e",
+      "t": "73일 만에 골 맛 본 이강인의 진심…“좋은 경기도 있고 좋지 않은 경기도 있지만 이 팀을 위해 모든 것을 쏟겠다”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699515",
+          "at": "2026-11-29T09:50:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_22238d274a",
+      "t": "[오피셜] 조용히 '분데스 주전' 정우영 大위기...우니온 감독 이어 단장까지 사실상 경질! 새 디렉터 체제 개혁→\"잔류 위해 모든 노력 다한다\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "jeong-woo-yeong"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699505",
+          "at": "2026-11-29T06:30:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_889ee95792",
+      "t": "\"골 넣은 이강인, 결정적이지 않다! 아틀레티코서 차지하는 비중 적어\"...11경기 만의 골에도 잔인한 비판 받아→키패스 0회-크로스 0회-드리블 0회 이유",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699493",
+          "at": "2026-11-29T05:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_ce436b5b60",
+      "t": "“1부 수준 선수들이 아니다”… 최악의 결과 맞은 韓 국가대표 황희찬 소속팀 샬케, ‘14,112일’ 만에 또 1-8 참패→ 무슬리치 감독 직격 “이런 경기력, 부끄러움 느껴야 해”",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314450",
+          "at": "2026-11-29T04:46:01.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    },
+    {
+      "id": "c_b707a033fb",
+      "t": "\"너희도 책임 있어\" 황희찬 큰일이다! 샬케 디렉터가 공개 지적...역사적인 1-8 대패에 침몰 위기→\"부끄럽다, 모두가 정신 차려야\"",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699492",
+          "at": "2026-11-29T04:15:42.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-29T22:12:34.635Z"
+    }
+  ]
+}

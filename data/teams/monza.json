@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-23T19:45:00.000Z"
+    "updated": "2026-11-29T17:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -42,23 +42,23 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "af-1550179",
-    "kickoff": "2026-10-31T14:00:00.000Z",
+    "match": "hl-1319226941",
+    "kickoff": "2026-11-29T17:00:00.000Z",
     "comp": "SERIEA",
     "side": "away",
-    "opponent": "bologna",
+    "opponent": "roma",
     "startXI": [
       {
-        "name": "N. Törnqvist",
-        "number": 1,
+        "name": "D. Thiam",
+        "number": 20,
         "pos": "G",
         "grid": "1:1"
       },
       {
-        "name": "E. Kouadio",
-        "number": 60,
+        "name": "A. Carboni",
+        "number": 44,
         "pos": "D",
-        "grid": "2:3"
+        "grid": "2:1"
       },
       {
         "name": "S. Goglichidze",
@@ -67,28 +67,10 @@
         "grid": "2:2"
       },
       {
-        "name": "L. Lucchesi",
-        "number": 3,
+        "name": "E. Kouadio",
+        "number": 60,
         "pos": "D",
-        "grid": "2:1"
-      },
-      {
-        "name": "S. Birindelli",
-        "number": 19,
-        "pos": "M",
-        "grid": "3:4"
-      },
-      {
-        "name": "M. Ondoa",
-        "number": 8,
-        "pos": "M",
-        "grid": "3:3"
-      },
-      {
-        "name": "L. Colombo",
-        "number": 21,
-        "pos": "M",
-        "grid": "3:2"
+        "grid": "2:3"
       },
       {
         "name": "Ricardo Mangas",
@@ -97,16 +79,34 @@
         "grid": "3:1"
       },
       {
+        "name": "M. Pessina",
+        "number": 32,
+        "pos": "M",
+        "grid": "3:2"
+      },
+      {
+        "name": "L. Colombo",
+        "number": 21,
+        "pos": "M",
+        "grid": "3:3"
+      },
+      {
+        "name": "S. Birindelli",
+        "number": 19,
+        "pos": "M",
+        "grid": "3:4"
+      },
+      {
+        "name": "Jay Robinson",
+        "number": 46,
+        "pos": "M",
+        "grid": "4:1"
+      },
+      {
         "name": "Dany Mota",
         "number": 47,
         "pos": "M",
         "grid": "4:2"
-      },
-      {
-        "name": "E. Zeballos",
-        "number": 22,
-        "pos": "M",
-        "grid": "4:1"
       },
       {
         "name": "Gustavo Varela",
@@ -116,30 +116,6 @@
       }
     ],
     "substitutes": [
-      {
-        "name": "A. Bakoune",
-        "number": 24,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "I. Touré",
-        "number": 27,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Carboni",
-        "number": 44,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "P. Ciurria",
-        "number": 26,
-        "pos": "F",
-        "grid": null
-      },
       {
         "name": "A. Colpani",
         "number": 28,
@@ -153,9 +129,9 @@
         "grid": null
       },
       {
-        "name": "O. Forson",
-        "number": 11,
-        "pos": "F",
+        "name": "L. Lucchesi",
+        "number": 3,
+        "pos": "D",
         "grid": null
       },
       {
@@ -165,15 +141,9 @@
         "grid": null
       },
       {
-        "name": "C. Ngonge",
-        "number": 16,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Jay Robinson",
-        "number": 46,
-        "pos": "F",
+        "name": "M. Ondoa",
+        "number": 8,
+        "pos": "M",
         "grid": null
       },
       {
@@ -183,9 +153,33 @@
         "grid": null
       },
       {
-        "name": "D. Thiam",
-        "number": 20,
+        "name": "N. Törnqvist",
+        "number": 1,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "I. Touré",
+        "number": 27,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "E. Zeballos",
+        "number": 22,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Ziółkowski",
+        "number": 4,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "E. Akinsanmiro",
+        "number": 14,
+        "pos": "M",
         "grid": null
       },
       {
@@ -195,9 +189,9 @@
         "grid": null
       },
       {
-        "name": "E. Akinsanmiro",
-        "number": 14,
-        "pos": "M",
+        "name": "A. Bakoune",
+        "number": 24,
+        "pos": "D",
         "grid": null
       }
     ]

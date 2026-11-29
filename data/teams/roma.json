@@ -14,23 +14,23 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-25T20:00:00.000Z"
+    "updated": "2026-11-29T17:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Donyell Malen",
-      "goals": 12,
-      "assists": 2
+      "goals": 13,
+      "assists": 3
+    },
+    {
+      "name": "Matias Soule",
+      "goals": 5,
+      "assists": 3
     },
     {
       "name": "Rodrigo Mora",
       "goals": 5,
-      "assists": null
-    },
-    {
-      "name": "Matias Soule",
-      "goals": 3,
-      "assists": 3
+      "assists": 1
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1391984037",
-    "kickoff": "2026-11-25T20:00:00.000Z",
-    "comp": "UCL",
-    "side": "away",
-    "opponent": "paris-saint-germain",
+    "match": "hl-1319226941",
+    "kickoff": "2026-11-29T17:00:00.000Z",
+    "comp": "SERIEA",
+    "side": "home",
+    "opponent": "monza",
     "startXI": [
       {
         "name": "M. Svilar",
@@ -74,14 +74,14 @@
         "grid": "2:2"
       },
       {
-        "name": "G. Mancini",
-        "number": 23,
+        "name": "L. Balerdi",
+        "number": 26,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "N. Molina",
-        "number": 20,
+        "name": "Wesley",
+        "number": 43,
         "pos": "M",
         "grid": "3:1"
       },
@@ -92,52 +92,46 @@
         "grid": "3:2"
       },
       {
-        "name": "M. de Roon",
-        "number": 15,
+        "name": "B. Cristante",
+        "number": 4,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "Wesley",
-        "number": 43,
+        "name": "E. Lulli",
+        "number": 77,
         "pos": "M",
         "grid": "3:4"
+      },
+      {
+        "name": "Rodrigo Mora",
+        "number": 86,
+        "pos": "M",
+        "grid": "4:1"
       },
       {
         "name": "M. Soulé",
         "number": 18,
         "pos": "M",
-        "grid": "4:1"
-      },
-      {
-        "name": "N. Pisilli",
-        "number": 61,
-        "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "S. Castro",
-        "number": 9,
+        "name": "D. Malen",
+        "number": 14,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "P. Gollini",
-        "number": 95,
-        "pos": "G",
+        "name": "N. Pisilli",
+        "number": 61,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "D. Ghilardi",
-        "number": 87,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "P. Dybala",
-        "number": 21,
+        "name": "S. Castro",
+        "number": 9,
         "pos": "F",
         "grid": null
       },
@@ -148,9 +142,27 @@
         "grid": null
       },
       {
-        "name": "B. Cristante",
-        "number": 4,
+        "name": "M. de Roon",
+        "number": 15,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "P. Dybala",
+        "number": 21,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "D. Ghilardi",
+        "number": 87,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "P. Gollini",
+        "number": 95,
+        "pos": "G",
         "grid": null
       },
       {
@@ -160,27 +172,15 @@
         "grid": null
       },
       {
-        "name": "E. Lulli",
-        "number": 77,
+        "name": "G. Mancini",
+        "number": 23,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "D. Malen",
-        "number": 14,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "L. Balerdi",
-        "number": 26,
+        "name": "N. Molina",
+        "number": 20,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Rodrigo Mora",
-        "number": 86,
-        "pos": "M",
         "grid": null
       }
     ]

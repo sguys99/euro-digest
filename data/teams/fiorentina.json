@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-23T19:45:00.000Z"
+    "updated": "2026-11-29T11:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "af-1550185",
-    "kickoff": "2026-11-02T17:30:00.000Z",
+    "match": "hl-1319233749",
+    "kickoff": "2026-11-29T11:30:00.000Z",
     "comp": "SERIEA",
     "side": "away",
-    "opponent": "sassuolo",
+    "opponent": "udinese",
     "startXI": [
       {
         "name": "David de Gea",
@@ -60,10 +60,16 @@
         "grid": "1:1"
       },
       {
-        "name": "Álex Jiménez",
-        "number": 20,
+        "name": "João Mário",
+        "number": 17,
         "pos": "D",
-        "grid": "2:4"
+        "grid": "2:1"
+      },
+      {
+        "name": "L. Ranieri",
+        "number": 6,
+        "pos": "D",
+        "grid": "2:2"
       },
       {
         "name": "R. Drăgușin",
@@ -72,28 +78,10 @@
         "grid": "2:3"
       },
       {
-        "name": "Viery",
-        "number": 33,
+        "name": "Álex Jiménez",
+        "number": 20,
         "pos": "D",
-        "grid": "2:2"
-      },
-      {
-        "name": "João Mário",
-        "number": 17,
-        "pos": "D",
-        "grid": "2:1"
-      },
-      {
-        "name": "C. Ndour",
-        "number": 27,
-        "pos": "M",
-        "grid": "3:3"
-      },
-      {
-        "name": "N. Fagioli",
-        "number": 44,
-        "pos": "M",
-        "grid": "3:2"
+        "grid": "2:4"
       },
       {
         "name": "M. Brescianini",
@@ -102,10 +90,22 @@
         "grid": "3:1"
       },
       {
-        "name": "Franco Mastantuono",
-        "number": 30,
+        "name": "N. Fagioli",
+        "number": 44,
+        "pos": "M",
+        "grid": "3:2"
+      },
+      {
+        "name": "C. Ndour",
+        "number": 27,
+        "pos": "M",
+        "grid": "3:3"
+      },
+      {
+        "name": "A. Njie",
+        "number": 25,
         "pos": "F",
-        "grid": "4:3"
+        "grid": "4:1"
       },
       {
         "name": "Mateo Pellegrino",
@@ -114,43 +114,13 @@
         "grid": "4:2"
       },
       {
-        "name": "A. Njie",
-        "number": 25,
+        "name": "Franco Mastantuono",
+        "number": 30,
         "pos": "F",
-        "grid": "4:1"
+        "grid": "4:3"
       }
     ],
     "substitutes": [
-      {
-        "name": "Valde",
-        "number": 21,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Pote",
-        "number": 28,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "L. Lezzerini",
-        "number": 19,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "C. Inao OulaÃ¯",
-        "number": 42,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "W. Gnonto",
-        "number": 29,
-        "pos": "F",
-        "grid": null
-      },
       {
         "name": "Dodô",
         "number": 2,
@@ -158,8 +128,14 @@
         "grid": null
       },
       {
-        "name": "F. Croci",
-        "number": 70,
+        "name": "A. Atta",
+        "number": 14,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Beto",
+        "number": 23,
         "pos": "F",
         "grid": null
       },
@@ -170,21 +146,45 @@
         "grid": null
       },
       {
-        "name": "Beto",
-        "number": 23,
+        "name": "W. Gnonto",
+        "number": 29,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "D. Beldenti",
-        "number": 75,
+        "name": "C. Inao OulaÃ¯",
+        "number": 42,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "L. Lezzerini",
+        "number": 19,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Pote",
+        "number": 28,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "N. Turnone",
+        "number": 77,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Salvatore Cianciulli",
-        "number": 76,
-        "pos": "M",
+        "name": "Valde",
+        "number": 21,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "B. Mazzeo",
+        "number": 72,
+        "pos": "F",
         "grid": null
       }
     ]

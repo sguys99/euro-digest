@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-21T19:45:00.000Z"
+    "updated": "2026-11-29T14:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1321453157",
-    "kickoff": "2026-11-21T19:45:00.000Z",
+    "match": "hl-1321458263",
+    "kickoff": "2026-11-29T14:00:00.000Z",
     "comp": "LIGUE1",
-    "side": "away",
-    "opponent": "monaco",
+    "side": "home",
+    "opponent": "marseille",
     "startXI": [
       {
         "name": "P. Nardi",
@@ -60,27 +60,27 @@
         "grid": "1:1"
       },
       {
-        "name": "T. Siwe",
-        "number": 13,
+        "name": "A. Tuanzebe",
+        "number": 4,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "A. Tuanzebe",
-        "number": 4,
+        "name": "S. Diomandé",
+        "number": 20,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "S. Diomandé",
-        "number": 20,
+        "name": "T. Siwe",
+        "number": 13,
         "pos": "D",
         "grid": "2:3"
       },
       {
         "name": "F. Oppegård",
         "number": 22,
-        "pos": "D",
+        "pos": "M",
         "grid": "3:1"
       },
       {
@@ -98,13 +98,13 @@
       {
         "name": "M. Senaya",
         "number": 29,
-        "pos": "D",
+        "pos": "M",
         "grid": "3:4"
       },
       {
-        "name": "R. Labeau Lascary",
-        "number": 3,
-        "pos": "F",
+        "name": "K. Danois",
+        "number": 5,
+        "pos": "M",
         "grid": "4:1"
       },
       {
@@ -122,32 +122,32 @@
     ],
     "substitutes": [
       {
-        "name": "Aristide Zossou",
-        "number": 77,
+        "name": "R. Labeau Lascary",
+        "number": 3,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "L. Sy",
-        "number": 27,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Piedfort",
-        "number": 46,
-        "pos": "D",
         "grid": null
       },
       {
         "name": "R. Mandengue",
         "number": 32,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Youssef Khoudda",
+        "number": 47,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "C. Makosso",
-        "number": 15,
+        "name": "M. Diop",
+        "number": 23,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "C. Akpa",
+        "number": 92,
         "pos": "D",
         "grid": null
       },
@@ -158,21 +158,21 @@
         "grid": null
       },
       {
-        "name": "M. Diop",
-        "number": 23,
-        "pos": "G",
+        "name": "C. Makosso",
+        "number": 15,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "K. Danois",
-        "number": 5,
+        "name": "A. Piedfort",
+        "number": 46,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Youssef Khoudda",
-        "number": 47,
-        "pos": "F",
+        "name": "Aristide Zossou",
+        "number": 77,
+        "pos": "M",
         "grid": null
       }
     ]
