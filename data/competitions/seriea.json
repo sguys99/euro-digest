@@ -2,7 +2,7 @@
   "comp": "SERIEA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-11-29T22:15:39.647Z",
+  "updatedAt": "2026-11-30T22:14:27.342Z",
   "standings": [
     {
       "pos": 1,
@@ -26,7 +26,7 @@
     },
     {
       "pos": 2,
-      "prevPos": 3,
+      "prevPos": 2,
       "team": "roma",
       "played": 13,
       "w": 10,
@@ -36,7 +36,7 @@
       "ga": 11,
       "pts": 33,
       "form": [
-        "D",
+        "W",
         "W",
         "W",
         "W",
@@ -46,7 +46,7 @@
     },
     {
       "pos": 3,
-      "prevPos": 2,
+      "prevPos": 3,
       "team": "inter",
       "played": 13,
       "w": 10,
@@ -67,6 +67,26 @@
     {
       "pos": 4,
       "prevPos": 5,
+      "team": "milan",
+      "played": 13,
+      "w": 9,
+      "d": 3,
+      "l": 1,
+      "gf": 29,
+      "ga": 14,
+      "pts": 30,
+      "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 5,
+      "prevPos": 4,
       "team": "como",
       "played": 13,
       "w": 9,
@@ -78,27 +98,7 @@
       "form": [
         "W",
         "W",
-        "W",
         "L",
-        "W"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 5,
-      "prevPos": 4,
-      "team": "milan",
-      "played": 12,
-      "w": 8,
-      "d": 3,
-      "l": 1,
-      "gf": 28,
-      "ga": 14,
-      "pts": 27,
-      "form": [
-        "W",
-        "L",
-        "W",
         "W",
         "W"
       ],
@@ -136,17 +136,17 @@
       "ga": 15,
       "pts": 21,
       "form": [
-        "W",
         "L",
         "W",
         "D",
-        "W"
+        "W",
+        "L"
       ],
       "zone": "none"
     },
     {
       "pos": 8,
-      "prevPos": 9,
+      "prevPos": 8,
       "team": "napoli",
       "played": 13,
       "w": 5,
@@ -156,17 +156,17 @@
       "ga": 14,
       "pts": 19,
       "form": [
-        "D",
         "W",
         "L",
         "D",
-        "W"
+        "W",
+        "D"
       ],
       "zone": "none"
     },
     {
       "pos": 9,
-      "prevPos": 8,
+      "prevPos": 9,
       "team": "bologna",
       "played": 13,
       "w": 5,
@@ -186,6 +186,26 @@
     },
     {
       "pos": 10,
+      "prevPos": 12,
+      "team": "atalanta",
+      "played": 13,
+      "w": 5,
+      "d": 3,
+      "l": 5,
+      "gf": 23,
+      "ga": 25,
+      "pts": 18,
+      "form": [
+        "D",
+        "D",
+        "L",
+        "W",
+        "D"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 11,
       "prevPos": 10,
       "team": "genoa",
       "played": 13,
@@ -205,15 +225,15 @@
       "zone": "none"
     },
     {
-      "pos": 11,
+      "pos": 12,
       "prevPos": 11,
       "team": "cagliari",
-      "played": 12,
+      "played": 13,
       "w": 5,
       "d": 1,
-      "l": 6,
+      "l": 7,
       "gf": 10,
-      "ga": 17,
+      "ga": 18,
       "pts": 16,
       "form": [
         "L",
@@ -221,26 +241,6 @@
         "L",
         "W",
         "L"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 12,
-      "prevPos": 12,
-      "team": "atalanta",
-      "played": 12,
-      "w": 4,
-      "d": 3,
-      "l": 5,
-      "gf": 21,
-      "ga": 24,
-      "pts": 15,
-      "form": [
-        "D",
-        "D",
-        "L",
-        "W",
-        "D"
       ],
       "zone": "none"
     },
@@ -279,8 +279,8 @@
         "L",
         "L",
         "L",
-        "L",
-        "W"
+        "W",
+        "L"
       ],
       "zone": "none"
     },
@@ -288,12 +288,12 @@
       "pos": 15,
       "prevPos": 15,
       "team": "lecce",
-      "played": 12,
+      "played": 13,
       "w": 3,
       "d": 1,
-      "l": 8,
-      "gf": 12,
-      "ga": 25,
+      "l": 9,
+      "gf": 13,
+      "ga": 27,
       "pts": 10,
       "form": [
         "L",
@@ -316,17 +316,17 @@
       "ga": 29,
       "pts": 9,
       "form": [
-        "L",
         "D",
         "W",
         "D",
+        "L",
         "L"
       ],
       "zone": "none"
     },
     {
       "pos": 17,
-      "prevPos": 20,
+      "prevPos": 17,
       "team": "udinese",
       "played": 13,
       "w": 2,
@@ -336,17 +336,17 @@
       "ga": 26,
       "pts": 9,
       "form": [
-        "L",
         "D",
         "L",
         "L",
-        "D"
+        "D",
+        "W"
       ],
       "zone": "none"
     },
     {
       "pos": 18,
-      "prevPos": 17,
+      "prevPos": 18,
       "team": "sassuolo",
       "played": 13,
       "w": 2,
@@ -360,13 +360,13 @@
         "L",
         "L",
         "L",
-        "L"
+        "D"
       ],
       "zone": "relegation"
     },
     {
       "pos": 19,
-      "prevPos": 18,
+      "prevPos": 19,
       "team": "parma",
       "played": 13,
       "w": 2,
@@ -386,7 +386,7 @@
     },
     {
       "pos": 20,
-      "prevPos": 19,
+      "prevPos": 20,
       "team": "venezia",
       "played": 13,
       "w": 2,
@@ -2025,8 +2025,11 @@
       "kickoff": "2026-11-29T11:30:00Z",
       "home": "udinese",
       "away": "fiorentina",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 1,
+        "a": 0
+      },
+      "status": "finished"
     },
     {
       "id": "fd-558509",
@@ -2035,8 +2038,11 @@
       "kickoff": "2026-11-29T14:00:00Z",
       "home": "sassuolo",
       "away": "napoli",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 0,
+        "a": 0
+      },
+      "status": "finished"
     },
     {
       "id": "fd-558512",
@@ -2045,8 +2051,11 @@
       "kickoff": "2026-11-29T17:00:00Z",
       "home": "roma",
       "away": "monza",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 4,
+        "a": 0
+      },
+      "status": "finished"
     },
     {
       "id": "fd-558511",
@@ -2055,8 +2064,11 @@
       "kickoff": "2026-11-29T19:45:00Z",
       "home": "como",
       "away": "juventus",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 3,
+        "a": 0
+      },
+      "status": "finished"
     },
     {
       "id": "fd-558516",
@@ -4787,6 +4799,14 @@
       "played": 12
     },
     {
+      "player": "Nikola Krstović",
+      "team": "atalanta",
+      "goals": 8,
+      "assists": 2,
+      "penalties": null,
+      "played": 13
+    },
+    {
       "player": "Antonio Raimondo",
       "team": "frosinone",
       "goals": 8,
@@ -4811,14 +4831,6 @@
       "played": 13
     },
     {
-      "player": "Nikola Krstović",
-      "team": "atalanta",
-      "goals": 7,
-      "assists": 2,
-      "penalties": null,
-      "played": 12
-    },
-    {
       "player": "Francesco Esposito",
       "team": "inter",
       "goals": 6,
@@ -4832,7 +4844,15 @@
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
+    },
+    {
+      "player": "Adrien Rabiot",
+      "team": "milan",
+      "goals": 6,
+      "assists": 6,
+      "penalties": null,
+      "played": 11
     },
     {
       "player": "Milutin Osmajić",
@@ -4849,14 +4869,6 @@
       "assists": 4,
       "penalties": null,
       "played": 13
-    },
-    {
-      "player": "Adrien Rabiot",
-      "team": "milan",
-      "goals": 5,
-      "assists": 6,
-      "penalties": null,
-      "played": 10
     },
     {
       "player": "Che Adams",
@@ -4904,7 +4916,7 @@
       "goals": 5,
       "assists": null,
       "penalties": 1,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Giacomo Calò",
@@ -4920,7 +4932,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Gustav Isaksen",
@@ -4968,7 +4980,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": null,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Hakan Çalhanoğlu",
@@ -5000,7 +5012,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": 1,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Jurgen Ekkelenkamp",
@@ -5091,6 +5103,14 @@
       "played": 10
     },
     {
+      "player": "Eljif Elmas",
+      "team": "atalanta",
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "played": 12
+    },
+    {
       "player": "Samuel Mbangula",
       "team": "bologna",
       "goals": 3,
@@ -5104,7 +5124,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Alieu Njie",
@@ -5192,7 +5212,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Mario Hermoso",
@@ -5224,7 +5244,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 9
+      "played": 10
     },
     {
       "player": "Sebastiano Esposito",
@@ -5336,7 +5356,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "played": 6
+      "played": 7
     },
     {
       "player": "Kristian Thorstvedt",
@@ -5376,7 +5396,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Oliver Nielsen",
@@ -5419,14 +5439,6 @@
       "played": 13
     },
     {
-      "player": "Eljif Elmas",
-      "team": "atalanta",
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "played": 11
-    },
-    {
       "player": "Mikael Egill Ellertsson",
       "team": "genoa",
       "goals": 2,
@@ -5440,7 +5452,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "played": 6
+      "played": 7
     },
     {
       "player": "Daniel Birligea",
@@ -5504,7 +5516,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Olaf Gorter",
@@ -5512,7 +5524,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Giacomo Raspadori",

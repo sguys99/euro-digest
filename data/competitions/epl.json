@@ -2,7 +2,7 @@
   "comp": "EPL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-11-29T22:14:50.427Z",
+  "updatedAt": "2026-11-30T22:13:41.927Z",
   "standings": [
     {
       "pos": 1,
@@ -26,7 +26,7 @@
     },
     {
       "pos": 2,
-      "prevPos": 3,
+      "prevPos": 2,
       "team": "manchester-city",
       "played": 12,
       "w": 7,
@@ -46,7 +46,7 @@
     },
     {
       "pos": 3,
-      "prevPos": 2,
+      "prevPos": 3,
       "team": "brighton",
       "played": 12,
       "w": 7,
@@ -86,7 +86,7 @@
     },
     {
       "pos": 5,
-      "prevPos": 7,
+      "prevPos": 5,
       "team": "bournemouth",
       "played": 12,
       "w": 6,
@@ -106,7 +106,7 @@
     },
     {
       "pos": 6,
-      "prevPos": 5,
+      "prevPos": 6,
       "team": "brentford",
       "played": 12,
       "w": 5,
@@ -126,7 +126,7 @@
     },
     {
       "pos": 7,
-      "prevPos": 6,
+      "prevPos": 7,
       "team": "leeds-united",
       "played": 12,
       "w": 5,
@@ -146,7 +146,7 @@
     },
     {
       "pos": 8,
-      "prevPos": 10,
+      "prevPos": 8,
       "team": "tottenham-hotspur",
       "played": 12,
       "w": 5,
@@ -166,7 +166,7 @@
     },
     {
       "pos": 9,
-      "prevPos": 12,
+      "prevPos": 9,
       "team": "hull-city",
       "played": 12,
       "w": 4,
@@ -186,7 +186,7 @@
     },
     {
       "pos": 10,
-      "prevPos": 9,
+      "prevPos": 10,
       "team": "everton",
       "played": 12,
       "w": 4,
@@ -206,7 +206,7 @@
     },
     {
       "pos": 11,
-      "prevPos": 8,
+      "prevPos": 11,
       "team": "chelsea",
       "played": 12,
       "w": 5,
@@ -226,7 +226,7 @@
     },
     {
       "pos": 12,
-      "prevPos": 13,
+      "prevPos": 12,
       "team": "newcastle-united",
       "played": 12,
       "w": 4,
@@ -246,7 +246,7 @@
     },
     {
       "pos": 13,
-      "prevPos": 11,
+      "prevPos": 13,
       "team": "aston-villa",
       "played": 12,
       "w": 3,

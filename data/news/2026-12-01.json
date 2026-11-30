@@ -1,0 +1,1204 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-11-30T22:12:50.947Z",
+  "runId": "collect-prod-20261130T221245Z-0aa2",
+  "cards": [
+    {
+      "id": "c_9be3fff2cd",
+      "t": "Millwall release Baker-Boaitey after social media posts",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 5,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c64gnp3nxlpeo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T19:00:59.000Z",
+          "tier": 2
+        },
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/millwall-risolto-contratto-baker-boaitey-post-social-500157",
+          "at": "2026-11-30T21:09:31.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_78beba4866",
+      "t": "'이강인 은사' 아기레, 경기 중 손가락 욕 세리머니 받은 사연...\"그럴 배짱 없다고 무시했는데, 정말로 해내더라! 두로와 나는 정말 각별해\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699638",
+          "at": "2026-11-30T21:55:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_956844c303",
+      "t": "'대한민국 에이스' 이강인, ATM 핵심 수비수의 찬사! \"스페인어 능숙해 빠르게 적응...활동량과 수비 가담까지 완벽\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699636",
+          "at": "2026-11-30T21:15:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_9e93a2b2e8",
+      "t": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T18:28:53.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_588cee31e9",
+      "t": "Man City contact Pro Ref over five incidents in Arsenal draw",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city",
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T18:08:40.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_10ffa93be6",
+      "t": "Why Chelsea are backing Alonso despite another difficult run",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "chelsea"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cv0l37ke4k7do?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T16:33:34.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_96148335a4",
+      "t": "’韓 국가대표 공격수’ 황희찬 대반전? “제코보다 요구사항에 잘 맞을 거야, 신뢰받을 수도” 전망",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699624",
+          "at": "2026-11-30T16:31:42.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_70b9cc3b50",
+      "t": "Liverpool will be kicking themselves over one major summer transfer mistake",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/liverpool-andy-robertson-tottenham-transfer-mistake",
+          "at": "2026-11-30T21:51:46.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_0f1fb180eb",
+      "t": "Arsenal-City, i Citizens inviano una lettera formale a Pro Ref: contestati cinque episodi",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/arsenal-manchester-city-pro-ref-cinque-episodi-500158",
+          "at": "2026-11-30T21:02:52.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_c8c6d03e6d",
+      "t": "Cagliari-Milan, Rabiot segna e chiama a raccolta la squadra: cosa è successo dopo lo 0-1",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "cagliari",
+        "milan"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/cagliari-milan-gol-rabiot-esultanza-500152",
+          "at": "2026-11-30T19:57:11.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_44551db8e2",
+      "t": "Attempted murder investigation into Marseille violence",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LIGUE1"
+      ],
+      "teams": [
+        "marseille"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T14:48:06.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_35e813644a",
+      "t": "韓 역대 최고 센터백인데? 김민재가 '깜짝' 옵션되나....\"콤파니와 코치진이 오른쪽 풀백으로 고려 중\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699622",
+          "at": "2026-11-30T14:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_c627821898",
+      "t": "Sutton's predictions v Radio 1 DJ Jack Saunders",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6j9mvprw0r7o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T13:47:22.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_936f20580c",
+      "t": "이강인 충성심 미쳤다! “이 팀을 위해 모든 걸 쏟겠습니다”…시즌 3호골 폭발→“좋은 경기도 있고 나쁜 경기도 있지만 중요한 건 노력”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699616",
+          "at": "2026-11-30T11:29:16.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_bc217163a5",
+      "t": "바르셀로나 ‘중원 핵심’ 또 쓰러졌다… 이강인 속한 ATM과의 맞대결 눈앞에 둔 프렌키 더 용, 가자미근 부상 의심→ 교체 아웃",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "barcelona",
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314496",
+          "at": "2026-11-30T08:24:52.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_2d237d2b9f",
+      "t": "[오피셜] \"뮌헨전 승리 때처럼 잘하겠다\"...김민재 울렸던 동생 음바페, 형 그림자 벗어난다! 릴과 2029년까지 재계약",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "bayern-munchen"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699597",
+          "at": "2026-11-30T06:48:39.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_af32242037",
+      "t": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T00:05:05.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_acebec59f9",
+      "t": "La 13ª giornata entra nella storia della Serie A: nessun marcatore italiano",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/serie-a-13-giornata-nessun-gol-giocatore-italiano-500159",
+          "at": "2026-11-30T21:43:09.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_670fecbeb3",
+      "t": "Football Daily",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sounds/play/p0pqpyml?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T21:23:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_837e294f1c",
+      "t": "Atalanta, sospetta frattura del setto nasale per Krstović",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "atalanta"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/atalanta-krstovic-frattura-setto-nasale-500156",
+          "at": "2026-11-30T20:48:04.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_300fd1d866",
+      "t": "Lecce, Sticchi Damiani dopo l’Atalanta: \"Inaccettabile l’avvio. Comincio a perdere la pazienza\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "lecce",
+        "atalanta"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/lecce-sticchi-damiani-l-atalanta-inaccettabile-l-avvio-comincio-perdere-pazienza-500154",
+          "at": "2026-11-30T20:18:24.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_8fd69e2ddf",
+      "t": "프리미어리그 19위인데? “비난이 아니라 지지할 때다”…맨유 포체티노 “선수들이 경기력 보여줘야 하기 때문”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699628",
+          "at": "2026-11-30T20:15:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_b84d6a90c6",
+      "t": "Nicholson denies Desmond has 'undue influence' at Celtic",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T20:06:34.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_36f493a2ef",
+      "t": "Atalanta, Sarri: \"Mi piace vedere la squadra disposta al sacrificio per il risultato\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "atalanta"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/sarri-lecce-atalanta-serie-a-dichiarazioni-500148",
+          "at": "2026-11-30T20:00:19.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_b1a560d3ff",
+      "t": "Catanzaro-Avellino 2-1, la cura Mignani funziona: terza vittoria consecutiva e zona retrocessione alle spalle",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/catanzaro-avellino-2-1-serie-b-news-mignani-antonini-30-novembre-500161",
+          "at": "2026-11-30T20:00:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_a57d320492",
+      "t": "Catanzaro-Avellino, rigore per gli irpini e rosso per Frosinini: cosa è successo",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/catanzaro-avellino-rigore-cartellino-rosso-frosinini-cheddira-500155",
+          "at": "2026-11-30T19:58:10.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_f63533ec34",
+      "t": "Cagliari, Giulini: \"Dobbiamo metterci qualcosa in più contro le big. Su Camarda...\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "cagliari"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/giulini-cagliari-milan-serie-a-dichiarazioni-500151",
+          "at": "2026-11-30T19:38:10.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_08567a8d4f",
+      "t": "'강인아 나 왔어' 아틀레티코 대형 호재!...핵심 CB 이탈 속, 로메로 부상 복귀 임박→\"바르셀로나전 출전 가능성 높아\"",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid",
+        "barcelona"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699631",
+          "at": "2026-11-30T19:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_9c4c6f919d",
+      "t": "BBC Women's Football Weekly",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sounds/play/p0pqplqd?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T19:14:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_da1168d7ba",
+      "t": "VAR-style manager challenges set for EFL Trophy trial",
+      "s": [],
+      "cat": "club",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T18:59:27.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_723061a501",
+      "t": "'PL이 아스널 감싸준다' 맨시티, 심판 위원회에 다섯 차례 '오심' 설명 요구!...\"맨체스터 더비 때처럼 사과하는지 지켜볼 것\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal",
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699629",
+          "at": "2026-11-30T18:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_0534898ab2",
+      "t": "How to follow Women's World Cup play-off qualifiers on BBC",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T17:54:33.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_19b724a62e",
+      "t": "“맨유 프로젝트에 매력 느낀다” 이적설 나왔지만…선수가 직접 “사람들 말 듣지 않으려고 노력해” 발언",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699623",
+          "at": "2026-11-30T15:20:03.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_7bbd06ab0a",
+      "t": "Graham Scott Q&A: Ask ex-referee about Arsenal vs Man City and rest of weekend's decisions",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal",
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7824462/2026/11/30/referee-questions-arsenal-man-city-gyokeres/",
+          "at": "2026-11-30T11:00:44.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_858ff630a2",
+      "t": "🚨 Arsenal-Man City controversy, Man United attacker leaving, Chelsea defender to PL rivals, Rayan Cherki transfer bombshell, Barca target Premier League star & more.",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "arsenal",
+        "manchester-city",
+        "manchester-united",
+        "chelsea",
+        "barcelona"
+      ],
+      "players": [
+        "rayan-cherki"
+      ],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/arsenal-man-city-controversy-man",
+          "at": "2026-11-30T08:54:21.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_7e1e7e3790",
+      "t": "In-form McBurnie leading 'surprise package' Hull's rise",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T07:37:15.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_235d4808be",
+      "t": "Did 'brilliant' Maddison mean to score direct from corner?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c9zr51lmpj88o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T00:21:19.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_2bf6e4ecb7",
+      "t": "'Clear as day!' - pundits baffled by Gyokeres handball call",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/ck4gnjw29lw8o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T00:05:03.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_ab35403e04",
+      "t": "아스널전 최악의 오심→VAR '결국' 사라지는 수순 밟나...BBC \"英 3·4부서 챌린지 방식 프로그램 시범 도입\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699639",
+          "at": "2026-11-30T22:10:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_d167237f13",
+      "t": "Iraola libera y desbloquea a Wirtz en el Liverpool",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Relevo",
+          "u": "https://www.relevo.com/futbol/premier-league/wirtz-iraola-mediapunta-liverpool.html",
+          "at": "2026-11-30T21:45:09.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "es",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_fea0579a09",
+      "t": "배준호 대신 프랑스 명문 간 日 국대 공격수, 리그앙 데뷔골 폭발!...\"그야말로 걸작이었다\" 호평! 정작 팀은 역전패→\"경기 제대로 통제하지 못했어\"",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LIGUE1"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699632",
+          "at": "2026-11-30T19:55:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_141d6a34fc",
+      "t": "New football project set up in honour of Diogo Jota",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/news/articles/cwlyl102yz8po?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T16:42:30.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_fd302242c6",
+      "t": "Returning Grainger aims to prolong Wales' World Cup wait",
+      "s": [],
+      "cat": "national",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-11-30T16:42:14.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_7682b06627",
+      "t": "‘독설가’ 맨유 레전드도 두 팔 들었다…“선수들에게 동정심 느껴, 빠져나갈 방법 없는 것처럼 보인다”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699620",
+          "at": "2026-11-30T13:21:13.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    },
+    {
+      "id": "c_dde84cc18e",
+      "t": "김민재 풀백? 우파메카노 스트라이커? ‘줄부상 악령’ 뮌헨의 고민",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "bayern-munchen"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 1,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "풋볼리스트",
+          "u": "http://www.footballist.co.kr/news/articleView.html?idxno=217429",
+          "at": "2026-11-30T01:54:59.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-11-30T22:12:45.451Z"
+    }
+  ]
+}

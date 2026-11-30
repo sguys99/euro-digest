@@ -12,18 +12,18 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-22T17:00:00.000Z"
+    "updated": "2026-11-30T19:45:00.000Z"
   },
   "topPlayers": [
+    {
+      "name": "Adrien Rabiot",
+      "goals": 6,
+      "assists": 6
+    },
     {
       "name": "Alphadjo Cisse",
       "goals": 6,
       "assists": null
-    },
-    {
-      "name": "Adrien Rabiot",
-      "goals": 5,
-      "assists": 6
     },
     {
       "name": "Christian Pulisic",
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "af-1550177",
-    "kickoff": "2026-10-31T19:45:00.000Z",
+    "match": "hl-1319227792",
+    "kickoff": "2026-11-30T19:45:00.000Z",
     "comp": "SERIEA",
-    "side": "home",
-    "opponent": "inter",
+    "side": "away",
+    "opponent": "cagliari",
     "startXI": [
       {
         "name": "M. Maignan",
@@ -60,10 +60,10 @@
         "grid": "1:1"
       },
       {
-        "name": "Mario Gila",
-        "number": 34,
+        "name": "S. Bocoum",
+        "number": 13,
         "pos": "D",
-        "grid": "2:3"
+        "grid": "2:1"
       },
       {
         "name": "K. De Winter",
@@ -72,22 +72,16 @@
         "grid": "2:2"
       },
       {
-        "name": "S. Pavlović",
-        "number": 31,
+        "name": "Mario Gila",
+        "number": 34,
         "pos": "D",
-        "grid": "2:1"
+        "grid": "2:3"
       },
       {
         "name": "Diego Moreira",
         "number": 22,
         "pos": "M",
-        "grid": "3:4"
-      },
-      {
-        "name": "L. Modrić",
-        "number": 14,
-        "pos": "M",
-        "grid": "3:3"
+        "grid": "3:1"
       },
       {
         "name": "Y. Musah",
@@ -96,22 +90,28 @@
         "grid": "3:2"
       },
       {
-        "name": "S. Bocoum",
-        "number": 13,
+        "name": "A. Jashari",
+        "number": 30,
         "pos": "M",
-        "grid": "3:1"
+        "grid": "3:3"
       },
       {
-        "name": "A. Rabiot",
-        "number": 12,
+        "name": "O. Hutchinson",
+        "number": 20,
         "pos": "M",
-        "grid": "4:2"
+        "grid": "3:4"
       },
       {
         "name": "C. Pulišić",
         "number": 11,
         "pos": "M",
         "grid": "4:1"
+      },
+      {
+        "name": "A. Rabiot",
+        "number": 12,
+        "pos": "M",
+        "grid": "4:2"
       },
       {
         "name": "Gonçalo Ramos",
@@ -121,66 +121,6 @@
       }
     ],
     "substitutes": [
-      {
-        "name": "A. Jashari",
-        "number": 30,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Luka Menon",
-        "number": 49,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "L. Ossola",
-        "number": 40,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "N. Perera",
-        "number": 47,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "F. Terracciano",
-        "number": 42,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Silvano Vos",
-        "number": 55,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "L. Torriani",
-        "number": 96,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "O. Hutchinson",
-        "number": 20,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "L. P. Bouyer",
-        "number": 41,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "D. Bartesaghi",
-        "number": 33,
-        "pos": "D",
-        "grid": null
-      },
       {
         "name": "V. Vladimirov",
         "number": 35,
@@ -200,14 +140,62 @@
         "grid": null
       },
       {
-        "name": "C. Comotto",
-        "number": 28,
+        "name": "L. Torriani",
+        "number": 96,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "F. Tomori",
+        "number": 23,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "F. Terracciano",
+        "number": 42,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Pittarella",
+        "number": 37,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "L. Ossola",
+        "number": 40,
         "pos": "M",
         "grid": null
       },
       {
         "name": "P. Estupiñán",
         "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "C. Comotto",
+        "number": 28,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Fabio Pandolfi",
+        "number": 50,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "E. Borsani",
+        "number": 45,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "N. Perera",
+        "number": 47,
         "pos": "D",
         "grid": null
       }

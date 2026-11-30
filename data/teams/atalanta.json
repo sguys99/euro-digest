@@ -12,12 +12,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-22T19:45:00.000Z"
+    "updated": "2026-11-30T17:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Nikola Krstović",
-      "goals": 7,
+      "goals": 8,
       "assists": 2
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "name": "Eljif Elmas",
-      "goals": 2,
+      "goals": 3,
       "assists": 1
     }
   ],
@@ -47,15 +47,15 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "af-1550178",
-    "kickoff": "2026-11-02T19:45:00.000Z",
+    "match": "hl-1319231196",
+    "kickoff": "2026-11-30T17:30:00.000Z",
     "comp": "SERIEA",
-    "side": "home",
-    "opponent": "parma",
+    "side": "away",
+    "opponent": "lecce",
     "startXI": [
       {
-        "name": "M. Carnesecchi",
-        "number": 29,
+        "name": "M. Sportiello",
+        "number": 57,
         "pos": "G",
         "grid": "1:1"
       },
@@ -63,31 +63,25 @@
         "name": "D. Zappacosta",
         "number": 77,
         "pos": "D",
-        "grid": "2:4"
+        "grid": "2:1"
       },
       {
         "name": "G. Scalvini",
         "number": 42,
         "pos": "D",
-        "grid": "2:3"
-      },
-      {
-        "name": "R. ObriÄ",
-        "number": 40,
-        "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "L. Bernasconi",
-        "number": 47,
+        "name": "T. Kristensen",
+        "number": 31,
         "pos": "D",
-        "grid": "2:1"
+        "grid": "2:3"
       },
       {
-        "name": "Éderson",
-        "number": 13,
-        "pos": "M",
-        "grid": "3:2"
+        "name": "R. Bellanova",
+        "number": 16,
+        "pos": "D",
+        "grid": "2:4"
       },
       {
         "name": "Mario Pasalic",
@@ -96,10 +90,16 @@
         "grid": "3:1"
       },
       {
+        "name": "F. Kessié",
+        "number": 19,
+        "pos": "M",
+        "grid": "3:2"
+      },
+      {
         "name": "N. Zalewski",
         "number": 59,
         "pos": "M",
-        "grid": "4:3"
+        "grid": "4:1"
       },
       {
         "name": "C. De Ketelaere",
@@ -108,10 +108,10 @@
         "grid": "4:2"
       },
       {
-        "name": "J. Rowe",
-        "number": 11,
+        "name": "E. Elmas",
+        "number": 99,
         "pos": "M",
-        "grid": "4:1"
+        "grid": "4:3"
       },
       {
         "name": "N. Krstović",
@@ -122,21 +122,15 @@
     ],
     "substitutes": [
       {
-        "name": "E. Elmas",
-        "number": 99,
-        "pos": "M",
+        "name": "M. Sonzogni",
+        "number": 51,
+        "pos": "G",
         "grid": null
       },
       {
-        "name": "J. Idele",
-        "number": 41,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Plaia",
-        "number": 53,
-        "pos": "D",
+        "name": "G. Scamacca",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
@@ -146,27 +140,51 @@
         "grid": null
       },
       {
-        "name": "M. Sonzogni",
-        "number": 51,
+        "name": "J. Rowe",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "P. Pardel",
+        "number": 60,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "M. Sportiello",
-        "number": 57,
-        "pos": "G",
+        "name": "R. ObriÄ",
+        "number": 40,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "S. Kolašinac",
+        "number": 23,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "G. Gaetano",
+        "number": 70,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Éderson",
+        "number": 13,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "L. Bernasconi",
+        "number": 47,
+        "pos": "D",
         "grid": null
       },
       {
         "name": "K. Sulemana",
         "number": 7,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Sergej Levak",
-        "number": 46,
-        "pos": "M",
         "grid": null
       }
     ]

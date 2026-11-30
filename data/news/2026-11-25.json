@@ -1,7 +1,7 @@
 {
   "date": "2026-11-25",
-  "generatedAt": "2026-11-24T22:12:56.912Z",
-  "runId": "collect-prod-20261124T221250Z-e918",
+  "generatedAt": "2026-11-30T22:12:45.516Z",
+  "runId": "collect-prod-20261130T221245Z-0aa2",
   "cards": [
     {
       "id": "c_02273b6fdb",
@@ -337,12 +337,6 @@
           "u": "https://www.bbc.co.uk/sport/football/articles/crn80y2l1404o?at_medium=RSS&at_campaign=rss",
           "at": "2026-11-24T17:16:09.000Z",
           "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7809450/2026/11/24/afcon-senegal-morocco-cas-caf-african-football/",
-          "at": "2026-11-24T20:19:08.000Z",
-          "tier": 2
         }
       ],
       "lang": "en",
@@ -400,12 +394,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/cqx2x4k74ryxo?at_medium=RSS&at_campaign=rss",
           "at": "2026-11-24T16:34:18.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7808696/2026/11/24/debbie-hewitt-fifa-fa-world-cup/",
-          "at": "2026-11-24T12:38:56.000Z",
           "tier": 2
         }
       ],
@@ -771,12 +759,6 @@
           "u": "https://www.bbc.co.uk/sport/football/articles/cm0evqv7nyq5o?at_medium=RSS&at_campaign=rss",
           "at": "2026-11-24T11:36:18.000Z",
           "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7808706/2026/11/24/duncan-ferguson-glentoran-ban-why/",
-          "at": "2026-11-24T12:45:01.000Z",
-          "tier": 2
         }
       ],
       "lang": "en",
@@ -799,12 +781,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/c6n90jrvxrzpo?at_medium=RSS&at_campaign=rss",
           "at": "2026-11-24T09:43:38.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7808608/2026/11/24/fiona-the-hippo-fc-cincinnati-mls/",
-          "at": "2026-11-24T11:53:15.000Z",
           "tier": 2
         }
       ],
@@ -836,33 +812,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-11-24T22:12:50.656Z"
-    },
-    {
-      "id": "c_29113bc9dd",
-      "t": "How has Jose Mourinho got Real Madrid playing so well?",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "LALIGA"
-      ],
-      "teams": [
-        "real-madrid"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7777165/2026/11/24/real-madrid-jose-mourinho-tactics-analysis/",
-          "at": "2026-11-24T11:30:16.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-11-24T22:12:50.656Z"
     },
@@ -1188,64 +1137,6 @@
           "n": "the Daily Briefing",
           "u": "https://thedailybriefing.io/p/man-uniteds-january-window-budget",
           "at": "2026-11-24T07:22:55.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-11-24T22:12:50.656Z"
-    },
-    {
-      "id": "c_124bc56cb6",
-      "t": "What Real Madrid are doing to get Vinicius Jr back on track",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "LALIGA"
-      ],
-      "teams": [
-        "real-madrid"
-      ],
-      "players": [
-        "vinicius-junior"
-      ],
-      "imp": 1,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7806159/2026/11/24/real-madrid-vinicius-jr-mourinho-form-champions-league/",
-          "at": "2026-11-24T07:20:03.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-11-24T22:12:50.656Z"
-    },
-    {
-      "id": "c_758adfa76c",
-      "t": "Leeds made history while Chelsea and Man Utd imploded. Who won the Premier League weekend?",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "leeds-united",
-        "chelsea",
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 1,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7806151/2026/11/24/premier-league-analysis-ranking-gameweek-11-performance/",
-          "at": "2026-11-24T07:14:15.000Z",
           "tier": 2
         }
       ],

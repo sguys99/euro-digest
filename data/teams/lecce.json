@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-21T14:00:00.000Z"
+    "updated": "2026-11-30T17:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1319222686",
-    "kickoff": "2026-11-21T14:00:00.000Z",
+    "match": "hl-1319231196",
+    "kickoff": "2026-11-30T17:30:00.000Z",
     "comp": "SERIEA",
-    "side": "away",
-    "opponent": "lazio",
+    "side": "home",
+    "opponent": "atalanta",
     "startXI": [
       {
         "name": "W. Falcone",
@@ -66,8 +66,8 @@
         "grid": "2:1"
       },
       {
-        "name": "Tiago Gabriel",
-        "number": 44,
+        "name": "Kialonda Gaspar",
+        "number": 4,
         "pos": "D",
         "grid": "2:2"
       },
@@ -84,14 +84,14 @@
         "grid": "2:4"
       },
       {
-        "name": "Y. Maleh",
-        "number": 14,
+        "name": "M. Berisha",
+        "number": 10,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "M. Kaba",
-        "number": 77,
+        "name": "O. Ngom",
+        "number": 79,
         "pos": "M",
         "grid": "3:2"
       },
@@ -114,13 +114,43 @@
         "grid": "4:2"
       },
       {
-        "name": "K. N’Dri",
-        "number": 11,
+        "name": "Joël Monteiro",
+        "number": 99,
         "pos": "F",
         "grid": "4:3"
       }
     ],
     "substitutes": [
+      {
+        "name": "N. Štulić",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "E. Scott",
+        "number": 31,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "K. N’Dri",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Borbei",
+        "number": 32,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "M. Bleve",
+        "number": 1,
+        "pos": "G",
+        "grid": null
+      },
       {
         "name": "A. Dembélé",
         "number": 2,
@@ -146,12 +176,6 @@
         "grid": null
       },
       {
-        "name": "Kialonda Gaspar",
-        "number": 4,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "Olaf Gorter",
         "number": 28,
         "pos": "M",
@@ -164,51 +188,15 @@
         "grid": null
       },
       {
-        "name": "Joël Monteiro",
-        "number": 99,
-        "pos": "F",
+        "name": "Y. Maleh",
+        "number": 14,
+        "pos": "M",
         "grid": null
       },
       {
         "name": "C. Ndaba",
         "number": 3,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "O. Ngom",
-        "number": 79,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "E. Scott",
-        "number": 31,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "N. Štulić",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "M. Bleve",
-        "number": 1,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "M. Berisha",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Borbei",
-        "number": 32,
-        "pos": "G",
         "grid": null
       }
     ]
