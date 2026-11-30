@@ -26,7 +26,18 @@
       "assists": null
     }
   ],
-  "profile": null,
+  "profile": {
+    "oneLiner": "리그 22위, 승점 6으로 중위권에 있으며 최근 5경기 2승 3패다.",
+    "strengths": [
+      "현재 2연승 중",
+      "실점 순위 리그 10위"
+    ],
+    "weaknesses": [
+      "득점 순위 리그 23위",
+      "무득점 경기 2회"
+    ],
+    "generatedAt": "2026-11-30T04:14:58.420Z"
+  },
   "koreanPlayers": [],
   "reading": [],
   "lineup": {

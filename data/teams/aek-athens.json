@@ -21,7 +21,18 @@
       "assists": 1
     }
   ],
-  "profile": null,
+  "profile": {
+    "oneLiner": "리그 31위, 승점 3으로 탈락권에 있으며 최근 5경기 1승 4패다.",
+    "strengths": [
+      "무실점 경기 1회",
+      "홈 경기 3득점"
+    ],
+    "weaknesses": [
+      "4연패 중",
+      "원정 9실점"
+    ],
+    "generatedAt": "2026-11-30T04:14:58.420Z"
+  },
   "koreanPlayers": [],
   "reading": [],
   "lineup": {

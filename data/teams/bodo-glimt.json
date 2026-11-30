@@ -21,7 +21,18 @@
       "assists": null
     }
   ],
-  "profile": null,
+  "profile": {
+    "oneLiner": "리그 20위, 승점 7로 중위권에 있으며 최근 5경기 2승 1무 2패다.",
+    "strengths": [
+      "무실점 경기 3회",
+      "홈 3경기 무패"
+    ],
+    "weaknesses": [
+      "득점 순위 리그 28위",
+      "원정 2경기 9실점"
+    ],
+    "generatedAt": "2026-11-30T04:14:58.420Z"
+  },
   "koreanPlayers": [],
   "reading": [],
   "lineup": {

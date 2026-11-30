@@ -26,7 +26,18 @@
       "assists": null
     }
   ],
-  "profile": null,
+  "profile": {
+    "oneLiner": "리그 9위, 승점 10으로 상위권에 있으며 플레이오프권에 자리하고 있다.",
+    "strengths": [
+      "원정 2경기 전승",
+      "리그 실점 순위 4위"
+    ],
+    "weaknesses": [
+      "득점 순위 리그 11위",
+      "홈 3경기 1패"
+    ],
+    "generatedAt": "2026-11-30T04:14:58.420Z"
+  },
   "koreanPlayers": [],
   "reading": [],
   "lineup": {

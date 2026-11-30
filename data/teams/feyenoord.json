@@ -15,7 +15,18 @@
     "updated": "2026-11-24T20:00:00.000Z"
   },
   "topPlayers": [],
-  "profile": null,
+  "profile": {
+    "oneLiner": "리그 32위, 승점 3으로 탈락권에 있으며 최근 5경기 1승 4패다.",
+    "strengths": [
+      "3골 이상 넣은 경기 1회",
+      "홈 경기 3득점"
+    ],
+    "weaknesses": [
+      "득점 순위 리그 33위",
+      "무득점 경기 3회"
+    ],
+    "generatedAt": "2026-11-30T04:14:58.420Z"
+  },
   "koreanPlayers": [],
   "reading": [],
   "lineup": {

@@ -34,19 +34,25 @@
     }
   ],
   "profile": {
-    "oneLiner": "리그 선두로 승점 24를 쌓으며 10경기 무패를 이어 가고 있다.",
+    "oneLiner": "리그 선두(승점 24)로 최소 실점을 기록하고 있으며, 챔피언스리그는 플레이오프권에 있다.",
     "strengths": [
-      "리그 10경기 무패",
-      "리그 최소 실점과 무실점 6경기"
+      "리그 최소 실점 9골",
+      "리그 무실점 경기 6회"
     ],
     "weaknesses": [
-      "챔피언스리그 플레이오프권 12위",
-      "챔피언스리그 득점 20위"
+      "챔피언스리그 플레이오프권 10위",
+      "챔피언스리그 득점 순위 20위"
     ],
-    "generatedAt": "2026-11-23T03:50:35.183Z"
+    "generatedAt": "2026-11-30T04:14:58.420Z"
   },
   "koreanPlayers": [],
-  "reading": [],
+  "reading": [
+    {
+      "title": "Short Analysis: Arsenal 1:1 Borussia Dortmund – LC",
+      "url": "https://spielverlagerung.com/2026/11/27/short-analysis-arsenal-11-borussia-dortmund-lc/",
+      "source": "Spielverlagerung"
+    }
+  ],
   "lineup": {
     "formation": "3-4-2-1",
     "match": "hl-1391905745",

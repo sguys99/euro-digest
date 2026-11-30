@@ -1,0 +1,311 @@
+{
+  "week": "2026-48",
+  "from": "2026-11-23T00:00:00.000Z",
+  "to": "2026-11-29T23:59:59.999Z",
+  "rows": [
+    {
+      "player": "lee-kang-in",
+      "apps": 2,
+      "minutes": 127,
+      "goals": 1,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "fd-575407",
+          "kickoff": "2026-11-25T20:00:00.000Z",
+          "comp": "UCL",
+          "opponent": {
+            "slug": "viking",
+            "name": "Viking"
+          },
+          "home": true,
+          "result": {
+            "for": 2,
+            "against": 0
+          },
+          "status": "start",
+          "minutes": 57,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "matchId": "fd-564759",
+          "kickoff": "2026-11-28T17:30:00.000Z",
+          "comp": "LALIGA",
+          "opponent": {
+            "slug": "elche",
+            "name": "Elche"
+          },
+          "home": false,
+          "result": {
+            "for": 3,
+            "against": 2
+          },
+          "status": "start",
+          "minutes": 70,
+          "goals": 1,
+          "assists": 0,
+          "goalMinutes": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "player": "kim-min-jae",
+      "apps": 2,
+      "minutes": 179,
+      "goals": 0,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "fd-575410",
+          "kickoff": "2026-11-25T20:00:00.000Z",
+          "comp": "UCL",
+          "opponent": {
+            "slug": "lille",
+            "name": "Lille"
+          },
+          "home": false,
+          "result": {
+            "for": 1,
+            "against": 2
+          },
+          "status": "start",
+          "minutes": 89,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "matchId": "fd-565874",
+          "kickoff": "2026-11-28T14:30:00.000Z",
+          "comp": "BUNDESLIGA",
+          "opponent": {
+            "slug": "hamburg",
+            "name": "Hamburger SV"
+          },
+          "home": false,
+          "result": {
+            "for": 0,
+            "against": 0
+          },
+          "status": "start",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "player": "jeong-woo-yeong",
+      "apps": 1,
+      "minutes": 83,
+      "goals": 0,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "fd-565867",
+          "kickoff": "2026-11-28T14:30:00.000Z",
+          "comp": "BUNDESLIGA",
+          "opponent": {
+            "slug": "mainz",
+            "name": "FSV Mainz 05"
+          },
+          "home": false,
+          "result": {
+            "for": 1,
+            "against": 2
+          },
+          "status": "start",
+          "minutes": 83,
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "player": "jens-castrop",
+      "apps": 1,
+      "minutes": 75,
+      "goals": 0,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "fd-565869",
+          "kickoff": "2026-11-27T19:30:00.000Z",
+          "comp": "BUNDESLIGA",
+          "opponent": {
+            "slug": "werder-bremen",
+            "name": "Werder Bremen"
+          },
+          "home": false,
+          "result": {
+            "for": 3,
+            "against": 3
+          },
+          "status": "start",
+          "minutes": 75,
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "player": "hwang-hee-chan",
+      "apps": 1,
+      "minutes": 21,
+      "goals": 0,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "fd-565868",
+          "kickoff": "2026-11-28T14:30:00.000Z",
+          "comp": "BUNDESLIGA",
+          "opponent": {
+            "slug": "paderborn",
+            "name": "SC Paderborn 07"
+          },
+          "home": false,
+          "result": {
+            "for": 1,
+            "against": 8
+          },
+          "status": "sub",
+          "minutes": 21,
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "player": "lee-jae-sung",
+      "apps": 1,
+      "minutes": 11,
+      "goals": 0,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "fd-565867",
+          "kickoff": "2026-11-28T14:30:00.000Z",
+          "comp": "BUNDESLIGA",
+          "opponent": {
+            "slug": "union-berlin",
+            "name": "Union Berlin"
+          },
+          "home": true,
+          "result": {
+            "for": 2,
+            "against": 1
+          },
+          "status": "sub",
+          "minutes": 11,
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "player": "seol-young-woo",
+      "apps": 1,
+      "minutes": 6,
+      "goals": 0,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "fd-565871",
+          "kickoff": "2026-11-29T16:30:00.000Z",
+          "comp": "BUNDESLIGA",
+          "opponent": {
+            "slug": "hoffenheim",
+            "name": "1899 Hoffenheim"
+          },
+          "home": false,
+          "result": {
+            "for": 4,
+            "against": 0
+          },
+          "status": "sub",
+          "minutes": 6,
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "player": "kim-ji-soo",
+      "apps": 0,
+      "minutes": 0,
+      "goals": 0,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "fd-560649",
+          "kickoff": "2026-11-23T20:00:00.000Z",
+          "comp": "EPL",
+          "opponent": {
+            "slug": "everton",
+            "name": "Everton"
+          },
+          "home": true,
+          "result": {
+            "for": 4,
+            "against": 0
+          },
+          "status": "absent",
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "matchId": "fd-560655",
+          "kickoff": "2026-11-28T15:00:00.000Z",
+          "comp": "EPL",
+          "opponent": {
+            "slug": "manchester-united",
+            "name": "Manchester United"
+          },
+          "home": false,
+          "result": {
+            "for": 4,
+            "against": 0
+          },
+          "status": "absent",
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "player": "park-seung-soo",
+      "apps": 0,
+      "minutes": 0,
+      "goals": 0,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "fd-560659",
+          "kickoff": "2026-11-29T14:05:00.000Z",
+          "comp": "EPL",
+          "opponent": {
+            "slug": "brighton",
+            "name": "Brighton"
+          },
+          "home": false,
+          "result": {
+            "for": 1,
+            "against": 0
+          },
+          "status": "absent",
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    }
+  ],
+  "mvp": "lee-kang-in",
+  "summary": "이번 주 MVP는 이강인으로, 2경기에 출전해 127분을 뛰며 1골을 기록했다. 이강인은 엘체 원정 경기에서 7분에 골을 넣었고, 아틀레티코 마드리드는 3-2로 이겼다. 김민재는 바이에른 뮌헨 소속으로 2경기 모두 선발 출전해 179분을 뛰었으며, 릴 원정은 1-2로 졌고 함부르크 원정은 0-0으로 비겼다. 정우영은 우니온 베를린 소속으로 마인츠 원정에서 선발 83분을 뛰며 1-2로 졌고, 옌스 카스트로프는 묀헨글라트바흐 소속으로 브레멘 원정에서 선발 75분을 뛰며 3-3 무승부에 나섰다. 황희찬은 교체로 21분, 이재성은 교체로 11분, 설영우는 교체로 6분을 뛰었고, 김지수와 박승수는 명단에서 제외됐다.",
+  "summaryAi": true,
+  "generatedAt": "2026-11-30T04:06:32.552Z"
+}

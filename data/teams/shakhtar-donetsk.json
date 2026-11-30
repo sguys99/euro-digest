@@ -21,7 +21,18 @@
       "assists": null
     }
   ],
-  "profile": null,
+  "profile": {
+    "oneLiner": "리그 26위, 승점 4로 탈락권에 있으며 최근 3연패 중이다.",
+    "strengths": [
+      "실점 순위 리그 2위",
+      "3골 이상 넣은 경기 1회"
+    ],
+    "weaknesses": [
+      "득점 순위 리그 33위",
+      "무득점 경기 3회"
+    ],
+    "generatedAt": "2026-11-30T04:14:58.420Z"
+  },
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
