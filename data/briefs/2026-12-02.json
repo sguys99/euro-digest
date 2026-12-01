@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T22:13:07.261Z",
+  "runId": "collect-prod-20261201T221236Z-c306",
+  "mode": "mixed",
+  "lines": [
+    {
+      "text": "코번트리 시티가 프리미어리그 홈경기에서 입스위치 타운을 2-0으로 꺾었다.",
+      "ai": false,
+      "refs": [
+        "m560668"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    },
+    {
+      "text": "코번트리 시티의 Brandon Thomas-Asante가 전반 42분 선제골을 넣었다.",
+      "ai": true,
+      "refs": [
+        "m560668"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "comp": "EPL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-11-30T22:13:41.927Z",
+  "updatedAt": "2026-12-01T22:13:24.063Z",
   "standings": [
     {
       "pos": 1,
@@ -266,6 +266,26 @@
     },
     {
       "pos": 14,
+      "prevPos": 16,
+      "team": "coventry-city",
+      "played": 13,
+      "w": 5,
+      "d": 0,
+      "l": 8,
+      "gf": 15,
+      "ga": 24,
+      "pts": 15,
+      "form": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 15,
       "prevPos": 14,
       "team": "nottingham-forest",
       "played": 12,
@@ -285,41 +305,21 @@
       "zone": "none"
     },
     {
-      "pos": 15,
+      "pos": 16,
       "prevPos": 15,
       "team": "ipswich-town",
-      "played": 12,
+      "played": 13,
       "w": 3,
       "d": 3,
-      "l": 6,
+      "l": 7,
       "gf": 17,
-      "ga": 24,
+      "ga": 26,
       "pts": 12,
       "form": [
         "D",
+        "L",
+        "L",
         "D",
-        "L",
-        "L",
-        "D"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 16,
-      "prevPos": 16,
-      "team": "coventry-city",
-      "played": 12,
-      "w": 4,
-      "d": 0,
-      "l": 8,
-      "gf": 13,
-      "ga": 24,
-      "pts": 12,
-      "form": [
-        "L",
-        "W",
-        "L",
-        "W",
         "L"
       ],
       "zone": "none"
@@ -1973,8 +1973,11 @@
       "kickoff": "2026-12-01T20:00:00Z",
       "home": "coventry-city",
       "away": "ipswich-town",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 0
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560663",
@@ -4882,7 +4885,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Kiernan Dewsbury Hall",
@@ -4954,7 +4957,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Enzo Le Fée",
@@ -5032,9 +5035,9 @@
       "player": "Jack Rudoni",
       "team": "coventry-city",
       "goals": 3,
-      "assists": 2,
+      "assists": 3,
       "penalties": 1,
-      "played": 12
+      "played": 13
     },
     {
       "player": "James Maddison",
@@ -5066,7 +5069,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": 1,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Maxim De Cuyper",
@@ -5138,7 +5141,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Igor Jesus",
@@ -5266,7 +5269,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Tatsuhiro Sakamoto",
@@ -5274,7 +5277,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Taiwo Awoniyi",
@@ -5307,6 +5310,14 @@
       "assists": null,
       "penalties": null,
       "played": 12
+    },
+    {
+      "player": "Brandon Thomas-Asante",
+      "team": "coventry-city",
+      "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "played": 13
     },
     {
       "player": "Semi Ajayi",
@@ -5434,7 +5445,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Jacob Ramsey",
@@ -5499,14 +5510,6 @@
       "assists": null,
       "penalties": null,
       "played": 12
-    },
-    {
-      "player": "Lewis Dunk",
-      "team": "brighton",
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "played": 10
     }
   ]
 }

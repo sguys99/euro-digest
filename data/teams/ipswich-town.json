@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-28T17:30:00.000Z"
+    "updated": "2026-12-01T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325417966",
-    "kickoff": "2026-11-28T17:30:00.000Z",
+    "match": "hl-1325425625",
+    "kickoff": "2026-12-01T20:00:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "aston-villa",
+    "side": "away",
+    "opponent": "coventry-city",
     "startXI": [
       {
         "name": "C. Walton",
@@ -84,20 +84,20 @@
         "grid": "2:4"
       },
       {
-        "name": "E. Palacios",
-        "number": 25,
+        "name": "S. Lukić",
+        "number": 23,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "S. Lukić",
-        "number": 23,
+        "name": "E. Palacios",
+        "number": 25,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "J. Clarke",
-        "number": 47,
+        "name": "J. Philogene",
+        "number": 11,
         "pos": "M",
         "grid": "4:1"
       },
@@ -122,45 +122,15 @@
     ],
     "substitutes": [
       {
-        "name": "J. Philogene",
-        "number": 11,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "D. Maeda",
-        "number": 38,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Z. Flemming",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "C. Akpom",
-        "number": 29,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "K. Scherpen",
         "number": 37,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "D. Furlong",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "J. Greaves",
-        "number": 24,
-        "pos": "D",
+        "name": "M. Núñez",
+        "number": 32,
+        "pos": "M",
         "grid": null
       },
       {
@@ -170,9 +140,39 @@
         "grid": null
       },
       {
+        "name": "D. Maeda",
+        "number": 38,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Greaves",
+        "number": 24,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "Florentino",
         "number": 12,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Z. Flemming",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Clarke",
+        "number": 47,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "C. Akpom",
+        "number": 29,
+        "pos": "F",
         "grid": null
       }
     ]

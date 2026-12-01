@@ -2,7 +2,7 @@
   "comp": "LALIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-11-30T22:14:05.380Z",
+  "updatedAt": "2026-12-01T22:13:46.794Z",
   "standings": [
     {
       "pos": 1,
@@ -206,7 +206,7 @@
     },
     {
       "pos": 11,
-      "prevPos": 12,
+      "prevPos": 11,
       "team": "espanyol",
       "played": 14,
       "w": 4,
@@ -226,7 +226,7 @@
     },
     {
       "pos": 12,
-      "prevPos": 11,
+      "prevPos": 12,
       "team": "osasuna",
       "played": 14,
       "w": 4,
@@ -326,7 +326,7 @@
     },
     {
       "pos": 17,
-      "prevPos": 18,
+      "prevPos": 17,
       "team": "getafe",
       "played": 14,
       "w": 3,
@@ -346,7 +346,7 @@
     },
     {
       "pos": 18,
-      "prevPos": 17,
+      "prevPos": 18,
       "team": "levante",
       "played": 14,
       "w": 2,

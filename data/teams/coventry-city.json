@@ -12,21 +12,21 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-28T15:00:00.000Z"
+    "updated": "2026-12-01T20:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Jack Rudoni",
       "goals": 3,
+      "assists": 3
+    },
+    {
+      "name": "Brandon Thomas-Asante",
+      "goals": 2,
       "assists": 2
     },
     {
       "name": "Taiwo Awoniyi",
-      "goals": 2,
-      "assists": null
-    },
-    {
-      "name": "Tatsuhiro Sakamoto",
       "goals": 2,
       "assists": null
     }
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325408605",
-    "kickoff": "2026-11-21T15:00:00.000Z",
+    "match": "hl-1325425625",
+    "kickoff": "2026-12-01T20:00:00.000Z",
     "comp": "EPL",
     "side": "home",
-    "opponent": "crystal-palace",
+    "opponent": "ipswich-town",
     "startXI": [
       {
         "name": "C. Rushworth",
@@ -114,8 +114,8 @@
         "grid": "4:3"
       },
       {
-        "name": "T. Awoniyi",
-        "number": 14,
+        "name": "B. Thomas-Asante",
+        "number": 23,
         "pos": "F",
         "grid": "5:1"
       }
@@ -128,27 +128,15 @@
         "grid": null
       },
       {
-        "name": "J. Dasilva",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "K. Kesler-Hayden",
-        "number": 20,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "L. Tchaouna",
-        "number": 17,
+        "name": "S. Cherif",
+        "number": 49,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "F. Onyeka",
-        "number": 16,
-        "pos": "M",
+        "name": "J. Dasilva",
+        "number": 3,
+        "pos": "D",
         "grid": null
       },
       {
@@ -158,20 +146,32 @@
         "grid": null
       },
       {
+        "name": "K. Kesler-Hayden",
+        "number": 20,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "J. Latibeaudiere",
+        "number": 22,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "E. Mason-Clark",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "F. Onyeka",
+        "number": 16,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "E. Simms",
         "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "B. Thomas-Asante",
-        "number": 23,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "S. Cherif",
-        "number": 49,
         "pos": "F",
         "grid": null
       }
