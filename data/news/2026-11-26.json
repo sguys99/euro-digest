@@ -1,7 +1,7 @@
 {
   "date": "2026-11-26",
-  "generatedAt": "2026-11-25T22:12:55.117Z",
-  "runId": "collect-prod-20261125T221249Z-b945",
+  "generatedAt": "2026-12-01T10:58:53.830Z",
+  "runId": "collect-prod-20261201T105853Z-39d9",
   "cards": [
     {
       "id": "c_7fdcef9b63",
@@ -1034,35 +1034,6 @@
       "created": "2026-11-25T22:12:49.489Z"
     },
     {
-      "id": "c_6a43f0db7a",
-      "t": "Bayern Munich say Jamal Musiala's 'health comes first' after chiefs' comments on condition",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "BUNDESLIGA"
-      ],
-      "teams": [
-        "bayern-munchen"
-      ],
-      "players": [
-        "jamal-musiala"
-      ],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7811426/2026/11/25/jamal-musiala-bayern-munich-news-health/",
-          "at": "2026-11-25T12:07:53.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-11-25T22:12:49.489Z"
-    },
-    {
       "id": "c_8c9073fb4a",
       "t": "🚨 Revealed: I’ve crunched the numbers - here’s what’s going wrong in Arsenal’s attack + the perfect signing to fix it",
       "s": [],
@@ -1082,34 +1053,6 @@
           "n": "the Daily Briefing",
           "u": "https://thedailybriefing.io/p/arsenal-stats-antonio-nusa-transfer",
           "at": "2026-11-25T12:04:08.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-11-25T22:12:49.489Z"
-    },
-    {
-      "id": "c_14efd8ec91",
-      "t": "Barcelona to 'defend its interests' as Real Madrid's Florentino Perez upholds Negreira comments",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "LALIGA"
-      ],
-      "teams": [
-        "barcelona",
-        "real-madrid"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7810354/2026/11/25/barcelona-florentino-perez-real-madrid-negreira/",
-          "at": "2026-11-25T10:57:58.000Z",
           "tier": 2
         }
       ],
@@ -1170,33 +1113,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-11-25T22:12:49.489Z"
-    },
-    {
-      "id": "c_03e87c99ee",
-      "t": "The real story of how Manchester United signed Cristiano Ronaldo from Sporting",
-      "s": [],
-      "cat": "transfer",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7794982/2026/11/25/cristiano-ronaldo-man-united-sporting-inside-story/",
-          "at": "2026-11-25T05:00:34.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-11-25T22:12:49.489Z"
     },
