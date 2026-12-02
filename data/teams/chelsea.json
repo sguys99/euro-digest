@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-27T20:00:00.000Z"
+    "updated": "2026-12-02T19:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325420519",
-    "kickoff": "2026-11-27T20:00:00.000Z",
+    "match": "hl-1325424774",
+    "kickoff": "2026-12-02T19:30:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "nottingham-forest",
+    "side": "home",
+    "opponent": "crystal-palace",
     "startXI": [
       {
         "name": "E. Martínez",
@@ -66,32 +66,32 @@
         "grid": "2:1"
       },
       {
-        "name": "R. Lavia",
-        "number": 45,
+        "name": "L. Colwill",
+        "number": 6,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "W. Fofana",
-        "number": 3,
+        "name": "M. Caicedo",
+        "number": 25,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Joshua Kofi Acheampong",
-        "number": 34,
+        "name": "M. Gusto",
+        "number": 27,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "M. Caicedo",
-        "number": 25,
+        "name": "J. Henderson",
+        "number": 14,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "J. Henderson",
-        "number": 14,
+        "name": "R. Lavia",
+        "number": 45,
         "pos": "M",
         "grid": "3:2"
       },
@@ -114,28 +114,40 @@
         "grid": "4:3"
       },
       {
-        "name": "D. Welbeck",
-        "number": 18,
+        "name": "E. Emegha",
+        "number": 22,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "L. Colwill",
-        "number": 6,
-        "pos": "D",
+        "name": "D. Welbeck",
+        "number": 18,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "M. Gusto",
-        "number": 27,
-        "pos": "D",
+        "name": "Geovany Tcherno Quenda",
+        "number": 23,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Estêvão",
+        "number": 41,
+        "pos": "F",
         "grid": null
       },
       {
         "name": "M. Nicoll-Jazuli",
         "number": 32,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "V. Barco",
+        "number": 4,
         "pos": "M",
         "grid": null
       },
@@ -146,33 +158,21 @@
         "grid": null
       },
       {
-        "name": "Estêvão",
-        "number": 41,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "V. Barco",
-        "number": 4,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Geovany Tcherno Quenda",
-        "number": 23,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "E. Emegha",
-        "number": 22,
-        "pos": "F",
+        "name": "W. Fofana",
+        "number": 3,
+        "pos": "D",
         "grid": null
       },
       {
         "name": "M. Penders",
         "number": 39,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Joshua Kofi Acheampong",
+        "number": 34,
+        "pos": "D",
         "grid": null
       }
     ]

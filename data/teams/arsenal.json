@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-29T16:30:00.000Z"
+    "updated": "2026-12-02T20:15:00.000Z"
   },
   "topPlayers": [
     {
@@ -60,11 +60,11 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325413711",
-    "kickoff": "2026-11-29T16:30:00.000Z",
+    "match": "hl-1325423923",
+    "kickoff": "2026-12-02T20:15:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "manchester-city",
+    "side": "away",
+    "opponent": "brentford",
     "startXI": [
       {
         "name": "David Raya",
@@ -73,8 +73,8 @@
         "grid": "1:1"
       },
       {
-        "name": "R. Calafiori",
-        "number": 33,
+        "name": "P. Hincapié",
+        "number": 5,
         "pos": "D",
         "grid": "2:1"
       },
@@ -85,14 +85,14 @@
         "grid": "2:2"
       },
       {
-        "name": "E. Konsa",
-        "number": 15,
+        "name": "W. Saliba",
+        "number": 2,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "J. Timber",
-        "number": 12,
+        "name": "B. White",
+        "number": 4,
         "pos": "D",
         "grid": "2:4"
       },
@@ -109,8 +109,8 @@
         "grid": "3:2"
       },
       {
-        "name": "C. Tzolis",
-        "number": 17,
+        "name": "E. Eze",
+        "number": 10,
         "pos": "M",
         "grid": "4:1"
       },
@@ -127,53 +127,17 @@
         "grid": "4:3"
       },
       {
-        "name": "K. Havertz",
-        "number": 29,
+        "name": "V. Gyökeres",
+        "number": 14,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "M. Dowman",
-        "number": 56,
+        "name": "C. Tzolis",
+        "number": 17,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "E. Eze",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Lewis-Skelly",
-        "number": 49,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "P. Hincapié",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "B. White",
-        "number": 4,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Cristhian Mosquera",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "W. Saliba",
-        "number": 2,
-        "pos": "D",
         "grid": null
       },
       {
@@ -183,9 +147,45 @@
         "grid": null
       },
       {
-        "name": "V. Gyökeres",
-        "number": 14,
+        "name": "K. Havertz",
+        "number": 29,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "R. Calafiori",
+        "number": 33,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Lewis-Skelly",
+        "number": 49,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "J. Timber",
+        "number": 12,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "E. Konsa",
+        "number": 15,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Dowman",
+        "number": 56,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "D. Rice",
+        "number": 41,
+        "pos": "M",
         "grid": null
       }
     ]

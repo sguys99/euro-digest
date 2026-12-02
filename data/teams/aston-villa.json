@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-28T17:30:00.000Z"
+    "updated": "2026-12-02T20:15:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325417966",
-    "kickoff": "2026-11-28T17:30:00.000Z",
+    "match": "hl-1325422221",
+    "kickoff": "2026-12-02T20:15:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "ipswich-town",
+    "side": "home",
+    "opponent": "everton",
     "startXI": [
       {
         "name": "Z. Suzuki",
@@ -80,8 +80,8 @@
         "grid": "2:3"
       },
       {
-        "name": "T. Harwood-Bellis",
-        "number": 4,
+        "name": "M. Cash",
+        "number": 2,
         "pos": "D",
         "grid": "2:4"
       },
@@ -124,30 +124,6 @@
     ],
     "substitutes": [
       {
-        "name": "M. Cash",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "T. Mings",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "R. Barkley",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "E. Buendía",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "L. Goretzka",
         "number": 27,
         "pos": "M",
@@ -166,14 +142,38 @@
         "grid": null
       },
       {
+        "name": "George Hemmings",
+        "number": 53,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "M. Bizot",
         "number": 40,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "George Hemmings",
-        "number": 53,
+        "name": "T. Harwood-Bellis",
+        "number": 4,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "T. Mings",
+        "number": 5,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "E. Buendía",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "R. Barkley",
+        "number": 6,
         "pos": "M",
         "grid": null
       }

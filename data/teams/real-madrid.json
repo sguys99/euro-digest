@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-28T20:00:00.000Z"
+    "updated": "2026-12-02T18:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -29,8 +29,8 @@
     },
     {
       "name": "Arda Guler",
-      "goals": 3,
-      "assists": 4
+      "goals": 4,
+      "assists": 6
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1336470754",
-    "kickoff": "2026-11-28T20:00:00.000Z",
+    "match": "hl-1336548195",
+    "kickoff": "2026-12-02T18:00:00.000Z",
     "comp": "LALIGA",
-    "side": "home",
-    "opponent": "alaves",
+    "side": "away",
+    "opponent": "real-sociedad",
     "startXI": [
       {
         "name": "T. Courtois",
@@ -74,8 +74,8 @@
         "grid": "2:2"
       },
       {
-        "name": "I. Konaté",
-        "number": 16,
+        "name": "A. Rüdiger",
+        "number": 22,
         "pos": "D",
         "grid": "2:3"
       },
@@ -86,14 +86,14 @@
         "grid": "2:4"
       },
       {
-        "name": "A. Tchouaméni",
-        "number": 14,
+        "name": "E. Camavinga",
+        "number": 6,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "A. Güler",
-        "number": 15,
+        "name": "A. Tchouaméni",
+        "number": 14,
         "pos": "M",
         "grid": "3:2"
       },
@@ -104,14 +104,14 @@
         "grid": "4:1"
       },
       {
-        "name": "J. Bellingham",
-        "number": 5,
+        "name": "A. Güler",
+        "number": 15,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "Brahim Díaz",
-        "number": 21,
+        "name": "Y. Diomande",
+        "number": 25,
         "pos": "M",
         "grid": "4:3"
       },
@@ -124,27 +124,21 @@
     ],
     "substitutes": [
       {
-        "name": "Bernardo Silva",
-        "number": 20,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "E. Camavinga",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Álvaro Fernández",
-        "number": 18,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Y. Diomande",
-        "number": 25,
+        "name": "Carlos Espí",
+        "number": 19,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Brahim Díaz",
+        "number": 21,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "T. Alexander-Arnold",
+        "number": 12,
+        "pos": "D",
         "grid": null
       },
       {
@@ -154,15 +148,9 @@
         "grid": null
       },
       {
-        "name": "Éder Militão",
-        "number": 3,
+        "name": "Álvaro Fernández",
+        "number": 18,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Carlos Espí",
-        "number": 19,
-        "pos": "F",
         "grid": null
       },
       {
@@ -184,15 +172,21 @@
         "grid": null
       },
       {
-        "name": "Thiago Pitarch",
-        "number": 27,
+        "name": "Éder Militão",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Bernardo Silva",
+        "number": 20,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "A. Rüdiger",
-        "number": 22,
-        "pos": "D",
+        "name": "Thiago Pitarch",
+        "number": 27,
+        "pos": "M",
         "grid": null
       }
     ]

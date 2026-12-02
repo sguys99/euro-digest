@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-29T12:00:00.000Z"
+    "updated": "2026-12-02T19:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -23,14 +23,14 @@
       "assists": null
     },
     {
+      "name": "Florian Wirtz",
+      "goals": 3,
+      "assists": 5
+    },
+    {
       "name": "Dominik Szoboszlai",
       "goals": 3,
       "assists": 1
-    },
-    {
-      "name": "Víctor Muñoz",
-      "goals": 3,
-      "assists": null
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325416264",
-    "kickoff": "2026-11-29T12:00:00.000Z",
+    "match": "hl-1325427327",
+    "kickoff": "2026-12-02T19:30:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "everton",
+    "side": "home",
+    "opponent": "sunderland",
     "startXI": [
       {
         "name": "Alisson Becker",
@@ -62,8 +62,8 @@
         "grid": "1:1"
       },
       {
-        "name": "M. Kerkez",
-        "number": 6,
+        "name": "K. Tsimikas",
+        "number": 21,
         "pos": "D",
         "grid": "2:1"
       },
@@ -80,14 +80,14 @@
         "grid": "2:3"
       },
       {
-        "name": "J. Frimpong",
-        "number": 30,
+        "name": "R. Araújo",
+        "number": 33,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "A. Mac Allister",
-        "number": 10,
+        "name": "T. Nyoni",
+        "number": 42,
         "pos": "M",
         "grid": "3:1"
       },
@@ -110,8 +110,8 @@
         "grid": "4:2"
       },
       {
-        "name": "B. Barcola",
-        "number": 29,
+        "name": "Víctor Muñoz",
+        "number": 23,
         "pos": "M",
         "grid": "4:3"
       },
@@ -123,18 +123,6 @@
       }
     ],
     "substitutes": [
-      {
-        "name": "T. Nyoni",
-        "number": 42,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Víctor Muñoz",
-        "number": 23,
-        "pos": "F",
-        "grid": null
-      },
       {
         "name": "J. McConnell",
         "number": 53,
@@ -148,15 +136,9 @@
         "grid": null
       },
       {
-        "name": "L. Koumas",
-        "number": 67,
+        "name": "B. Barcola",
+        "number": 29,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "J. Gomez",
-        "number": 2,
-        "pos": "D",
         "grid": null
       },
       {
@@ -166,15 +148,33 @@
         "grid": null
       },
       {
-        "name": "R. Araújo",
-        "number": 33,
+        "name": "J. Frimpong",
+        "number": 30,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "K. Tsimikas",
-        "number": 21,
+        "name": "J. Gomez",
+        "number": 2,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Kerkez",
+        "number": 6,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "L. Koumas",
+        "number": 67,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Mac Allister",
+        "number": 10,
+        "pos": "M",
         "grid": null
       }
     ]

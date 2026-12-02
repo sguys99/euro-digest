@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-29T14:05:00.000Z"
+    "updated": "2026-12-02T20:15:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325417115",
-    "kickoff": "2026-11-29T14:05:00.000Z",
+    "match": "hl-1325423072",
+    "kickoff": "2026-12-02T20:15:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "fulham",
+    "side": "home",
+    "opponent": "brighton",
     "startXI": [
       {
         "name": "Đ. Petrović",
@@ -84,8 +84,8 @@
         "grid": "2:4"
       },
       {
-        "name": "R. Christie",
-        "number": 10,
+        "name": "A. Scott",
+        "number": 8,
         "pos": "M",
         "grid": "3:1"
       },
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "M. Tavernier",
-        "number": 16,
+        "name": "A. Adli",
+        "number": 21,
         "pos": "M",
         "grid": "4:1"
       },
@@ -128,26 +128,20 @@
         "grid": null
       },
       {
-        "name": "M. Di Gregorio",
-        "number": 20,
-        "pos": "G",
+        "name": "M. Tavernier",
+        "number": 16,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "J. Soler",
-        "number": 6,
-        "pos": "D",
+        "name": "B. Doak",
+        "number": 11,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "B. Diakité",
-        "number": 18,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "L. Cook",
-        "number": 4,
+        "name": "R. Christie",
+        "number": 10,
         "pos": "M",
         "grid": null
       },
@@ -158,21 +152,27 @@
         "grid": null
       },
       {
-        "name": "A. Scott",
-        "number": 8,
+        "name": "L. Cook",
+        "number": 4,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "J. Kluivert",
-        "number": 19,
-        "pos": "F",
+        "name": "B. Diakité",
+        "number": 18,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "A. Adli",
-        "number": 21,
-        "pos": "F",
+        "name": "J. Soler",
+        "number": 6,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Di Gregorio",
+        "number": 20,
+        "pos": "G",
         "grid": null
       }
     ]

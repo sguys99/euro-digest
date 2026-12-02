@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-29T14:05:00.000Z"
+    "updated": "2026-12-02T20:15:00.000Z"
   },
   "topPlayers": [
     {
@@ -53,11 +53,11 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325414562",
-    "kickoff": "2026-11-29T14:05:00.000Z",
+    "match": "hl-1325423072",
+    "kickoff": "2026-12-02T20:15:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "newcastle-united",
+    "side": "away",
+    "opponent": "bournemouth",
     "startXI": [
       {
         "name": "B. Verbruggen",
@@ -72,32 +72,32 @@
         "grid": "2:1"
       },
       {
-        "name": "L. Vušković",
-        "number": 44,
+        "name": "P. Struijk",
+        "number": 4,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "M. Svoboda",
-        "number": 30,
+        "name": "L. Vušković",
+        "number": 44,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "O. Boscagli",
-        "number": 21,
+        "name": "Costinha",
+        "number": 20,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "P. Groß",
-        "number": 13,
+        "name": "José María Andrés Baixauli",
+        "number": 14,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "José María Andrés Baixauli",
-        "number": 14,
+        "name": "P. Groß",
+        "number": 13,
         "pos": "M",
         "grid": "3:2"
       },
@@ -108,8 +108,8 @@
         "grid": "4:1"
       },
       {
-        "name": "Y. Ayari",
-        "number": 26,
+        "name": "J. Hinshelwood",
+        "number": 8,
         "pos": "M",
         "grid": "4:2"
       },
@@ -120,13 +120,31 @@
         "grid": "4:3"
       },
       {
-        "name": "G. Rutter",
-        "number": 10,
+        "name": "C. Kostoulas",
+        "number": 19,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
+      {
+        "name": "G. Rutter",
+        "number": 10,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "P. David",
+        "number": 12,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Steele",
+        "number": 23,
+        "pos": "G",
+        "grid": null
+      },
       {
         "name": "J. Hadjam",
         "number": 3,
@@ -134,8 +152,8 @@
         "grid": null
       },
       {
-        "name": "P. Struijk",
-        "number": 4,
+        "name": "M. Svoboda",
+        "number": 30,
         "pos": "D",
         "grid": null
       },
@@ -146,38 +164,20 @@
         "grid": null
       },
       {
-        "name": "J. Hinshelwood",
-        "number": 8,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Wieffer",
-        "number": 27,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "J. Steele",
-        "number": 23,
-        "pos": "G",
-        "grid": null
-      },
-      {
         "name": "I. Osman",
         "number": 15,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "O. Azeez",
-        "number": 39,
-        "pos": "F",
+        "name": "Y. Ayari",
+        "number": 26,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "C. Kostoulas",
-        "number": 19,
+        "name": "O. Azeez",
+        "number": 39,
         "pos": "F",
         "grid": null
       }

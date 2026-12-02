@@ -12,13 +12,13 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-29T12:00:00.000Z"
+    "updated": "2026-12-02T20:15:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Thierno Barry",
       "goals": 6,
-      "assists": 1
+      "assists": 2
     },
     {
       "name": "Kiernan Dewsbury Hall",
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325416264",
-    "kickoff": "2026-11-29T12:00:00.000Z",
+    "match": "hl-1325422221",
+    "kickoff": "2026-12-02T20:15:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "liverpool",
+    "side": "away",
+    "opponent": "aston-villa",
     "startXI": [
       {
         "name": "J. Pickford",
@@ -67,14 +67,14 @@
         "grid": "2:2"
       },
       {
-        "name": "M. Keane",
-        "number": 5,
+        "name": "J. O&apos;Brien",
+        "number": 15,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "J. O&apos;Brien",
-        "number": 15,
+        "name": "A. Maitland-Niles",
+        "number": 2,
         "pos": "D",
         "grid": "2:4"
       },
@@ -103,8 +103,8 @@
         "grid": "4:2"
       },
       {
-        "name": "T. Dibling",
-        "number": 20,
+        "name": "M. Röhl",
+        "number": 34,
         "pos": "M",
         "grid": "4:3"
       },
@@ -117,45 +117,27 @@
     ],
     "substitutes": [
       {
-        "name": "M. Travers",
-        "number": 12,
+        "name": "G. Pickford",
+        "number": 50,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "M. Röhl",
-        "number": 34,
+        "name": "M. Keane",
+        "number": 5,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "T. Dibling",
+        "number": 20,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "C. Alcaraz",
+        "number": 24,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Maitland-Niles",
-        "number": 2,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "T. King",
-        "number": 31,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "B. Johnson",
-        "number": 22,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "B. Graham",
-        "number": 58,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Tyrique George",
-        "number": 19,
-        "pos": "F",
         "grid": null
       },
       {
@@ -165,9 +147,27 @@
         "grid": null
       },
       {
-        "name": "C. Alcaraz",
-        "number": 24,
-        "pos": "M",
+        "name": "Tyrique George",
+        "number": 19,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "B. Johnson",
+        "number": 22,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "T. King",
+        "number": 31,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "B. Graham",
+        "number": 58,
+        "pos": "F",
         "grid": null
       }
     ]

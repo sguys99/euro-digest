@@ -1,8 +1,58 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-02T17:30:28.154Z",
-  "runId": "collect-prod-20261202T173003Z-1c57",
-  "mode": "empty",
-  "emptyReason": "results-pending",
-  "lines": []
+  "generatedAt": "2026-12-02T22:13:42.293Z",
+  "runId": "collect-prod-20261202T221230Z-361b",
+  "mode": "llm",
+  "lines": [
+    {
+      "text": "레알 마드리드가 레알 소시에다드를 4-0으로 완파했다.",
+      "ai": true,
+      "refs": [
+        "m564855"
+      ],
+      "comps": [
+        "LALIGA"
+      ]
+    },
+    {
+      "text": "첼시가 크리스털 팰리스에 2-1 역전승을 거뒀다.",
+      "ai": true,
+      "refs": [
+        "m560665"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    },
+    {
+      "text": "리버풀이 브래들리 바르콜라의 90+5분 결승골로 선덜랜드를 2-1로 꺾었다.",
+      "ai": true,
+      "refs": [
+        "m560663"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    },
+    {
+      "text": "뉴캐슬 유나이티드가 하비 반스의 85분 결승골로 맨체스터 유나이티드를 2-1로 꺾었다.",
+      "ai": true,
+      "refs": [
+        "m560670"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    },
+    {
+      "text": "헐 시티가 Oliver McBurnie의 45+10분 PK 동점골로 노팅엄 포레스트와 1-1로 비겼다.",
+      "ai": true,
+      "refs": [
+        "m560664"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    }
+  ]
 }

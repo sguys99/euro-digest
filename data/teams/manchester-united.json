@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-28T15:00:00.000Z"
+    "updated": "2026-12-02T20:15:00.000Z"
   },
   "topPlayers": [
     {
@@ -25,7 +25,7 @@
     {
       "name": "Bryan Mbeumo",
       "goals": 4,
-      "assists": null
+      "assists": 1
     }
   ],
   "profile": {
@@ -50,11 +50,11 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325419668",
-    "kickoff": "2026-11-28T15:00:00.000Z",
+    "match": "hl-1325429029",
+    "kickoff": "2026-12-02T20:15:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "brentford",
+    "side": "away",
+    "opponent": "newcastle-united",
     "startXI": [
       {
         "name": "S. Lammens",
@@ -63,8 +63,8 @@
         "grid": "1:1"
       },
       {
-        "name": "Diogo Dalot",
-        "number": 2,
+        "name": "L. Shaw",
+        "number": 23,
         "pos": "D",
         "grid": "2:1"
       },
@@ -75,8 +75,8 @@
         "grid": "2:2"
       },
       {
-        "name": "H. Maguire",
-        "number": 5,
+        "name": "M. de Ligt",
+        "number": 4,
         "pos": "D",
         "grid": "2:3"
       },
@@ -125,39 +125,21 @@
     ],
     "substitutes": [
       {
-        "name": "Matheus Cunha",
-        "number": 10,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "L. Shaw",
-        "number": 23,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "N. Mazraoui",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "M. de Ligt",
-        "number": 4,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "K. Darlow",
         "number": 12,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "B. Mbeumo",
-        "number": 19,
-        "pos": "F",
+        "name": "A. Heaven",
+        "number": 26,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "H. Amass",
+        "number": 41,
+        "pos": "D",
         "grid": null
       },
       {
@@ -173,9 +155,27 @@
         "grid": null
       },
       {
-        "name": "S. Lacey",
-        "number": 31,
+        "name": "T. Fletcher",
+        "number": 39,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Matheus Cunha",
+        "number": 10,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "B. Mbeumo",
+        "number": 19,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Diogo Dalot",
+        "number": 2,
+        "pos": "D",
         "grid": null
       }
     ]

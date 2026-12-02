@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-29T14:05:00.000Z"
+    "updated": "2026-12-02T19:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -23,6 +23,11 @@
     {
       "name": "Brian Brobbey",
       "goals": 3,
+      "assists": null
+    },
+    {
+      "name": "Wilson Isidor",
+      "goals": 2,
       "assists": null
     }
   ],
@@ -42,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325421370",
-    "kickoff": "2026-11-29T14:05:00.000Z",
+    "match": "hl-1325427327",
+    "kickoff": "2026-12-02T19:30:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "tottenham-hotspur",
+    "side": "away",
+    "opponent": "liverpool",
     "startXI": [
       {
         "name": "R. Roefs",
@@ -67,14 +72,14 @@
         "grid": "2:2"
       },
       {
-        "name": "N. Mukiele",
-        "number": 20,
+        "name": "K. Danso",
+        "number": 4,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "T. Meunier",
-        "number": 12,
+        "name": "N. Mukiele",
+        "number": 20,
         "pos": "D",
         "grid": "2:4"
       },
@@ -97,8 +102,8 @@
         "grid": "4:1"
       },
       {
-        "name": "E. Le Fée",
-        "number": 28,
+        "name": "C. Rigg",
+        "number": 11,
         "pos": "M",
         "grid": "4:2"
       },
@@ -117,32 +122,20 @@
     ],
     "substitutes": [
       {
-        "name": "J. Angulo",
-        "number": 50,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "N. Angulo",
         "number": 10,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "C. Rigg",
-        "number": 11,
-        "pos": "M",
+        "name": "M. Ellborg",
+        "number": 31,
+        "pos": "G",
         "grid": null
       },
       {
         "name": "M. Fofana",
         "number": 39,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "J. Bi",
-        "number": 37,
         "pos": "F",
         "grid": null
       },
@@ -153,9 +146,21 @@
         "grid": null
       },
       {
-        "name": "M. Ellborg",
-        "number": 31,
-        "pos": "G",
+        "name": "T. Proctor",
+        "number": 77,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Bi",
+        "number": 37,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Angulo",
+        "number": 50,
+        "pos": "F",
         "grid": null
       },
       {
@@ -165,9 +170,9 @@
         "grid": null
       },
       {
-        "name": "T. Proctor",
-        "number": 77,
-        "pos": "M",
+        "name": "Jenson Jones",
+        "number": 48,
+        "pos": "D",
         "grid": null
       }
     ]

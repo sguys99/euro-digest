@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-28T15:00:00.000Z"
+    "updated": "2026-12-02T20:15:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325419668",
-    "kickoff": "2026-11-28T15:00:00.000Z",
+    "match": "hl-1325423923",
+    "kickoff": "2026-12-02T20:15:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "manchester-united",
+    "side": "home",
+    "opponent": "arsenal",
     "startXI": [
       {
         "name": "C. Kelleher",
@@ -98,8 +98,8 @@
         "grid": "3:2"
       },
       {
-        "name": "J. Anthony",
-        "number": 19,
+        "name": "K. Schade",
+        "number": 7,
         "pos": "M",
         "grid": "4:1"
       },
@@ -116,22 +116,22 @@
         "grid": "4:3"
       },
       {
-        "name": "C. Wilson",
-        "number": 13,
+        "name": "J. Anthony",
+        "number": 19,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "E. Diouf",
-        "number": 25,
+        "name": "Jannik Schuster",
+        "number": 44,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Jannik Schuster",
-        "number": 44,
+        "name": "E. Diouf",
+        "number": 25,
         "pos": "D",
         "grid": null
       },
@@ -142,8 +142,8 @@
         "grid": null
       },
       {
-        "name": "K. Schade",
-        "number": 7,
+        "name": "Y. Yarmolyuk",
+        "number": 6,
         "pos": "M",
         "grid": null
       },

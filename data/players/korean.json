@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "since": "2026-10-19",
-  "generatedAt": "2026-12-01T22:15:21.334Z",
+  "generatedAt": "2026-12-02T22:15:58.234Z",
   "players": [
     {
       "slug": "kim-ji-soo",
@@ -18,6 +18,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-560667",
+          "comp": "EPL",
+          "kickoff": "2026-12-02T20:15:00.000Z",
+          "opponent": {
+            "slug": "arsenal",
+            "name": "Arsenal"
+          },
+          "home": true,
+          "result": {
+            "for": 1,
+            "against": 1
+          },
+          "status": "absent",
+          "started": false,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-560655",
           "comp": "EPL",
@@ -77,16 +96,16 @@
         }
       ],
       "next": {
-        "matchId": "fd-560667",
+        "matchId": "fd-560677",
         "comp": "EPL",
-        "kickoff": "2026-12-02T20:15:00Z",
+        "kickoff": "2026-12-05T20:00:00Z",
         "opponent": {
-          "slug": "arsenal",
-          "name": "Arsenal FC"
+          "slug": "manchester-city",
+          "name": "Manchester City FC"
         },
         "home": true
       },
-      "updatedAt": "2026-11-28T22:17:17.222Z"
+      "updatedAt": "2026-12-02T22:15:58.234Z"
     },
     {
       "slug": "park-seung-soo",
@@ -103,6 +122,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-560670",
+          "comp": "EPL",
+          "kickoff": "2026-12-02T20:15:00.000Z",
+          "opponent": {
+            "slug": "manchester-united",
+            "name": "Manchester United"
+          },
+          "home": true,
+          "result": {
+            "for": 2,
+            "against": 1
+          },
+          "status": "absent",
+          "started": false,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-560659",
           "comp": "EPL",
@@ -181,16 +219,16 @@
         }
       ],
       "next": {
-        "matchId": "fd-560670",
+        "matchId": "fd-560675",
         "comp": "EPL",
-        "kickoff": "2026-12-02T20:15:00Z",
+        "kickoff": "2026-12-06T14:00:00Z",
         "opponent": {
-          "slug": "manchester-united",
-          "name": "Manchester United FC"
+          "slug": "sunderland",
+          "name": "Sunderland AFC"
         },
         "home": true
       },
-      "updatedAt": "2026-11-29T22:16:52.447Z"
+      "updatedAt": "2026-12-02T22:15:58.234Z"
     },
     {
       "slug": "lee-kang-in",
@@ -311,14 +349,14 @@
         }
       ],
       "next": {
-        "matchId": "fd-564857",
+        "matchId": "fd-564771",
         "comp": "LALIGA",
-        "kickoff": "2026-12-02T20:30:00Z",
+        "kickoff": "2026-12-06T20:00:00Z",
         "opponent": {
-          "slug": "barcelona",
-          "name": "FC Barcelona"
+          "slug": "real-betis",
+          "name": "Real Betis Balompié"
         },
-        "home": false
+        "home": true
       },
       "updatedAt": "2026-11-28T22:17:17.222Z"
     },
@@ -873,13 +911,33 @@
         {
           "comp": "OTHER",
           "leagueRaw": "DFB Pokal",
-          "apps": 1,
-          "minutes": 65,
+          "apps": 2,
+          "minutes": 160,
           "goals": 0,
           "assists": 0
         }
       ],
       "recent": [
+        {
+          "matchId": "hl-1402750038",
+          "comp": "OTHER",
+          "leagueRaw": "DFB Pokal",
+          "kickoff": "2026-12-02T19:45:00.000Z",
+          "opponent": {
+            "slug": null,
+            "name": "VfL Bochum"
+          },
+          "home": false,
+          "result": {
+            "for": 2,
+            "against": 1
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 95,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-565871",
           "comp": "BUNDESLIGA",
@@ -955,26 +1013,6 @@
           "minutes": 0,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "af-1638565",
-          "comp": "OTHER",
-          "leagueRaw": "DFB Pokal",
-          "kickoff": "2026-10-27T17:00:00.000Z",
-          "opponent": {
-            "slug": null,
-            "name": "SG Sonnenhof Grossaspach"
-          },
-          "home": false,
-          "result": {
-            "for": 4,
-            "against": 2
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 65,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
@@ -987,7 +1025,7 @@
         },
         "home": true
       },
-      "updatedAt": "2026-11-29T22:16:52.447Z"
+      "updatedAt": "2026-12-02T22:15:58.234Z"
     },
     {
       "slug": "hwang-hee-chan",

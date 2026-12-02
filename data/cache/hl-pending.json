@@ -1,93 +1,12 @@
 {
-  "updatedAt": "2026-12-02T17:30:50.343Z",
+  "updatedAt": "2026-12-02T22:14:22.822Z",
   "fixtures": [
-    {
-      "id": 1336548195,
-      "comp": "LALIGA",
-      "leagueId": 119924,
-      "kickoff": "2026-12-02T18:00:00.000Z",
-      "status": "NS",
-      "firstSeen": "2026-12-02T17:30:28.129Z",
-      "requeries": 0
-    },
-    {
-      "id": 1325424774,
-      "comp": "EPL",
-      "leagueId": 33973,
-      "kickoff": "2026-12-02T19:30:00.000Z",
-      "status": "NS",
-      "firstSeen": "2026-12-02T17:30:28.129Z",
-      "requeries": 0
-    },
-    {
-      "id": 1325426476,
-      "comp": "EPL",
-      "leagueId": 33973,
-      "kickoff": "2026-12-02T19:30:00.000Z",
-      "status": "NS",
-      "firstSeen": "2026-12-02T17:30:28.129Z",
-      "requeries": 0
-    },
-    {
-      "id": 1325427327,
-      "comp": "EPL",
-      "leagueId": 33973,
-      "kickoff": "2026-12-02T19:30:00.000Z",
-      "status": "NS",
-      "firstSeen": "2026-12-02T17:30:28.129Z",
-      "requeries": 0
-    },
-    {
-      "id": 1325428178,
-      "comp": "EPL",
-      "leagueId": 33973,
-      "kickoff": "2026-12-02T19:30:00.000Z",
-      "status": "NS",
-      "firstSeen": "2026-12-02T17:30:28.129Z",
-      "requeries": 0
-    },
-    {
-      "id": 1325422221,
-      "comp": "EPL",
-      "leagueId": 33973,
-      "kickoff": "2026-12-02T20:15:00.000Z",
-      "status": "NS",
-      "firstSeen": "2026-12-02T17:30:28.129Z",
-      "requeries": 0
-    },
-    {
-      "id": 1325423072,
-      "comp": "EPL",
-      "leagueId": 33973,
-      "kickoff": "2026-12-02T20:15:00.000Z",
-      "status": "NS",
-      "firstSeen": "2026-12-02T17:30:28.129Z",
-      "requeries": 0
-    },
-    {
-      "id": 1325423923,
-      "comp": "EPL",
-      "leagueId": 33973,
-      "kickoff": "2026-12-02T20:15:00.000Z",
-      "status": "NS",
-      "firstSeen": "2026-12-02T17:30:28.129Z",
-      "requeries": 0
-    },
-    {
-      "id": 1325429029,
-      "comp": "EPL",
-      "leagueId": 33973,
-      "kickoff": "2026-12-02T20:15:00.000Z",
-      "status": "NS",
-      "firstSeen": "2026-12-02T17:30:28.129Z",
-      "requeries": 0
-    },
     {
       "id": 1336543089,
       "comp": "LALIGA",
       "leagueId": 119924,
       "kickoff": "2026-12-02T20:30:00.000Z",
-      "status": "NS",
+      "status": "2H",
       "firstSeen": "2026-12-02T17:30:28.129Z",
       "requeries": 0
     }

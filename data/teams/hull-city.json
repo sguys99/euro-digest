@@ -12,12 +12,12 @@
   "formation": {
     "shape": "5-4-1",
     "source": "api",
-    "updated": "2026-11-29T14:05:00.000Z"
+    "updated": "2026-12-02T19:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Oliver McBurnie",
-      "goals": 5,
+      "goals": 6,
       "assists": 3
     },
     {
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "5-4-1",
-    "match": "hl-1325415413",
-    "kickoff": "2026-11-29T14:05:00.000Z",
+    "match": "hl-1325426476",
+    "kickoff": "2026-12-02T19:30:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "crystal-palace",
+    "side": "home",
+    "opponent": "nottingham-forest",
     "startXI": [
       {
         "name": "K. Tzolakis",
@@ -55,8 +55,8 @@
         "grid": "1:1"
       },
       {
-        "name": "E. Stroud",
-        "number": 21,
+        "name": "S. Thomas",
+        "number": 7,
         "pos": "D",
         "grid": "2:1"
       },
@@ -67,26 +67,26 @@
         "grid": "2:2"
       },
       {
-        "name": "S. Ajayi",
-        "number": 6,
+        "name": "L. Herrington",
+        "number": 22,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "J. Egan",
-        "number": 15,
+        "name": "S. Ajayi",
+        "number": 6,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "B. Norton-Cuffy",
-        "number": 18,
+        "name": "L. Coyle",
+        "number": 2,
         "pos": "D",
         "grid": "2:5"
       },
       {
-        "name": "S. Thomas",
-        "number": 7,
+        "name": "E. Stroud",
+        "number": 21,
         "pos": "M",
         "grid": "3:1"
       },
@@ -97,8 +97,8 @@
         "grid": "3:2"
       },
       {
-        "name": "L. Gourna-Douath",
-        "number": 29,
+        "name": "M. Crooks",
+        "number": 25,
         "pos": "M",
         "grid": "3:3"
       },
@@ -117,9 +117,9 @@
     ],
     "substitutes": [
       {
-        "name": "C. Mouzakitis",
-        "number": 36,
-        "pos": "M",
+        "name": "B. Norton-Cuffy",
+        "number": 18,
+        "pos": "D",
         "grid": null
       },
       {
@@ -135,9 +135,9 @@
         "grid": null
       },
       {
-        "name": "L. Herrington",
-        "number": 22,
-        "pos": "D",
+        "name": "L. Gourna-Douath",
+        "number": 29,
+        "pos": "M",
         "grid": null
       },
       {
@@ -147,9 +147,9 @@
         "grid": null
       },
       {
-        "name": "M. Crooks",
-        "number": 25,
-        "pos": "M",
+        "name": "J. Egan",
+        "number": 15,
+        "pos": "D",
         "grid": null
       },
       {
