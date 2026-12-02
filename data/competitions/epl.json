@@ -2,7 +2,7 @@
   "comp": "EPL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-01T22:13:24.063Z",
+  "updatedAt": "2026-12-02T17:30:45.349Z",
   "standings": [
     {
       "pos": 1,
@@ -266,7 +266,7 @@
     },
     {
       "pos": 14,
-      "prevPos": 16,
+      "prevPos": 14,
       "team": "coventry-city",
       "played": 13,
       "w": 5,
@@ -286,7 +286,7 @@
     },
     {
       "pos": 15,
-      "prevPos": 14,
+      "prevPos": 15,
       "team": "nottingham-forest",
       "played": 12,
       "w": 3,
@@ -306,7 +306,7 @@
     },
     {
       "pos": 16,
-      "prevPos": 15,
+      "prevPos": 16,
       "team": "ipswich-town",
       "played": 13,
       "w": 3,

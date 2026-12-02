@@ -1,7 +1,7 @@
 {
   "date": "2026-11-27",
-  "generatedAt": "2026-11-26T22:12:55.299Z",
-  "runId": "collect-prod-20261126T221249Z-903c",
+  "generatedAt": "2026-12-02T17:30:03.921Z",
+  "runId": "collect-prod-20261202T173003Z-1c57",
   "cards": [
     {
       "id": "c_07a6e67c4a",
@@ -863,33 +863,6 @@
       "created": "2026-11-26T22:12:49.027Z"
     },
     {
-      "id": "c_b4aabf0a5c",
-      "t": "Why Kobe Bryant's jersey numbers can help Senne Lammens process Man Utd mistakes",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7814381/2026/11/26/senne-lammens-man-united-kobe-bryant-numbers-mamba-mentality/",
-          "at": "2026-11-26T17:21:12.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-11-26T22:12:49.027Z"
-    },
-    {
       "id": "c_2ae694ee1f",
       "t": "🚨 How Andoni Iraola is unlocking Florian Wirtz and transforming Liverpool's attack.",
       "s": [],
@@ -911,33 +884,6 @@
           "n": "the Daily Briefing",
           "u": "https://thedailybriefing.io/p/how-andoni-iraola-is-unlocking-florian",
           "at": "2026-11-26T11:10:40.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-11-26T22:12:49.027Z"
-    },
-    {
-      "id": "c_e4d35192e3",
-      "t": "An awful job offer, beating 'p***-poor' Arsenal and history at Wrexham: Steve Parkin signs off",
-      "s": [],
-      "cat": "transfer",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "arsenal"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7808925/2026/11/26/wrexham-parkin-steps-down-assistant/",
-          "at": "2026-11-26T10:51:01.000Z",
           "tier": 2
         }
       ],

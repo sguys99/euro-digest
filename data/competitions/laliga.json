@@ -2,7 +2,7 @@
   "comp": "LALIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-01T22:13:46.794Z",
+  "updatedAt": "2026-12-02T17:31:09.516Z",
   "standings": [
     {
       "pos": 1,
@@ -4848,7 +4848,7 @@
       "goals": 14,
       "assists": 3,
       "penalties": 3,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Yassir Zabiri",
@@ -4968,7 +4968,7 @@
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Brugui",
@@ -5072,7 +5072,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Bartra",
@@ -5088,7 +5088,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Nico Williams",
@@ -5160,7 +5160,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Gonçalo Guedes",
@@ -5168,7 +5168,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Félix Correia",
@@ -5184,7 +5184,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Jorge de Frutos",
@@ -5528,7 +5528,7 @@
       "goals": 1,
       "assists": 3,
       "penalties": null,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Iago Aspas",
