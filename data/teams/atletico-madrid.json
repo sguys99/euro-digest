@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-11-28T17:30:00.000Z"
+    "updated": "2026-12-02T20:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -51,11 +51,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1336467350",
-    "kickoff": "2026-11-28T17:30:00.000Z",
+    "match": "hl-1336543089",
+    "kickoff": "2026-12-02T20:30:00.000Z",
     "comp": "LALIGA",
     "side": "away",
-    "opponent": "elche",
+    "opponent": "barcelona",
     "startXI": [
       {
         "name": "J. Oblak",
@@ -76,13 +76,13 @@
         "grid": "2:2"
       },
       {
-        "name": "Marc Pubill",
-        "number": 18,
+        "name": "Robin Le Normand",
+        "number": 24,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Marcos Llorente",
+        "name": "M. Llorente",
         "number": 14,
         "pos": "D",
         "grid": "2:4"
@@ -94,8 +94,8 @@
         "grid": "3:1"
       },
       {
-        "name": "M. Hjulmand",
-        "number": 23,
+        "name": "Koke",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
@@ -127,20 +127,38 @@
     ],
     "substitutes": [
       {
+        "name": "J. Musso",
+        "number": 1,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Rodrigo Mendoza",
+        "number": 4,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "Dani MartÃ­nez",
         "number": 30,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Koke",
-        "number": 6,
+        "name": "R. Hueso",
+        "number": 26,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Hjulmand",
+        "number": 23,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Robin Le Normand",
-        "number": 24,
+        "name": "Javier Gil",
+        "number": 45,
         "pos": "D",
         "grid": null
       },
@@ -157,8 +175,8 @@
         "grid": null
       },
       {
-        "name": "O. Vargas",
-        "number": 3,
+        "name": "J. Castillo",
+        "number": 46,
         "pos": "M",
         "grid": null
       },
@@ -169,27 +187,15 @@
         "grid": null
       },
       {
-        "name": "Rodrigo Mendoza",
-        "number": 4,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "Arnau Ortiz",
         "number": 16,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "J. Musso",
-        "number": 1,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "R. Hueso",
-        "number": 26,
-        "pos": "D",
+        "name": "O. Vargas",
+        "number": 3,
+        "pos": "M",
         "grid": null
       }
     ]

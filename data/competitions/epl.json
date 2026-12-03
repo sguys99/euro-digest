@@ -2,7 +2,7 @@
   "comp": "EPL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-02T22:13:59.981Z",
+  "updatedAt": "2026-12-03T21:37:48.116Z",
   "standings": [
     {
       "pos": 1,
@@ -46,7 +46,7 @@
     },
     {
       "pos": 3,
-      "prevPos": 4,
+      "prevPos": 3,
       "team": "liverpool",
       "played": 13,
       "w": 7,
@@ -66,7 +66,7 @@
     },
     {
       "pos": 4,
-      "prevPos": 3,
+      "prevPos": 4,
       "team": "brighton",
       "played": 13,
       "w": 7,
@@ -147,6 +147,26 @@
     {
       "pos": 8,
       "prevPos": 11,
+      "team": "tottenham-hotspur",
+      "played": 13,
+      "w": 5,
+      "d": 4,
+      "l": 4,
+      "gf": 15,
+      "ga": 12,
+      "pts": 19,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 9,
+      "prevPos": 8,
       "team": "chelsea",
       "played": 13,
       "w": 6,
@@ -165,8 +185,8 @@
       "zone": "none"
     },
     {
-      "pos": 9,
-      "prevPos": 12,
+      "pos": 10,
+      "prevPos": 9,
       "team": "newcastle-united",
       "played": 13,
       "w": 5,
@@ -176,17 +196,17 @@
       "ga": 19,
       "pts": 19,
       "form": [
-        "W",
         "L",
         "D",
         "D",
+        "W",
         "W"
       ],
       "zone": "none"
     },
     {
-      "pos": 10,
-      "prevPos": 9,
+      "pos": 11,
+      "prevPos": 10,
       "team": "hull-city",
       "played": 13,
       "w": 4,
@@ -205,28 +225,8 @@
       "zone": "none"
     },
     {
-      "pos": 11,
-      "prevPos": 8,
-      "team": "tottenham-hotspur",
-      "played": 12,
-      "w": 5,
-      "d": 3,
-      "l": 4,
-      "gf": 14,
-      "ga": 11,
-      "pts": 18,
-      "form": [
-        "W",
-        "W",
-        "L",
-        "W",
-        "W"
-      ],
-      "zone": "none"
-    },
-    {
       "pos": 12,
-      "prevPos": 13,
+      "prevPos": 12,
       "team": "aston-villa",
       "played": 13,
       "w": 4,
@@ -236,17 +236,17 @@
       "ga": 20,
       "pts": 18,
       "form": [
-        "W",
         "D",
         "D",
         "D",
-        "D"
+        "D",
+        "W"
       ],
       "zone": "none"
     },
     {
       "pos": 13,
-      "prevPos": 10,
+      "prevPos": 13,
       "team": "everton",
       "played": 13,
       "w": 4,
@@ -256,11 +256,11 @@
       "ga": 17,
       "pts": 17,
       "form": [
-        "L",
         "W",
         "W",
         "L",
-        "D"
+        "D",
+        "L"
       ],
       "zone": "none"
     },
@@ -306,6 +306,26 @@
     },
     {
       "pos": 16,
+      "prevPos": 17,
+      "team": "fulham",
+      "played": 13,
+      "w": 2,
+      "d": 6,
+      "l": 5,
+      "gf": 13,
+      "ga": 16,
+      "pts": 12,
+      "form": [
+        "W",
+        "D",
+        "D",
+        "D",
+        "L"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 17,
       "prevPos": 16,
       "team": "ipswich-town",
       "played": 13,
@@ -319,26 +339,6 @@
         "D",
         "L",
         "L",
-        "D",
-        "L"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 17,
-      "prevPos": 17,
-      "team": "fulham",
-      "played": 12,
-      "w": 2,
-      "d": 5,
-      "l": 5,
-      "gf": 12,
-      "ga": 15,
-      "pts": 11,
-      "form": [
-        "W",
-        "D",
-        "D",
         "D",
         "L"
       ],
@@ -377,8 +377,8 @@
       "pts": 8,
       "form": [
         "L",
-        "L",
         "D",
+        "L",
         "L",
         "L"
       ],
@@ -2038,8 +2038,11 @@
       "kickoff": "2026-12-02T20:15:00Z",
       "home": "aston-villa",
       "away": "everton",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 1
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560667",
@@ -2061,8 +2064,11 @@
       "kickoff": "2026-12-02T20:15:00Z",
       "home": "newcastle-united",
       "away": "manchester-united",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 1
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560671",
@@ -4882,6 +4888,14 @@
       "played": 12
     },
     {
+      "player": "Rodrigo Muniz",
+      "team": "fulham",
+      "goals": 4,
+      "assists": null,
+      "penalties": 1,
+      "played": 13
+    },
+    {
       "player": "Bukayo Saka",
       "team": "arsenal",
       "goals": 3,
@@ -5074,14 +5088,6 @@
       "played": 10
     },
     {
-      "player": "Rodrigo Muniz",
-      "team": "fulham",
-      "goals": 3,
-      "assists": null,
-      "penalties": 1,
-      "played": 12
-    },
-    {
       "player": "Florian Wirtz",
       "team": "liverpool",
       "goals": 3,
@@ -5135,7 +5141,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Dan Ndoye",
@@ -5231,7 +5237,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Antoine Semenyo",
@@ -5271,7 +5277,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Yeremi Pino",
@@ -5439,7 +5445,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Alex Scott",
@@ -5511,7 +5517,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Ben Chilwell",

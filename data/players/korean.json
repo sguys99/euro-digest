@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "since": "2026-10-19",
-  "generatedAt": "2026-12-02T22:15:58.234Z",
+  "generatedAt": "2026-12-03T21:39:49.463Z",
   "players": [
     {
       "slug": "kim-ji-soo",
@@ -238,8 +238,8 @@
       "season": [
         {
           "comp": "LALIGA",
-          "apps": 5,
-          "minutes": 309,
+          "apps": 6,
+          "minutes": 362,
           "goals": 1,
           "assists": 0
         },
@@ -252,6 +252,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-564857",
+          "comp": "LALIGA",
+          "kickoff": "2026-12-02T20:30:00.000Z",
+          "opponent": {
+            "slug": "barcelona",
+            "name": "Barcelona"
+          },
+          "home": false,
+          "result": {
+            "for": 1,
+            "against": 2
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 53,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-564759",
           "comp": "LALIGA",
@@ -327,25 +346,6 @@
           "minutes": 60,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-575381",
-          "comp": "UCL",
-          "kickoff": "2026-11-03T20:00:00.000Z",
-          "opponent": {
-            "slug": "bayern-munchen",
-            "name": "Bayern München"
-          },
-          "home": true,
-          "result": {
-            "for": 0,
-            "against": 2
-          },
-          "status": "sub",
-          "started": false,
-          "minutes": 31,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
@@ -358,7 +358,7 @@
         },
         "home": true
       },
-      "updatedAt": "2026-11-28T22:17:17.222Z"
+      "updatedAt": "2026-12-03T21:39:49.463Z"
     },
     {
       "slug": "kim-min-jae",

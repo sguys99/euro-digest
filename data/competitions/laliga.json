@@ -2,7 +2,7 @@
   "comp": "LALIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-02T22:14:23.761Z",
+  "updatedAt": "2026-12-03T21:38:12.907Z",
   "standings": [
     {
       "pos": 1,
@@ -13,10 +13,10 @@
       "d": 0,
       "l": 1,
       "gf": 58,
-      "ga": 16,
+      "ga": 17,
       "pts": 42,
       "form": [
-        "L",
+        "W",
         "W",
         "W",
         "W",
@@ -26,7 +26,7 @@
     },
     {
       "pos": 2,
-      "prevPos": 3,
+      "prevPos": 2,
       "team": "real-madrid",
       "played": 15,
       "w": 12,
@@ -46,21 +46,21 @@
     },
     {
       "pos": 3,
-      "prevPos": 2,
+      "prevPos": 3,
       "team": "atletico-madrid",
       "played": 15,
       "w": 11,
       "d": 1,
       "l": 3,
-      "gf": 29,
+      "gf": 30,
       "ga": 14,
       "pts": 34,
       "form": [
         "W",
-        "W",
         "L",
         "W",
-        "W"
+        "W",
+        "L"
       ],
       "zone": "none"
     },
@@ -2233,8 +2233,11 @@
       "kickoff": "2026-12-02T20:30:00Z",
       "home": "barcelona",
       "away": "atletico-madrid",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 1
+      },
+      "status": "finished"
     },
     {
       "id": "fd-564770",
@@ -5046,6 +5049,14 @@
       "played": 14
     },
     {
+      "player": "Jonathan David",
+      "team": "atletico-madrid",
+      "goals": 4,
+      "assists": 2,
+      "penalties": null,
+      "played": 12
+    },
+    {
       "player": "Álvaro García",
       "team": "rayo-vallecano",
       "goals": 3,
@@ -5124,14 +5135,6 @@
       "assists": null,
       "penalties": null,
       "played": 14
-    },
-    {
-      "player": "Jonathan David",
-      "team": "atletico-madrid",
-      "goals": 3,
-      "assists": 2,
-      "penalties": null,
-      "played": 12
     },
     {
       "player": "Gabriel Jesus",
@@ -5409,7 +5412,7 @@
       "player": "Julián Álvarez",
       "team": "atletico-madrid",
       "goals": 2,
-      "assists": 4,
+      "assists": 5,
       "penalties": null,
       "played": 11
     },

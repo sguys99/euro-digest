@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
-  "generatedAt": "2026-11-27T22:13:01.563Z",
-  "runId": "collect-prod-20261127T221256Z-2596",
+  "generatedAt": "2026-12-03T21:37:15.960Z",
+  "runId": "collect-prod-20261203T213715Z-0847",
   "cards": [
     {
       "id": "c_88571b7b9c",
@@ -25,12 +25,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo?at_medium=RSS&at_campaign=rss",
           "at": "2026-11-27T15:08:41.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7778764/2026/11/27/manchester-united-bruno-fernandes-contract-option/",
-          "at": "2026-11-27T13:59:28.000Z",
           "tier": 2
         }
       ],
@@ -974,74 +968,6 @@
       "created": "2026-11-27T22:12:56.109Z"
     },
     {
-      "id": "c_60ac6cab0f",
-      "t": "The 2027 Transfer DealSheet: Latest on Man Utd, Arsenal, Liverpool, Real Madrid and more",
-      "s": [],
-      "cat": "transfer",
-      "comp": [
-        "EPL",
-        "LALIGA"
-      ],
-      "teams": [
-        "manchester-united",
-        "arsenal",
-        "liverpool",
-        "real-madrid"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7812586/2026/11/27/premier-league-transfer-latest-manchester-united-news-arsenal-liverpool-real-madrid/",
-          "at": "2026-11-27T07:45:01.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-11-27T22:12:56.109Z"
-    },
-    {
-      "id": "c_ace08f2981",
-      "t": "Barcelona 2027 Transfer DealSheet – Alejandro Balde exit? Ruud Nijstad a centre-back option?",
-      "s": [],
-      "cat": "transfer",
-      "comp": [
-        "LALIGA"
-      ],
-      "teams": [
-        "barcelona",
-        "real-madrid"
-      ],
-      "players": [
-        "endrick",
-        "nico-paz"
-      ],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7811937/2026/11/27/barcelona-transfers-january-balde-deco-flick/",
-          "at": "2026-11-27T07:40:34.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7812312/2026/11/27/real-madrid-transfers-endrick-paz-2027/",
-          "at": "2026-11-27T07:40:06.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-11-27T22:12:56.109Z"
-    },
-    {
       "id": "c_a6a54cfebe",
       "t": "[UEL ISSUE] '이강인 프랑스 탈출은 신의 한수'...마르세유 팬들, 원정 팬 향해 홍염 투척+난입 후 난동까지! \"우린 폭력의 시대 살고 있다\"",
       "s": [],
@@ -1245,36 +1171,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/c95y127xxye5o?at_medium=RSS&at_campaign=rss",
           "at": "2026-11-27T07:21:15.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-11-27T22:12:56.109Z"
-    },
-    {
-      "id": "c_5165466697",
-      "t": "Premier League predictions: Arsenal vs Man City, Everton vs Liverpool and rest of GW12",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "arsenal",
-        "manchester-city",
-        "everton",
-        "liverpool"
-      ],
-      "players": [],
-      "imp": 1,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7814050/2026/11/27/premier-league-predictions-gw12/",
-          "at": "2026-11-27T05:13:57.000Z",
           "tier": 2
         }
       ],
