@@ -2,7 +2,7 @@
   "comp": "EPL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-03T21:37:48.116Z",
+  "updatedAt": "2026-12-03T22:13:22.584Z",
   "standings": [
     {
       "pos": 1,
@@ -157,10 +157,10 @@
       "pts": 19,
       "form": [
         "W",
-        "W",
         "L",
         "W",
-        "W"
+        "W",
+        "D"
       ],
       "zone": "none"
     },
@@ -316,11 +316,11 @@
       "ga": 16,
       "pts": 12,
       "form": [
-        "W",
         "D",
         "D",
         "D",
-        "L"
+        "L",
+        "D"
       ],
       "zone": "none"
     },
@@ -2090,8 +2090,11 @@
       "kickoff": "2026-12-03T20:00:00Z",
       "home": "tottenham-hotspur",
       "away": "fulham",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 1,
+        "a": 1
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560676",

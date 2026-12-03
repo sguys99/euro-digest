@@ -1,8 +1,38 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-03T21:37:32.634Z",
-  "runId": "collect-prod-20261203T213715Z-0847",
-  "mode": "empty",
-  "emptyReason": "results-pending",
-  "lines": []
+  "generatedAt": "2026-12-03T22:13:05.718Z",
+  "runId": "collect-prod-20261203T221238Z-0ffe",
+  "mode": "llm",
+  "lines": [
+    {
+      "text": "토트넘과 풀럼이 프리미어리그에서 1-1로 비겼다.",
+      "ai": true,
+      "refs": [
+        "m560662"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    },
+    {
+      "text": "풀럼의 Rodrigo Muniz가 21분 선제골을 넣었다.",
+      "ai": true,
+      "refs": [
+        "m560662"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    },
+    {
+      "text": "토트넘의 Lucas Bergvall이 60분 동점골을 넣었다.",
+      "ai": true,
+      "refs": [
+        "m560662"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    }
+  ]
 }

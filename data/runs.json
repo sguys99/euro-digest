@@ -6623,5 +6623,112 @@
       }
     ],
     "status": "success"
+  },
+  {
+    "runId": "collect-prod-20261203T221238Z-0ffe",
+    "env": "prod",
+    "job": "collect",
+    "startedAt": "2026-12-03T22:12:38.364Z",
+    "finishedAt": "2026-12-03T22:15:16.409Z",
+    "collected": 463,
+    "clusters": 0,
+    "summarized": 3,
+    "downgraded": 0,
+    "tokens": {
+      "in": 4546,
+      "out": 1616,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "costUsd": 0.001263,
+    "apiCalls": {
+      "footballData": 19,
+      "apiFootball": 0,
+      "highlightly": 17
+    },
+    "sources": [
+      {
+        "id": "bbc-sport-football",
+        "ok": true,
+        "items": 74,
+        "usable": 3
+      },
+      {
+        "id": "bbc-sport-premier-league",
+        "ok": true,
+        "items": 44,
+        "usable": 2
+      },
+      {
+        "id": "bbc-sport-champions-league",
+        "ok": true,
+        "items": 14,
+        "usable": 0
+      },
+      {
+        "id": "bbc-sport-european",
+        "ok": true,
+        "items": 26,
+        "usable": 0
+      },
+      {
+        "id": "the-athletic-football",
+        "ok": true,
+        "items": 100,
+        "usable": 1
+      },
+      {
+        "id": "daily-briefing",
+        "ok": true,
+        "items": 20,
+        "usable": 0
+      },
+      {
+        "id": "di-marzio",
+        "ok": true,
+        "items": 10,
+        "usable": 9
+      },
+      {
+        "id": "relevo",
+        "ok": true,
+        "items": 15,
+        "usable": 0
+      },
+      {
+        "id": "interfootball-world",
+        "ok": true,
+        "items": 20,
+        "usable": 4
+      },
+      {
+        "id": "interfootball-all",
+        "ok": true,
+        "items": 50,
+        "usable": 10
+      },
+      {
+        "id": "footballist-football",
+        "ok": true,
+        "items": 20,
+        "usable": 0
+      },
+      {
+        "id": "besteleven-world",
+        "ok": true,
+        "items": 20,
+        "usable": 9
+      },
+      {
+        "id": "besteleven-all",
+        "ok": true,
+        "items": 50,
+        "usable": 10
+      }
+    ],
+    "status": "success",
+    "brief": {
+      "requests": 1
+    }
   }
 ]
