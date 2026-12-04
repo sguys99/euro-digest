@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-28T22:12:54.114Z",
-  "runId": "collect-prod-20261128T221248Z-28a6",
+  "generatedAt": "2026-12-04T22:12:48.210Z",
+  "runId": "collect-prod-20261204T221248Z-4ad6",
   "cards": [
     {
       "id": "c_484949a206",
@@ -902,33 +902,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-11-28T22:12:48.766Z"
-    },
-    {
-      "id": "c_53f8de4135",
-      "t": "Premier League Forum: Could Manchester United go down?",
-      "s": [],
-      "cat": "result",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7819240/2026/11/28/manchester-united-premier-league-down-chelsea/",
-          "at": "2026-11-28T20:54:14.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-11-28T22:12:48.766Z"
     },

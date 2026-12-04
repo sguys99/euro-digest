@@ -1,0 +1,1191 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-04T22:12:53.215Z",
+  "runId": "collect-prod-20261204T221248Z-4ad6",
+  "cards": [
+    {
+      "id": "c_22a6cdd93b",
+      "t": "이강인 이적 설득하고 한 시즌 만에 떠나나...'ATM 원클럽맨' 코케, \"2027년 여름 계약 만료 예정→1월부터 다른 팀과 계약 가능\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 5,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699947",
+          "at": "2026-12-04T16:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_4f8b9f28c5",
+      "t": "“전 그렇게 생각 안 합니다” 이강인의 ‘소신’ 발언…“우리 팀 단합돼 있어, 해야 할 일이 무엇인지 알아”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699950",
+          "at": "2026-12-04T20:30:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_de74fcdd98",
+      "t": "Fans will start to trust me when Man Utd win games - Pochettino",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T18:49:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_16542f7de5",
+      "t": "'No plans' to loan out teenager Dowman - Arteta",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T16:00:12.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_5993550295",
+      "t": "[오피셜] '이강인 살인태클에 부상' 발베르데, 레알서 33세 될 때까지 뛴다! \"재계약 합의→2031년 6월까지 남는다\"",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "real-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699940",
+          "at": "2026-12-04T12:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_e0e4b24d3a",
+      "t": "Xabi Alonso sul futuro al Chelsea: \"Spero che il momento difficile sia alle spalle\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "chelsea"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/xabi-alonso-chelsea-spero-difficile-spalle-500303",
+          "at": "2026-12-04T21:25:18.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_b99a31dffc",
+      "t": "Roma, D'Amico: \"Non guardiamo la classifica. Mercato? A gennaio è complicato\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "roma"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/roma-damico-dichiarazioni-bologna-500297",
+          "at": "2026-12-04T19:20:12.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_ef833e0c5c",
+      "t": "🚨 EXCL: Senior Chelsea figures starting to worry as star player won’t enter into new contract talks + Euro giants circling",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "chelsea"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/chelsea-estevao-willian-transfer-worry",
+          "at": "2026-12-04T18:06:45.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_add0d58109",
+      "t": "No Italian scorer in Serie A - a quirk or a warning?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T16:26:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_5213989392",
+      "t": "How Brighton-style data helped Swans hire new boss",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "brighton"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T15:26:14.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_d1fa13b945",
+      "t": "Fernandes needs to show calmness and manners with officials - Pochettino",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T15:14:51.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_a505ae8e02",
+      "t": "Time to bring in Bournemouth players? FPL gameweek 14 dilemmas",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "bournemouth"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cw33g8ky4p0ko?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T14:58:17.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_fba2c4764e",
+      "t": "[오피셜] 이강인 앞에서 훨훨 날더니...라민 야말, 햄스트링 부상으로 결국 2026년 아웃! \"연말 휴식기 끝난 뒤 1군 훈련 복귀 예상\"",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in",
+        "lamine-yamal"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699937",
+          "at": "2026-12-04T10:55:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_b5e65171a6",
+      "t": "황희찬에게 1-8 대굴욕 선사한 파더보른, 콤파니도 경계한다...\"조직적이고 언제든 위협할 수 있는 팀...반드시 승리하고파\"",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "paderborn"
+      ],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699936",
+          "at": "2026-12-04T10:25:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_0baf871ca6",
+      "t": "Roma, Gasperini: \"Nessun contraccolpo psicologico ma abbiamo un po' sprecato questa gara\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "roma"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/roma-gasperini-dichiarazioni-post-bologna-serie-a-500304",
+          "at": "2026-12-04T22:02:10.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_4d029cdfbf",
+      "t": "Saudi official Alalshikh to revive interest in Derby takeover",
+      "s": [],
+      "cat": "club",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T21:58:19.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_387421e8d8",
+      "t": "Livingston come from behind to beat Raith Rovers",
+      "s": [],
+      "cat": "result",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T21:55:35.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_b269c7f524",
+      "t": "“토트넘? 무드리크 위한 재활 센터” 英 방송인의 ‘충격’ 주장…“차라리 알리를 데려와”",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699952",
+          "at": "2026-12-04T21:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_1ff9adfc8a",
+      "t": "‘김민재 선발’ 뮌헨, 이변 허락하지 않고 버텼다! 엄청난 기세의 승격팀 막아낸 승리 [분데스 리뷰]",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "bayern-munchen"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "풋볼리스트",
+          "u": "http://www.footballist.co.kr/news/articleView.html?idxno=217588",
+          "at": "2026-12-04T21:26:25.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_ea5480e827",
+      "t": "Skorupski ferma Malen  sul dischetto: non cambia il risultato a Bologna",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "bologna"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/skorupski-ferma-malen-dischetto-cambia-risultato-bologna-500302",
+          "at": "2026-12-04T20:55:25.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_5861d07bd5",
+      "t": "Bristol Rovers appoint Evatt as boss",
+      "s": [],
+      "cat": "club",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T20:48:21.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_2bc904b8b5",
+      "t": "Ronaldo: \"L'obiettivo è arrivare a mille gol. Cristiano Jr? Dipende da lui, sta seguendo il suo percorso\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/ronaldo-988-gol-carriera-dichiarazioni-500301",
+          "at": "2026-12-04T20:30:32.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_78e1898fbb",
+      "t": "Bologna-Roma, Palladino cambia Alhassane per scelta tecnica: al suo posto Miranda",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "bologna",
+        "roma"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/bologna-roma-cambio-scelta-tecnica-500300",
+          "at": "2026-12-04T20:18:17.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_3adeb684d9",
+      "t": "Problema all'adduttore per Wesley: il brasiliano lascia il campo dopo 13 minuti",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/problema-adduttore-wesley-brasiliano-lascia-campo-13-minuti-500299",
+          "at": "2026-12-04T19:59:06.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_640c56c10a",
+      "t": "Bologna, Di Vaio: \"Da quando è arrivato Palladino la squadra ha dei valori e li sta dimostrando\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "bologna"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/bologna-di-vaio-dichiarazioni-pre-roma-serie-a-500296",
+          "at": "2026-12-04T19:30:24.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_f6bfe13505",
+      "t": "Pochettino su Bruno Fernandes: \"Normale essere frustrati. È un ragazzo emotivo\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [
+        "bruno-fernandes"
+      ],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/pochettino-bruno-fernandes-normale-frustrati-ragazzo-emotivo-500298",
+          "at": "2026-12-04T19:06:04.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_e34c0567b5",
+      "t": "Bologna-Roma, le formazioni ufficiali",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "bologna",
+        "roma"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/bologna-roma-formazioni-ufficiali-dove-vedere-serie-a-2026-2027-500291",
+          "at": "2026-12-04T19:05:09.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_5c8dd46af5",
+      "t": "'북런던 더비 맞나?' 아르테타, '토트넘 사령탑' 데 제르비 향해 호평 일색!...\"엄청난 자질 갖춘 감독, 그를 정말 좋아해\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699949",
+          "at": "2026-12-04T19:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_1488af4870",
+      "t": "'19위' 맨유, 반등할 절호의 기회 찾아왔다...'PL 3연패' 포체티노 \"코벤트리 존중하지만, 이제 승리할 때 됐어\"",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699948",
+          "at": "2026-12-04T18:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_229c152ce5",
+      "t": "Football Daily",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sounds/play/m00352d9?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T17:42:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_6b43ce8250",
+      "t": "'심판 판정 논란' 아스널, '손흥민 판박이 골' 매디슨이 혼쭐낸다...데 제르비가 직접 \"몸 상태 좋아, 출전할 수 있을 것\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699946",
+          "at": "2026-12-04T17:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_a5a1ead826",
+      "t": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
+      "s": [],
+      "cat": "transfer",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T15:37:59.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_214ec64bf3",
+      "t": "Man City found form and Newcastle bullied Man United. Who won the Premier League gameweek?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city",
+        "newcastle-united",
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7833585/2026/12/04/premier-league-gameweek-13-results-analysis-performance/",
+          "at": "2026-12-04T10:00:16.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_51f4c3fff0",
+      "t": "‘난 여기서 디테일을 더해버려’ 김민재, 상대 맹공 막아내는 무실점 방어! 파더보른전 활약상",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "paderborn"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 1,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "풋볼리스트",
+          "u": "http://www.footballist.co.kr/news/articleView.html?idxno=217589",
+          "at": "2026-12-04T21:29:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_7af3b48ab8",
+      "t": "BBC to show Dundee & Aberdeen Scottish Cup ties",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T17:10:22.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_628f1bcbc1",
+      "t": "Wales ready to deliver in World Cup play-off",
+      "s": [],
+      "cat": "national",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T16:19:28.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_a5d27a1b25",
+      "t": "NI 'heading in the right direction' - McGinn",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c8r4gd76qe3wo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T15:25:24.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_6290ed8680",
+      "t": "Leicester 'still need healing' after struggles - Martin",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cm2l5g8z0yy9o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T15:16:36.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_b4879a9ba1",
+      "t": "'강등 확률 41%' 맨유 미래인가...'前 맨유 LB' 텔레스, 소속팀 강등에 눈물 펑펑 \"이런 일 겪게 될 줄 상상도 못했어\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699943",
+          "at": "2026-12-04T14:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_d08cb0a1fe",
+      "t": "England unthinkable without 150-cap Bronze",
+      "s": [],
+      "cat": "national",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T13:37:14.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c705n7kz725o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T11:34:05.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_73677f0fe7",
+      "t": "What to expect in three-way Scottish title race this weekend",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c3vg2n1p5725o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-04T13:33:18.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_35342d2e7b",
+      "t": "축구 종가에 손흥민 동상 세워질까...\"토트넘, 레전드 동상 건립 논의 진전→케인보다 손흥민의 헌신 높이 평가\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699941",
+          "at": "2026-12-04T13:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_ca3c98fa85",
+      "t": "맨유 감독 맡은 지 2주 만에 사람이 바뀌었다...카리스마 넘치던 포체티노, 물병 차고 횡설수설 \"영락없는 맨유 감독의 모습\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699939",
+          "at": "2026-12-04T11:55:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_722379aa3d",
+      "t": "‘19위’ 맨유에 드디어 희소식! 독일 국가대표 풀백 영입 청신호…소속팀은 오히려 기본급 삭감 제안 “재계약 망설이고 있다”",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699932",
+          "at": "2026-12-04T09:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    },
+    {
+      "id": "c_7e50a8f65e",
+      "t": "中 축구 초대박 호재 터졌다! 역대 최연소 국가대표에 맨유-첼시-토트넘 영입 경쟁…“유럽의 여러 명문 구단들과도 경쟁할 준비 돼 있다”",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "chelsea",
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699931",
+          "at": "2026-12-04T08:30:53.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-04T22:12:48.127Z"
+    }
+  ]
+}

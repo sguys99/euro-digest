@@ -14,7 +14,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-29T17:00:00.000Z"
+    "updated": "2026-12-04T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1319226941",
-    "kickoff": "2026-11-29T17:00:00.000Z",
+    "match": "hl-1319236302",
+    "kickoff": "2026-12-04T19:45:00.000Z",
     "comp": "SERIEA",
-    "side": "home",
-    "opponent": "monza",
+    "side": "away",
+    "opponent": "bologna",
     "startXI": [
       {
         "name": "M. Svilar",
@@ -62,20 +62,20 @@
         "grid": "1:1"
       },
       {
-        "name": "Hermoso",
-        "number": 22,
+        "name": "K. Koulierakis",
+        "number": 3,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "E. Ndicka",
-        "number": 5,
+        "name": "L. Balerdi",
+        "number": 26,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "L. Balerdi",
-        "number": 26,
+        "name": "G. Mancini",
+        "number": 23,
         "pos": "D",
         "grid": "2:3"
       },
@@ -86,8 +86,8 @@
         "grid": "3:1"
       },
       {
-        "name": "M. Koné",
-        "number": 17,
+        "name": "M. de Roon",
+        "number": 15,
         "pos": "M",
         "grid": "3:2"
       },
@@ -98,8 +98,8 @@
         "grid": "3:3"
       },
       {
-        "name": "E. Lulli",
-        "number": 77,
+        "name": "N. Molina",
+        "number": 20,
         "pos": "M",
         "grid": "3:4"
       },
@@ -110,31 +110,19 @@
         "grid": "4:1"
       },
       {
-        "name": "M. Soulé",
-        "number": 18,
+        "name": "P. Dybala",
+        "number": 21,
         "pos": "M",
         "grid": "4:2"
-      },
-      {
-        "name": "D. Malen",
-        "number": 14,
-        "pos": "F",
-        "grid": "5:1"
-      }
-    ],
-    "substitutes": [
-      {
-        "name": "N. Pisilli",
-        "number": 61,
-        "pos": "M",
-        "grid": null
       },
       {
         "name": "S. Castro",
         "number": 9,
         "pos": "F",
-        "grid": null
-      },
+        "grid": "5:1"
+      }
+    ],
+    "substitutes": [
       {
         "name": "G. De Marzi",
         "number": 70,
@@ -142,14 +130,8 @@
         "grid": null
       },
       {
-        "name": "M. de Roon",
-        "number": 15,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "P. Dybala",
-        "number": 21,
+        "name": "M. Soulé",
+        "number": 18,
         "pos": "F",
         "grid": null
       },
@@ -166,21 +148,39 @@
         "grid": null
       },
       {
-        "name": "K. Koulierakis",
-        "number": 3,
+        "name": "Hermoso",
+        "number": 22,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "G. Mancini",
-        "number": 23,
+        "name": "M. Koné",
+        "number": 17,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "E. Lulli",
+        "number": 77,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "N. Molina",
-        "number": 20,
+        "name": "D. Malen",
+        "number": 14,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "E. Ndicka",
+        "number": 5,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "N. Pisilli",
+        "number": 61,
+        "pos": "M",
         "grid": null
       }
     ]

@@ -14,12 +14,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-28T14:30:00.000Z"
+    "updated": "2026-12-04T19:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Michael Olise",
-      "goals": 6,
+      "goals": 7,
       "assists": 3
     },
     {
@@ -51,15 +51,15 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340525769",
-    "kickoff": "2026-11-28T14:30:00.000Z",
+    "match": "hl-1340529173",
+    "kickoff": "2026-12-04T19:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "hamburg",
+    "side": "home",
+    "opponent": "paderborn",
     "startXI": [
       {
-        "name": "J. Urbig",
-        "number": 40,
+        "name": "S. Ulreich",
+        "number": 26,
         "pos": "G",
         "grid": "1:1"
       },
@@ -89,37 +89,37 @@
         "grid": "2:4"
       },
       {
-        "name": "A. Pavlović",
-        "number": 45,
+        "name": "T. Bischof",
+        "number": 8,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "J. Kimmich",
-        "number": 6,
+        "name": "A. Pavlović",
+        "number": 45,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Bara Ndiaye",
-        "number": 39,
+        "name": "N. Brown",
+        "number": 11,
         "pos": "M",
         "grid": "4:1"
-      },
-      {
-        "name": "T. Bischof",
-        "number": 8,
-        "pos": "M",
-        "grid": "4:2"
       },
       {
         "name": "L. Karl",
         "number": 42,
         "pos": "M",
+        "grid": "4:2"
+      },
+      {
+        "name": "M. Olise",
+        "number": 17,
+        "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "Noah Codjo-Evora",
+        "name": "N. Codjo-Evora",
         "number": 36,
         "pos": "F",
         "grid": "5:1"
@@ -127,20 +127,14 @@
     ],
     "substitutes": [
       {
-        "name": "D. Upamecano",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "K. Laimer",
-        "number": 27,
+        "name": "Bara Ndiaye",
+        "number": 39,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "S. Ulreich",
-        "number": 26,
+        "name": "D. Podar-Stiube",
+        "number": 38,
         "pos": "G",
         "grid": null
       },
@@ -157,15 +151,15 @@
         "grid": null
       },
       {
-        "name": "N. Brown",
-        "number": 11,
-        "pos": "D",
+        "name": "David Daiber",
+        "number": 47,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "B. Assomo",
-        "number": 33,
-        "pos": "F",
+        "name": "M. Cardozo",
+        "number": 49,
+        "pos": "M",
         "grid": null
       },
       {
@@ -175,9 +169,15 @@
         "grid": null
       },
       {
-        "name": "M. Cardozo",
-        "number": 49,
-        "pos": "M",
+        "name": "Jannis Bärtl",
+        "number": 35,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "B. Assomo",
+        "number": 33,
+        "pos": "F",
         "grid": null
       }
     ]

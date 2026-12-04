@@ -2,7 +2,7 @@
   "comp": "SERIEA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-03T22:14:08.854Z",
+  "updatedAt": "2026-12-04T22:14:53.081Z",
   "standings": [
     {
       "pos": 1,
@@ -28,12 +28,12 @@
       "pos": 2,
       "prevPos": 2,
       "team": "roma",
-      "played": 13,
+      "played": 14,
       "w": 10,
       "d": 3,
-      "l": 0,
+      "l": 1,
       "gf": 40,
-      "ga": 11,
+      "ga": 12,
       "pts": 33,
       "form": [
         "W",
@@ -126,6 +126,26 @@
     },
     {
       "pos": 7,
+      "prevPos": 9,
+      "team": "bologna",
+      "played": 14,
+      "w": 6,
+      "d": 4,
+      "l": 4,
+      "gf": 18,
+      "ga": 15,
+      "pts": 22,
+      "form": [
+        "W",
+        "W",
+        "W",
+        "D",
+        "D"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 8,
       "prevPos": 7,
       "team": "juventus",
       "played": 13,
@@ -145,7 +165,7 @@
       "zone": "none"
     },
     {
-      "pos": 8,
+      "pos": 9,
       "prevPos": 8,
       "team": "napoli",
       "played": 13,
@@ -160,26 +180,6 @@
         "L",
         "D",
         "W",
-        "D"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 9,
-      "prevPos": 9,
-      "team": "bologna",
-      "played": 13,
-      "w": 5,
-      "d": 4,
-      "l": 4,
-      "gf": 17,
-      "ga": 15,
-      "pts": 19,
-      "form": [
-        "W",
-        "W",
-        "W",
-        "D",
         "D"
       ],
       "zone": "none"
@@ -4794,7 +4794,7 @@
       "goals": 13,
       "assists": 3,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Gustavo Varela",
@@ -4898,7 +4898,7 @@
       "goals": 5,
       "assists": 3,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Rodrigo Mora",
@@ -4906,7 +4906,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Lautaro Martínez",
@@ -5010,7 +5010,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Gonçalo Ramos",
@@ -5090,7 +5090,7 @@
       "goals": 3,
       "assists": null,
       "penalties": 2,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Petar Sucic",
@@ -5099,6 +5099,14 @@
       "assists": null,
       "penalties": 2,
       "played": 13
+    },
+    {
+      "player": "Tommaso Pobega",
+      "team": "bologna",
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "played": 14
     },
     {
       "player": "Scott McTominay",
@@ -5122,7 +5130,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Charles De Ketelaere",
@@ -5226,7 +5234,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Akor Adams",
@@ -5306,7 +5314,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 9
+      "played": 10
     },
     {
       "player": "Mattia Zaccagni",
@@ -5338,7 +5346,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "played": 8
+      "played": 9
     },
     {
       "player": "Andrea Pinamonti",
@@ -5373,20 +5381,12 @@
       "played": 12
     },
     {
-      "player": "Tommaso Pobega",
-      "team": "bologna",
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "played": 13
-    },
-    {
       "player": "Santiago Castro",
       "team": "roma",
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Emanuele Lulli",
@@ -5394,7 +5394,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Konan N'Dri",
@@ -5426,7 +5426,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Kenneth Taylor",

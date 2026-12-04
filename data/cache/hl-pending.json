@@ -1,4 +1,23 @@
 {
-  "updatedAt": "2026-12-03T22:13:29.942Z",
-  "fixtures": []
+  "updatedAt": "2026-12-04T22:13:59.396Z",
+  "fixtures": [
+    {
+      "id": 1321471028,
+      "comp": "LIGUE1",
+      "leagueId": 52695,
+      "kickoff": "2026-12-04T19:45:00.000Z",
+      "status": "FT",
+      "firstSeen": "2026-12-04T22:13:59.392Z",
+      "requeries": 0
+    },
+    {
+      "id": 1336473307,
+      "comp": "LALIGA",
+      "leagueId": 119924,
+      "kickoff": "2026-12-04T20:00:00.000Z",
+      "status": "FT",
+      "firstSeen": "2026-12-04T22:13:59.392Z",
+      "requeries": 0
+    }
+  ]
 }

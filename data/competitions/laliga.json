@@ -2,7 +2,7 @@
   "comp": "LALIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-03T22:13:45.935Z",
+  "updatedAt": "2026-12-04T22:14:28.840Z",
   "standings": [
     {
       "pos": 1,
@@ -126,6 +126,26 @@
     },
     {
       "pos": 7,
+      "prevPos": 9,
+      "team": "alaves",
+      "played": 15,
+      "w": 5,
+      "d": 5,
+      "l": 5,
+      "gf": 22,
+      "ga": 21,
+      "pts": 20,
+      "form": [
+        "L",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 8,
       "prevPos": 7,
       "team": "racing-santander",
       "played": 14,
@@ -145,7 +165,7 @@
       "zone": "none"
     },
     {
-      "pos": 8,
+      "pos": 9,
       "prevPos": 8,
       "team": "athletic",
       "played": 13,
@@ -160,26 +180,6 @@
         "W",
         "D",
         "L",
-        "W"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 9,
-      "prevPos": 9,
-      "team": "alaves",
-      "played": 14,
-      "w": 5,
-      "d": 4,
-      "l": 5,
-      "gf": 20,
-      "ga": 19,
-      "pts": 19,
-      "form": [
-        "D",
-        "L",
-        "D",
-        "W",
         "W"
       ],
       "zone": "none"
@@ -208,18 +208,18 @@
       "pos": 11,
       "prevPos": 11,
       "team": "espanyol",
-      "played": 14,
+      "played": 15,
       "w": 4,
-      "d": 4,
+      "d": 5,
       "l": 6,
-      "gf": 14,
-      "ga": 14,
-      "pts": 16,
+      "gf": 16,
+      "ga": 16,
+      "pts": 17,
       "form": [
-        "L",
         "W",
         "D",
         "W",
+        "D",
         "D"
       ],
       "zone": "none"
@@ -2246,8 +2246,11 @@
       "kickoff": "2026-12-04T20:00:00Z",
       "home": "alaves",
       "away": "espanyol",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 2
+      },
+      "status": "finished"
     },
     {
       "id": "fd-564772",
@@ -2490,17 +2493,6 @@
       "status": "scheduled"
     },
     {
-      "id": "fd-564789",
-      "comp": "LALIGA",
-      "round": "17",
-      "kickoff": "2026-12-20T00:00:00Z",
-      "home": "getafe",
-      "away": "levante",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
       "id": "fd-564795",
       "comp": "LALIGA",
       "round": "17",
@@ -2517,6 +2509,16 @@
       "kickoff": "2026-12-20T15:15:00Z",
       "home": "celta-vigo",
       "away": "atletico-madrid",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-564789",
+      "comp": "LALIGA",
+      "round": "17",
+      "kickoff": "2026-12-20T17:30:00Z",
+      "home": "getafe",
+      "away": "levante",
       "score": null,
       "status": "scheduled"
     },
@@ -4881,6 +4883,14 @@
       "played": 14
     },
     {
+      "player": "Roberto Fernández",
+      "team": "espanyol",
+      "goals": 8,
+      "assists": null,
+      "penalties": null,
+      "played": 15
+    },
+    {
       "player": "Fermín López",
       "team": "barcelona",
       "goals": 8,
@@ -4889,19 +4899,19 @@
       "played": 13
     },
     {
-      "player": "Roberto Fernández",
-      "team": "espanyol",
-      "goals": 7,
-      "assists": null,
-      "penalties": null,
-      "played": 14
-    },
-    {
       "player": "Sergio Camello",
       "team": "rayo-vallecano",
       "goals": 7,
       "assists": 2,
       "penalties": null,
+      "played": 14
+    },
+    {
+      "player": "Lucas Boyé",
+      "team": "alaves",
+      "goals": 7,
+      "assists": 1,
+      "penalties": 2,
       "played": 14
     },
     {
@@ -4935,14 +4945,6 @@
       "assists": null,
       "penalties": 1,
       "played": 14
-    },
-    {
-      "player": "Lucas Boyé",
-      "team": "alaves",
-      "goals": 6,
-      "assists": 1,
-      "penalties": 1,
-      "played": 13
     },
     {
       "player": "Alejandro Grimaldo",
@@ -4998,7 +5000,7 @@
       "goals": 4,
       "assists": 5,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Isaac",
@@ -5438,7 +5440,15 @@
       "goals": 2,
       "assists": 4,
       "penalties": null,
-      "played": 13
+      "played": 14
+    },
+    {
+      "player": "Toni Martínez",
+      "team": "alaves",
+      "goals": 2,
+      "assists": null,
+      "penalties": 1,
+      "played": 14
     },
     {
       "player": "Nahuel Tenaglia",
@@ -5446,7 +5456,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Mikel Rodríguez",
@@ -5494,7 +5504,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Marc Aguado",
@@ -5630,15 +5640,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 14
-    },
-    {
-      "player": "Lucas Stassin",
-      "team": "sevilla",
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "played": 9
+      "played": 15
     }
   ]
 }

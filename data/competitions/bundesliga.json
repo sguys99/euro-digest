@@ -2,10 +2,30 @@
   "comp": "BUNDESLIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-03T22:14:31.175Z",
+  "updatedAt": "2026-12-04T22:15:15.691Z",
   "standings": [
     {
       "pos": 1,
+      "prevPos": 2,
+      "team": "bayern-munchen",
+      "played": 12,
+      "w": 7,
+      "d": 5,
+      "l": 0,
+      "gf": 31,
+      "ga": 10,
+      "pts": 26,
+      "form": [
+        "W",
+        "D",
+        "W",
+        "D",
+        "D"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 2,
       "prevPos": 1,
       "team": "borussia-dortmund",
       "played": 11,
@@ -21,26 +41,6 @@
         "W",
         "W",
         "L"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 2,
-      "prevPos": 2,
-      "team": "bayern-munchen",
-      "played": 11,
-      "w": 6,
-      "d": 5,
-      "l": 0,
-      "gf": 30,
-      "ga": 10,
-      "pts": 23,
-      "form": [
-        "W",
-        "D",
-        "W",
-        "D",
-        "D"
       ],
       "zone": "none"
     },
@@ -208,12 +208,12 @@
       "pos": 11,
       "prevPos": 11,
       "team": "paderborn",
-      "played": 11,
+      "played": 12,
       "w": 3,
       "d": 4,
-      "l": 4,
+      "l": 5,
       "gf": 16,
-      "ga": 16,
+      "ga": 17,
       "pts": 13,
       "form": [
         "W",
@@ -3877,6 +3877,14 @@
       "played": 11
     },
     {
+      "player": "Michael Olise",
+      "team": "bayern-munchen",
+      "goals": 7,
+      "assists": 3,
+      "penalties": null,
+      "played": 11
+    },
+    {
       "player": "Younes Ebnoutalib",
       "team": "eintracht-frankfurt",
       "goals": 7,
@@ -3899,14 +3907,6 @@
       "assists": null,
       "penalties": null,
       "played": 11
-    },
-    {
-      "player": "Michael Olise",
-      "team": "bayern-munchen",
-      "goals": 6,
-      "assists": 3,
-      "penalties": null,
-      "played": 10
     },
     {
       "player": "Igor Matanovic",
@@ -3986,7 +3986,7 @@
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Luis Díaz",
@@ -3994,7 +3994,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "played": 7
+      "played": 8
     },
     {
       "player": "Eren Dinkci",
@@ -4122,7 +4122,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Miro Muheim",
@@ -4170,7 +4170,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Rocco Reitz",
@@ -4360,9 +4360,9 @@
       "player": "Lennart Karl",
       "team": "bayern-munchen",
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Ismael Saibari",
@@ -4442,7 +4442,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Ezechiel Banzuzi",

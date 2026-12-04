@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "since": "2026-10-19",
-  "generatedAt": "2026-12-03T21:39:49.463Z",
+  "generatedAt": "2026-12-04T22:16:04.850Z",
   "players": [
     {
       "slug": "kim-ji-soo",
@@ -368,8 +368,8 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 3,
-          "minutes": 200,
+          "apps": 4,
+          "minutes": 290,
           "goals": 0,
           "assists": 0
         },
@@ -390,6 +390,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565882",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-12-04T19:30:00.000Z",
+          "opponent": {
+            "slug": "paderborn",
+            "name": "SC Paderborn 07"
+          },
+          "home": true,
+          "result": {
+            "for": 1,
+            "against": 0
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "hl-1402748336",
           "comp": "OTHER",
@@ -466,38 +485,19 @@
           "minutes": 20,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-565851",
-          "comp": "BUNDESLIGA",
-          "kickoff": "2026-11-07T14:30:00.000Z",
-          "opponent": {
-            "slug": "mainz",
-            "name": "FSV Mainz 05"
-          },
-          "home": false,
-          "result": {
-            "for": 2,
-            "against": 1
-          },
-          "status": "bench",
-          "started": false,
-          "minutes": 0,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565882",
-        "comp": "BUNDESLIGA",
-        "kickoff": "2026-12-04T19:30:00Z",
+        "matchId": "fd-575417",
+        "comp": "UCL",
+        "kickoff": "2026-12-08T20:00:00Z",
         "opponent": {
-          "slug": "paderborn",
-          "name": "SC Paderborn 07"
+          "slug": "slavia-praha",
+          "name": "SK Slavia Praha"
         },
         "home": true
       },
-      "updatedAt": "2026-12-01T22:15:21.334Z"
+      "updatedAt": "2026-12-04T22:16:04.850Z"
     },
     {
       "slug": "jeong-woo-yeong",

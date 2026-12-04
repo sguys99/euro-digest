@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-3",
     "source": "api",
-    "updated": "2026-11-27T19:45:00.000Z"
+    "updated": "2026-12-04T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -26,8 +26,8 @@
       "assists": null
     },
     {
-      "name": "Riccardo Orsolini",
-      "goals": 2,
+      "name": "Tommaso Pobega",
+      "goals": 3,
       "assists": null
     }
   ],
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-3",
-    "match": "hl-1319234600",
-    "kickoff": "2026-11-27T19:45:00.000Z",
+    "match": "hl-1319236302",
+    "kickoff": "2026-12-04T19:45:00.000Z",
     "comp": "SERIEA",
-    "side": "away",
-    "opponent": "venezia",
+    "side": "home",
+    "opponent": "roma",
     "startXI": [
       {
         "name": "Ł. Skorupski",
@@ -60,26 +60,26 @@
         "grid": "1:1"
       },
       {
+        "name": "R. Alhassane",
+        "number": 23,
+        "pos": "D",
+        "grid": "2:1"
+      },
+      {
         "name": "A. Theate",
         "number": 3,
         "pos": "D",
-        "grid": "2:1"
+        "grid": "2:2"
       },
       {
         "name": "N. Casale",
         "number": 16,
         "pos": "D",
-        "grid": "2:2"
-      },
-      {
-        "name": "M. Vitík",
-        "number": 41,
-        "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "R. Alhassane",
-        "number": 23,
+        "name": "M. Darmian",
+        "number": 36,
         "pos": "M",
         "grid": "3:1"
       },
@@ -102,8 +102,8 @@
         "grid": "3:4"
       },
       {
-        "name": "S. Mbangula",
-        "number": 11,
+        "name": "N. Cambiaghi",
+        "number": 28,
         "pos": "F",
         "grid": "4:1"
       },
@@ -114,13 +114,25 @@
         "grid": "4:2"
       },
       {
-        "name": "F. Bernardeschi",
-        "number": 10,
+        "name": "R. Orsolini",
+        "number": 7,
         "pos": "F",
         "grid": "4:3"
       }
     ],
     "substitutes": [
+      {
+        "name": "M. Vitík",
+        "number": 41,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "R. Piccoli",
+        "number": 91,
+        "pos": "F",
+        "grid": null
+      },
       {
         "name": "M. Pessina",
         "number": 25,
@@ -128,15 +140,21 @@
         "grid": null
       },
       {
-        "name": "R. Orsolini",
-        "number": 7,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "N. Moro",
         "number": 6,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Juan Miranda",
+        "number": 33,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "S. Mbangula",
+        "number": 11,
+        "pos": "F",
         "grid": null
       },
       {
@@ -152,8 +170,8 @@
         "grid": null
       },
       {
-        "name": "Giacomo Giacomone",
-        "number": 75,
+        "name": "Matteo Franceschelli",
+        "number": 82,
         "pos": "G",
         "grid": null
       },
@@ -170,14 +188,14 @@
         "grid": null
       },
       {
-        "name": "M. Darmian",
-        "number": 36,
+        "name": "L. De Silvestri",
+        "number": 29,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "N. Cambiaghi",
-        "number": 28,
+        "name": "F. Bernardeschi",
+        "number": 10,
         "pos": "F",
         "grid": null
       },
@@ -185,12 +203,6 @@
         "name": "M. Amondarain",
         "number": 8,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "R. Piccoli",
-        "number": 91,
-        "pos": "F",
         "grid": null
       }
     ]

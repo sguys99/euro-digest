@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-28T14:30:00.000Z"
+    "updated": "2026-12-04T19:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1340528322",
-    "kickoff": "2026-11-28T14:30:00.000Z",
+    "match": "hl-1340529173",
+    "kickoff": "2026-12-04T19:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "schalke",
+    "side": "away",
+    "opponent": "bayern-munchen",
     "startXI": [
       {
         "name": "N. Noll",
@@ -61,32 +61,32 @@
         "grid": "2:1"
       },
       {
-        "name": "T. Scheller",
-        "number": 25,
+        "name": "F. Götze",
+        "number": 20,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "J. ter Horst",
-        "number": 21,
+        "name": "T. Scheller",
+        "number": 25,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "R. Obermair",
-        "number": 23,
+        "name": "C. Lippmann",
+        "number": 29,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "S. Castañeda",
-        "number": 5,
+        "name": "T. Baack",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "T. Baack",
-        "number": 6,
+        "name": "S. Castañeda",
+        "number": 5,
         "pos": "M",
         "grid": "3:3"
       },
@@ -109,23 +109,29 @@
         "grid": "4:2"
       },
       {
-        "name": "S. Tigges",
-        "number": 27,
+        "name": "D. Zeitler",
+        "number": 38,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "F. Götze",
-        "number": 20,
-        "pos": "D",
+        "name": "L. Ulrich",
+        "number": 28,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "S. Michel",
-        "number": 11,
-        "pos": "F",
+        "name": "O. Batista Meier",
+        "number": 7,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Hoffmeier",
+        "number": 33,
+        "pos": "D",
         "grid": null
       },
       {
@@ -159,14 +165,8 @@
         "grid": null
       },
       {
-        "name": "G. Vidović",
-        "number": 40,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "D. Zeitler",
-        "number": 38,
+        "name": "S. Tigges",
+        "number": 27,
         "pos": "F",
         "grid": null
       }

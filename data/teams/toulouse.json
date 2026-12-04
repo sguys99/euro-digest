@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-11-29T16:15:00.000Z"
+    "updated": "2026-12-04T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1321464220",
-    "kickoff": "2026-11-29T16:15:00.000Z",
+    "match": "hl-1321471028",
+    "kickoff": "2026-12-04T19:45:00.000Z",
     "comp": "LIGUE1",
     "side": "home",
-    "opponent": "rennes",
+    "opponent": "paris-saint-germain",
     "startXI": [
       {
         "name": "G. Restes",
@@ -66,8 +66,8 @@
         "grid": "2:1"
       },
       {
-        "name": "R. Nicolaisen",
-        "number": 2,
+        "name": "S. Koumbassa",
+        "number": 5,
         "pos": "D",
         "grid": "2:2"
       },
@@ -90,14 +90,14 @@
         "grid": "3:1"
       },
       {
-        "name": "N. Sigur",
-        "number": 14,
+        "name": "C. Cásseres",
+        "number": 23,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "C. Cásseres",
-        "number": 23,
+        "name": "N. Sigur",
+        "number": 14,
         "pos": "M",
         "grid": "3:3"
       },
@@ -122,8 +122,14 @@
     ],
     "substitutes": [
       {
-        "name": "M. Amougou",
-        "number": 18,
+        "name": "A. Vossah",
+        "number": 6,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Dønnum",
+        "number": 15,
         "pos": "M",
         "grid": null
       },
@@ -134,8 +140,14 @@
         "grid": null
       },
       {
-        "name": "A. Dønnum",
-        "number": 15,
+        "name": "M. Amougou",
+        "number": 18,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Francis",
+        "number": 17,
         "pos": "M",
         "grid": null
       },
@@ -143,12 +155,6 @@
         "name": "S. Hidalgo",
         "number": 9,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "S. Koumbassa",
-        "number": 5,
-        "pos": "D",
         "grid": null
       },
       {
@@ -167,12 +173,6 @@
         "name": "Julián Vignolo",
         "number": 7,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Vossah",
-        "number": 6,
-        "pos": "M",
         "grid": null
       }
     ]

@@ -10,14 +10,14 @@
     "#FFFFFF"
   ],
   "formation": {
-    "shape": "5-3-2",
+    "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-11-28T20:00:00.000Z"
+    "updated": "2026-12-04T20:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Lucas Boyé",
-      "goals": 6,
+      "goals": 7,
       "assists": 1
     },
     {
@@ -46,12 +46,12 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "5-3-2",
-    "match": "hl-1336470754",
-    "kickoff": "2026-11-28T20:00:00.000Z",
+    "formation": "4-4-2",
+    "match": "hl-1336473307",
+    "kickoff": "2026-12-04T20:00:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "real-madrid",
+    "side": "home",
+    "opponent": "espanyol",
     "startXI": [
       {
         "name": "Sivera",
@@ -84,32 +84,32 @@
         "grid": "2:4"
       },
       {
-        "name": "Angel Pérez",
-        "number": 7,
-        "pos": "D",
-        "grid": "2:5"
-      },
-      {
         "name": "Denis Suárez",
         "number": 4,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Antonio Blanco",
-        "number": 8,
+        "name": "Pablo Ibáñez",
+        "number": 19,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Pablo Ibáñez",
-        "number": 19,
+        "name": "Antonio Blanco",
+        "number": 8,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "M. Díaz",
-        "number": 9,
+        "name": "Angel Pérez",
+        "number": 7,
+        "pos": "M",
+        "grid": "3:4"
+      },
+      {
+        "name": "L. Boyé",
+        "number": 15,
         "pos": "F",
         "grid": "4:1"
       },
@@ -122,50 +122,26 @@
     ],
     "substitutes": [
       {
-        "name": "Yusi",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "N. Valentini",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Miguel Rodríguez",
-        "number": 22,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Giménez",
-        "number": 13,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "X. Olaiz",
-        "number": 27,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Rubén Montero",
-        "number": 33,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Aitor Mañas",
-        "number": 20,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "Guevara",
         "number": 6,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Carles Aleñá",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Carlos Ballestero",
+        "number": 30,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "C. Benavídez",
+        "number": 23,
         "pos": "M",
         "grid": null
       },
@@ -176,15 +152,45 @@
         "grid": null
       },
       {
-        "name": "L. Boyé",
-        "number": 15,
+        "name": "M. Díaz",
+        "number": 9,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Carles Aleñá",
-        "number": 10,
-        "pos": "M",
+        "name": "Yusi",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Giménez",
+        "number": 13,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "N. Valentini",
+        "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "X. Olaiz",
+        "number": 27,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Miguel Rodríguez",
+        "number": 22,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Aitor Mañas",
+        "number": 20,
+        "pos": "F",
         "grid": null
       }
     ]

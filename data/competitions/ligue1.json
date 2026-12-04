@@ -2,19 +2,19 @@
   "comp": "LIGUE1",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-03T22:14:53.868Z",
+  "updatedAt": "2026-12-04T22:15:38.855Z",
   "standings": [
     {
       "pos": 1,
       "prevPos": 1,
       "team": "paris-saint-germain",
-      "played": 12,
-      "w": 9,
+      "played": 13,
+      "w": 10,
       "d": 2,
       "l": 1,
-      "gf": 27,
+      "gf": 29,
       "ga": 12,
-      "pts": 29,
+      "pts": 32,
       "form": [
         "W",
         "W",
@@ -188,19 +188,19 @@
       "pos": 10,
       "prevPos": 10,
       "team": "toulouse",
-      "played": 12,
+      "played": 13,
       "w": 4,
       "d": 5,
-      "l": 3,
+      "l": 4,
       "gf": 19,
-      "ga": 17,
+      "ga": 19,
       "pts": 17,
       "form": [
-        "D",
         "L",
         "W",
         "D",
-        "W"
+        "W",
+        "L"
       ],
       "zone": "none"
     },
@@ -1777,8 +1777,11 @@
       "kickoff": "2026-12-04T19:45:00Z",
       "home": "toulouse",
       "away": "paris-saint-germain",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 0,
+        "a": 2
+      },
+      "status": "finished"
     },
     {
       "id": "fd-559606",
@@ -3933,6 +3936,14 @@
       "played": 12
     },
     {
+      "player": "Ferrán Torres",
+      "team": "paris-saint-germain",
+      "goals": 6,
+      "assists": 1,
+      "penalties": null,
+      "played": 13
+    },
+    {
       "player": "Cameron Archer",
       "team": "auxerre",
       "goals": 6,
@@ -3946,7 +3957,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": 3,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Abdallah Sima",
@@ -3970,14 +3981,6 @@
       "goals": 5,
       "assists": 9,
       "penalties": 3,
-      "played": 12
-    },
-    {
-      "player": "Ferrán Torres",
-      "team": "paris-saint-germain",
-      "goals": 5,
-      "assists": 1,
-      "penalties": null,
       "played": 12
     },
     {
@@ -4050,7 +4053,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Igor Paixão",
@@ -4066,7 +4069,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": 1,
-      "played": 8
+      "played": 9
     },
     {
       "player": "Daniel Namaso",
@@ -4090,7 +4093,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 8
+      "played": 9
     },
     {
       "player": "Jacen Russell-Rowe",
@@ -4098,7 +4101,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Ayase Ueda",
@@ -4194,7 +4197,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Noah Edjouma",
@@ -4362,7 +4365,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Dario Essugo",
@@ -4378,7 +4381,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Ousmane Dembélé",
@@ -4386,7 +4389,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "played": 7
+      "played": 8
     },
     {
       "player": "Desire Doue",
@@ -4426,7 +4429,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Mouhamed Diop",
@@ -4538,7 +4541,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Lucas Maronnier",
@@ -4586,7 +4589,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Samir Chergui",

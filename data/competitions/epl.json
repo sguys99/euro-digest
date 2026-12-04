@@ -2,7 +2,7 @@
   "comp": "EPL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-03T22:13:22.584Z",
+  "updatedAt": "2026-12-04T22:14:04.850Z",
   "standings": [
     {
       "pos": 1,
@@ -146,7 +146,7 @@
     },
     {
       "pos": 8,
-      "prevPos": 11,
+      "prevPos": 8,
       "team": "tottenham-hotspur",
       "played": 13,
       "w": 5,
@@ -166,7 +166,7 @@
     },
     {
       "pos": 9,
-      "prevPos": 8,
+      "prevPos": 9,
       "team": "chelsea",
       "played": 13,
       "w": 6,
@@ -186,7 +186,7 @@
     },
     {
       "pos": 10,
-      "prevPos": 9,
+      "prevPos": 10,
       "team": "newcastle-united",
       "played": 13,
       "w": 5,
@@ -206,7 +206,7 @@
     },
     {
       "pos": 11,
-      "prevPos": 10,
+      "prevPos": 11,
       "team": "hull-city",
       "played": 13,
       "w": 4,
@@ -306,7 +306,7 @@
     },
     {
       "pos": 16,
-      "prevPos": 17,
+      "prevPos": 16,
       "team": "fulham",
       "played": 13,
       "w": 2,
@@ -326,7 +326,7 @@
     },
     {
       "pos": 17,
-      "prevPos": 16,
+      "prevPos": 17,
       "team": "ipswich-town",
       "played": 13,
       "w": 3,
