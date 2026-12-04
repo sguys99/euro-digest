@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-03T21:37:22.084Z",
-  "runId": "collect-prod-20261203T213715Z-0847",
+  "generatedAt": "2026-12-04T11:06:52.451Z",
+  "runId": "collect-prod-20261204T110647Z-4f90",
   "cards": [
     {
       "id": "c_b960471b25",
@@ -33,6 +33,39 @@
         }
       ],
       "lang": "en",
+      "ai": false,
+      "created": "2026-12-03T21:37:15.821Z"
+    },
+    {
+      "id": "c_429b02af87",
+      "t": "‘그리즈만 후계자’ 이강인 영입했지만…시메오네 감독의 솔직한 고백 “야말을 잠깐이라도 우리 팀에서 뛰게 하고 싶다”",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699876",
+          "at": "2026-12-03T15:00:00.000Z",
+          "tier": 3
+        },
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699899",
+          "at": "2026-12-03T22:39:27.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
       "ai": false,
       "created": "2026-12-03T21:37:15.821Z"
     },
@@ -89,33 +122,6 @@
         }
       ],
       "lang": "en",
-      "ai": false,
-      "created": "2026-12-03T21:37:15.821Z"
-    },
-    {
-      "id": "c_429b02af87",
-      "t": "‘그리즈만 후계자’ 이강인 영입했지만…시메오네 감독의 솔직한 고백 “야말을 잠깐이라도 우리 팀에서 뛰게 하고 싶다”",
-      "s": [],
-      "cat": "transfer",
-      "comp": [
-        "LALIGA"
-      ],
-      "teams": [],
-      "players": [
-        "lee-kang-in"
-      ],
-      "imp": 4,
-      "kr": true,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "인터풋볼",
-          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=699876",
-          "at": "2026-12-03T15:00:00.000Z",
-          "tier": 3
-        }
-      ],
-      "lang": "ko",
       "ai": false,
       "created": "2026-12-03T21:37:15.821Z"
     },
