@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-3",
     "source": "api",
-    "updated": "2026-11-29T17:30:00.000Z"
+    "updated": "2026-12-05T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-3",
-    "match": "hl-1336465648",
-    "kickoff": "2026-11-29T17:30:00.000Z",
+    "match": "hl-1336475860",
+    "kickoff": "2026-12-05T20:00:00.000Z",
     "comp": "LALIGA",
-    "side": "home",
-    "opponent": "villarreal",
+    "side": "away",
+    "opponent": "barcelona",
     "startXI": [
       {
         "name": "I. Radu",
@@ -67,77 +67,65 @@
         "grid": "2:2"
       },
       {
-        "name": "Álvaro Núñez",
-        "number": 15,
+        "name": "Javi Rodríguez",
+        "number": 20,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Javi Galán",
-        "number": 22,
+        "name": "Sergio Carreira",
+        "number": 5,
         "pos": "M",
         "grid": "3:1"
-      },
-      {
-        "name": "Andrés Antañón",
-        "number": 28,
-        "pos": "M",
-        "grid": "3:2"
       },
       {
         "name": "I. Moriba",
         "number": 6,
         "pos": "M",
+        "grid": "3:2"
+      },
+      {
+        "name": "Andrés Antañón",
+        "number": 28,
+        "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "Javi Rueda",
-        "number": 17,
+        "name": "Álvaro Núñez",
+        "number": 15,
         "pos": "M",
         "grid": "3:4"
       },
       {
-        "name": "W. Swedberg",
-        "number": 19,
+        "name": "C. Driouech",
+        "number": 24,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "Ferran Jutglà",
-        "number": 9,
+        "name": "Pablo Durán",
+        "number": 11,
         "pos": "F",
         "grid": "4:2"
       },
       {
-        "name": "Hugo Álvarez",
-        "number": 23,
+        "name": "Javi Rueda",
+        "number": 17,
         "pos": "F",
         "grid": "4:3"
       }
     ],
     "substitutes": [
       {
-        "name": "C. Starfelt",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "C. Driouech",
-        "number": 24,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Ángel Arcos",
-        "number": 31,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "Iago Aspas",
         "number": 10,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Hugo Álvarez",
+        "number": 23,
+        "pos": "M",
         "grid": null
       },
       {
@@ -147,21 +135,9 @@
         "grid": null
       },
       {
-        "name": "H. Burcio",
+        "name": "Hugo Burcio",
         "number": 30,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Sergio Carreira",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Pablo Durán",
-        "number": 11,
-        "pos": "F",
         "grid": null
       },
       {
@@ -177,15 +153,39 @@
         "grid": null
       },
       {
+        "name": "Javi Galán",
+        "number": 22,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "Borja Iglesias",
         "number": 7,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Javi Rodríguez",
-        "number": 20,
+        "name": "Ferran Jutglà",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Yoel Lago",
+        "number": 18,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "C. Starfelt",
+        "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "W. Swedberg",
+        "number": 19,
+        "pos": "F",
         "grid": null
       }
     ]

@@ -12,13 +12,13 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-11-28T17:30:00.000Z"
+    "updated": "2026-12-05T17:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Younes Ebnoutalib",
       "goals": 7,
-      "assists": 1
+      "assists": 2
     },
     {
       "name": "Jonathan Burkardt",
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1340522365",
-    "kickoff": "2026-11-28T17:30:00.000Z",
+    "match": "hl-1340532577",
+    "kickoff": "2026-12-05T17:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "stuttgart",
+    "side": "home",
+    "opponent": "werder-bremen",
     "startXI": [
       {
         "name": "N. Atubolu",
@@ -90,20 +90,20 @@
         "grid": "3:1"
       },
       {
-        "name": "M. Götze",
-        "number": 27,
+        "name": "R. Onyedika",
+        "number": 25,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "R. Onyedika",
-        "number": 25,
+        "name": "M. Götze",
+        "number": 27,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "R. Dōan",
-        "number": 20,
+        "name": "C. Uzun",
+        "number": 42,
         "pos": "M",
         "grid": "3:4"
       },
@@ -122,27 +122,21 @@
     ],
     "substitutes": [
       {
-        "name": "M. Pimpong",
-        "number": 35,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "J. Maluze",
-        "number": 37,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "K. Kosugi",
-        "number": 26,
-        "pos": "D",
+        "name": "N. Aséko Nkili",
+        "number": 15,
+        "pos": "M",
         "grid": null
       },
       {
         "name": "Kauã Santos",
         "number": 40,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "T. Chandler",
+        "number": 22,
+        "pos": "D",
         "grid": null
       },
       {
@@ -158,15 +152,21 @@
         "grid": null
       },
       {
-        "name": "N. Aséko Nkili",
-        "number": 15,
-        "pos": "M",
+        "name": "M. Pimpong",
+        "number": 35,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "L. Arrhov",
-        "number": 31,
-        "pos": "M",
+        "name": "J. Maluze",
+        "number": 37,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "K. Kosugi",
+        "number": 26,
+        "pos": "D",
         "grid": null
       },
       {

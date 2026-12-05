@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-29T16:30:00.000Z"
+    "updated": "2026-12-05T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1340523216",
-    "kickoff": "2026-11-29T16:30:00.000Z",
+    "match": "hl-1340533428",
+    "kickoff": "2026-12-05T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "hoffenheim",
+    "side": "home",
+    "opponent": "koln",
     "startXI": [
       {
         "name": "F. Dahmen",
@@ -116,28 +116,22 @@
         "grid": "4:2"
       },
       {
-        "name": "M. Gregoritsch",
-        "number": 11,
+        "name": "Rodrigo Ribeiro",
+        "number": 9,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "Loris Husic",
-        "number": 38,
-        "pos": "M",
+        "name": "U. Ogundu",
+        "number": 39,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "A. Ibrahimović",
-        "number": 21,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Kömür",
-        "number": 10,
+        "name": "H. Massengo",
+        "number": 4,
         "pos": "M",
         "grid": null
       },
@@ -148,14 +142,26 @@
         "grid": null
       },
       {
-        "name": "U. Ogundu",
-        "number": 39,
-        "pos": "F",
+        "name": "M. Kömür",
+        "number": 10,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "Rodrigo Ribeiro",
-        "number": 9,
+        "name": "A. Ibrahimović",
+        "number": 21,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Loris Husic",
+        "number": 38,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Gregoritsch",
+        "number": 11,
         "pos": "F",
         "grid": null
       },
@@ -171,12 +177,6 @@
         "pos": "D",
         "grid": null,
         "korean": "seol-young-woo"
-      },
-      {
-        "name": "K. Suso",
-        "number": 8,
-        "pos": "M",
-        "grid": null
       }
     ]
   }

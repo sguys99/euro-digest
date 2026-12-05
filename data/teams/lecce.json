@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-30T17:30:00.000Z"
+    "updated": "2026-12-05T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1319231196",
-    "kickoff": "2026-11-30T17:30:00.000Z",
+    "match": "hl-1319242259",
+    "kickoff": "2026-12-05T19:45:00.000Z",
     "comp": "SERIEA",
-    "side": "home",
-    "opponent": "atalanta",
+    "side": "away",
+    "opponent": "napoli",
     "startXI": [
       {
         "name": "W. Falcone",
@@ -66,26 +66,26 @@
         "grid": "2:1"
       },
       {
-        "name": "Kialonda Gaspar",
-        "number": 4,
+        "name": "J. Siebert",
+        "number": 5,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "J. Siebert",
-        "number": 5,
+        "name": "Kialonda Gaspar",
+        "number": 4,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Danilo Veiga",
-        "number": 17,
+        "name": "A. Dembélé",
+        "number": 2,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "M. Berisha",
-        "number": 10,
+        "name": "Y. Maleh",
+        "number": 14,
         "pos": "M",
         "grid": "3:1"
       },
@@ -102,8 +102,8 @@
         "grid": "3:3"
       },
       {
-        "name": "A. Ahmed Fatah",
-        "number": 7,
+        "name": "M. Berisha",
+        "number": 10,
         "pos": "F",
         "grid": "4:1"
       },
@@ -114,49 +114,13 @@
         "grid": "4:2"
       },
       {
-        "name": "Joël Monteiro",
-        "number": 99,
+        "name": "K. N’Dri",
+        "number": 11,
         "pos": "F",
         "grid": "4:3"
       }
     ],
     "substitutes": [
-      {
-        "name": "N. Štulić",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "E. Scott",
-        "number": 31,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "K. N’Dri",
-        "number": 11,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Borbei",
-        "number": 32,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "M. Bleve",
-        "number": 1,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "A. Dembélé",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
       {
         "name": "Paco Esteban",
         "number": 22,
@@ -164,14 +128,14 @@
         "grid": null
       },
       {
-        "name": "S. Fofana",
-        "number": 8,
-        "pos": "M",
+        "name": "A. Ahmed Fatah",
+        "number": 7,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "O. Gandelman",
-        "number": 16,
+        "name": "S. Fofana",
+        "number": 8,
         "pos": "M",
         "grid": null
       },
@@ -188,15 +152,39 @@
         "grid": null
       },
       {
-        "name": "Y. Maleh",
-        "number": 14,
-        "pos": "M",
+        "name": "Joël Monteiro",
+        "number": 99,
+        "pos": "F",
         "grid": null
       },
       {
         "name": "C. Ndaba",
         "number": 3,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "E. Scott",
+        "number": 31,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "N. Štulić",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Borbei",
+        "number": 32,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "M. Bleve",
+        "number": 1,
+        "pos": "G",
         "grid": null
       }
     ]

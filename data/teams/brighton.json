@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-02T20:15:00.000Z"
+    "updated": "2026-12-05T17:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -53,11 +53,11 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325423072",
-    "kickoff": "2026-12-02T20:15:00.000Z",
+    "match": "hl-1325437539",
+    "kickoff": "2026-12-05T17:30:00.000Z",
     "comp": "EPL",
     "side": "away",
-    "opponent": "bournemouth",
+    "opponent": "nottingham-forest",
     "startXI": [
       {
         "name": "B. Verbruggen",
@@ -108,8 +108,8 @@
         "grid": "4:1"
       },
       {
-        "name": "J. Hinshelwood",
-        "number": 8,
+        "name": "Y. Ayari",
+        "number": 26,
         "pos": "M",
         "grid": "4:2"
       },
@@ -120,41 +120,17 @@
         "grid": "4:3"
       },
       {
-        "name": "C. Kostoulas",
-        "number": 19,
+        "name": "G. Rutter",
+        "number": 10,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "G. Rutter",
-        "number": 10,
+        "name": "O. Azeez",
+        "number": 39,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "P. David",
-        "number": 12,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "J. Steele",
-        "number": 23,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "J. Hadjam",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "M. Svoboda",
-        "number": 30,
-        "pos": "D",
         "grid": null
       },
       {
@@ -164,21 +140,45 @@
         "grid": null
       },
       {
-        "name": "I. Osman",
-        "number": 15,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Y. Ayari",
-        "number": 26,
+        "name": "J. Hinshelwood",
+        "number": 8,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "O. Azeez",
-        "number": 39,
+        "name": "M. Svoboda",
+        "number": 30,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "O. Boscagli",
+        "number": 21,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "J. Hadjam",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "J. Steele",
+        "number": 23,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "C. Kostoulas",
+        "number": 19,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "M. Wieffer",
+        "number": 27,
+        "pos": "M",
         "grid": null
       }
     ]

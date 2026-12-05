@@ -10,9 +10,9 @@
     "#004F9F"
   ],
   "formation": {
-    "shape": "4-2-3-1",
+    "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-11-27T20:00:00.000Z"
+    "updated": "2026-12-05T15:15:00.000Z"
   },
   "topPlayers": [
     {
@@ -26,7 +26,7 @@
       "assists": null
     },
     {
-      "name": "Dani Requena",
+      "name": "Adrián de la Fuente",
       "goals": 2,
       "assists": 1
     }
@@ -46,12 +46,12 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "4-2-3-1",
-    "match": "hl-1336459691",
-    "kickoff": "2026-11-23T20:00:00.000Z",
+    "formation": "4-4-2",
+    "match": "hl-1336479264",
+    "kickoff": "2026-12-05T15:15:00.000Z",
     "comp": "LALIGA",
-    "side": "home",
-    "opponent": "elche",
+    "side": "away",
+    "opponent": "rayo-vallecano",
     "startXI": [
       {
         "name": "M. Ryan",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "Manu Sánchez",
-        "number": 23,
+        "name": "M. Santos",
+        "number": 33,
         "pos": "D",
         "grid": "2:1"
       },
@@ -78,46 +78,46 @@
         "grid": "2:3"
       },
       {
-        "name": "J. Toljan",
-        "number": 22,
+        "name": "Nacho Pérez",
+        "number": 29,
         "pos": "D",
         "grid": "2:4"
-      },
-      {
-        "name": "Jon Ander Olasagasti",
-        "number": 8,
-        "pos": "M",
-        "grid": "3:1"
-      },
-      {
-        "name": "Oriol Rey",
-        "number": 20,
-        "pos": "M",
-        "grid": "3:2"
       },
       {
         "name": "T. Fernández",
         "number": 24,
         "pos": "M",
-        "grid": "4:1"
+        "grid": "3:1"
+      },
+      {
+        "name": "Jon Ander Olasagasti",
+        "number": 8,
+        "pos": "M",
+        "grid": "3:2"
       },
       {
         "name": "Reque",
         "number": 6,
         "pos": "M",
-        "grid": "4:2"
+        "grid": "3:3"
+      },
+      {
+        "name": "Víctor García",
+        "number": 17,
+        "pos": "M",
+        "grid": "3:4"
       },
       {
         "name": "Brugui",
         "number": 7,
-        "pos": "M",
-        "grid": "4:3"
+        "pos": "F",
+        "grid": "4:1"
       },
       {
         "name": "Iván Romero",
         "number": 9,
         "pos": "F",
-        "grid": "5:1"
+        "grid": "4:2"
       }
     ],
     "substitutes": [
@@ -128,21 +128,15 @@
         "grid": null
       },
       {
-        "name": "M. Santos",
-        "number": 33,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "P. Ratkov",
         "number": 10,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Nacho Pérez",
-        "number": 29,
-        "pos": "D",
+        "name": "Primo",
+        "number": 32,
+        "pos": "G",
         "grid": null
       },
       {
@@ -155,12 +149,6 @@
         "name": "Yanis Musuayi",
         "number": 11,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Víctor García",
-        "number": 17,
-        "pos": "D",
         "grid": null
       },
       {
@@ -191,6 +179,12 @@
         "name": "E. Bardeli",
         "number": 18,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Tape",
+        "number": 16,
+        "pos": "D",
         "grid": null
       }
     ]

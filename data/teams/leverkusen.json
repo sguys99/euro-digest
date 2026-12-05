@@ -12,12 +12,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-29T18:30:00.000Z"
+    "updated": "2026-12-05T14:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Patrik Schick",
-      "goals": 10,
+      "goals": 13,
       "assists": 2
     },
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340521514",
-    "kickoff": "2026-11-29T18:30:00.000Z",
+    "match": "hl-1340530875",
+    "kickoff": "2026-12-05T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "borussia-dortmund",
+    "side": "home",
+    "opponent": "borussia-monchengladbach",
     "startXI": [
       {
         "name": "M. Flekken",
@@ -66,8 +66,8 @@
         "grid": "2:1"
       },
       {
-        "name": "F. Medina",
-        "number": 2,
+        "name": "L. Badé",
+        "number": 5,
         "pos": "D",
         "grid": "2:2"
       },
@@ -84,14 +84,14 @@
         "grid": "2:4"
       },
       {
-        "name": "Aleix García",
-        "number": 24,
+        "name": "M. Tillman",
+        "number": 10,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "E. Fernández",
-        "number": 6,
+        "name": "Aleix García",
+        "number": 24,
         "pos": "M",
         "grid": "3:2"
       },
@@ -108,34 +108,22 @@
         "grid": "4:2"
       },
       {
-        "name": "N. Tella",
-        "number": 23,
+        "name": "M. Diaby",
+        "number": 19,
         "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "P. Schick",
-        "number": 14,
+        "name": "Christian Kofane",
+        "number": 35,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "G. Doué",
-        "number": 20,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "J. Hofmann",
-        "number": 7,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Christian Kofane",
-        "number": 35,
+        "name": "P. Schick",
+        "number": 14,
         "pos": "F",
         "grid": null
       },
@@ -146,21 +134,21 @@
         "grid": null
       },
       {
-        "name": "M. Tillman",
-        "number": 10,
+        "name": "J. Hofmann",
+        "number": 7,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "M. Diaby",
-        "number": 19,
-        "pos": "F",
+        "name": "E. Fernández",
+        "number": 6,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "M. Culbreath",
-        "number": 42,
-        "pos": "M",
+        "name": "G. Doué",
+        "number": 20,
+        "pos": "D",
         "grid": null
       },
       {
@@ -170,8 +158,20 @@
         "grid": null
       },
       {
-        "name": "L. Badé",
-        "number": 5,
+        "name": "E. Ben Seghir",
+        "number": 29,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "N. Tella",
+        "number": 23,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Lucas Vázquez",
+        "number": 17,
         "pos": "D",
         "grid": null
       }

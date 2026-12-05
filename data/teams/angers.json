@@ -12,12 +12,12 @@
   "formation": {
     "shape": "5-3-2",
     "source": "api",
-    "updated": "2026-11-28T16:15:00.000Z"
+    "updated": "2026-12-05T19:45:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Amine El Ouazzani",
-      "goals": 4,
+      "goals": 5,
       "assists": 1
     },
     {
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "5-3-2",
-    "match": "hl-1321457412",
-    "kickoff": "2026-11-28T16:15:00.000Z",
+    "match": "hl-1321467624",
+    "kickoff": "2026-12-05T19:45:00.000Z",
     "comp": "LIGUE1",
-    "side": "home",
-    "opponent": "lens",
+    "side": "away",
+    "opponent": "monaco",
     "startXI": [
       {
         "name": "Anthony Lopes",
@@ -61,8 +61,8 @@
         "grid": "2:1"
       },
       {
-        "name": "J. Lefort",
-        "number": 21,
+        "name": "M. Gernigon",
+        "number": 34,
         "pos": "D",
         "grid": "2:2"
       },
@@ -85,8 +85,8 @@
         "grid": "2:5"
       },
       {
-        "name": "B. van den Boomen",
-        "number": 8,
+        "name": "Y. Belkhdim",
+        "number": 14,
         "pos": "M",
         "grid": "3:1"
       },
@@ -97,20 +97,20 @@
         "grid": "3:2"
       },
       {
-        "name": "Y. Belkhdim",
-        "number": 14,
+        "name": "B. van den Boomen",
+        "number": 8,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "P. Peter",
-        "number": 9,
+        "name": "A. El Ouazzani",
+        "number": 19,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "A. El Ouazzani",
-        "number": 19,
+        "name": "A. Sbaï",
+        "number": 10,
         "pos": "F",
         "grid": "4:2"
       }
@@ -129,9 +129,15 @@
         "grid": null
       },
       {
-        "name": "M. Gernigon",
-        "number": 34,
-        "pos": "D",
+        "name": "A. Bermont",
+        "number": 26,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Djibirin Harouna",
+        "number": 11,
+        "pos": "F",
         "grid": null
       },
       {
@@ -147,26 +153,20 @@
         "grid": null
       },
       {
+        "name": "P. Peter",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "Oumar Pona",
         "number": 40,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "A. Sbaï",
-        "number": 10,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Djibirin Harouna",
-        "number": 11,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Mamadou Diallo",
-        "number": 35,
+        "name": "U. Simbakoli",
+        "number": 7,
         "pos": "F",
         "grid": null
       }

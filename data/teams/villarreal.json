@@ -14,23 +14,23 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-11-29T17:30:00.000Z"
+    "updated": "2026-12-05T17:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Georges Mikautadze",
-      "goals": 5,
+      "goals": 6,
       "assists": 1
     },
     {
       "name": "Pape Gueye",
       "goals": 3,
-      "assists": null
+      "assists": 1
     },
     {
       "name": "Alberto Moleiro",
       "goals": 2,
-      "assists": 5
+      "assists": 6
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1336465648",
-    "kickoff": "2026-11-29T17:30:00.000Z",
+    "match": "hl-1336480966",
+    "kickoff": "2026-12-05T17:30:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "celta-vigo",
+    "side": "home",
+    "opponent": "real-sociedad",
     "startXI": [
       {
         "name": "P. Gulácsi",
@@ -68,14 +68,14 @@
         "grid": "2:1"
       },
       {
-        "name": "Renato Veiga",
-        "number": 12,
+        "name": "Logan Costa",
+        "number": 2,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "Logan Costa",
-        "number": 2,
+        "name": "S. Mouriño",
+        "number": 15,
         "pos": "D",
         "grid": "2:3"
       },
@@ -86,8 +86,8 @@
         "grid": "2:4"
       },
       {
-        "name": "Santi Comesaña",
-        "number": 14,
+        "name": "Alberto Moleiro",
+        "number": 10,
         "pos": "M",
         "grid": "3:1"
       },
@@ -110,35 +110,29 @@
         "grid": "3:4"
       },
       {
-        "name": "T. Oluwaseyi",
-        "number": 21,
+        "name": "G. Mikautadze",
+        "number": 9,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "G. Mikautadze",
-        "number": 9,
+        "name": "T. Oluwaseyi",
+        "number": 21,
         "pos": "F",
         "grid": "4:2"
       }
     ],
     "substitutes": [
       {
-        "name": "Sergio Barrera Martín",
-        "number": 38,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "César Bonafé",
-        "number": 32,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "Sergi Cardona",
         "number": 23,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Santi Comesaña",
+        "number": 14,
+        "pos": "M",
         "grid": null
       },
       {
@@ -148,9 +142,9 @@
         "grid": null
       },
       {
-        "name": "Alberto Moleiro",
-        "number": 10,
-        "pos": "M",
+        "name": "Luíz Júnior",
+        "number": 1,
+        "pos": "G",
         "grid": null
       },
       {
@@ -160,8 +154,8 @@
         "grid": null
       },
       {
-        "name": "S. Mouriño",
-        "number": 15,
+        "name": "Pau Navarro",
+        "number": 6,
         "pos": "D",
         "grid": null
       },
@@ -172,9 +166,9 @@
         "grid": null
       },
       {
-        "name": "Luíz Júnior",
-        "number": 1,
-        "pos": "G",
+        "name": "Ayoze Pérez",
+        "number": 22,
+        "pos": "F",
         "grid": null
       },
       {
@@ -184,9 +178,9 @@
         "grid": null
       },
       {
-        "name": "Ayoze Pérez",
-        "number": 22,
-        "pos": "F",
+        "name": "C. Bonafe",
+        "number": 32,
+        "pos": "D",
         "grid": null
       }
     ]

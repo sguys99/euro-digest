@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-02T20:15:00.000Z"
+    "updated": "2026-12-05T15:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "name": "Alysson",
-      "goals": 3,
+      "goals": 4,
       "assists": null
     },
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325422221",
-    "kickoff": "2026-12-02T20:15:00.000Z",
+    "match": "hl-1325430731",
+    "kickoff": "2026-12-05T15:00:00.000Z",
     "comp": "EPL",
     "side": "home",
-    "opponent": "everton",
+    "opponent": "crystal-palace",
     "startXI": [
       {
         "name": "Z. Suzuki",
@@ -92,8 +92,8 @@
         "grid": "3:1"
       },
       {
-        "name": "B. Kamara",
-        "number": 8,
+        "name": "T. Harwood-Bellis",
+        "number": 4,
         "pos": "M",
         "grid": "3:2"
       },
@@ -104,14 +104,14 @@
         "grid": "4:1"
       },
       {
-        "name": "J.  McGinn",
-        "number": 7,
+        "name": "E. Buendía",
+        "number": 10,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "Alysson Edward",
-        "number": 47,
+        "name": "J.  McGinn",
+        "number": 7,
         "pos": "M",
         "grid": "4:3"
       },
@@ -124,9 +124,9 @@
     ],
     "substitutes": [
       {
-        "name": "L. Goretzka",
-        "number": 27,
-        "pos": "M",
+        "name": "Brian Madjo",
+        "number": 39,
+        "pos": "F",
         "grid": null
       },
       {
@@ -136,38 +136,20 @@
         "grid": null
       },
       {
-        "name": "Brian Madjo",
-        "number": 39,
+        "name": "Alysson Edward",
+        "number": 47,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "George Hemmings",
-        "number": 53,
+        "name": "L. Goretzka",
+        "number": 27,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "M. Bizot",
-        "number": 40,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "T. Harwood-Bellis",
-        "number": 4,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "T. Mings",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "E. Buendía",
-        "number": 10,
+        "name": "B. Kamara",
+        "number": 8,
         "pos": "M",
         "grid": null
       },
@@ -175,6 +157,24 @@
         "name": "R. Barkley",
         "number": 6,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Cissé",
+        "number": 48,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Wan-Bissaka",
+        "number": 29,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Bizot",
+        "number": 40,
+        "pos": "G",
         "grid": null
       }
     ]

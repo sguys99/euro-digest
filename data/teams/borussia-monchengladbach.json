@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-27T19:30:00.000Z"
+    "updated": "2026-12-05T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -21,12 +21,12 @@
       "assists": 1
     },
     {
-      "name": "Franck Honorat",
-      "goals": 2,
+      "name": "Wael Mohya",
+      "goals": 3,
       "assists": 2
     },
     {
-      "name": "Wael Mohya",
+      "name": "Franck Honorat",
       "goals": 2,
       "assists": 2
     }
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1340527471",
-    "kickoff": "2026-11-27T19:30:00.000Z",
+    "match": "hl-1340530875",
+    "kickoff": "2026-12-05T14:30:00.000Z",
     "comp": "BUNDESLIGA",
     "side": "away",
-    "opponent": "werder-bremen",
+    "opponent": "leverkusen",
     "startXI": [
       {
         "name": "D. Batz",
@@ -125,8 +125,14 @@
     ],
     "substitutes": [
       {
-        "name": "F. Fleck",
-        "number": 27,
+        "name": "K. Stöger",
+        "number": 7,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "H. Bolin",
+        "number": 38,
         "pos": "M",
         "grid": null
       },
@@ -170,12 +176,6 @@
         "name": "M. Nicolas",
         "number": 1,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "K. Stöger",
-        "number": 7,
-        "pos": "M",
         "grid": null
       }
     ]

@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-28T14:00:00.000Z"
+    "updated": "2026-12-05T17:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -26,9 +26,9 @@
       "assists": 1
     },
     {
-      "name": "Giorgi Kvernadze",
-      "goals": 3,
-      "assists": 4
+      "name": "Tomáš Bobček",
+      "goals": 4,
+      "assists": 1
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1319229494",
-    "kickoff": "2026-11-28T14:00:00.000Z",
+    "match": "hl-1319238004",
+    "kickoff": "2026-12-05T17:00:00.000Z",
     "comp": "SERIEA",
     "side": "home",
-    "opponent": "parma",
+    "opponent": "inter",
     "startXI": [
       {
         "name": "L. Palmisani",
@@ -72,8 +72,8 @@
         "grid": "2:2"
       },
       {
-        "name": "G. Calvani",
-        "number": 3,
+        "name": "G. Cittadini",
+        "number": 2,
         "pos": "D",
         "grid": "2:3"
       },
@@ -84,20 +84,20 @@
         "grid": "2:4"
       },
       {
-        "name": "P. Masini",
-        "number": 73,
+        "name": "G. Calò",
+        "number": 14,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "G. Calò",
-        "number": 14,
+        "name": "P. Masini",
+        "number": 73,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "G. Kvernadze",
-        "number": 17,
+        "name": "A. Zerbin",
+        "number": 24,
         "pos": "M",
         "grid": "4:1"
       },
@@ -122,57 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "A. Terzić",
-        "number": 71,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "E. Tchato",
-        "number": 90,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Raimondo",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "M. Pisseri",
-        "number": 12,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "K. Akpoguma",
-        "number": 25,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Zerbin",
-        "number": 24,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "G. Cittadini",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "Matteo Cichella",
         "number": 16,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "W. Amey",
-        "number": 5,
-        "pos": "D",
         "grid": null
       },
       {
@@ -182,9 +134,9 @@
         "grid": null
       },
       {
-        "name": "A. El Azzouzi",
-        "number": 34,
-        "pos": "M",
+        "name": "W. Amey",
+        "number": 5,
+        "pos": "D",
         "grid": null
       },
       {
@@ -209,6 +161,42 @@
         "name": "L. Hasa",
         "number": 70,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Pisseri",
+        "number": 12,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "A. Raimondo",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "E. Tchato",
+        "number": 90,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Terzić",
+        "number": 71,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "K. Akpoguma",
+        "number": 25,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "G. Calvani",
+        "number": 3,
+        "pos": "D",
         "grid": null
       }
     ]

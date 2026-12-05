@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-29T14:30:00.000Z"
+    "updated": "2026-12-05T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340524067",
-    "kickoff": "2026-11-29T14:30:00.000Z",
+    "match": "hl-1340531726",
+    "kickoff": "2026-12-05T14:30:00.000Z",
     "comp": "BUNDESLIGA",
     "side": "home",
-    "opponent": "rb-leipzig",
+    "opponent": "hoffenheim",
     "startXI": [
       {
         "name": "M. Backhaus",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "P. Treu",
-        "number": 29,
+        "name": "J. Makengo",
+        "number": 33,
         "pos": "D",
         "grid": "2:1"
       },
@@ -78,8 +78,8 @@
         "grid": "2:3"
       },
       {
-        "name": "L. Kübler",
-        "number": 17,
+        "name": "P. Treu",
+        "number": 29,
         "pos": "D",
         "grid": "2:4"
       },
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "D. Scherhant",
-        "number": 7,
+        "name": "V. Grifo",
+        "number": 32,
         "pos": "M",
         "grid": "4:1"
       },
@@ -108,8 +108,8 @@
         "grid": "4:2"
       },
       {
-        "name": "J. Beste",
-        "number": 19,
+        "name": "Cyriaque Kalou Irié",
+        "number": 22,
         "pos": "M",
         "grid": "4:3"
       },
@@ -128,12 +128,6 @@
         "grid": null
       },
       {
-        "name": "V. Grifo",
-        "number": 32,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "C. Günter",
         "number": 30,
         "pos": "D",
@@ -146,14 +140,8 @@
         "grid": null
       },
       {
-        "name": "Cyriaque Kalou Irié",
-        "number": 22,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Jung",
-        "number": 5,
+        "name": "L. Kübler",
+        "number": 17,
         "pos": "D",
         "grid": null
       },
@@ -161,6 +149,12 @@
         "name": "F. Müller",
         "number": 21,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "P. Osterhage",
+        "number": 6,
+        "pos": "M",
         "grid": null
       },
       {
@@ -173,6 +167,12 @@
         "name": "R. Yamamoto",
         "number": 20,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Berkay Yilmaz",
+        "number": 27,
+        "pos": "D",
         "grid": null
       }
     ]

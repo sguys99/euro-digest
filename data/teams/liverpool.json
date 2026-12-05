@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-02T19:30:00.000Z"
+    "updated": "2026-12-05T12:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325427327",
-    "kickoff": "2026-12-02T19:30:00.000Z",
+    "match": "hl-1325433284",
+    "kickoff": "2026-12-05T12:30:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "sunderland",
+    "side": "away",
+    "opponent": "chelsea",
     "startXI": [
       {
         "name": "Alisson Becker",
@@ -62,8 +62,8 @@
         "grid": "1:1"
       },
       {
-        "name": "K. Tsimikas",
-        "number": 21,
+        "name": "M. Kerkez",
+        "number": 6,
         "pos": "D",
         "grid": "2:1"
       },
@@ -86,8 +86,8 @@
         "grid": "2:4"
       },
       {
-        "name": "T. Nyoni",
-        "number": 42,
+        "name": "A. Mac Allister",
+        "number": 10,
         "pos": "M",
         "grid": "3:1"
       },
@@ -98,8 +98,8 @@
         "grid": "3:2"
       },
       {
-        "name": "R. Ngumoha",
-        "number": 73,
+        "name": "B. Barcola",
+        "number": 29,
         "pos": "M",
         "grid": "4:1"
       },
@@ -124,21 +124,33 @@
     ],
     "substitutes": [
       {
-        "name": "J. McConnell",
-        "number": 53,
+        "name": "J. Gomez",
+        "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "K. Tsimikas",
+        "number": 21,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "T. Nyoni",
+        "number": 42,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "G. Mamardashvili",
-        "number": 25,
-        "pos": "G",
+        "name": "L. Chambers",
+        "number": 44,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "B. Barcola",
-        "number": 29,
-        "pos": "F",
+        "name": "J. McConnell",
+        "number": 53,
+        "pos": "M",
         "grid": null
       },
       {
@@ -148,33 +160,21 @@
         "grid": null
       },
       {
-        "name": "J. Frimpong",
-        "number": 30,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "J. Gomez",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "M. Kerkez",
-        "number": 6,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "L. Koumas",
         "number": 67,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "A. Mac Allister",
-        "number": 10,
-        "pos": "M",
+        "name": "G. Mamardashvili",
+        "number": 25,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "R. Ngumoha",
+        "number": 73,
+        "pos": "F",
         "grid": null
       }
     ]

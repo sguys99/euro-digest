@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-28T13:00:00.000Z"
+    "updated": "2026-12-05T15:15:00.000Z"
   },
   "topPlayers": [
     {
@@ -22,12 +22,12 @@
     },
     {
       "name": "Jorge de Frutos",
-      "goals": 3,
+      "goals": 4,
       "assists": 2
     },
     {
       "name": "Álvaro García",
-      "goals": 3,
+      "goals": 4,
       "assists": 2
     }
   ],
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1336464797",
-    "kickoff": "2026-11-28T13:00:00.000Z",
+    "match": "hl-1336479264",
+    "kickoff": "2026-12-05T15:15:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "real-betis",
+    "side": "home",
+    "opponent": "levante",
     "startXI": [
       {
         "name": "E. Audero",
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "Isi Palazón",
-        "number": 7,
+        "name": "Pedro Díaz",
+        "number": 4,
         "pos": "M",
         "grid": "3:3"
       },
@@ -108,14 +108,14 @@
         "grid": "4:1"
       },
       {
-        "name": "Sergio Camello",
-        "number": 10,
+        "name": "Jorge de Frutos",
+        "number": 19,
         "pos": "F",
         "grid": "4:2"
       },
       {
-        "name": "Jorge de Frutos",
-        "number": 19,
+        "name": "Isi Palazón",
+        "number": 7,
         "pos": "F",
         "grid": "4:3"
       }
@@ -134,9 +134,9 @@
         "grid": null
       },
       {
-        "name": "Pedro Díaz",
-        "number": 4,
-        "pos": "M",
+        "name": "Pelayo Fernández",
+        "number": 22,
+        "pos": "D",
         "grid": null
       },
       {
@@ -155,12 +155,6 @@
         "name": "Fran Pérez",
         "number": 21,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Mujaid Sadick",
-        "number": 15,
-        "pos": "D",
         "grid": null
       },
       {

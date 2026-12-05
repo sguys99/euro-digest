@@ -14,7 +14,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-28T16:15:00.000Z"
+    "updated": "2026-12-05T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1321457412",
-    "kickoff": "2026-11-28T16:15:00.000Z",
+    "match": "hl-1321465071",
+    "kickoff": "2026-12-05T19:45:00.000Z",
     "comp": "LIGUE1",
-    "side": "away",
-    "opponent": "angers",
+    "side": "home",
+    "opponent": "le-havre",
     "startXI": [
       {
         "name": "R. Risser",
@@ -68,8 +68,8 @@
         "grid": "2:1"
       },
       {
-        "name": "S. Baidoo",
-        "number": 6,
+        "name": "I. Ganiou",
+        "number": 25,
         "pos": "D",
         "grid": "2:2"
       },
@@ -92,8 +92,8 @@
         "grid": "3:2"
       },
       {
-        "name": "M. Cuisance",
-        "number": 27,
+        "name": "Y. Titraoui",
+        "number": 8,
         "pos": "M",
         "grid": "3:3"
       },
@@ -104,25 +104,31 @@
         "grid": "3:4"
       },
       {
-        "name": "A. Sima",
-        "number": 19,
+        "name": "M. Soares",
+        "number": 38,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "M. Soares",
-        "number": 38,
+        "name": "F. Thauvin",
+        "number": 10,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "F. Thauvin",
-        "number": 10,
+        "name": "A. Sima",
+        "number": 19,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
+      {
+        "name": "J. Gradit",
+        "number": 24,
+        "pos": "D",
+        "grid": null
+      },
       {
         "name": "F. Ivanović",
         "number": 29,
@@ -142,38 +148,32 @@
         "grid": null
       },
       {
-        "name": "F. Sotoca",
-        "number": 7,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Y. Titraoui",
-        "number": 8,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "J. Gradit",
-        "number": 24,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "M. Gorgelin",
         "number": 16,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "I. Ganiou",
-        "number": 25,
+        "name": "R. Aguilar",
+        "number": 2,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "F. Sotoca",
+        "number": 7,
+        "pos": "F",
         "grid": null
       },
       {
         "name": "A. Bulatović",
         "number": 5,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Cuisance",
+        "number": 27,
         "pos": "M",
         "grid": null
       }

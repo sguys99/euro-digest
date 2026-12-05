@@ -12,9 +12,14 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-28T19:45:00.000Z"
+    "updated": "2026-12-05T19:45:00.000Z"
   },
   "topPlayers": [
+    {
+      "name": "Mamadou Koné",
+      "goals": 3,
+      "assists": 1
+    },
     {
       "name": "Jean-Victor Makengo",
       "goals": 2,
@@ -37,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1321463369",
-    "kickoff": "2026-11-28T19:45:00.000Z",
+    "match": "hl-1321470177",
+    "kickoff": "2026-12-05T19:45:00.000Z",
     "comp": "LIGUE1",
     "side": "away",
-    "opponent": "paris-saint-germain",
+    "opponent": "strasbourg",
     "startXI": [
       {
         "name": "Y. Mvogo",
@@ -50,8 +55,8 @@
         "grid": "1:1"
       },
       {
-        "name": "N. Obaretin",
-        "number": 55,
+        "name": "S. Touré",
+        "number": 95,
         "pos": "D",
         "grid": "2:1"
       },
@@ -62,14 +67,14 @@
         "grid": "2:2"
       },
       {
-        "name": "N. Adjei",
-        "number": 32,
+        "name": "S. Kuzmić",
+        "number": 30,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "K. Kouassi",
-        "number": 43,
+        "name": "D. Sylla",
+        "number": 20,
         "pos": "M",
         "grid": "3:1"
       },
@@ -86,8 +91,8 @@
         "grid": "3:3"
       },
       {
-        "name": "D. Sylla",
-        "number": 20,
+        "name": "T. Le Bris",
+        "number": 11,
         "pos": "M",
         "grid": "3:4"
       },
@@ -112,20 +117,26 @@
     ],
     "substitutes": [
       {
-        "name": "N. Mbamba",
-        "number": 72,
+        "name": "N. Adjei",
+        "number": 32,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Tosin",
+        "number": 15,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "G. Bernardeau",
+        "number": 33,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "T. Le Bris",
-        "number": 11,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "S. Kuzmić",
-        "number": 30,
+        "name": "A. Georgen",
+        "number": 2,
         "pos": "D",
         "grid": null
       },
@@ -136,33 +147,27 @@
         "grid": null
       },
       {
-        "name": "A. Georgen",
-        "number": 2,
+        "name": "K. Kouassi",
+        "number": 43,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "G. Bernardeau",
-        "number": 33,
+        "name": "N. Mbamba",
+        "number": 72,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "I. Baldé",
-        "number": 18,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Tosin",
-        "number": 15,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "F. Mendy",
-        "number": 5,
+        "name": "N. Obaretin",
+        "number": 55,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "I. Jensen",
+        "number": 10,
+        "pos": "F",
         "grid": null
       }
     ]

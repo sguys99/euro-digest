@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-27T19:30:00.000Z"
+    "updated": "2026-12-05T17:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340527471",
-    "kickoff": "2026-11-27T19:30:00.000Z",
+    "match": "hl-1340532577",
+    "kickoff": "2026-12-05T17:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "borussia-monchengladbach",
+    "side": "away",
+    "opponent": "eintracht-frankfurt",
     "startXI": [
       {
         "name": "K. Hein",
@@ -78,8 +78,8 @@
         "grid": "2:3"
       },
       {
-        "name": "Arthur",
-        "number": 13,
+        "name": "Mick Schmetgens",
+        "number": 33,
         "pos": "D",
         "grid": "2:4"
       },
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "P. Erevbenagie",
-        "number": 38,
+        "name": "E. Dinkçi",
+        "number": 18,
         "pos": "M",
         "grid": "4:1"
       },
@@ -108,8 +108,8 @@
         "grid": "4:2"
       },
       {
-        "name": "E. Dinkçi",
-        "number": 18,
+        "name": "M. Weiser",
+        "number": 8,
         "pos": "M",
         "grid": "4:3"
       },
@@ -122,8 +122,38 @@
     ],
     "substitutes": [
       {
+        "name": "M. Grüll",
+        "number": 17,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "C. Itten",
+        "number": 26,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "S. Lynen",
         "number": 14,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Schlager",
+        "number": 30,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Dariusz Stalmach",
+        "number": 23,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "S. Alvero",
+        "number": 28,
         "pos": "M",
         "grid": null
       },
@@ -134,45 +164,9 @@
         "grid": null
       },
       {
-        "name": "M. Weiser",
-        "number": 8,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "C. Itten",
-        "number": 26,
+        "name": "P. Erevbenagie",
+        "number": 38,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Schlager",
-        "number": 30,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Mick Schmetgens",
-        "number": 33,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "D. Soylu",
-        "number": 34,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Dariusz Stalmach",
-        "number": 23,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "N. Stark",
-        "number": 4,
-        "pos": "D",
         "grid": null
       }
     ]

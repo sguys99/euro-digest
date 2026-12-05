@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-02T20:15:00.000Z"
+    "updated": "2026-12-05T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -26,9 +26,9 @@
       "assists": null
     },
     {
-      "name": "Vitaly Janelt",
+      "name": "Thiago",
       "goals": 3,
-      "assists": null
+      "assists": 2
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325423923",
-    "kickoff": "2026-12-02T20:15:00.000Z",
+    "match": "hl-1325432433",
+    "kickoff": "2026-12-05T20:00:00.000Z",
     "comp": "EPL",
     "side": "home",
-    "opponent": "arsenal",
+    "opponent": "manchester-city",
     "startXI": [
       {
         "name": "C. Kelleher",
@@ -98,8 +98,8 @@
         "grid": "3:2"
       },
       {
-        "name": "K. Schade",
-        "number": 7,
+        "name": "J. Anthony",
+        "number": 19,
         "pos": "M",
         "grid": "4:1"
       },
@@ -116,13 +116,49 @@
         "grid": "4:3"
       },
       {
-        "name": "J. Anthony",
-        "number": 19,
+        "name": "Thiago",
+        "number": 9,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
+      {
+        "name": "Gustavo Gomes",
+        "number": 39,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Fábio Carvalho",
+        "number": 14,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Dasilva",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Jensen",
+        "number": 8,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "K. Schade",
+        "number": 7,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Y. Yarmolyuk",
+        "number": 6,
+        "pos": "M",
+        "grid": null
+      },
       {
         "name": "Jannik Schuster",
         "number": 44,
@@ -136,45 +172,9 @@
         "grid": null
       },
       {
-        "name": "B. Fredrick",
-        "number": 48,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Y. Yarmolyuk",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Jensen",
-        "number": 8,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "J. Dasilva",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Fábio Carvalho",
-        "number": 14,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "H. Valdimarsson",
         "number": 12,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Gustavo Gomes",
-        "number": 39,
-        "pos": "F",
         "grid": null
       }
     ]

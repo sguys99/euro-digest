@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-02T19:30:00.000Z"
+    "updated": "2026-12-05T12:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -26,9 +26,9 @@
       "assists": 2
     },
     {
-      "name": "Cole Palmer",
-      "goals": 3,
-      "assists": 3
+      "name": "Emanuel Emegha",
+      "goals": 4,
+      "assists": null
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325424774",
-    "kickoff": "2026-12-02T19:30:00.000Z",
+    "match": "hl-1325433284",
+    "kickoff": "2026-12-05T12:30:00.000Z",
     "comp": "EPL",
     "side": "home",
-    "opponent": "crystal-palace",
+    "opponent": "liverpool",
     "startXI": [
       {
         "name": "E. Martínez",
@@ -72,20 +72,20 @@
         "grid": "2:2"
       },
       {
-        "name": "M. Caicedo",
-        "number": 25,
+        "name": "Joshua Kofi Acheampong",
+        "number": 34,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "M. Gusto",
-        "number": 27,
+        "name": "M. Palestra",
+        "number": 2,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "J. Henderson",
-        "number": 14,
+        "name": "M. Caicedo",
+        "number": 25,
         "pos": "M",
         "grid": "3:1"
       },
@@ -114,16 +114,28 @@
         "grid": "4:3"
       },
       {
-        "name": "E. Emegha",
-        "number": 22,
+        "name": "D. Welbeck",
+        "number": 18,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "D. Welbeck",
-        "number": 18,
+        "name": "Estêvão",
+        "number": 41,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Bynoe-Gittens",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "E. Emegha",
+        "number": 22,
         "pos": "F",
         "grid": null
       },
@@ -134,27 +146,9 @@
         "grid": null
       },
       {
-        "name": "Estêvão",
-        "number": 41,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "M. Nicoll-Jazuli",
-        "number": 32,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "V. Barco",
-        "number": 4,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Palestra",
-        "number": 2,
-        "pos": "D",
+        "name": "M. Penders",
+        "number": 39,
+        "pos": "G",
         "grid": null
       },
       {
@@ -164,15 +158,21 @@
         "grid": null
       },
       {
-        "name": "M. Penders",
-        "number": 39,
-        "pos": "G",
+        "name": "M. Gusto",
+        "number": 27,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "Joshua Kofi Acheampong",
-        "number": 34,
-        "pos": "D",
+        "name": "V. Barco",
+        "number": 4,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Henderson",
+        "number": 14,
+        "pos": "M",
         "grid": null
       }
     ]

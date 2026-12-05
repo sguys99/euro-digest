@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-28T19:45:00.000Z"
+    "updated": "2026-12-05T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1321459965",
-    "kickoff": "2026-11-28T19:45:00.000Z",
+    "match": "hl-1321470177",
+    "kickoff": "2026-12-05T19:45:00.000Z",
     "comp": "LIGUE1",
-    "side": "away",
-    "opponent": "le-havre",
+    "side": "home",
+    "opponent": "lorient",
     "startXI": [
       {
         "name": "F. Jörgensen",
@@ -72,14 +72,14 @@
         "grid": "2:2"
       },
       {
-        "name": "I. Doukouré",
-        "number": 6,
+        "name": "L. Høgsberg",
+        "number": 24,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "L. Høgsberg",
-        "number": 24,
+        "name": "Tyrese Noubissie",
+        "number": 28,
         "pos": "D",
         "grid": "2:4"
       },
@@ -122,9 +122,21 @@
     ],
     "substitutes": [
       {
+        "name": "G. Reyna",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "M. Piekutowski",
         "number": 12,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "M. Oyedele",
+        "number": 8,
+        "pos": "M",
         "grid": null
       },
       {
@@ -134,9 +146,9 @@
         "grid": null
       },
       {
-        "name": "Tyrese Noubissie",
-        "number": 28,
-        "pos": "M",
+        "name": "J. Mitchell",
+        "number": 4,
+        "pos": "D",
         "grid": null
       },
       {
@@ -146,9 +158,9 @@
         "grid": null
       },
       {
-        "name": "O. Kellyman",
-        "number": 26,
-        "pos": "M",
+        "name": "S. Amo-Ameyaw",
+        "number": 7,
+        "pos": "F",
         "grid": null
       },
       {
@@ -158,20 +170,8 @@
         "grid": null
       },
       {
-        "name": "Y. Becker",
-        "number": 43,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "S. Amo-Ameyaw",
-        "number": 7,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "G. Reyna",
-        "number": 10,
+        "name": "O. Kellyman",
+        "number": 26,
         "pos": "M",
         "grid": null
       }

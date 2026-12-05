@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-27T20:00:00.000Z"
+    "updated": "2026-12-05T13:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -27,7 +27,7 @@
     },
     {
       "name": "Canales",
-      "goals": 2,
+      "goals": 3,
       "assists": 1
     }
   ],
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1336469052",
-    "kickoff": "2026-11-27T20:00:00.000Z",
+    "match": "hl-1336478413",
+    "kickoff": "2026-12-05T13:00:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "levante",
+    "side": "home",
+    "opponent": "deportivo-la-coruna",
     "startXI": [
       {
         "name": "Julen Agirrezabala",
@@ -128,9 +128,9 @@
         "grid": null
       },
       {
-        "name": "Pablo García",
-        "number": 15,
-        "pos": "F",
+        "name": "J. Castellanos",
+        "number": 33,
+        "pos": "M",
         "grid": null
       },
       {

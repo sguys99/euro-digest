@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-29T14:30:00.000Z"
+    "updated": "2026-12-05T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -55,21 +55,21 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340524067",
-    "kickoff": "2026-11-29T14:30:00.000Z",
+    "match": "hl-1340530024",
+    "kickoff": "2026-12-05T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "freiburg",
+    "side": "home",
+    "opponent": "mainz",
     "startXI": [
       {
-        "name": "M. Vandevoordt",
-        "number": 26,
+        "name": "Ø. Nyland",
+        "number": 1,
         "pos": "G",
         "grid": "1:1"
       },
       {
-        "name": "D. Raum",
-        "number": 22,
+        "name": "Max Finkgräfe",
+        "number": 35,
         "pos": "D",
         "grid": "2:1"
       },
@@ -92,20 +92,20 @@
         "grid": "2:4"
       },
       {
-        "name": "E. Banzuzi",
-        "number": 6,
+        "name": "N. Seiwald",
+        "number": 13,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "N. El Aynaoui",
-        "number": 21,
+        "name": "R. Reitz",
+        "number": 20,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "A. Nusa",
-        "number": 7,
+        "name": "T. Gomis",
+        "number": 27,
         "pos": "M",
         "grid": "4:1"
       },
@@ -116,8 +116,8 @@
         "grid": "4:2"
       },
       {
-        "name": "B. Gruda",
-        "number": 10,
+        "name": "A. MaksimoviÄ",
+        "number": 30,
         "pos": "M",
         "grid": "4:3"
       },
@@ -130,45 +130,15 @@
     ],
     "substitutes": [
       {
-        "name": "N. Seiwald",
-        "number": 13,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "R. Reitz",
-        "number": 20,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Ø. Nyland",
-        "number": 1,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "A. MaksimoviÄ",
-        "number": 30,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Koné",
-        "number": 2,
+        "name": "R. Baku",
+        "number": 17,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "T. Gomis",
-        "number": 27,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Max Finkgräfe",
-        "number": 35,
-        "pos": "D",
+        "name": "E. Banzuzi",
+        "number": 6,
+        "pos": "M",
         "grid": null
       },
       {
@@ -178,9 +148,39 @@
         "grid": null
       },
       {
-        "name": "R. Baku",
-        "number": 17,
+        "name": "N. El Aynaoui",
+        "number": 21,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "B. Gruda",
+        "number": 10,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "C. Lukeba",
+        "number": 23,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Nusa",
+        "number": 7,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "D. Raum",
+        "number": 22,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Vandevoordt",
+        "number": 26,
+        "pos": "G",
         "grid": null
       }
     ]

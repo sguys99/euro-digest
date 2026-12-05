@@ -12,18 +12,23 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-29T17:00:00.000Z"
+    "updated": "2026-12-05T14:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Gustavo Varela",
-      "goals": 11,
+      "goals": 12,
       "assists": 1
     },
     {
       "name": "Jay Robinson",
       "goals": 3,
       "assists": 1
+    },
+    {
+      "name": "Ricardo Mangas",
+      "goals": 2,
+      "assists": 3
     }
   ],
   "profile": {
@@ -42,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1319226941",
-    "kickoff": "2026-11-29T17:00:00.000Z",
+    "match": "hl-1319241408",
+    "kickoff": "2026-12-05T14:00:00.000Z",
     "comp": "SERIEA",
-    "side": "away",
-    "opponent": "roma",
+    "side": "home",
+    "opponent": "como",
     "startXI": [
       {
         "name": "D. Thiam",
@@ -55,14 +60,14 @@
         "grid": "1:1"
       },
       {
-        "name": "A. Carboni",
-        "number": 44,
+        "name": "L. Lucchesi",
+        "number": 3,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "S. Goglichidze",
-        "number": 2,
+        "name": "J. Ziółkowski",
+        "number": 4,
         "pos": "D",
         "grid": "2:2"
       },
@@ -117,6 +122,18 @@
     ],
     "substitutes": [
       {
+        "name": "A. Carboni",
+        "number": 44,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Bakoune",
+        "number": 24,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "A. Colpani",
         "number": 28,
         "pos": "M",
@@ -129,8 +146,20 @@
         "grid": null
       },
       {
-        "name": "L. Lucchesi",
-        "number": 3,
+        "name": "M. Folorunsho",
+        "number": 90,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "S. Goglichidze",
+        "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Y. Maye",
+        "number": 5,
         "pos": "D",
         "grid": null
       },
@@ -168,30 +197,6 @@
         "name": "E. Zeballos",
         "number": 22,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "J. Ziółkowski",
-        "number": 4,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "E. Akinsanmiro",
-        "number": 14,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "V. Antov",
-        "number": 6,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Bakoune",
-        "number": 24,
-        "pos": "D",
         "grid": null
       }
     ]

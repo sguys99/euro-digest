@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "since": "2026-10-19",
-  "generatedAt": "2026-12-04T22:16:04.850Z",
+  "generatedAt": "2026-12-05T22:17:00.540Z",
   "players": [
     {
       "slug": "kim-ji-soo",
@@ -18,6 +18,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-560677",
+          "comp": "EPL",
+          "kickoff": "2026-12-05T20:00:00.000Z",
+          "opponent": {
+            "slug": "manchester-city",
+            "name": "Manchester City"
+          },
+          "home": true,
+          "result": {
+            "for": 1,
+            "against": 1
+          },
+          "status": "absent",
+          "started": false,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-560667",
           "comp": "EPL",
@@ -96,16 +115,16 @@
         }
       ],
       "next": {
-        "matchId": "fd-560677",
+        "matchId": "fd-560691",
         "comp": "EPL",
-        "kickoff": "2026-12-05T20:00:00Z",
+        "kickoff": "2026-12-12T15:00:00Z",
         "opponent": {
-          "slug": "manchester-city",
-          "name": "Manchester City FC"
+          "slug": "fulham",
+          "name": "Fulham FC"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-12-02T22:15:58.234Z"
+      "updatedAt": "2026-12-05T22:17:00.540Z"
     },
     {
       "slug": "park-seung-soo",
@@ -507,8 +526,8 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 5,
-          "minutes": 249,
+          "apps": 6,
+          "minutes": 328,
           "goals": 0,
           "assists": 0
         },
@@ -522,6 +541,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565875",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-12-05T14:30:00.000Z",
+          "opponent": {
+            "slug": "hamburg",
+            "name": "Hamburger SV"
+          },
+          "home": true,
+          "result": {
+            "for": 1,
+            "against": 2
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 79,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-565867",
           "comp": "BUNDESLIGA",
@@ -597,39 +635,19 @@
           "minutes": 16,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "af-1638563",
-          "comp": "OTHER",
-          "leagueRaw": "DFB Pokal",
-          "kickoff": "2026-10-27T19:45:00.000Z",
-          "opponent": {
-            "slug": "koln",
-            "name": "1. FC Köln"
-          },
-          "home": false,
-          "result": {
-            "for": 0,
-            "against": 5
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 75,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565875",
+        "matchId": "fd-565886",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-12-05T14:30:00Z",
+        "kickoff": "2026-12-12T14:30:00Z",
         "opponent": {
-          "slug": "hamburg",
-          "name": "Hamburger SV"
+          "slug": "stuttgart",
+          "name": "VfB Stuttgart"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-11-28T22:17:17.222Z"
+      "updatedAt": "2026-12-05T22:17:00.540Z"
     },
     {
       "slug": "lee-jae-sung",
@@ -639,9 +657,9 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 3,
-          "minutes": 149,
-          "goals": 1,
+          "apps": 4,
+          "minutes": 160,
+          "goals": 2,
           "assists": 0
         },
         {
@@ -654,6 +672,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565879",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-12-05T14:30:00.000Z",
+          "opponent": {
+            "slug": "rb-leipzig",
+            "name": "RB Leipzig"
+          },
+          "home": false,
+          "result": {
+            "for": 3,
+            "against": 1
+          },
+          "status": "sub",
+          "started": false,
+          "minutes": 11,
+          "goals": 1,
+          "assists": 0
+        },
         {
           "matchId": "fd-565867",
           "comp": "BUNDESLIGA",
@@ -729,39 +766,19 @@
           "minutes": 0,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "af-1638560",
-          "comp": "OTHER",
-          "leagueRaw": "DFB Pokal",
-          "kickoff": "2026-10-27T17:00:00.000Z",
-          "opponent": {
-            "slug": null,
-            "name": "VfL Bochum"
-          },
-          "home": false,
-          "result": {
-            "for": 0,
-            "against": 2
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 63,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565879",
+        "matchId": "fd-565889",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-12-05T14:30:00Z",
+        "kickoff": "2026-12-13T14:30:00Z",
         "opponent": {
-          "slug": "rb-leipzig",
-          "name": "RB Leipzig"
+          "slug": "freiburg",
+          "name": "SC Freiburg"
         },
-        "home": false
+        "home": true
       },
-      "updatedAt": "2026-11-28T22:17:17.222Z"
+      "updatedAt": "2026-12-05T22:17:00.540Z"
     },
     {
       "slug": "jens-castrop",
@@ -771,8 +788,8 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 4,
-          "minutes": 171,
+          "apps": 5,
+          "minutes": 261,
           "goals": 0,
           "assists": 0
         },
@@ -786,6 +803,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565877",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-12-05T14:30:00.000Z",
+          "opponent": {
+            "slug": "leverkusen",
+            "name": "Bayer Leverkusen"
+          },
+          "home": false,
+          "result": {
+            "for": 1,
+            "against": 3
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "hl-1402749187",
           "comp": "OTHER",
@@ -862,38 +898,19 @@
           "minutes": 9,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-565839",
-          "comp": "BUNDESLIGA",
-          "kickoff": "2026-10-31T14:30:00.000Z",
-          "opponent": {
-            "slug": "paderborn",
-            "name": "SC Paderborn 07"
-          },
-          "home": true,
-          "result": {
-            "for": 0,
-            "against": 0
-          },
-          "status": "sub",
-          "started": false,
-          "minutes": 13,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565877",
+        "matchId": "fd-565892",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-12-05T14:30:00Z",
+        "kickoff": "2026-12-12T17:30:00Z",
         "opponent": {
-          "slug": "leverkusen",
-          "name": "Bayer 04 Leverkusen"
+          "slug": "eintracht-frankfurt",
+          "name": "Eintracht Frankfurt"
         },
-        "home": false
+        "home": true
       },
-      "updatedAt": "2026-12-01T22:15:21.334Z"
+      "updatedAt": "2026-12-05T22:17:00.540Z"
     },
     {
       "slug": "seol-young-woo",
@@ -903,8 +920,8 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 2,
-          "minutes": 23,
+          "apps": 3,
+          "minutes": 42,
           "goals": 0,
           "assists": 0
         },
@@ -918,6 +935,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565883",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-12-05T14:30:00.000Z",
+          "opponent": {
+            "slug": "koln",
+            "name": "FC Koln"
+          },
+          "home": true,
+          "result": {
+            "for": 2,
+            "against": 0
+          },
+          "status": "sub",
+          "started": false,
+          "minutes": 19,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "hl-1402750038",
           "comp": "OTHER",
@@ -994,38 +1030,19 @@
           "minutes": 0,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-565842",
-          "comp": "BUNDESLIGA",
-          "kickoff": "2026-10-31T14:30:00.000Z",
-          "opponent": {
-            "slug": "freiburg",
-            "name": "SC Freiburg"
-          },
-          "home": true,
-          "result": {
-            "for": 1,
-            "against": 2
-          },
-          "status": "bench",
-          "started": false,
-          "minutes": 0,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565883",
+        "matchId": "fd-565887",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-12-05T14:30:00Z",
+        "kickoff": "2026-12-12T14:30:00Z",
         "opponent": {
-          "slug": "koln",
-          "name": "1. FC Köln"
+          "slug": "borussia-dortmund",
+          "name": "Borussia Dortmund"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-12-02T22:15:58.234Z"
+      "updatedAt": "2026-12-05T22:17:00.540Z"
     },
     {
       "slug": "hwang-hee-chan",

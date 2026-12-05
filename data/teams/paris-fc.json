@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-27T19:45:00.000Z"
+    "updated": "2026-12-05T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1321459114",
-    "kickoff": "2026-11-27T19:45:00.000Z",
+    "match": "hl-1321468475",
+    "kickoff": "2026-12-05T19:45:00.000Z",
     "comp": "LIGUE1",
-    "side": "away",
-    "opponent": "brest",
+    "side": "home",
+    "opponent": "le-mans",
     "startXI": [
       {
         "name": "K. Trapp",
@@ -108,8 +108,8 @@
         "grid": "4:2"
       },
       {
-        "name": "M. Simon",
-        "number": 27,
+        "name": "I. Kebbal",
+        "number": 10,
         "pos": "M",
         "grid": "4:3"
       },
@@ -122,14 +122,8 @@
     ],
     "substitutes": [
       {
-        "name": "I. Kebbal",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "J. Krasso",
-        "number": 11,
+        "name": "M. Simon",
+        "number": 27,
         "pos": "F",
         "grid": null
       },
@@ -140,26 +134,32 @@
         "grid": null
       },
       {
-        "name": "M. Mbow",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "O. Nkambadio",
         "number": 16,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "Otávio",
-        "number": 6,
+        "name": "E. Zabi",
+        "number": 8,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "O. Sissoko",
+        "number": 18,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "M. Mbow",
+        "number": 5,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "E. Zabi",
-        "number": 8,
+        "name": "V. Marchetti",
+        "number": 4,
         "pos": "M",
         "grid": null
       },
@@ -170,9 +170,9 @@
         "grid": null
       },
       {
-        "name": "V. Marchetti",
-        "number": 4,
-        "pos": "M",
+        "name": "Otávio",
+        "number": 6,
+        "pos": "D",
         "grid": null
       }
     ]

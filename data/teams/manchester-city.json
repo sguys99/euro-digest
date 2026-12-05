@@ -14,12 +14,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-02T19:30:00.000Z"
+    "updated": "2026-12-05T20:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Erling Haaland",
-      "goals": 11,
+      "goals": 12,
       "assists": null
     },
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325428178",
-    "kickoff": "2026-12-02T19:30:00.000Z",
+    "match": "hl-1325432433",
+    "kickoff": "2026-12-05T20:00:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "leeds-united",
+    "side": "away",
+    "opponent": "brentford",
     "startXI": [
       {
         "name": "G. Donnarumma",
@@ -62,8 +62,8 @@
         "grid": "1:1"
       },
       {
-        "name": "J. Gvardiol",
-        "number": 24,
+        "name": "N. O&apos;Reilly",
+        "number": 33,
         "pos": "D",
         "grid": "2:1"
       },
@@ -74,8 +74,8 @@
         "grid": "2:2"
       },
       {
-        "name": "A. Khusanov",
-        "number": 45,
+        "name": "Rúben Dias",
+        "number": 3,
         "pos": "D",
         "grid": "2:3"
       },
@@ -86,20 +86,20 @@
         "grid": "2:4"
       },
       {
-        "name": "E. Anderson",
-        "number": 5,
+        "name": "M. Kovačić",
+        "number": 8,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "A. Bouaddi",
-        "number": 32,
+        "name": "E. Anderson",
+        "number": 5,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "J. Doku",
-        "number": 11,
+        "name": "A. Semenyo",
+        "number": 42,
         "pos": "M",
         "grid": "4:1"
       },
@@ -124,18 +124,6 @@
     ],
     "substitutes": [
       {
-        "name": "R. Cherki",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Semenyo",
-        "number": 42,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "Allan",
         "number": 37,
         "pos": "F",
@@ -154,26 +142,38 @@
         "grid": null
       },
       {
-        "name": "Rúben Dias",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "Vitor Nunes",
         "number": 22,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "N. O&apos;Reilly",
-        "number": 33,
+        "name": "J. Gvardiol",
+        "number": 24,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "M. Kovačić",
-        "number": 8,
+        "name": "A. Khusanov",
+        "number": 45,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "R. Cherki",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Doku",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Bouaddi",
+        "number": 32,
         "pos": "M",
         "grid": null
       }

@@ -12,12 +12,12 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-02T19:30:00.000Z"
+    "updated": "2026-12-05T15:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Dominic Calvert-Lewin",
-      "goals": 5,
+      "goals": 7,
       "assists": 2
     },
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1325428178",
-    "kickoff": "2026-12-02T19:30:00.000Z",
+    "match": "hl-1325434986",
+    "kickoff": "2026-12-05T15:00:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "manchester-city",
+    "side": "home",
+    "opponent": "ipswich-town",
     "startXI": [
       {
         "name": "J. Trafford",
@@ -72,14 +72,14 @@
         "grid": "2:2"
       },
       {
-        "name": "J. Rodon",
-        "number": 6,
+        "name": "J. Justin",
+        "number": 24,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "M. Bard",
-        "number": 26,
+        "name": "G. Gudmundsson",
+        "number": 3,
         "pos": "M",
         "grid": "3:1"
       },
@@ -96,8 +96,8 @@
         "grid": "3:3"
       },
       {
-        "name": "J. Justin",
-        "number": 24,
+        "name": "J. Bogle",
+        "number": 2,
         "pos": "M",
         "grid": "3:4"
       },
@@ -122,32 +122,8 @@
     ],
     "substitutes": [
       {
-        "name": "J. Bijol",
-        "number": 15,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "I. Gruev",
-        "number": 44,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Stach",
-        "number": 18,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "D. James",
-        "number": 7,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "H. Wilson",
-        "number": 10,
+        "name": "L. Nmecha",
+        "number": 14,
         "pos": "F",
         "grid": null
       },
@@ -158,21 +134,45 @@
         "grid": null
       },
       {
-        "name": "J. Bahoya",
-        "number": 23,
+        "name": "H. Wilson",
+        "number": 10,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Stach",
+        "number": 18,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "I. Gruev",
+        "number": 44,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Bijol",
+        "number": 15,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "J. Rodon",
+        "number": 6,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Bard",
+        "number": 26,
+        "pos": "D",
         "grid": null
       },
       {
         "name": "M. Zetterer",
         "number": 16,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "L. Nmecha",
-        "number": 14,
-        "pos": "F",
         "grid": null
       }
     ]

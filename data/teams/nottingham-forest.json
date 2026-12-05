@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-02T19:30:00.000Z"
+    "updated": "2026-12-05T17:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1325426476",
-    "kickoff": "2026-12-02T19:30:00.000Z",
+    "match": "hl-1325437539",
+    "kickoff": "2026-12-05T17:30:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "hull-city",
+    "side": "home",
+    "opponent": "brighton",
     "startXI": [
       {
         "name": "M. Sels",
@@ -90,8 +90,8 @@
         "grid": "3:2"
       },
       {
-        "name": "J. McAtee",
-        "number": 24,
+        "name": "R. Yates",
+        "number": 22,
         "pos": "M",
         "grid": "3:3"
       },
@@ -108,31 +108,19 @@
         "grid": "4:1"
       },
       {
-        "name": "Igor Jesus",
-        "number": 11,
+        "name": "D. Ndoye",
+        "number": 14,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "L. Delap",
-        "number": 19,
+        "name": "Igor Jesus",
+        "number": 11,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
-      {
-        "name": "D. Ndoye",
-        "number": 14,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "L. Netz",
-        "number": 25,
-        "pos": "D",
-        "grid": null
-      },
       {
         "name": "C. Wood",
         "number": 9,
@@ -140,20 +128,8 @@
         "grid": null
       },
       {
-        "name": "I. Sangaré",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "O. Aina",
-        "number": 34,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "C. Hudson-Odoi",
-        "number": 7,
+        "name": "A. Kalimuendo",
+        "number": 15,
         "pos": "F",
         "grid": null
       },
@@ -164,14 +140,38 @@
         "grid": null
       },
       {
-        "name": "A. Kalimuendo",
-        "number": 15,
+        "name": "L. Netz",
+        "number": 25,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "O. Aina",
+        "number": 34,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "N. Milenković",
+        "number": 31,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "I. Sangaré",
+        "number": 6,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "C. Hudson-Odoi",
+        "number": 7,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "R. Yates",
-        "number": 22,
+        "name": "Grady Mcdonnell",
+        "number": 49,
         "pos": "M",
         "grid": null
       }

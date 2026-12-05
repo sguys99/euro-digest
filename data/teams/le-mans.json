@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-1-4-2",
     "source": "api",
-    "updated": "2026-11-28T19:45:00.000Z"
+    "updated": "2026-12-05T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-1-4-2",
-    "match": "hl-1321460816",
-    "kickoff": "2026-11-28T19:45:00.000Z",
+    "match": "hl-1321468475",
+    "kickoff": "2026-12-05T19:45:00.000Z",
     "comp": "LIGUE1",
-    "side": "home",
-    "opponent": "lille",
+    "side": "away",
+    "opponent": "paris-fc",
     "startXI": [
       {
         "name": "N. Kocik",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "H. Voyer",
-        "number": 5,
+        "name": "Raúl Torrente",
+        "number": 16,
         "pos": "D",
         "grid": "2:1"
       },
@@ -152,6 +152,12 @@
         "grid": null
       },
       {
+        "name": "H. Voyer",
+        "number": 5,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "Y. Larouci",
         "number": 76,
         "pos": "D",
@@ -167,12 +173,6 @@
         "name": "A. Rabillard",
         "number": 9,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Raúl Torrente",
-        "number": 16,
-        "pos": "D",
         "grid": null
       }
     ]

@@ -10,14 +10,14 @@
     "#FFFFFF"
   ],
   "formation": {
-    "shape": "4-4-2",
+    "shape": "5-3-2",
     "source": "api",
-    "updated": "2026-11-29T15:15:00.000Z"
+    "updated": "2026-12-05T13:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Pierre-Emerick Aubameyang",
-      "goals": 6,
+      "goals": 7,
       "assists": 2
     },
     {
@@ -46,12 +46,12 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "4-4-2",
-    "match": "hl-1336456287",
-    "kickoff": "2026-11-21T13:00:00.000Z",
+    "formation": "5-3-2",
+    "match": "hl-1336478413",
+    "kickoff": "2026-12-05T13:00:00.000Z",
     "comp": "LALIGA",
     "side": "away",
-    "opponent": "alaves",
+    "opponent": "racing-santander",
     "startXI": [
       {
         "name": "Leo Román",
@@ -66,8 +66,8 @@
         "grid": "2:1"
       },
       {
-        "name": "L. Noubi",
-        "number": 4,
+        "name": "J. Giménez",
+        "number": 20,
         "pos": "D",
         "grid": "2:2"
       },
@@ -78,14 +78,20 @@
         "grid": "2:3"
       },
       {
-        "name": "Ximo Navarro",
-        "number": 23,
+        "name": "Adrià Alti",
+        "number": 2,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "Luismi Cruz",
-        "number": 19,
+        "name": "David Mella",
+        "number": 11,
+        "pos": "D",
+        "grid": "2:5"
+      },
+      {
+        "name": "L. Amatucci",
+        "number": 16,
         "pos": "M",
         "grid": "3:1"
       },
@@ -96,16 +102,10 @@
         "grid": "3:2"
       },
       {
-        "name": "Riki Rodríguez",
-        "number": 14,
-        "pos": "M",
-        "grid": "3:3"
-      },
-      {
         "name": "Mario Soriano",
         "number": 21,
         "pos": "M",
-        "grid": "3:4"
+        "grid": "3:3"
       },
       {
         "name": "P. Aubameyang",
@@ -114,23 +114,23 @@
         "grid": "4:1"
       },
       {
-        "name": "Peke",
-        "number": 10,
+        "name": "B. Nsongo",
+        "number": 32,
         "pos": "F",
         "grid": "4:2"
       }
     ],
     "substitutes": [
       {
-        "name": "L. Amatucci",
-        "number": 16,
-        "pos": "M",
+        "name": "Luismi Cruz",
+        "number": 19,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "Noé",
-        "number": 37,
-        "pos": "M",
+        "name": "Z. Eddahchouri",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
@@ -146,9 +146,9 @@
         "grid": null
       },
       {
-        "name": "J. Giménez",
-        "number": 20,
-        "pos": "D",
+        "name": "Peke",
+        "number": 10,
+        "pos": "F",
         "grid": null
       },
       {
@@ -158,21 +158,21 @@
         "grid": null
       },
       {
-        "name": "David Mella",
-        "number": 11,
-        "pos": "F",
+        "name": "Ximo Navarro",
+        "number": 23,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "B. Nsongo",
-        "number": 32,
-        "pos": "F",
+        "name": "L. Noubi",
+        "number": 4,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "Germán Parreño",
-        "number": 1,
-        "pos": "G",
+        "name": "Riki Rodríguez",
+        "number": 14,
+        "pos": "M",
         "grid": null
       },
       {
@@ -188,8 +188,8 @@
         "grid": null
       },
       {
-        "name": "Adrià Alti",
-        "number": 2,
+        "name": "Arnau Comas",
+        "number": 3,
         "pos": "D",
         "grid": null
       }

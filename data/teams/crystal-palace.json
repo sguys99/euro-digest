@@ -12,22 +12,22 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-02T19:30:00.000Z"
+    "updated": "2026-12-05T15:00:00.000Z"
   },
   "topPlayers": [
+    {
+      "name": "Yeremi Pino",
+      "goals": 3,
+      "assists": 2
+    },
     {
       "name": "Jørgen Strand Larsen",
       "goals": 3,
       "assists": 1
     },
     {
-      "name": "Yeremi Pino",
-      "goals": 2,
-      "assists": 1
-    },
-    {
-      "name": "Tyrick Mitchell",
-      "goals": 2,
+      "name": "Jean-Philippe Mateta",
+      "goals": 3,
       "assists": null
     }
   ],
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1325424774",
-    "kickoff": "2026-12-02T19:30:00.000Z",
+    "match": "hl-1325430731",
+    "kickoff": "2026-12-05T15:00:00.000Z",
     "comp": "EPL",
     "side": "away",
-    "opponent": "chelsea",
+    "opponent": "aston-villa",
     "startXI": [
       {
         "name": "D. Henderson",
@@ -60,44 +60,44 @@
         "grid": "1:1"
       },
       {
-        "name": "J. Lerma",
-        "number": 8,
+        "name": "J. Canvot",
+        "number": 6,
         "pos": "D",
         "grid": "2:1"
+      },
+      {
+        "name": "A. Disasi",
+        "number": 5,
+        "pos": "D",
+        "grid": "2:2"
       },
       {
         "name": "C. Richards",
         "number": 26,
         "pos": "D",
-        "grid": "2:2"
-      },
-      {
-        "name": "J. Canvot",
-        "number": 6,
-        "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "T. Mitchell",
-        "number": 3,
+        "name": "B. Chilwell",
+        "number": 33,
         "pos": "M",
         "grid": "3:1"
-      },
-      {
-        "name": "A. Wharton",
-        "number": 20,
-        "pos": "M",
-        "grid": "3:2"
       },
       {
         "name": "D. Kamada",
         "number": 18,
         "pos": "M",
+        "grid": "3:2"
+      },
+      {
+        "name": "A. Wharton",
+        "number": 20,
+        "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "A. Khalaili",
-        "number": 25,
+        "name": "Óscar Mingueza",
+        "number": 30,
         "pos": "M",
         "grid": "3:4"
       },
@@ -108,8 +108,8 @@
         "grid": "4:1"
       },
       {
-        "name": "D. McNeil",
-        "number": 11,
+        "name": "D. Osorio",
+        "number": 24,
         "pos": "M",
         "grid": "4:2"
       },
@@ -122,26 +122,32 @@
     ],
     "substitutes": [
       {
-        "name": "E. Nketiah",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "J. Strand Larsen",
         "number": 22,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "D. Osorio",
-        "number": 24,
-        "pos": "M",
+        "name": "E. Nketiah",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "Q. Timber",
-        "number": 23,
+        "name": "W. Benítez",
+        "number": 44,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "A. Khalaili",
+        "number": 25,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "J. Lerma",
+        "number": 8,
         "pos": "M",
         "grid": null
       },
@@ -152,27 +158,21 @@
         "grid": null
       },
       {
-        "name": "Óscar Mingueza",
-        "number": 30,
-        "pos": "D",
+        "name": "Q. Timber",
+        "number": 23,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "B. Chilwell",
-        "number": 33,
-        "pos": "D",
+        "name": "Z. Gozo",
+        "number": 12,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "H. Ahanor",
-        "number": 21,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "W. Benítez",
-        "number": 44,
-        "pos": "G",
+        "name": "D. McNeil",
+        "number": 11,
+        "pos": "F",
         "grid": null
       }
     ]
