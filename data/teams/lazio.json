@@ -12,13 +12,13 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-28T17:00:00.000Z"
+    "updated": "2026-12-06T14:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Tijjani Noslin",
       "goals": 6,
-      "assists": 4
+      "assists": 5
     },
     {
       "name": "Gustav Isaksen",
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1319232898",
-    "kickoff": "2026-11-28T17:00:00.000Z",
+    "match": "hl-1319240557",
+    "kickoff": "2026-12-06T14:00:00.000Z",
     "comp": "SERIEA",
-    "side": "away",
-    "opponent": "torino",
+    "side": "home",
+    "opponent": "atalanta",
     "startXI": [
       {
         "name": "C. Mandas",
@@ -84,8 +84,8 @@
         "grid": "2:4"
       },
       {
-        "name": "D. Frattesi",
-        "number": 16,
+        "name": "F. Dele-Bashiru",
+        "number": 7,
         "pos": "M",
         "grid": "3:1"
       },
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "F. Dele-Bashiru",
-        "number": 7,
+        "name": "D. Frattesi",
+        "number": 16,
         "pos": "M",
         "grid": "3:3"
       },
@@ -122,15 +122,15 @@
     ],
     "substitutes": [
       {
-        "name": "A. Przyborek",
-        "number": 28,
-        "pos": "M",
+        "name": "F. Serra",
+        "number": 63,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "D. Renzetti",
-        "number": 47,
-        "pos": "G",
+        "name": "Ricardo Bordon",
+        "number": 33,
+        "pos": "D",
         "grid": null
       },
       {
@@ -140,63 +140,9 @@
         "grid": null
       },
       {
-        "name": "F. Serra",
-        "number": 63,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Pinamonti",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "L. Pellegrini",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "E. Motta",
-        "number": 40,
+        "name": "D. Renzetti",
+        "number": 47,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Diogo Leite",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "M. Lazzari",
-        "number": 29,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Guðmundsson",
-        "number": 80,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "V. Farcomeni",
-        "number": 71,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "D. Cataldi",
-        "number": 32,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Ricardo Bordon",
-        "number": 33,
-        "pos": "D",
         "grid": null
       },
       {
@@ -208,6 +154,54 @@
       {
         "name": "M. Cancellieri",
         "number": 22,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "D. Cataldi",
+        "number": 32,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "V. Farcomeni",
+        "number": 71,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Guðmundsson",
+        "number": 80,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "M. Lazzari",
+        "number": 29,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Diogo Leite",
+        "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "E. Motta",
+        "number": 40,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "L. Pellegrini",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Pinamonti",
+        "number": 9,
         "pos": "F",
         "grid": null
       }

@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-30T19:45:00.000Z"
+    "updated": "2026-12-06T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1319227792",
-    "kickoff": "2026-11-30T19:45:00.000Z",
+    "match": "hl-1319235451",
+    "kickoff": "2026-12-06T19:45:00.000Z",
     "comp": "SERIEA",
-    "side": "away",
-    "opponent": "cagliari",
+    "side": "home",
+    "opponent": "parma",
     "startXI": [
       {
         "name": "M. Maignan",
@@ -72,32 +72,32 @@
         "grid": "2:2"
       },
       {
-        "name": "Mario Gila",
-        "number": 34,
+        "name": "F. Tomori",
+        "number": 23,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Diego Moreira",
-        "number": 22,
+        "name": "D. Bartesaghi",
+        "number": 33,
         "pos": "M",
         "grid": "3:1"
+      },
+      {
+        "name": "L. Modrić",
+        "number": 14,
+        "pos": "M",
+        "grid": "3:2"
       },
       {
         "name": "Y. Musah",
         "number": 80,
         "pos": "M",
-        "grid": "3:2"
-      },
-      {
-        "name": "A. Jashari",
-        "number": 30,
-        "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "O. Hutchinson",
-        "number": 20,
+        "name": "Diego Moreira",
+        "number": 22,
         "pos": "M",
         "grid": "3:4"
       },
@@ -122,33 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "V. Vladimirov",
-        "number": 35,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "F. Camarda",
-        "number": 73,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Cissè",
-        "number": 70,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "L. Torriani",
         "number": 96,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "F. Tomori",
-        "number": 23,
-        "pos": "D",
         "grid": null
       },
       {
@@ -164,9 +140,27 @@
         "grid": null
       },
       {
+        "name": "S. Pavlović",
+        "number": 31,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "L. Ossola",
         "number": 40,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Jashari",
+        "number": 30,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "O. Hutchinson",
+        "number": 20,
+        "pos": "F",
         "grid": null
       },
       {
@@ -182,21 +176,15 @@
         "grid": null
       },
       {
-        "name": "Fabio Pandolfi",
-        "number": 50,
+        "name": "A. Cissè",
+        "number": 70,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "E. Borsani",
-        "number": 45,
+        "name": "F. Camarda",
+        "number": 73,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "N. Perera",
-        "number": 47,
-        "pos": "D",
         "grid": null
       }
     ]

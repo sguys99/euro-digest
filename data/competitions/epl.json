@@ -2,22 +2,22 @@
   "comp": "EPL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-05T22:15:02.953Z",
+  "updatedAt": "2026-12-06T22:14:46.595Z",
   "standings": [
     {
       "pos": 1,
       "prevPos": 1,
       "team": "arsenal",
-      "played": 13,
+      "played": 14,
       "w": 9,
-      "d": 3,
+      "d": 4,
       "l": 1,
-      "gf": 20,
-      "ga": 10,
-      "pts": 30,
+      "gf": 21,
+      "ga": 11,
+      "pts": 31,
       "form": [
         "W",
-        "W",
+        "D",
         "D",
         "D",
         "D"
@@ -86,7 +86,7 @@
     },
     {
       "pos": 5,
-      "prevPos": 7,
+      "prevPos": 5,
       "team": "leeds-united",
       "played": 14,
       "w": 6,
@@ -126,7 +126,7 @@
     },
     {
       "pos": 7,
-      "prevPos": 9,
+      "prevPos": 7,
       "team": "chelsea",
       "played": 14,
       "w": 7,
@@ -146,7 +146,7 @@
     },
     {
       "pos": 8,
-      "prevPos": 5,
+      "prevPos": 8,
       "team": "bournemouth",
       "played": 14,
       "w": 6,
@@ -166,7 +166,7 @@
     },
     {
       "pos": 9,
-      "prevPos": 11,
+      "prevPos": 9,
       "team": "hull-city",
       "played": 14,
       "w": 5,
@@ -186,46 +186,26 @@
     },
     {
       "pos": 10,
-      "prevPos": 8,
+      "prevPos": 10,
       "team": "tottenham-hotspur",
-      "played": 13,
+      "played": 14,
       "w": 5,
-      "d": 4,
+      "d": 5,
       "l": 4,
-      "gf": 15,
-      "ga": 12,
-      "pts": 19,
+      "gf": 16,
+      "ga": 13,
+      "pts": 20,
       "form": [
-        "W",
         "L",
         "W",
         "W",
+        "D",
         "D"
       ],
       "zone": "none"
     },
     {
       "pos": 11,
-      "prevPos": 10,
-      "team": "newcastle-united",
-      "played": 13,
-      "w": 5,
-      "d": 4,
-      "l": 4,
-      "gf": 18,
-      "ga": 19,
-      "pts": 19,
-      "form": [
-        "L",
-        "D",
-        "D",
-        "W",
-        "W"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 12,
       "prevPos": 12,
       "team": "aston-villa",
       "played": 14,
@@ -245,22 +225,42 @@
       "zone": "none"
     },
     {
+      "pos": 12,
+      "prevPos": 11,
+      "team": "newcastle-united",
+      "played": 14,
+      "w": 5,
+      "d": 4,
+      "l": 5,
+      "gf": 18,
+      "ga": 20,
+      "pts": 19,
+      "form": [
+        "D",
+        "D",
+        "W",
+        "W",
+        "L"
+      ],
+      "zone": "none"
+    },
+    {
       "pos": 13,
       "prevPos": 13,
       "team": "everton",
-      "played": 13,
+      "played": 14,
       "w": 4,
-      "d": 5,
+      "d": 6,
       "l": 4,
-      "gf": 14,
-      "ga": 17,
-      "pts": 17,
+      "gf": 16,
+      "ga": 19,
+      "pts": 18,
       "form": [
-        "W",
         "W",
         "L",
         "D",
-        "L"
+        "L",
+        "D"
       ],
       "zone": "none"
     },
@@ -308,18 +308,18 @@
       "pos": 16,
       "prevPos": 16,
       "team": "fulham",
-      "played": 13,
+      "played": 14,
       "w": 2,
-      "d": 6,
+      "d": 7,
       "l": 5,
-      "gf": 13,
-      "ga": 16,
-      "pts": 12,
+      "gf": 15,
+      "ga": 18,
+      "pts": 13,
       "form": [
         "D",
         "D",
-        "D",
         "L",
+        "D",
         "D"
       ],
       "zone": "none"
@@ -347,6 +347,26 @@
     {
       "pos": 18,
       "prevPos": 19,
+      "team": "sunderland",
+      "played": 14,
+      "w": 3,
+      "d": 3,
+      "l": 8,
+      "gf": 10,
+      "ga": 21,
+      "pts": 12,
+      "form": [
+        "W",
+        "D",
+        "L",
+        "L",
+        "W"
+      ],
+      "zone": "relegation"
+    },
+    {
+      "pos": 19,
+      "prevPos": 18,
       "team": "manchester-united",
       "played": 14,
       "w": 2,
@@ -361,26 +381,6 @@
         "L",
         "L",
         "W"
-      ],
-      "zone": "relegation"
-    },
-    {
-      "pos": 19,
-      "prevPos": 18,
-      "team": "sunderland",
-      "played": 13,
-      "w": 2,
-      "d": 3,
-      "l": 8,
-      "gf": 9,
-      "ga": 21,
-      "pts": 9,
-      "form": [
-        "L",
-        "W",
-        "D",
-        "L",
-        "L"
       ],
       "zone": "relegation"
     },
@@ -2194,8 +2194,11 @@
       "kickoff": "2026-12-06T14:00:00Z",
       "home": "newcastle-united",
       "away": "sunderland",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 0,
+        "a": 1
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560681",
@@ -2204,8 +2207,11 @@
       "kickoff": "2026-12-06T14:00:00Z",
       "home": "everton",
       "away": "fulham",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 2
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560672",
@@ -2214,8 +2220,11 @@
       "kickoff": "2026-12-06T16:30:00Z",
       "home": "tottenham-hotspur",
       "away": "arsenal",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 1,
+        "a": 1
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560686",
@@ -4768,6 +4777,14 @@
       "played": 14
     },
     {
+      "player": "Thierno Barry",
+      "team": "everton",
+      "goals": 7,
+      "assists": 2,
+      "penalties": null,
+      "played": 14
+    },
+    {
       "player": "Alexander Isak",
       "team": "liverpool",
       "goals": 7,
@@ -4784,14 +4801,6 @@
       "played": 14
     },
     {
-      "player": "Thierno Barry",
-      "team": "everton",
-      "goals": 6,
-      "assists": 2,
-      "penalties": null,
-      "played": 13
-    },
-    {
       "player": "Marcus Tavernier",
       "team": "bournemouth",
       "goals": 6,
@@ -4805,7 +4814,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": 1,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Nicolas Jackson",
@@ -4869,7 +4878,15 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
+    },
+    {
+      "player": "Kiernan Dewsbury Hall",
+      "team": "everton",
+      "goals": 4,
+      "assists": 1,
+      "penalties": null,
+      "played": 14
     },
     {
       "player": "Keane Lewis-Potter",
@@ -4939,9 +4956,9 @@
       "player": "Rodrigo Muniz",
       "team": "fulham",
       "goals": 4,
-      "assists": null,
+      "assists": 1,
       "penalties": 1,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Emanuel Emegha",
@@ -4965,7 +4982,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Emersonn",
@@ -4974,14 +4991,6 @@
       "assists": 1,
       "penalties": null,
       "played": 14
-    },
-    {
-      "player": "Kiernan Dewsbury Hall",
-      "team": "everton",
-      "goals": 3,
-      "assists": 1,
-      "penalties": null,
-      "played": 13
     },
     {
       "player": "Vitaly Janelt",
@@ -5141,7 +5150,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Florian Wirtz",
@@ -5181,7 +5190,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 9
+      "played": 10
     },
     {
       "player": "Joe Willock",
@@ -5189,7 +5198,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Joshua King",
@@ -5197,7 +5206,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Dan Ndoye",
@@ -5213,7 +5222,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Malick Yalcouyé",
@@ -5261,7 +5270,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Fabio Carvalho",
@@ -5285,7 +5294,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Antoine Semenyo",
@@ -5325,7 +5334,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Diego Gómez",
@@ -5341,13 +5350,21 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Julio Enciso",
       "team": "ipswich-town",
       "goals": 2,
       "assists": 3,
+      "penalties": null,
+      "played": 14
+    },
+    {
+      "player": "Gabriel Magalhães",
+      "team": "arsenal",
+      "goals": 2,
+      "assists": null,
       "penalties": null,
       "played": 14
     },
@@ -5389,7 +5406,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Sean Longstaff",
@@ -5461,7 +5478,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Anton Stach",
@@ -5509,7 +5526,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Alex Scott",
@@ -5541,7 +5558,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Romeo Lavia",
@@ -5550,14 +5567,6 @@
       "assists": 1,
       "penalties": null,
       "played": 14
-    },
-    {
-      "player": "Chuba Akpom",
-      "team": "ipswich-town",
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "played": 13
     }
   ]
 }

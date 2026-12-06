@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-28T14:30:00.000Z"
+    "updated": "2026-12-06T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -39,11 +39,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340528322",
-    "kickoff": "2026-11-28T14:30:00.000Z",
+    "match": "hl-1340535130",
+    "kickoff": "2026-12-06T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "paderborn",
+    "side": "home",
+    "opponent": "borussia-dortmund",
     "startXI": [
       {
         "name": "L. Karius",
@@ -70,14 +70,14 @@
         "grid": "2:3"
       },
       {
-        "name": "J. Dina Ebimbe",
-        "number": 29,
+        "name": "M. Ayhan",
+        "number": 43,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "D. Ljubičić",
-        "number": 21,
+        "name": "R. Gosens",
+        "number": 8,
         "pos": "M",
         "grid": "3:1"
       },
@@ -100,41 +100,23 @@
         "grid": "4:2"
       },
       {
-        "name": "J. Adamu",
-        "number": 20,
+        "name": "D. Ljubičić",
+        "number": 21,
         "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "E. Džeko",
-        "number": 10,
+        "name": "M. Sylla",
+        "number": 9,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "S. Tanaka",
-        "number": 13,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Sylla",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "F. Porath",
-        "number": 27,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "K. Müller",
-        "number": 22,
-        "pos": "G",
+        "name": "Mika Khadr",
+        "number": 45,
+        "pos": "D",
         "grid": null
       },
       {
@@ -145,14 +127,20 @@
         "korean": "hwang-hee-chan"
       },
       {
-        "name": "R. Gosens",
-        "number": 8,
+        "name": "A. Gantenbein",
+        "number": 17,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "A. Gantenbein",
-        "number": 17,
+        "name": "E. Džeko",
+        "number": 10,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "T. Becker",
+        "number": 5,
         "pos": "D",
         "grid": null
       },
@@ -163,9 +151,21 @@
         "grid": null
       },
       {
-        "name": "M. Ayhan",
-        "number": 43,
-        "pos": "D",
+        "name": "J. Adamu",
+        "number": 20,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "K. Müller",
+        "number": 22,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "F. Porath",
+        "number": 27,
+        "pos": "M",
         "grid": null
       }
     ]

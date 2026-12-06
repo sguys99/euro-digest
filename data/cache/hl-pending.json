@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:15:54.684Z",
+  "updatedAt": "2026-12-06T22:15:11.341Z",
   "fixtures": [
     {
       "id": 1336473307,
@@ -8,7 +8,7 @@
       "kickoff": "2026-12-04T20:00:00.000Z",
       "status": "FT",
       "firstSeen": "2026-12-04T22:13:59.392Z",
-      "requeries": 1
+      "requeries": 2
     }
   ]
 }

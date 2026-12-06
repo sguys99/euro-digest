@@ -12,13 +12,13 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-28T15:15:00.000Z"
+    "updated": "2026-12-06T15:15:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Álex Berenguer",
       "goals": 5,
-      "assists": 4
+      "assists": 5
     },
     {
       "name": "Iñaki Williams",
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1336469903",
-    "kickoff": "2026-11-28T15:15:00.000Z",
+    "match": "hl-1336474158",
+    "kickoff": "2026-12-06T15:15:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "malaga",
+    "side": "home",
+    "opponent": "real-madrid",
     "startXI": [
       {
         "name": "Unai Simón",
@@ -90,8 +90,8 @@
         "grid": "3:1"
       },
       {
-        "name": "Ruíz de Galarreta",
-        "number": 16,
+        "name": "Peio Canales",
+        "number": 28,
         "pos": "M",
         "grid": "3:2"
       },
@@ -122,14 +122,26 @@
     ],
     "substitutes": [
       {
-        "name": "Jesús Areso",
-        "number": 12,
+        "name": "T. Vizcay",
+        "number": 34,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Yeray",
+        "number": 5,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Peio Canales",
-        "number": 28,
+        "name": "B. Larrea",
+        "number": 36,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Mikel Jauregizar",
+        "number": 18,
         "pos": "M",
         "grid": null
       },
@@ -140,9 +152,9 @@
         "grid": null
       },
       {
-        "name": "Mikel Jauregizar",
-        "number": 18,
-        "pos": "M",
+        "name": "Jesús Areso",
+        "number": 12,
+        "pos": "D",
         "grid": null
       },
       {
@@ -179,18 +191,6 @@
         "name": "Nico Serrano",
         "number": 22,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Jesús Vizcay Hurtado",
-        "number": 34,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Yeray",
-        "number": 5,
-        "pos": "D",
         "grid": null
       }
     ]

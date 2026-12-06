@@ -14,7 +14,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-29T18:30:00.000Z"
+    "updated": "2026-12-06T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -23,12 +23,12 @@
       "assists": null
     },
     {
-      "name": "Fábio Silva",
-      "goals": 3,
+      "name": "Sehrou Guirassy",
+      "goals": 4,
       "assists": 2
     },
     {
-      "name": "Sehrou Guirassy",
+      "name": "Fábio Silva",
       "goals": 3,
       "assists": 2
     }

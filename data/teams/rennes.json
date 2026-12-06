@@ -12,13 +12,13 @@
   "formation": {
     "shape": "5-3-2",
     "source": "api",
-    "updated": "2026-11-29T16:15:00.000Z"
+    "updated": "2026-12-06T16:15:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Esteban Lepaul",
-      "goals": 9,
-      "assists": null
+      "goals": 11,
+      "assists": 1
     },
     {
       "name": "Boulaye Dia",
@@ -28,7 +28,7 @@
     {
       "name": "Sebastian Szymański",
       "goals": 4,
-      "assists": 1
+      "assists": 2
     }
   ],
   "profile": {

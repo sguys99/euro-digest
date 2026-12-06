@@ -10,9 +10,9 @@
     "#FFD200"
   ],
   "formation": {
-    "shape": "3-4-2-1",
+    "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-11-28T14:00:00.000Z"
+    "updated": "2026-12-06T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -41,12 +41,12 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "3-4-2-1",
-    "match": "hl-1319225239",
-    "kickoff": "2026-11-21T17:00:00.000Z",
+    "formation": "3-5-2",
+    "match": "hl-1319235451",
+    "kickoff": "2026-12-06T19:45:00.000Z",
     "comp": "SERIEA",
-    "side": "home",
-    "opponent": "roma",
+    "side": "away",
+    "opponent": "milan",
     "startXI": [
       {
         "name": "G. Daffara",
@@ -55,8 +55,8 @@
         "grid": "1:1"
       },
       {
-        "name": "G. Fabbian",
-        "number": 80,
+        "name": "A. N&apos;Diaye",
+        "number": 3,
         "pos": "D",
         "grid": "2:1"
       },
@@ -67,8 +67,8 @@
         "grid": "2:2"
       },
       {
-        "name": "E. Del Prato",
-        "number": 15,
+        "name": "Diego Carlos",
+        "number": 34,
         "pos": "D",
         "grid": "2:3"
       },
@@ -85,52 +85,46 @@
         "grid": "3:2"
       },
       {
-        "name": "V. Sierro",
-        "number": 4,
+        "name": "H. Nicolussi",
+        "number": 41,
         "pos": "M",
         "grid": "3:3"
-      },
-      {
-        "name": "S. Britschgi",
-        "number": 27,
-        "pos": "M",
-        "grid": "3:4"
-      },
-      {
-        "name": "F. Carboni",
-        "number": 29,
-        "pos": "M",
-        "grid": "4:1"
-      },
-      {
-        "name": "N. Elphege",
-        "number": 23,
-        "pos": "M",
-        "grid": "4:2"
-      },
-      {
-        "name": "E. Touré",
-        "number": 19,
-        "pos": "F",
-        "grid": "5:1"
-      }
-    ],
-    "substitutes": [
-      {
-        "name": "Adrián Bernabé",
-        "number": 10,
-        "pos": "M",
-        "grid": null
       },
       {
         "name": "C. Ordoñez",
         "number": 32,
         "pos": "M",
+        "grid": "3:4"
+      },
+      {
+        "name": "E. Del Prato",
+        "number": 15,
+        "pos": "M",
+        "grid": "3:5"
+      },
+      {
+        "name": "S. Lontani",
+        "number": 76,
+        "pos": "F",
+        "grid": "4:1"
+      },
+      {
+        "name": "N. Elphege",
+        "number": 23,
+        "pos": "F",
+        "grid": "4:2"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "F. Carboni",
+        "number": 29,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "P. Almqvist",
-        "number": 11,
+        "name": "E. Touré",
+        "number": 19,
         "pos": "F",
         "grid": null
       },
@@ -147,20 +141,14 @@
         "grid": null
       },
       {
-        "name": "T. De Martis",
-        "number": 25,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "Ousmane Diallo",
         "number": 7,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Diego Carlos",
-        "number": 34,
+        "name": "D. Drobnic",
+        "number": 72,
         "pos": "D",
         "grid": null
       },
@@ -183,21 +171,33 @@
         "grid": null
       },
       {
-        "name": "S. Lontani",
-        "number": 76,
+        "name": "D. Romero",
+        "number": 9,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "H. Nicolussi",
-        "number": 41,
+        "name": "V. Sierro",
+        "number": 4,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "K. Pajsar",
-        "number": 71,
-        "pos": "D",
+        "name": "Adrián Bernabé",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "P. Almqvist",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "G. Fabbian",
+        "number": 80,
+        "pos": "M",
         "grid": null
       }
     ]

@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "since": "2026-10-19",
-  "generatedAt": "2026-12-05T22:17:00.540Z",
+  "generatedAt": "2026-12-06T22:16:52.691Z",
   "players": [
     {
       "slug": "kim-ji-soo",
@@ -142,6 +142,25 @@
       ],
       "recent": [
         {
+          "matchId": "fd-560675",
+          "comp": "EPL",
+          "kickoff": "2026-12-06T14:00:00.000Z",
+          "opponent": {
+            "slug": "sunderland",
+            "name": "Sunderland"
+          },
+          "home": true,
+          "result": {
+            "for": 0,
+            "against": 1
+          },
+          "status": "absent",
+          "started": false,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        },
+        {
           "matchId": "fd-560670",
           "comp": "EPL",
           "kickoff": "2026-12-02T20:15:00.000Z",
@@ -216,38 +235,19 @@
           "minutes": 0,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-560622",
-          "comp": "EPL",
-          "kickoff": "2026-11-02T20:00:00.000Z",
-          "opponent": {
-            "slug": "everton",
-            "name": "Everton"
-          },
-          "home": true,
-          "result": {
-            "for": 0,
-            "against": 1
-          },
-          "status": "absent",
-          "started": false,
-          "minutes": 0,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-560675",
+        "matchId": "fd-560686",
         "comp": "EPL",
-        "kickoff": "2026-12-06T14:00:00Z",
+        "kickoff": "2026-12-12T15:00:00Z",
         "opponent": {
-          "slug": "sunderland",
-          "name": "Sunderland AFC"
+          "slug": "ipswich-town",
+          "name": "Ipswich Town FC"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-12-02T22:15:58.234Z"
+      "updatedAt": "2026-12-06T22:16:52.691Z"
     },
     {
       "slug": "lee-kang-in",
@@ -257,10 +257,10 @@
       "season": [
         {
           "comp": "LALIGA",
-          "apps": 6,
-          "minutes": 362,
+          "apps": 7,
+          "minutes": 418,
           "goals": 1,
-          "assists": 0
+          "assists": 1
         },
         {
           "comp": "UCL",
@@ -271,6 +271,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-564771",
+          "comp": "LALIGA",
+          "kickoff": "2026-12-06T20:00:00.000Z",
+          "opponent": {
+            "slug": "real-betis",
+            "name": "Real Betis"
+          },
+          "home": true,
+          "result": {
+            "for": 5,
+            "against": 6
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 56,
+          "goals": 0,
+          "assists": 1
+        },
         {
           "matchId": "fd-564857",
           "comp": "LALIGA",
@@ -346,38 +365,19 @@
           "minutes": 45,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-564746",
-          "comp": "LALIGA",
-          "kickoff": "2026-11-08T20:00:00.000Z",
-          "opponent": {
-            "slug": "barcelona",
-            "name": "Barcelona"
-          },
-          "home": true,
-          "result": {
-            "for": 1,
-            "against": 2
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 60,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-564771",
-        "comp": "LALIGA",
-        "kickoff": "2026-12-06T20:00:00Z",
+        "matchId": "fd-575290",
+        "comp": "UCL",
+        "kickoff": "2026-12-09T20:00:00Z",
         "opponent": {
-          "slug": "real-betis",
-          "name": "Real Betis Balompié"
+          "slug": "psv",
+          "name": "PSV"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-12-03T21:39:49.463Z"
+      "updatedAt": "2026-12-06T22:16:52.691Z"
     },
     {
       "slug": "kim-min-jae",
@@ -1052,8 +1052,8 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 5,
-          "minutes": 350,
+          "apps": 6,
+          "minutes": 395,
           "goals": 0,
           "assists": 0
         },
@@ -1067,6 +1067,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565876",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-12-06T14:30:00.000Z",
+          "opponent": {
+            "slug": "borussia-dortmund",
+            "name": "Borussia Dortmund"
+          },
+          "home": true,
+          "result": {
+            "for": 0,
+            "against": 1
+          },
+          "status": "sub",
+          "started": false,
+          "minutes": 45,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-565868",
           "comp": "BUNDESLIGA",
@@ -1142,39 +1161,19 @@
           "minutes": 83,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "af-1638572",
-          "comp": "OTHER",
-          "leagueRaw": "DFB Pokal",
-          "kickoff": "2026-10-28T17:00:00.000Z",
-          "opponent": {
-            "slug": null,
-            "name": "Dynamo Dresden"
-          },
-          "home": false,
-          "result": {
-            "for": 0,
-            "against": 2
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 77,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565876",
+        "matchId": "fd-565888",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-12-06T14:30:00Z",
+        "kickoff": "2026-12-11T19:30:00Z",
         "opponent": {
-          "slug": "borussia-dortmund",
-          "name": "Borussia Dortmund"
+          "slug": "hamburg",
+          "name": "Hamburger SV"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-11-28T22:17:17.222Z"
+      "updatedAt": "2026-12-06T22:16:52.691Z"
     },
     {
       "slug": "hong-hyun-seok",

@@ -14,23 +14,23 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-28T13:00:00.000Z"
+    "updated": "2026-12-06T20:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Abdessamad Ezzalzouli",
-      "goals": 3,
+      "goals": 5,
       "assists": null
     },
     {
-      "name": "Bartra",
+      "name": "Cucho Hernández",
       "goals": 3,
-      "assists": null
+      "assists": 2
     },
     {
-      "name": "Rodrigo Riquelme",
+      "name": "Isco",
       "goals": 3,
-      "assists": null
+      "assists": 2
     }
   ],
   "profile": {
@@ -49,14 +49,14 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1392007865",
-    "kickoff": "2026-11-24T20:00:00.000Z",
-    "comp": "UCL",
+    "match": "hl-1336475009",
+    "kickoff": "2026-12-06T20:00:00.000Z",
+    "comp": "LALIGA",
     "side": "away",
-    "opponent": "slovan-bratislava",
+    "opponent": "atletico-madrid",
     "startXI": [
       {
-        "name": "Álvaro Valles",
+        "name": "Álvaro Vallés",
         "number": 1,
         "pos": "G",
         "grid": "1:1"
@@ -68,37 +68,37 @@
         "grid": "2:1"
       },
       {
-        "name": "Valentín Gómez",
-        "number": 16,
+        "name": "Natan",
+        "number": 4,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "Diego Llorente",
-        "number": 3,
+        "name": "Marc Bartra",
+        "number": 5,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Angel Ortiz",
-        "number": 12,
+        "name": "Héctor Bellerín",
+        "number": 2,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "Nelson Deossa",
-        "number": 18,
+        "name": "Marc Roca",
+        "number": 21,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Facundo Bernal",
-        "number": 6,
+        "name": "Pablo Fornals",
+        "number": 8,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Abdessamad Ezzalzouli",
+        "name": "A. Ezzalzouli",
         "number": 10,
         "pos": "M",
         "grid": "4:1"
@@ -110,13 +110,13 @@
         "grid": "4:2"
       },
       {
-        "name": "Antony",
-        "number": 7,
+        "name": "N. Deossa",
+        "number": 18,
         "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "Cucho Hernández",
+        "name": "C. Hernández",
         "number": 9,
         "pos": "F",
         "grid": "5:1"
@@ -124,39 +124,9 @@
     ],
     "substitutes": [
       {
-        "name": "Diego Conde",
-        "number": 13,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Manu González",
-        "number": 31,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Héctor Bellerín",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Natan",
-        "number": 4,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Marc Bartra",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Junior Firpo",
-        "number": 23,
-        "pos": "D",
+        "name": "F. Bernal",
+        "number": 6,
+        "pos": "M",
         "grid": null
       },
       {
@@ -166,9 +136,15 @@
         "grid": null
       },
       {
-        "name": "Pablo Fornals",
-        "number": 8,
+        "name": "Dani Ceballos",
+        "number": 25,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Diego Conde",
+        "number": 13,
+        "pos": "G",
         "grid": null
       },
       {
@@ -178,20 +154,44 @@
         "grid": null
       },
       {
+        "name": "Junior Firpo",
+        "number": 23,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "V. Gómez",
+        "number": 16,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Diego Llorente",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Ángel Ortiz",
+        "number": 12,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "T. Parrott",
+        "number": 19,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "Rodrigo Riquelme",
         "number": 17,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Marc Roca",
-        "number": 21,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Troy Parrott",
-        "number": 19,
+        "name": "Antony",
+        "number": 7,
         "pos": "F",
         "grid": null
       }

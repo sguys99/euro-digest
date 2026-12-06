@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-28T17:30:00.000Z"
+    "updated": "2026-12-06T13:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1336467350",
-    "kickoff": "2026-11-28T17:30:00.000Z",
+    "match": "hl-1336477562",
+    "kickoff": "2026-12-06T13:00:00.000Z",
     "comp": "LALIGA",
-    "side": "home",
-    "opponent": "atletico-madrid",
+    "side": "away",
+    "opponent": "osasuna",
     "startXI": [
       {
         "name": "M. Dituro",
@@ -84,8 +84,8 @@
         "grid": "2:4"
       },
       {
-        "name": "Gonzalo Villar",
-        "number": 12,
+        "name": "Martim Neto",
+        "number": 16,
         "pos": "M",
         "grid": "3:1"
       },
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "Martim Neto",
-        "number": 16,
+        "name": "Gonzalo Villar",
+        "number": 12,
         "pos": "M",
         "grid": "3:3"
       },
@@ -128,21 +128,15 @@
         "grid": null
       },
       {
-        "name": "Tete Morente",
-        "number": 20,
-        "pos": "F",
+        "name": "Marc Aguado",
+        "number": 8,
+        "pos": "M",
         "grid": null
       },
       {
         "name": "Bigas",
         "number": 6,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "F. Buonanotte",
-        "number": 10,
-        "pos": "M",
         "grid": null
       },
       {
@@ -170,6 +164,12 @@
         "grid": null
       },
       {
+        "name": "T. Lemar",
+        "number": 18,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "K. Lomónaco",
         "number": 15,
         "pos": "D",
@@ -188,9 +188,9 @@
         "grid": null
       },
       {
-        "name": "Marc Aguado",
-        "number": 8,
-        "pos": "M",
+        "name": "Juan Piera",
+        "number": 33,
+        "pos": "F",
         "grid": null
       }
     ]

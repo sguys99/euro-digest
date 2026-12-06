@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-28T19:45:00.000Z"
+    "updated": "2026-12-06T14:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -26,7 +26,7 @@
       "assists": 1
     },
     {
-      "name": "Renaud Ripart",
+      "name": "Lucas Maronnier",
       "goals": 2,
       "assists": null
     }
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1321456561",
-    "kickoff": "2026-11-20T19:45:00.000Z",
+    "match": "hl-1321471879",
+    "kickoff": "2026-12-06T14:00:00.000Z",
     "comp": "LIGUE1",
     "side": "home",
-    "opponent": "le-havre",
+    "opponent": "lyon",
     "startXI": [
       {
         "name": "H. Konaté",
@@ -66,8 +66,8 @@
         "grid": "2:1"
       },
       {
-        "name": "A. Ouzenadji",
-        "number": 3,
+        "name": "M. Diaz",
+        "number": 4,
         "pos": "D",
         "grid": "2:2"
       },
@@ -78,8 +78,8 @@
         "grid": "2:3"
       },
       {
-        "name": "Y. Titi",
-        "number": 44,
+        "name": "L. Maronnier",
+        "number": 2,
         "pos": "D",
         "grid": "2:4"
       },
@@ -108,8 +108,8 @@
         "grid": "4:1"
       },
       {
-        "name": "J. Le Douaron",
-        "number": 9,
+        "name": "T. Nkada",
+        "number": 23,
         "pos": "F",
         "grid": "4:2"
       },
@@ -122,15 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "L. Maronnier",
-        "number": 2,
+        "name": "Lassana Simakha",
+        "number": 34,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "I. Gomis",
-        "number": 11,
-        "pos": "M",
         "grid": null
       },
       {
@@ -140,9 +134,21 @@
         "grid": null
       },
       {
-        "name": "T. Nkada",
-        "number": 23,
+        "name": "C. Batola",
+        "number": 37,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "I. Gomis",
+        "number": 11,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Ouzenadji",
+        "number": 3,
+        "pos": "D",
         "grid": null
       },
       {
@@ -161,12 +167,6 @@
         "name": "R. Ripart",
         "number": 20,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Lassana Simakha",
-        "number": 34,
-        "pos": "D",
         "grid": null
       },
       {

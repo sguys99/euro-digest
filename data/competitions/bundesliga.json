@@ -2,10 +2,30 @@
   "comp": "BUNDESLIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-05T22:16:11.469Z",
+  "updatedAt": "2026-12-06T22:16:08.088Z",
   "standings": [
     {
       "pos": 1,
+      "prevPos": 4,
+      "team": "borussia-dortmund",
+      "played": 12,
+      "w": 8,
+      "d": 3,
+      "l": 1,
+      "gf": 19,
+      "ga": 9,
+      "pts": 27,
+      "form": [
+        "D",
+        "W",
+        "W",
+        "L",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 2,
       "prevPos": 1,
       "team": "bayern-munchen",
       "played": 12,
@@ -25,8 +45,8 @@
       "zone": "none"
     },
     {
-      "pos": 2,
-      "prevPos": 5,
+      "pos": 3,
+      "prevPos": 2,
       "team": "leverkusen",
       "played": 12,
       "w": 8,
@@ -45,7 +65,7 @@
       "zone": "none"
     },
     {
-      "pos": 3,
+      "pos": 4,
       "prevPos": 3,
       "team": "freiburg",
       "played": 12,
@@ -65,28 +85,8 @@
       "zone": "none"
     },
     {
-      "pos": 4,
-      "prevPos": 2,
-      "team": "borussia-dortmund",
-      "played": 11,
-      "w": 7,
-      "d": 3,
-      "l": 1,
-      "gf": 18,
-      "ga": 9,
-      "pts": 24,
-      "form": [
-        "W",
-        "D",
-        "W",
-        "W",
-        "L"
-      ],
-      "zone": "none"
-    },
-    {
       "pos": 5,
-      "prevPos": 4,
+      "prevPos": 5,
       "team": "rb-leipzig",
       "played": 12,
       "w": 7,
@@ -166,7 +166,7 @@
     },
     {
       "pos": 9,
-      "prevPos": 12,
+      "prevPos": 9,
       "team": "mainz",
       "played": 12,
       "w": 5,
@@ -186,7 +186,27 @@
     },
     {
       "pos": 10,
-      "prevPos": 14,
+      "prevPos": 15,
+      "team": "elversberg",
+      "played": 12,
+      "w": 5,
+      "d": 1,
+      "l": 6,
+      "gf": 22,
+      "ga": 26,
+      "pts": 16,
+      "form": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 11,
+      "prevPos": 10,
       "team": "hamburg",
       "played": 12,
       "w": 5,
@@ -205,28 +225,28 @@
       "zone": "none"
     },
     {
-      "pos": 11,
-      "prevPos": 9,
+      "pos": 12,
+      "prevPos": 11,
       "team": "stuttgart",
-      "played": 11,
+      "played": 12,
       "w": 4,
       "d": 2,
-      "l": 5,
-      "gf": 17,
-      "ga": 17,
+      "l": 6,
+      "gf": 19,
+      "ga": 22,
       "pts": 14,
       "form": [
-        "L",
         "W",
         "W",
         "D",
-        "D"
+        "D",
+        "L"
       ],
       "zone": "none"
     },
     {
-      "pos": 12,
-      "prevPos": 10,
+      "pos": 13,
+      "prevPos": 12,
       "team": "koln",
       "played": 12,
       "w": 3,
@@ -245,8 +265,8 @@
       "zone": "none"
     },
     {
-      "pos": 12,
-      "prevPos": 11,
+      "pos": 13,
+      "prevPos": 12,
       "team": "paderborn",
       "played": 12,
       "w": 3,
@@ -265,8 +285,8 @@
       "zone": "none"
     },
     {
-      "pos": 14,
-      "prevPos": 15,
+      "pos": 15,
+      "prevPos": 14,
       "team": "hoffenheim",
       "played": 12,
       "w": 4,
@@ -285,41 +305,21 @@
       "zone": "none"
     },
     {
-      "pos": 15,
-      "prevPos": 13,
-      "team": "elversberg",
-      "played": 11,
-      "w": 4,
-      "d": 1,
-      "l": 6,
-      "gf": 17,
-      "ga": 24,
-      "pts": 13,
-      "form": [
-        "L",
-        "W",
-        "L",
-        "L",
-        "L"
-      ],
-      "zone": "none"
-    },
-    {
       "pos": 16,
       "prevPos": 16,
       "team": "schalke",
-      "played": 11,
+      "played": 12,
       "w": 1,
       "d": 4,
-      "l": 6,
+      "l": 7,
       "gf": 6,
-      "ga": 19,
+      "ga": 20,
       "pts": 7,
       "form": [
-        "D",
         "L",
         "L",
         "D",
+        "L",
         "L"
       ],
       "zone": "relegation"
@@ -1751,8 +1751,11 @@
       "kickoff": "2026-12-06T14:30:00Z",
       "home": "schalke",
       "away": "borussia-dortmund",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 0,
+        "a": 1
+      },
+      "status": "finished"
     },
     {
       "id": "fd-565880",
@@ -1761,8 +1764,11 @@
       "kickoff": "2026-12-06T16:30:00Z",
       "home": "elversberg",
       "away": "stuttgart",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 5,
+        "a": 2
+      },
+      "status": "finished"
     },
     {
       "id": "fd-565888",
@@ -3951,7 +3957,7 @@
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Christopher Nkunku",
@@ -3999,7 +4005,15 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 12
+    },
+    {
+      "player": "Maurice Krattenmacher",
+      "team": "elversberg",
+      "goals": 5,
+      "assists": 2,
+      "penalties": null,
+      "played": 12
     },
     {
       "player": "Stefano Marino",
@@ -4018,6 +4032,14 @@
       "played": 8
     },
     {
+      "player": "Sehrou Guirassy",
+      "team": "borussia-dortmund",
+      "goals": 4,
+      "assists": 2,
+      "penalties": null,
+      "played": 10
+    },
+    {
       "player": "Eren Dinkci",
       "team": "werder-bremen",
       "goals": 4,
@@ -4032,14 +4054,6 @@
       "assists": 1,
       "penalties": null,
       "played": 12
-    },
-    {
-      "player": "Maurice Krattenmacher",
-      "team": "elversberg",
-      "goals": 4,
-      "assists": 1,
-      "penalties": null,
-      "played": 11
     },
     {
       "player": "Maximilian Eggestein",
@@ -4098,20 +4112,12 @@
       "played": 12
     },
     {
-      "player": "Sehrou Guirassy",
-      "team": "borussia-dortmund",
-      "goals": 3,
-      "assists": 2,
-      "penalties": null,
-      "played": 9
-    },
-    {
       "player": "Fábio Silva",
       "team": "borussia-dortmund",
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Nicolás Ezequiel Fernández",
@@ -4194,6 +4200,14 @@
       "played": 12
     },
     {
+      "player": "Noel Futkeu",
+      "team": "elversberg",
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "played": 12
+    },
+    {
       "player": "Marius Bülter",
       "team": "koln",
       "goals": 3,
@@ -4207,7 +4221,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 8
+      "played": 9
     },
     {
       "player": "Aleksandar Pavlović",
@@ -4231,7 +4245,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Cole Campbell",
@@ -4247,7 +4261,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Christian Kofane",
@@ -4285,9 +4299,9 @@
       "player": "Bilal El Khannouss",
       "team": "stuttgart",
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Grischa Prömel",
@@ -4295,7 +4309,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Marco Grüll",
@@ -4327,7 +4341,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Sheraldo Becker",
@@ -4351,7 +4365,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Adam Hložek",
@@ -4437,9 +4451,9 @@
       "player": "Maximilian Beier",
       "team": "borussia-dortmund",
       "goals": 2,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Ludovit Reis",
@@ -4490,6 +4504,14 @@
       "played": 12
     },
     {
+      "player": "Lasse Günther",
+      "team": "elversberg",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played": 12
+    },
+    {
       "player": "Mert Kömür",
       "team": "augsburg",
       "goals": 2,
@@ -4512,6 +4534,14 @@
       "assists": 1,
       "penalties": null,
       "played": 12
+    },
+    {
+      "player": "Francis Onyeka",
+      "team": "elversberg",
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "played": 10
     },
     {
       "player": "Afonso Moreira",
@@ -4631,7 +4661,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Maximilian Wöber",
@@ -4656,30 +4686,6 @@
       "assists": null,
       "penalties": null,
       "played": 12
-    },
-    {
-      "player": "Jamal Musiala",
-      "team": "bayern-munchen",
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "played": 4
-    },
-    {
-      "player": "Ragnar Ache",
-      "team": "koln",
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "played": 7
-    },
-    {
-      "player": "Florian Neuhaus",
-      "team": "borussia-monchengladbach",
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "played": 10
     }
   ]
 }

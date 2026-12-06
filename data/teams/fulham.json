@@ -12,13 +12,13 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-03T20:00:00.000Z"
+    "updated": "2026-12-06T14:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Rodrigo Muniz",
       "goals": 4,
-      "assists": null
+      "assists": 1
     },
     {
       "name": "Joshua King",
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325429880",
-    "kickoff": "2026-12-03T20:00:00.000Z",
+    "match": "hl-1325434135",
+    "kickoff": "2026-12-06T14:00:00.000Z",
     "comp": "EPL",
     "side": "away",
-    "opponent": "tottenham-hotspur",
+    "opponent": "everton",
     "startXI": [
       {
         "name": "B. Leno",
@@ -73,8 +73,8 @@
         "grid": "2:3"
       },
       {
-        "name": "K. Tete",
-        "number": 2,
+        "name": "T. Castagne",
+        "number": 21,
         "pos": "D",
         "grid": "2:4"
       },
@@ -91,14 +91,14 @@
         "grid": "3:2"
       },
       {
-        "name": "A. Iwobi",
-        "number": 17,
+        "name": "César Palacios",
+        "number": 8,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "Joshua King",
-        "number": 24,
+        "name": "H. Larsson",
+        "number": 15,
         "pos": "M",
         "grid": "4:2"
       },
@@ -117,8 +117,20 @@
     ],
     "substitutes": [
       {
-        "name": "César Palacios",
-        "number": 8,
+        "name": "Gonzalo García",
+        "number": 7,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Kevin",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Joshua King",
+        "number": 24,
         "pos": "M",
         "grid": null
       },
@@ -129,9 +141,9 @@
         "grid": null
       },
       {
-        "name": "H. Larsson",
-        "number": 15,
-        "pos": "M",
+        "name": "A. Iwobi",
+        "number": 17,
+        "pos": "F",
         "grid": null
       },
       {
@@ -147,27 +159,15 @@
         "grid": null
       },
       {
-        "name": "T. Castagne",
-        "number": 21,
+        "name": "K. Tete",
+        "number": 2,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Gonzalo García",
-        "number": 7,
-        "pos": "F",
         "grid": null
       },
       {
         "name": "Dino Kaiser",
         "number": 37,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "M. Zepa",
-        "number": 35,
-        "pos": "F",
         "grid": null
       }
     ]

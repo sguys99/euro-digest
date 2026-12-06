@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-02T20:15:00.000Z"
+    "updated": "2026-12-06T14:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325429029",
-    "kickoff": "2026-12-02T20:15:00.000Z",
+    "match": "hl-1325436688",
+    "kickoff": "2026-12-06T14:00:00.000Z",
     "comp": "EPL",
     "side": "home",
-    "opponent": "manchester-united",
+    "opponent": "sunderland",
     "startXI": [
       {
         "name": "L. Horníček",
@@ -80,8 +80,8 @@
         "grid": "2:3"
       },
       {
-        "name": "A. Dedić",
-        "number": 37,
+        "name": "T. Livramento",
+        "number": 2,
         "pos": "D",
         "grid": "2:4"
       },
@@ -124,39 +124,9 @@
     ],
     "substitutes": [
       {
-        "name": "Y. Wissa",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "J. Murphy",
-        "number": 23,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "B. Touré",
-        "number": 17,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Bamba",
-        "number": 8,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Nico González",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "F. Schär",
-        "number": 5,
-        "pos": "D",
+        "name": "N. Pope",
+        "number": 1,
+        "pos": "G",
         "grid": null
       },
       {
@@ -166,15 +136,45 @@
         "grid": null
       },
       {
-        "name": "T. Livramento",
-        "number": 2,
+        "name": "F. Schär",
+        "number": 5,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "N. Pope",
-        "number": 1,
-        "pos": "G",
+        "name": "A. Dedić",
+        "number": 37,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Nico González",
+        "number": 6,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Murphy",
+        "number": 23,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Joelinton",
+        "number": 7,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Y. Wissa",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "M. Fernandez-Pardo",
+        "number": 20,
+        "pos": "F",
         "grid": null
       }
     ]

@@ -12,13 +12,13 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-27T19:45:00.000Z"
+    "updated": "2026-12-06T16:15:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Ludovic Ajorque",
-      "goals": 5,
-      "assists": 1
+      "goals": 6,
+      "assists": 2
     },
     {
       "name": "Kamory Doumbia",
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1321459114",
-    "kickoff": "2026-11-27T19:45:00.000Z",
+    "match": "hl-1321469326",
+    "kickoff": "2026-12-06T16:15:00.000Z",
     "comp": "LIGUE1",
-    "side": "home",
-    "opponent": "paris-fc",
+    "side": "away",
+    "opponent": "rennes",
     "startXI": [
       {
         "name": "E. Selvik",
@@ -108,8 +108,8 @@
         "grid": "4:2"
       },
       {
-        "name": "N. Edjouma",
-        "number": 11,
+        "name": "G. Versini",
+        "number": 10,
         "pos": "M",
         "grid": "4:3"
       },
@@ -122,21 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "J. Bourgault",
-        "number": 18,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "M. Diambou",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "D. N´Guessan",
-        "number": 39,
-        "pos": "F",
+        "name": "R. Cagnon",
+        "number": 49,
+        "pos": "G",
         "grid": null
       },
       {
@@ -146,8 +134,26 @@
         "grid": null
       },
       {
-        "name": "Ibrahim Yayiya Kante",
-        "number": 21,
+        "name": "B. Chardonnet",
+        "number": 5,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "J. Nonge Boende",
+        "number": 7,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "N. Edjouma",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "D. N´Guessan",
+        "number": 39,
         "pos": "F",
         "grid": null
       },
@@ -158,20 +164,14 @@
         "grid": null
       },
       {
-        "name": "J. Nonge Boende",
-        "number": 7,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "M. Patouillet",
         "number": 30,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "G. Versini",
-        "number": 10,
+        "name": "I. Kanté",
+        "number": 21,
         "pos": "F",
         "grid": null
       }

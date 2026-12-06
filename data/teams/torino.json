@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-11-28T17:00:00.000Z"
+    "updated": "2026-12-06T11:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-5-2",
-    "match": "hl-1319224388",
-    "kickoff": "2026-11-21T19:45:00.000Z",
+    "match": "hl-1319238855",
+    "kickoff": "2026-12-06T11:30:00.000Z",
     "comp": "SERIEA",
     "side": "away",
-    "opponent": "napoli",
+    "opponent": "genoa",
     "startXI": [
       {
         "name": "Lucas Perri",
@@ -66,8 +66,8 @@
         "grid": "2:1"
       },
       {
-        "name": "A. Ismajli",
-        "number": 44,
+        "name": "N. Patterson",
+        "number": 2,
         "pos": "D",
         "grid": "2:2"
       },
@@ -78,8 +78,8 @@
         "grid": "2:3"
       },
       {
-        "name": "A. Cacciamani",
-        "number": 77,
+        "name": "N. Fortini",
+        "number": 29,
         "pos": "M",
         "grid": "3:1"
       },
@@ -96,14 +96,14 @@
         "grid": "3:3"
       },
       {
-        "name": "Daniel Bragança",
-        "number": 21,
+        "name": "C. Casadei",
+        "number": 22,
         "pos": "M",
         "grid": "3:4"
       },
       {
-        "name": "R. Belghali",
-        "number": 45,
+        "name": "N. Vlašić",
+        "number": 10,
         "pos": "M",
         "grid": "3:5"
       },
@@ -122,9 +122,39 @@
     ],
     "substitutes": [
       {
+        "name": "C. Biraghi",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Daniel Bragança",
+        "number": 21,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "E. Cömert",
+        "number": 5,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "K. Fitz-Jim",
+        "number": 28,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "E. İlkhan",
         "number": 6,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Ismajli",
+        "number": 44,
+        "pos": "D",
         "grid": null
       },
       {
@@ -146,12 +176,6 @@
         "grid": null
       },
       {
-        "name": "N. Patterson",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "P. Pellegri",
         "number": 9,
         "pos": "F",
@@ -164,45 +188,21 @@
         "grid": null
       },
       {
-        "name": "N. Vlašić",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "D. Zapata",
         "number": 91,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "C. Casadei",
-        "number": 22,
-        "pos": "M",
+        "name": "R. Belghali",
+        "number": 45,
+        "pos": "D",
         "grid": null
       },
       {
         "name": "Z. Aboukhlal",
         "number": 7,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "N. Fortini",
-        "number": 29,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "K. Fitz-Jim",
-        "number": 28,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "E. Cömert",
-        "number": 5,
-        "pos": "D",
         "grid": null
       }
     ]

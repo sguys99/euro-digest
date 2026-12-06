@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-28T19:45:00.000Z"
+    "updated": "2026-12-06T11:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "name": "Junior Messias",
-      "goals": 2,
+      "goals": 3,
       "assists": 2
     },
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1319230345",
-    "kickoff": "2026-11-28T19:45:00.000Z",
+    "match": "hl-1319238855",
+    "kickoff": "2026-12-06T11:30:00.000Z",
     "comp": "SERIEA",
-    "side": "away",
-    "opponent": "inter",
+    "side": "home",
+    "opponent": "torino",
     "startXI": [
       {
         "name": "J. Bijlow",
@@ -66,8 +66,8 @@
         "grid": "2:1"
       },
       {
-        "name": "S. Otoa",
-        "number": 34,
+        "name": "M. Mitaj",
+        "number": 2,
         "pos": "D",
         "grid": "2:2"
       },
@@ -78,20 +78,20 @@
         "grid": "2:3"
       },
       {
-        "name": "M. Mitaj",
-        "number": 2,
+        "name": "M. Ellertsson",
+        "number": 77,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "H. Traorè",
-        "number": 25,
+        "name": "D. Sow",
+        "number": 97,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "S. Wiafe",
-        "number": 71,
+        "name": "M. Frendrup",
+        "number": 32,
         "pos": "M",
         "grid": "3:3"
       },
@@ -102,8 +102,8 @@
         "grid": "3:4"
       },
       {
-        "name": "M. Ellertsson",
-        "number": 77,
+        "name": "H. Traorè",
+        "number": 25,
         "pos": "M",
         "grid": "4:1"
       },
@@ -122,8 +122,8 @@
     ],
     "substitutes": [
       {
-        "name": "Vítinha",
-        "number": 9,
+        "name": "S. El Shaarawy",
+        "number": 92,
         "pos": "F",
         "grid": null
       },
@@ -140,45 +140,9 @@
         "grid": null
       },
       {
-        "name": "S. El Shaarawy",
-        "number": 92,
+        "name": "E. Havel",
+        "number": 17,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "L. Venturino",
-        "number": 76,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "F. Stolz",
-        "number": 99,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "D. Sow",
-        "number": 97,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "D. Sommariva",
-        "number": 39,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "S. Sabelli",
-        "number": 20,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "D. Puczka",
-        "number": 31,
-        "pos": "D",
         "grid": null
       },
       {
@@ -188,20 +152,56 @@
         "grid": null
       },
       {
-        "name": "E. Havel",
-        "number": 17,
+        "name": "D. Puczka",
+        "number": 31,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Nikita Solodchenko",
+        "number": 21,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "M. Frendrup",
-        "number": 32,
+        "name": "S. Sabelli",
+        "number": 20,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "D. Sommariva",
+        "number": 39,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "F. Stolz",
+        "number": 99,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "L. Venturino",
+        "number": 76,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Vítinha",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "S. Wiafe",
+        "number": 71,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "M. Doucoure",
-        "number": 74,
+        "name": "Lukas Klišys",
+        "number": 14,
         "pos": "D",
         "grid": null
       }

@@ -2,7 +2,7 @@
   "comp": "LIGUE1",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-05T22:16:33.999Z",
+  "updatedAt": "2026-12-06T22:16:29.868Z",
   "standings": [
     {
       "pos": 1,
@@ -26,6 +26,26 @@
     },
     {
       "pos": 2,
+      "prevPos": 5,
+      "team": "marseille",
+      "played": 13,
+      "w": 8,
+      "d": 0,
+      "l": 5,
+      "gf": 27,
+      "ga": 17,
+      "pts": 24,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 3,
       "prevPos": 2,
       "team": "paris-fc",
       "played": 13,
@@ -45,8 +65,28 @@
       "zone": "none"
     },
     {
-      "pos": 3,
+      "pos": 4,
       "prevPos": 8,
+      "team": "lyon",
+      "played": 13,
+      "w": 7,
+      "d": 2,
+      "l": 4,
+      "gf": 19,
+      "ga": 13,
+      "pts": 23,
+      "form": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 5,
+      "prevPos": 3,
       "team": "monaco",
       "played": 13,
       "w": 6,
@@ -65,8 +105,8 @@
       "zone": "none"
     },
     {
-      "pos": 4,
-      "prevPos": 5,
+      "pos": 6,
+      "prevPos": 4,
       "team": "lille",
       "played": 13,
       "w": 6,
@@ -85,78 +125,38 @@
       "zone": "none"
     },
     {
-      "pos": 5,
-      "prevPos": 3,
-      "team": "marseille",
-      "played": 12,
-      "w": 7,
-      "d": 0,
-      "l": 5,
-      "gf": 26,
-      "ga": 17,
-      "pts": 21,
-      "form": [
-        "W",
-        "W",
-        "W",
-        "L",
-        "W"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 6,
-      "prevPos": 4,
-      "team": "brest",
-      "played": 12,
-      "w": 6,
-      "d": 3,
-      "l": 3,
-      "gf": 20,
-      "ga": 12,
-      "pts": 21,
-      "form": [
-        "L",
-        "W",
-        "W",
-        "W",
-        "W"
-      ],
-      "zone": "none"
-    },
-    {
       "pos": 7,
       "prevPos": 6,
-      "team": "nice",
-      "played": 12,
+      "team": "brest",
+      "played": 13,
       "w": 6,
-      "d": 2,
+      "d": 3,
       "l": 4,
-      "gf": 21,
+      "gf": 23,
       "ga": 16,
-      "pts": 20,
+      "pts": 21,
       "form": [
         "W",
         "W",
         "W",
-        "L",
-        "W"
+        "W",
+        "L"
       ],
       "zone": "none"
     },
     {
       "pos": 8,
       "prevPos": 7,
-      "team": "lyon",
-      "played": 12,
+      "team": "nice",
+      "played": 13,
       "w": 6,
       "d": 2,
-      "l": 4,
-      "gf": 17,
-      "ga": 12,
+      "l": 5,
+      "gf": 21,
+      "ga": 17,
       "pts": 20,
       "form": [
-        "L",
+        "W",
         "W",
         "L",
         "W",
@@ -167,6 +167,26 @@
     {
       "pos": 9,
       "prevPos": 12,
+      "team": "rennes",
+      "played": 13,
+      "w": 6,
+      "d": 2,
+      "l": 5,
+      "gf": 28,
+      "ga": 28,
+      "pts": 20,
+      "form": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 10,
+      "prevPos": 9,
       "team": "lorient",
       "played": 13,
       "w": 5,
@@ -185,8 +205,8 @@
       "zone": "none"
     },
     {
-      "pos": 10,
-      "prevPos": 9,
+      "pos": 11,
+      "prevPos": 10,
       "team": "lens",
       "played": 13,
       "w": 5,
@@ -205,8 +225,8 @@
       "zone": "none"
     },
     {
-      "pos": 11,
-      "prevPos": 10,
+      "pos": 12,
+      "prevPos": 11,
       "team": "toulouse",
       "played": 13,
       "w": 4,
@@ -220,26 +240,6 @@
         "W",
         "D",
         "W",
-        "L"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 12,
-      "prevPos": 11,
-      "team": "rennes",
-      "played": 12,
-      "w": 5,
-      "d": 2,
-      "l": 5,
-      "gf": 24,
-      "ga": 25,
-      "pts": 17,
-      "form": [
-        "W",
-        "L",
-        "L",
-        "D",
         "L"
       ],
       "zone": "none"
@@ -286,7 +286,7 @@
     },
     {
       "pos": 15,
-      "prevPos": 16,
+      "prevPos": 15,
       "team": "auxerre",
       "played": 13,
       "w": 3,
@@ -306,20 +306,20 @@
     },
     {
       "pos": 16,
-      "prevPos": 15,
+      "prevPos": 16,
       "team": "troyes",
-      "played": 12,
+      "played": 13,
       "w": 3,
       "d": 2,
-      "l": 7,
-      "gf": 11,
-      "ga": 22,
+      "l": 8,
+      "gf": 12,
+      "ga": 24,
       "pts": 11,
       "form": [
-        "D",
         "W",
         "L",
         "W",
+        "L",
         "L"
       ],
       "zone": "relegation"
@@ -1855,8 +1855,11 @@
       "kickoff": "2026-12-06T14:00:00Z",
       "home": "troyes",
       "away": "lyon",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 1,
+        "a": 2
+      },
+      "status": "finished"
     },
     {
       "id": "fd-559608",
@@ -1865,8 +1868,11 @@
       "kickoff": "2026-12-06T16:15:00Z",
       "home": "rennes",
       "away": "brest",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 4,
+        "a": 3
+      },
+      "status": "finished"
     },
     {
       "id": "fd-559607",
@@ -1875,8 +1881,11 @@
       "kickoff": "2026-12-06T19:45:00Z",
       "home": "marseille",
       "away": "nice",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 1,
+        "a": 0
+      },
+      "status": "finished"
     },
     {
       "id": "fd-559602",
@@ -3911,20 +3920,20 @@
   ],
   "scorers": [
     {
+      "player": "Esteban Lepaul",
+      "team": "rennes",
+      "goals": 11,
+      "assists": 1,
+      "penalties": 5,
+      "played": 10
+    },
+    {
       "player": "Amine Gouiri",
       "team": "marseille",
       "goals": 9,
       "assists": 4,
       "penalties": 1,
-      "played": 12
-    },
-    {
-      "player": "Esteban Lepaul",
-      "team": "rennes",
-      "goals": 9,
-      "assists": null,
-      "penalties": 5,
-      "played": 9
+      "played": 13
     },
     {
       "player": "Lassine Sinayoko",
@@ -3940,7 +3949,7 @@
       "goals": 9,
       "assists": 2,
       "penalties": 2,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Cameron Archer",
@@ -3967,6 +3976,14 @@
       "played": 13
     },
     {
+      "player": "Ludovic Ajorque",
+      "team": "brest",
+      "goals": 6,
+      "assists": 2,
+      "penalties": 1,
+      "played": 13
+    },
+    {
       "player": "Casper Tengstedt",
       "team": "toulouse",
       "goals": 6,
@@ -3988,7 +4005,7 @@
       "goals": 6,
       "assists": null,
       "penalties": 1,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Florian Thauvin",
@@ -4007,14 +4024,6 @@
       "played": 11
     },
     {
-      "player": "Ludovic Ajorque",
-      "team": "brest",
-      "goals": 5,
-      "assists": 1,
-      "penalties": 1,
-      "played": 12
-    },
-    {
       "player": "Josh Maja",
       "team": "le-havre",
       "goals": 5,
@@ -4028,15 +4037,15 @@
       "goals": 4,
       "assists": 3,
       "penalties": 1,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Sebastian Szymański",
       "team": "rennes",
       "goals": 4,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Gessime Yassine",
@@ -4068,7 +4077,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Thomas Jørgensen",
@@ -4092,7 +4101,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 1,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Senny Mayulu",
@@ -4156,7 +4165,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Gio Reyna",
@@ -4180,7 +4189,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Edan Diop",
@@ -4196,7 +4205,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Amine Harit",
@@ -4204,7 +4213,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Himad Abdelli",
@@ -4212,7 +4221,7 @@
       "goals": 3,
       "assists": null,
       "penalties": 1,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Maxime López",
@@ -4236,7 +4245,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 8
+      "played": 9
     },
     {
       "player": "Keyliane Abdallah",
@@ -4244,7 +4253,15 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 11
+      "played": 12
+    },
+    {
+      "player": "Pierre Emile Højbjerg",
+      "team": "marseille",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played": 10
     },
     {
       "player": "Franjo Ivanovic",
@@ -4276,7 +4293,15 @@
       "goals": 2,
       "assists": null,
       "penalties": 2,
-      "played": 12
+      "played": 13
+    },
+    {
+      "player": "Lucas Maronnier",
+      "team": "troyes",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played": 13
     },
     {
       "player": "Jean-Victor Makengo",
@@ -4300,7 +4325,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Rayan Fofana",
@@ -4322,9 +4347,9 @@
       "player": "Adrien Thomasson",
       "team": "rennes",
       "goals": 2,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Ethan Mbappé",
@@ -4362,9 +4387,9 @@
       "player": "Corentin Tolisso",
       "team": "lyon",
       "goals": 2,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Pathé Mboup",
@@ -4372,7 +4397,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Mama Baldé",
@@ -4380,7 +4405,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Sion Oppong",
@@ -4460,7 +4485,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Folarin Balogun",
@@ -4477,14 +4502,6 @@
       "assists": null,
       "penalties": null,
       "played": 5
-    },
-    {
-      "player": "Pierre Emile Højbjerg",
-      "team": "marseille",
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "played": 9
     },
     {
       "player": "Saud Abdulhamid",
@@ -4532,7 +4549,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Malick Fofana",
@@ -4565,14 +4582,6 @@
       "assists": 1,
       "penalties": null,
       "played": 13
-    },
-    {
-      "player": "Lucas Maronnier",
-      "team": "troyes",
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "played": 12
     },
     {
       "player": "Loïs Openda",
@@ -4636,7 +4645,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Felix Bacher",
@@ -4644,7 +4653,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Flávio Nazinho",
@@ -4692,7 +4701,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Carlens Arcus",

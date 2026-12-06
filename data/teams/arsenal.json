@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-02T20:15:00.000Z"
+    "updated": "2026-12-06T16:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -60,11 +60,11 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325423923",
-    "kickoff": "2026-12-02T20:15:00.000Z",
+    "match": "hl-1325438390",
+    "kickoff": "2026-12-06T16:30:00.000Z",
     "comp": "EPL",
     "side": "away",
-    "opponent": "brentford",
+    "opponent": "tottenham-hotspur",
     "startXI": [
       {
         "name": "David Raya",
@@ -73,8 +73,8 @@
         "grid": "1:1"
       },
       {
-        "name": "P. Hincapié",
-        "number": 5,
+        "name": "R. Calafiori",
+        "number": 33,
         "pos": "D",
         "grid": "2:1"
       },
@@ -85,26 +85,26 @@
         "grid": "2:2"
       },
       {
-        "name": "W. Saliba",
-        "number": 2,
+        "name": "E. Konsa",
+        "number": 15,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "B. White",
-        "number": 4,
+        "name": "J. Timber",
+        "number": 12,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "Mikel Merino",
-        "number": 23,
+        "name": "Bruno Guimarães",
+        "number": 39,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Bruno Guimarães",
-        "number": 39,
+        "name": "D. Rice",
+        "number": 41,
         "pos": "M",
         "grid": "3:2"
       },
@@ -127,16 +127,16 @@
         "grid": "4:3"
       },
       {
-        "name": "V. Gyökeres",
-        "number": 14,
+        "name": "K. Havertz",
+        "number": 29,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "C. Tzolis",
-        "number": 17,
+        "name": "V. Gyökeres",
+        "number": 14,
         "pos": "F",
         "grid": null
       },
@@ -147,14 +147,20 @@
         "grid": null
       },
       {
-        "name": "K. Havertz",
-        "number": 29,
-        "pos": "F",
+        "name": "B. White",
+        "number": 4,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "R. Calafiori",
-        "number": 33,
+        "name": "W. Saliba",
+        "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "P. Hincapié",
+        "number": 5,
         "pos": "D",
         "grid": null
       },
@@ -165,27 +171,21 @@
         "grid": null
       },
       {
-        "name": "J. Timber",
-        "number": 12,
-        "pos": "D",
+        "name": "C. Tzolis",
+        "number": 17,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "E. Konsa",
-        "number": 15,
-        "pos": "D",
+        "name": "Mikel Merino",
+        "number": 23,
+        "pos": "M",
         "grid": null
       },
       {
         "name": "M. Dowman",
         "number": 56,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "D. Rice",
-        "number": 41,
-        "pos": "M",
         "grid": null
       }
     ]

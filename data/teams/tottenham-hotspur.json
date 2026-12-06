@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-03T20:00:00.000Z"
+    "updated": "2026-12-06T16:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325421370",
-    "kickoff": "2026-11-29T14:05:00.000Z",
+    "match": "hl-1325438390",
+    "kickoff": "2026-12-06T16:30:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "sunderland",
+    "side": "home",
+    "opponent": "arsenal",
     "startXI": [
       {
         "name": "A. Kinský",
@@ -78,8 +78,8 @@
         "grid": "2:3"
       },
       {
-        "name": "A. Gray",
-        "number": 14,
+        "name": "Pedro Porro",
+        "number": 23,
         "pos": "D",
         "grid": "2:4"
       },
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "Omar Marmoush",
-        "number": 22,
+        "name": "L. Williams-Barnett",
+        "number": 68,
         "pos": "M",
         "grid": "4:1"
       },
@@ -122,33 +122,21 @@
     ],
     "substitutes": [
       {
-        "name": "M. Dúbravka",
-        "number": 39,
-        "pos": "G",
+        "name": "Mateus Fernandes",
+        "number": 18,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "M. Senesi",
-        "number": 5,
-        "pos": "D",
+        "name": "L. Bergvall",
+        "number": 15,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "D. Udogie",
-        "number": 13,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Pedro Porro",
-        "number": 23,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "B. Davies",
-        "number": 33,
-        "pos": "D",
+        "name": "A. Gray",
+        "number": 14,
+        "pos": "M",
         "grid": null
       },
       {
@@ -158,9 +146,21 @@
         "grid": null
       },
       {
-        "name": "Mateus Fernandes",
-        "number": 18,
-        "pos": "M",
+        "name": "T. Adarabioyo",
+        "number": 4,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Senesi",
+        "number": 5,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Dúbravka",
+        "number": 39,
+        "pos": "G",
         "grid": null
       },
       {
@@ -170,9 +170,9 @@
         "grid": null
       },
       {
-        "name": "L. Williams-Barnett",
-        "number": 68,
-        "pos": "M",
+        "name": "Omar Marmoush",
+        "number": 22,
+        "pos": "F",
         "grid": null
       }
     ]

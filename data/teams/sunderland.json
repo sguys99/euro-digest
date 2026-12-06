@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-02T19:30:00.000Z"
+    "updated": "2026-12-06T14:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325427327",
-    "kickoff": "2026-12-02T19:30:00.000Z",
+    "match": "hl-1325436688",
+    "kickoff": "2026-12-06T14:00:00.000Z",
     "comp": "EPL",
     "side": "away",
-    "opponent": "liverpool",
+    "opponent": "newcastle-united",
     "startXI": [
       {
         "name": "R. Roefs",
@@ -122,21 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "N. Angulo",
-        "number": 10,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "M. Ellborg",
         "number": 31,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "M. Fofana",
-        "number": 39,
-        "pos": "F",
         "grid": null
       },
       {
@@ -146,14 +134,20 @@
         "grid": null
       },
       {
-        "name": "T. Proctor",
-        "number": 77,
-        "pos": "M",
+        "name": "J. Bi",
+        "number": 37,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "J. Bi",
-        "number": 37,
+        "name": "M. Fofana",
+        "number": 39,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "N. Angulo",
+        "number": 10,
         "pos": "F",
         "grid": null
       },
@@ -173,6 +167,12 @@
         "name": "Jenson Jones",
         "number": 48,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "T. Proctor",
+        "number": 77,
+        "pos": "M",
         "grid": null
       }
     ]
