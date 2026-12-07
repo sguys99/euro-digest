@@ -1,0 +1,368 @@
+{
+  "week": "2026-49",
+  "from": "2026-11-30T00:00:00.000Z",
+  "to": "2026-12-06T23:59:59.999Z",
+  "rows": [
+    {
+      "player": "lee-kang-in",
+      "apps": 2,
+      "minutes": 109,
+      "goals": 0,
+      "assists": 1,
+      "matches": [
+        {
+          "matchId": "fd-564857",
+          "kickoff": "2026-12-02T20:30:00.000Z",
+          "comp": "LALIGA",
+          "opponent": {
+            "slug": "barcelona",
+            "name": "Barcelona"
+          },
+          "home": false,
+          "result": {
+            "for": 1,
+            "against": 2
+          },
+          "status": "start",
+          "minutes": 53,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "matchId": "fd-564771",
+          "kickoff": "2026-12-06T20:00:00.000Z",
+          "comp": "LALIGA",
+          "opponent": {
+            "slug": "real-betis",
+            "name": "Real Betis"
+          },
+          "home": true,
+          "result": {
+            "for": 5,
+            "against": 6
+          },
+          "status": "start",
+          "minutes": 56,
+          "goals": 0,
+          "assists": 1
+        }
+      ]
+    },
+    {
+      "player": "lee-jae-sung",
+      "apps": 1,
+      "minutes": 11,
+      "goals": 1,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "fd-565879",
+          "kickoff": "2026-12-05T14:30:00.000Z",
+          "comp": "BUNDESLIGA",
+          "opponent": {
+            "slug": "rb-leipzig",
+            "name": "RB Leipzig"
+          },
+          "home": false,
+          "result": {
+            "for": 3,
+            "against": 1
+          },
+          "status": "sub",
+          "minutes": 11,
+          "goals": 1,
+          "assists": 0,
+          "goalMinutes": [
+            "82"
+          ]
+        }
+      ]
+    },
+    {
+      "player": "jens-castrop",
+      "apps": 2,
+      "minutes": 135,
+      "goals": 0,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "hl-1402749187",
+          "kickoff": "2026-12-01T19:45:00.000Z",
+          "comp": "OTHER",
+          "leagueRaw": "DFB Pokal",
+          "opponent": {
+            "slug": null,
+            "name": "SV Darmstadt 98"
+          },
+          "home": true,
+          "result": {
+            "for": 1,
+            "against": 2
+          },
+          "status": "sub",
+          "minutes": 45,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "matchId": "fd-565877",
+          "kickoff": "2026-12-05T14:30:00.000Z",
+          "comp": "BUNDESLIGA",
+          "opponent": {
+            "slug": "leverkusen",
+            "name": "Bayer Leverkusen"
+          },
+          "home": false,
+          "result": {
+            "for": 1,
+            "against": 3
+          },
+          "status": "start",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "player": "seol-young-woo",
+      "apps": 2,
+      "minutes": 114,
+      "goals": 0,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "hl-1402750038",
+          "kickoff": "2026-12-02T19:45:00.000Z",
+          "comp": "OTHER",
+          "leagueRaw": "DFB Pokal",
+          "opponent": {
+            "slug": null,
+            "name": "VfL Bochum"
+          },
+          "home": false,
+          "result": {
+            "for": 2,
+            "against": 1
+          },
+          "status": "start",
+          "minutes": 95,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "matchId": "fd-565883",
+          "kickoff": "2026-12-05T14:30:00.000Z",
+          "comp": "BUNDESLIGA",
+          "opponent": {
+            "slug": "koln",
+            "name": "FC Koln"
+          },
+          "home": true,
+          "result": {
+            "for": 2,
+            "against": 0
+          },
+          "status": "sub",
+          "minutes": 19,
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "player": "kim-min-jae",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "hl-1402748336",
+          "kickoff": "2026-12-01T19:45:00.000Z",
+          "comp": "OTHER",
+          "leagueRaw": "DFB Pokal",
+          "opponent": {
+            "slug": null,
+            "name": "Hertha Berlin"
+          },
+          "home": true,
+          "result": {
+            "for": 6,
+            "against": 1
+          },
+          "status": "bench",
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "matchId": "fd-565882",
+          "kickoff": "2026-12-04T19:30:00.000Z",
+          "comp": "BUNDESLIGA",
+          "opponent": {
+            "slug": "paderborn",
+            "name": "SC Paderborn 07"
+          },
+          "home": true,
+          "result": {
+            "for": 1,
+            "against": 0
+          },
+          "status": "start",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "player": "jeong-woo-yeong",
+      "apps": 1,
+      "minutes": 79,
+      "goals": 0,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "fd-565875",
+          "kickoff": "2026-12-05T14:30:00.000Z",
+          "comp": "BUNDESLIGA",
+          "opponent": {
+            "slug": "hamburg",
+            "name": "Hamburger SV"
+          },
+          "home": true,
+          "result": {
+            "for": 1,
+            "against": 2
+          },
+          "status": "start",
+          "minutes": 79,
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "player": "hwang-hee-chan",
+      "apps": 1,
+      "minutes": 45,
+      "goals": 0,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "fd-565876",
+          "kickoff": "2026-12-06T14:30:00.000Z",
+          "comp": "BUNDESLIGA",
+          "opponent": {
+            "slug": "borussia-dortmund",
+            "name": "Borussia Dortmund"
+          },
+          "home": true,
+          "result": {
+            "for": 0,
+            "against": 1
+          },
+          "status": "sub",
+          "minutes": 45,
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "player": "kim-ji-soo",
+      "apps": 0,
+      "minutes": 0,
+      "goals": 0,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "fd-560667",
+          "kickoff": "2026-12-02T20:15:00.000Z",
+          "comp": "EPL",
+          "opponent": {
+            "slug": "arsenal",
+            "name": "Arsenal"
+          },
+          "home": true,
+          "result": {
+            "for": 1,
+            "against": 1
+          },
+          "status": "absent",
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "matchId": "fd-560677",
+          "kickoff": "2026-12-05T20:00:00.000Z",
+          "comp": "EPL",
+          "opponent": {
+            "slug": "manchester-city",
+            "name": "Manchester City"
+          },
+          "home": true,
+          "result": {
+            "for": 1,
+            "against": 1
+          },
+          "status": "absent",
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "player": "park-seung-soo",
+      "apps": 0,
+      "minutes": 0,
+      "goals": 0,
+      "assists": 0,
+      "matches": [
+        {
+          "matchId": "fd-560670",
+          "kickoff": "2026-12-02T20:15:00.000Z",
+          "comp": "EPL",
+          "opponent": {
+            "slug": "manchester-united",
+            "name": "Manchester United"
+          },
+          "home": true,
+          "result": {
+            "for": 2,
+            "against": 1
+          },
+          "status": "absent",
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "matchId": "fd-560675",
+          "kickoff": "2026-12-06T14:00:00.000Z",
+          "comp": "EPL",
+          "opponent": {
+            "slug": "sunderland",
+            "name": "Sunderland"
+          },
+          "home": true,
+          "result": {
+            "for": 0,
+            "against": 1
+          },
+          "status": "absent",
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    }
+  ],
+  "mvp": "lee-kang-in",
+  "summary": "이번 주 MVP는 아틀레티코 마드리드의 이강인이다. 이강인은 2경기에 모두 선발 출전해 총 109분을 뛰었고, 12월 6일 레알 베티스전에서 5-6으로 지는 경기에서 도움 1개를 기록했다. 이재성은 마인츠가 라이프치히를 3-1로 꺾은 경기에 교체 출전해 82분에 골을 넣었다. 설영우는 아우크스부르크에서 2경기 114분을 뛰어 두 경기 모두 이겼고, 옌스 카스트로프는 묀헨글라트바흐에서 135분을 뛰었으나 두 경기 모두 졌다. 김지수와 박승수는 이번 주 두 경기 모두 명단에서 제외됐다.",
+  "summaryAi": true,
+  "generatedAt": "2026-12-07T04:09:48.012Z"
+}
