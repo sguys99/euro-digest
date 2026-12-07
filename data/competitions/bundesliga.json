@@ -2,11 +2,11 @@
   "comp": "BUNDESLIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-06T22:16:08.088Z",
+  "updatedAt": "2026-12-07T22:15:14.462Z",
   "standings": [
     {
       "pos": 1,
-      "prevPos": 4,
+      "prevPos": 1,
       "team": "borussia-dortmund",
       "played": 12,
       "w": 8,
@@ -26,7 +26,7 @@
     },
     {
       "pos": 2,
-      "prevPos": 1,
+      "prevPos": 2,
       "team": "bayern-munchen",
       "played": 12,
       "w": 7,
@@ -46,7 +46,7 @@
     },
     {
       "pos": 3,
-      "prevPos": 2,
+      "prevPos": 3,
       "team": "leverkusen",
       "played": 12,
       "w": 8,
@@ -66,7 +66,7 @@
     },
     {
       "pos": 4,
-      "prevPos": 3,
+      "prevPos": 4,
       "team": "freiburg",
       "played": 12,
       "w": 7,
@@ -186,7 +186,7 @@
     },
     {
       "pos": 10,
-      "prevPos": 15,
+      "prevPos": 10,
       "team": "elversberg",
       "played": 12,
       "w": 5,
@@ -206,7 +206,7 @@
     },
     {
       "pos": 11,
-      "prevPos": 10,
+      "prevPos": 11,
       "team": "hamburg",
       "played": 12,
       "w": 5,
@@ -226,7 +226,7 @@
     },
     {
       "pos": 12,
-      "prevPos": 11,
+      "prevPos": 12,
       "team": "stuttgart",
       "played": 12,
       "w": 4,
@@ -246,7 +246,7 @@
     },
     {
       "pos": 13,
-      "prevPos": 12,
+      "prevPos": 13,
       "team": "koln",
       "played": 12,
       "w": 3,
@@ -266,7 +266,7 @@
     },
     {
       "pos": 13,
-      "prevPos": 12,
+      "prevPos": 13,
       "team": "paderborn",
       "played": 12,
       "w": 3,
@@ -286,7 +286,7 @@
     },
     {
       "pos": 15,
-      "prevPos": 14,
+      "prevPos": 15,
       "team": "hoffenheim",
       "played": 12,
       "w": 4,

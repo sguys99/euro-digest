@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-07T22:13:48.846Z",
+  "runId": "collect-prod-20261207T221300Z-d06c",
+  "mode": "llm",
+  "lines": [
+    {
+      "text": "세비야가 홈에서 말라가를 6-1로 완파했다.",
+      "ai": true,
+      "refs": [
+        "m564769"
+      ],
+      "comps": [
+        "LALIGA"
+      ]
+    },
+    {
+      "text": "베네치아가 Andrea Adorante의 73분 결승골로 사수올로에 2-1 역전승을 거뒀다.",
+      "ai": true,
+      "refs": [
+        "m558506"
+      ],
+      "comps": [
+        "SERIEA"
+      ]
+    },
+    {
+      "text": "피오렌티나가 홈에서 칼리아리를 3-1로 꺾었다.",
+      "ai": true,
+      "refs": [
+        "m558503"
+      ],
+      "comps": [
+        "SERIEA"
+      ]
+    },
+    {
+      "text": "세비야의 Rubén Vargas가 멀티골을 기록했다.",
+      "ai": true,
+      "refs": [
+        "m564769"
+      ],
+      "comps": [
+        "LALIGA"
+      ]
+    },
+    {
+      "text": "바르셀로나가 승점 45로 라리가 선두다.",
+      "ai": true,
+      "refs": [
+        "sLL"
+      ],
+      "comps": [
+        "LALIGA"
+      ]
+    }
+  ]
+}

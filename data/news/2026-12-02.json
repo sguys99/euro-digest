@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
-  "generatedAt": "2026-12-01T22:12:41.937Z",
-  "runId": "collect-prod-20261201T221236Z-c306",
+  "generatedAt": "2026-12-07T22:13:00.481Z",
+  "runId": "collect-prod-20261207T221300Z-d06c",
   "cards": [
     {
       "id": "c_2e4ba511a4",
@@ -895,33 +895,6 @@
       "created": "2026-12-01T22:12:36.542Z"
     },
     {
-      "id": "c_0340b9fbfb",
-      "t": "Jason Wilcox became a lightning rod for fan fury. But Man Utd's issues do not end with his exit",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7828239/2026/12/01/jason-wilcox-manchester-united-fan-fury-problems/",
-          "at": "2026-12-01T18:01:48.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-01T22:12:36.542Z"
-    },
-    {
       "id": "c_35eeb04d65",
       "t": "'히샬리송이 맨유 온다고?'...포체티노 겨울 영입 필요성 강조! 스트라이커+레프트백+센터백 보강 계획, 예상 베스트11 눈길",
       "s": [],
@@ -972,34 +945,6 @@
         }
       ],
       "lang": "it",
-      "ai": false,
-      "created": "2026-12-01T22:12:36.542Z"
-    },
-    {
-      "id": "c_fd0264fc31",
-      "t": "Real Madrid and Barcelona in talks over 2027 North American pre-season tour",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "LALIGA"
-      ],
-      "teams": [
-        "real-madrid",
-        "barcelona"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7827641/2026/12/01/real-madrid-barcelona-pre-season-2027-north-america/",
-          "at": "2026-12-01T14:18:59.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-12-01T22:12:36.542Z"
     },

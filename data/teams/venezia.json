@@ -12,16 +12,21 @@
   "formation": {
     "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-11-27T19:45:00.000Z"
+    "updated": "2026-12-07T17:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Antoine Hainaut",
       "goals": 2,
-      "assists": 2
+      "assists": 3
     },
     {
       "name": "Akor Adams",
+      "goals": 2,
+      "assists": null
+    },
+    {
+      "name": "Andrea Adorante",
       "goals": 2,
       "assists": null
     }
@@ -42,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-5-2",
-    "match": "hl-1319234600",
-    "kickoff": "2026-11-27T19:45:00.000Z",
+    "match": "hl-1319243110",
+    "kickoff": "2026-12-07T17:30:00.000Z",
     "comp": "SERIEA",
     "side": "home",
-    "opponent": "bologna",
+    "opponent": "sassuolo",
     "startXI": [
       {
         "name": "F. Stanković",
@@ -79,14 +84,14 @@
         "grid": "3:1"
       },
       {
-        "name": "S. Sohm",
-        "number": 19,
+        "name": "G. Busio",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "G. Busio",
-        "number": 6,
+        "name": "S. Sohm",
+        "number": 19,
         "pos": "M",
         "grid": "3:3"
       },
@@ -117,14 +122,80 @@
     ],
     "substitutes": [
       {
+        "name": "Lamine Dabo",
+        "number": 8,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Schingtienne",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "R. Sagrado",
         "number": 20,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "J. Schingtienne",
-        "number": 3,
+        "name": "A. Rrahmani",
+        "number": 7,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Thierry Correia",
+        "number": 14,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "L. Montipò",
+        "number": 96,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "P. Mazzocchi",
+        "number": 70,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "K. Lisman",
+        "number": 56,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "L. Lauberbach",
+        "number": 29,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Þ. Helgason",
+        "number": 21,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Toni Fernández",
+        "number": 77,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Dagasso",
+        "number": 30,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Bella-Kotchap",
+        "number": 17,
         "pos": "D",
         "grid": null
       },
@@ -137,72 +208,6 @@
       {
         "name": "A. Adorante",
         "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Bella-Kotchap",
-        "number": 17,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "M. Dagasso",
-        "number": 30,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Lamine Dabo",
-        "number": 8,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Toni Fernández",
-        "number": 77,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Gomes",
-        "number": 95,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Þ. Helgason",
-        "number": 21,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "L. Lauberbach",
-        "number": 29,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "K. Lisman",
-        "number": 56,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "P. Mazzocchi",
-        "number": 70,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "L. Montipò",
-        "number": 96,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "A. Rrahmani",
-        "number": 7,
         "pos": "F",
         "grid": null
       }

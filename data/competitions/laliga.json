@@ -2,7 +2,7 @@
   "comp": "LALIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-06T22:15:08.945Z",
+  "updatedAt": "2026-12-07T22:14:29.682Z",
   "standings": [
     {
       "pos": 1,
@@ -88,18 +88,18 @@
       "pos": 5,
       "prevPos": 5,
       "team": "sevilla",
-      "played": 14,
-      "w": 6,
+      "played": 15,
+      "w": 7,
       "d": 4,
       "l": 4,
-      "gf": 22,
-      "ga": 22,
-      "pts": 22,
+      "gf": 28,
+      "ga": 23,
+      "pts": 25,
       "form": [
-        "W",
         "L",
         "D",
         "D",
+        "W",
         "W"
       ],
       "zone": "none"
@@ -146,7 +146,7 @@
     },
     {
       "pos": 8,
-      "prevPos": 10,
+      "prevPos": 8,
       "team": "athletic",
       "played": 14,
       "w": 5,
@@ -166,7 +166,7 @@
     },
     {
       "pos": 9,
-      "prevPos": 8,
+      "prevPos": 9,
       "team": "alaves",
       "played": 15,
       "w": 5,
@@ -186,7 +186,7 @@
     },
     {
       "pos": 10,
-      "prevPos": 9,
+      "prevPos": 10,
       "team": "racing-santander",
       "played": 15,
       "w": 6,
@@ -206,7 +206,7 @@
     },
     {
       "pos": 11,
-      "prevPos": 14,
+      "prevPos": 11,
       "team": "osasuna",
       "played": 15,
       "w": 5,
@@ -226,7 +226,7 @@
     },
     {
       "pos": 12,
-      "prevPos": 11,
+      "prevPos": 12,
       "team": "deportivo-la-coruna",
       "played": 15,
       "w": 4,
@@ -246,7 +246,7 @@
     },
     {
       "pos": 13,
-      "prevPos": 12,
+      "prevPos": 13,
       "team": "rayo-vallecano",
       "played": 14,
       "w": 5,
@@ -266,7 +266,7 @@
     },
     {
       "pos": 14,
-      "prevPos": 13,
+      "prevPos": 14,
       "team": "espanyol",
       "played": 15,
       "w": 4,
@@ -286,7 +286,7 @@
     },
     {
       "pos": 15,
-      "prevPos": 16,
+      "prevPos": 15,
       "team": "valencia",
       "played": 15,
       "w": 4,
@@ -306,7 +306,7 @@
     },
     {
       "pos": 16,
-      "prevPos": 15,
+      "prevPos": 16,
       "team": "celta-vigo",
       "played": 15,
       "w": 2,
@@ -388,15 +388,15 @@
       "pos": 20,
       "prevPos": 20,
       "team": "malaga",
-      "played": 14,
+      "played": 15,
       "w": 0,
       "d": 5,
-      "l": 9,
-      "gf": 12,
-      "ga": 28,
+      "l": 10,
+      "gf": 13,
+      "ga": 34,
       "pts": 5,
       "form": [
-        "D",
+        "L",
         "L",
         "L",
         "L",
@@ -2363,8 +2363,11 @@
       "kickoff": "2026-12-07T20:00:00Z",
       "home": "sevilla",
       "away": "malaga",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 6,
+        "a": 1
+      },
+      "status": "finished"
     },
     {
       "id": "fd-564698",
@@ -4950,7 +4953,7 @@
       "goals": 7,
       "assists": 1,
       "penalties": null,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Alejandro Grimaldo",
@@ -4983,6 +4986,14 @@
       "assists": null,
       "penalties": 1,
       "played": 15
+    },
+    {
+      "player": "Isaac",
+      "team": "sevilla",
+      "goals": 5,
+      "assists": 2,
+      "penalties": null,
+      "played": 14
     },
     {
       "player": "Jude Bellingham",
@@ -5047,14 +5058,6 @@
       "assists": 2,
       "penalties": null,
       "played": 14
-    },
-    {
-      "player": "Isaac",
-      "team": "sevilla",
-      "goals": 4,
-      "assists": 2,
-      "penalties": null,
-      "played": 13
     },
     {
       "player": "Pablo García",
@@ -5201,6 +5204,14 @@
       "played": 14
     },
     {
+      "player": "Youssouf Fofana",
+      "team": "sevilla",
+      "goals": 3,
+      "assists": 3,
+      "penalties": null,
+      "played": 12
+    },
+    {
       "player": "Anthony Gordon",
       "team": "barcelona",
       "goals": 3,
@@ -5236,9 +5247,9 @@
       "player": "Félix Correia",
       "team": "sevilla",
       "goals": 3,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Mikel Oyarzabal",
@@ -5247,6 +5258,22 @@
       "assists": 5,
       "penalties": null,
       "played": 15
+    },
+    {
+      "player": "Ruben Vargas",
+      "team": "sevilla",
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "played": 9
+    },
+    {
+      "player": "Peque",
+      "team": "sevilla",
+      "goals": 2,
+      "assists": 1,
+      "penalties": 1,
+      "played": 14
     },
     {
       "player": "Nicolas Pépé",
@@ -5393,14 +5420,6 @@
       "played": 15
     },
     {
-      "player": "Youssouf Fofana",
-      "team": "sevilla",
-      "goals": 2,
-      "assists": 3,
-      "penalties": null,
-      "played": 11
-    },
-    {
       "player": "Antonio Rüdiger",
       "team": "real-madrid",
       "goals": 2,
@@ -5476,9 +5495,9 @@
       "player": "Kike Salas",
       "team": "sevilla",
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Tajon Buchanan",
@@ -5545,14 +5564,6 @@
       "played": 13
     },
     {
-      "player": "Peque",
-      "team": "sevilla",
-      "goals": 1,
-      "assists": 1,
-      "penalties": 1,
-      "played": 13
-    },
-    {
       "player": "Andrés Martín",
       "team": "racing-santander",
       "goals": 1,
@@ -5596,9 +5607,9 @@
       "player": "Chidera Ejuke",
       "team": "sevilla",
       "goals": 1,
-      "assists": null,
+      "assists": 2,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Álex Calatrava",
@@ -5614,7 +5625,7 @@
       "goals": 1,
       "assists": null,
       "penalties": 1,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Iago Aspas",
@@ -5647,14 +5658,6 @@
       "assists": 2,
       "penalties": null,
       "played": 15
-    },
-    {
-      "player": "Ademola Lookman",
-      "team": "atletico-madrid",
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "played": 12
     }
   ]
 }

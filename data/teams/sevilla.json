@@ -12,22 +12,22 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-29T20:00:00.000Z"
+    "updated": "2026-12-07T20:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Isaac",
-      "goals": 4,
+      "goals": 5,
       "assists": 2
     },
     {
       "name": "Félix Correia",
       "goals": 3,
-      "assists": 2
+      "assists": 3
     },
     {
       "name": "Youssouf Fofana",
-      "goals": 2,
+      "goals": 3,
       "assists": 3
     }
   ],
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1336471605",
-    "kickoff": "2026-11-29T20:00:00.000Z",
+    "match": "hl-1336480115",
+    "kickoff": "2026-12-07T20:00:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "real-sociedad",
+    "side": "home",
+    "opponent": "malaga",
     "startXI": [
       {
         "name": "O. Vlachodimos",
@@ -84,8 +84,8 @@
         "grid": "2:4"
       },
       {
-        "name": "Y. Fofana",
-        "number": 24,
+        "name": "G. Kochorashvili",
+        "number": 8,
         "pos": "M",
         "grid": "3:1"
       },
@@ -102,8 +102,8 @@
         "grid": "4:1"
       },
       {
-        "name": "Jon Guridi",
-        "number": 18,
+        "name": "Y. Fofana",
+        "number": 24,
         "pos": "M",
         "grid": "4:2"
       },
@@ -122,15 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "R. Ure",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Fran González",
-        "number": 13,
-        "pos": "G",
+        "name": "A. Sangante",
+        "number": 12,
+        "pos": "D",
         "grid": null
       },
       {
@@ -140,14 +134,38 @@
         "grid": null
       },
       {
-        "name": "A. Sangante",
-        "number": 12,
+        "name": "Isaac",
+        "number": 16,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "R. Ure",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Manu Bueno",
+        "number": 14,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Fábio Cardoso",
+        "number": 15,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Isaac",
-        "number": 16,
+        "name": "Julio Díaz del Romo",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "C. Ejuke",
+        "number": 21,
         "pos": "F",
         "grid": null
       },
@@ -158,32 +176,20 @@
         "grid": null
       },
       {
-        "name": "G. Kochorashvili",
-        "number": 8,
-        "pos": "M",
+        "name": "Fran González",
+        "number": 13,
+        "pos": "G",
         "grid": null
       },
       {
-        "name": "C. Ejuke",
-        "number": 21,
+        "name": "Adrián Francisco Pérez Monreal",
+        "number": 48,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Julio Díaz del Romo",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Fábio Cardoso",
-        "number": 15,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Manu Bueno",
-        "number": 14,
+        "name": "N. Guillen",
+        "number": 27,
         "pos": "M",
         "grid": null
       }

@@ -10,9 +10,9 @@
     "#FFFFFF"
   ],
   "formation": {
-    "shape": "4-1-4-1",
+    "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-11-28T15:15:00.000Z"
+    "updated": "2026-12-07T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -41,12 +41,12 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "4-1-4-1",
-    "match": "af-1570435",
-    "kickoff": "2026-10-31T17:30:00.000Z",
+    "formation": "3-5-2",
+    "match": "hl-1336480115",
+    "kickoff": "2026-12-07T20:00:00.000Z",
     "comp": "LALIGA",
     "side": "away",
-    "opponent": "real-betis",
+    "opponent": "sevilla",
     "startXI": [
       {
         "name": "Alfonso Herrero",
@@ -55,71 +55,71 @@
         "grid": "1:1"
       },
       {
-        "name": "Puga",
-        "number": 3,
-        "pos": "D",
-        "grid": "2:4"
-      },
-      {
-        "name": "Fernando Calero",
-        "number": 20,
-        "pos": "D",
-        "grid": "2:3"
-      },
-      {
-        "name": "Einar Galilea",
-        "number": 4,
-        "pos": "D",
-        "grid": "2:2"
-      },
-      {
-        "name": "Rafita",
-        "number": 31,
+        "name": "Ángel Recio",
+        "number": 15,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "Ramón Enríquez",
-        "number": 6,
+        "name": "Diego Murillo",
+        "number": 16,
+        "pos": "D",
+        "grid": "2:2"
+      },
+      {
+        "name": "Puga",
+        "number": 3,
+        "pos": "D",
+        "grid": "2:3"
+      },
+      {
+        "name": "Joaquín Muñoz",
+        "number": 11,
         "pos": "M",
         "grid": "3:1"
+      },
+      {
+        "name": "Pablo Martínez",
+        "number": 18,
+        "pos": "M",
+        "grid": "3:2"
+      },
+      {
+        "name": "Izan Merino",
+        "number": 23,
+        "pos": "M",
+        "grid": "3:3"
+      },
+      {
+        "name": "J. Cajuste",
+        "number": 2,
+        "pos": "M",
+        "grid": "3:4"
       },
       {
         "name": "David Larrubia",
         "number": 10,
         "pos": "M",
-        "grid": "4:4"
-      },
-      {
-        "name": "Carlos Dotor",
-        "number": 8,
-        "pos": "M",
-        "grid": "4:3"
-      },
-      {
-        "name": "Dani Lorenzo",
-        "number": 22,
-        "pos": "M",
-        "grid": "4:2"
-      },
-      {
-        "name": "Adam Aznou Ben Cheikh",
-        "number": 39,
-        "pos": "M",
-        "grid": "4:1"
+        "grid": "3:5"
       },
       {
         "name": "Adrián Niño Heredia",
         "number": 21,
         "pos": "F",
-        "grid": "5:1"
+        "grid": "4:1"
+      },
+      {
+        "name": "Chupe",
+        "number": 9,
+        "pos": "F",
+        "grid": "4:2"
       }
     ],
     "substitutes": [
       {
-        "name": "H. Abaida",
-        "number": 7,
-        "pos": "F",
+        "name": "Fernando Calero",
+        "number": 20,
+        "pos": "D",
         "grid": null
       },
       {
@@ -129,26 +129,38 @@
         "grid": null
       },
       {
-        "name": "J. Cajuste",
-        "number": 2,
+        "name": "Juan Cruz",
+        "number": 19,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Andrés Céspedes",
-        "number": 30,
-        "pos": "G",
+        "name": "Ramón Enríquez",
+        "number": 6,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "J. Fernandez",
-        "number": 32,
-        "pos": "F",
+        "name": "Einar Galilea",
+        "number": 4,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "O. Gonzalez",
+        "number": 26,
+        "pos": "D",
         "grid": null
       },
       {
         "name": "Eneko Jauregi",
         "number": 17,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Fernandez",
+        "number": 32,
         "pos": "F",
         "grid": null
       },
@@ -159,27 +171,15 @@
         "grid": null
       },
       {
-        "name": "Izan Merino",
-        "number": 23,
+        "name": "Dani Lorenzo",
+        "number": 22,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Álex Pastor",
-        "number": 5,
-        "pos": "D",
         "grid": null
       },
       {
         "name": "Rafa Rodríguez",
         "number": 14,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Chupe",
-        "number": 9,
-        "pos": "F",
         "grid": null
       },
       {

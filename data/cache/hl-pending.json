@@ -1,14 +1,4 @@
 {
-  "updatedAt": "2026-12-06T22:15:11.341Z",
-  "fixtures": [
-    {
-      "id": 1336473307,
-      "comp": "LALIGA",
-      "leagueId": 119924,
-      "kickoff": "2026-12-04T20:00:00.000Z",
-      "status": "FT",
-      "firstSeen": "2026-12-04T22:13:59.392Z",
-      "requeries": 2
-    }
-  ]
+  "updatedAt": "2026-12-07T22:14:05.449Z",
+  "fixtures": []
 }

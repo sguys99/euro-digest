@@ -12,16 +12,16 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-29T11:30:00.000Z"
+    "updated": "2026-12-07T19:45:00.000Z"
   },
   "topPlayers": [
     {
-      "name": "Franco Mastantuono",
-      "goals": 4,
+      "name": "Mateo Pellegrino",
+      "goals": 6,
       "assists": null
     },
     {
-      "name": "Mateo Pellegrino",
+      "name": "Franco Mastantuono",
       "goals": 4,
       "assists": null
     },
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1319233749",
-    "kickoff": "2026-11-29T11:30:00.000Z",
+    "match": "hl-1319237153",
+    "kickoff": "2026-12-07T19:45:00.000Z",
     "comp": "SERIEA",
-    "side": "away",
-    "opponent": "udinese",
+    "side": "home",
+    "opponent": "cagliari",
     "startXI": [
       {
         "name": "David de Gea",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "João Mário",
-        "number": 17,
+        "name": "Valde",
+        "number": 21,
         "pos": "D",
         "grid": "2:1"
       },
@@ -90,8 +90,8 @@
         "grid": "3:1"
       },
       {
-        "name": "N. Fagioli",
-        "number": 44,
+        "name": "C. Inao OulaÃ¯",
+        "number": 42,
         "pos": "M",
         "grid": "3:2"
       },
@@ -102,8 +102,8 @@
         "grid": "3:3"
       },
       {
-        "name": "A. Njie",
-        "number": 25,
+        "name": "Pote",
+        "number": 28,
         "pos": "F",
         "grid": "4:1"
       },
@@ -122,20 +122,50 @@
     ],
     "substitutes": [
       {
+        "name": "R. Corduneanu",
+        "number": 78,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "Dodô",
         "number": 2,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "A. Atta",
-        "number": 14,
+        "name": "N. Fagioli",
+        "number": 44,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Beto",
-        "number": 23,
+        "name": "W. Gnonto",
+        "number": 29,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "João Mário",
+        "number": 17,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "L. Lezzerini",
+        "number": 19,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "B. Mazzeo",
+        "number": 72,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Njie",
+        "number": 25,
         "pos": "F",
         "grid": null
       },
@@ -146,45 +176,15 @@
         "grid": null
       },
       {
-        "name": "W. Gnonto",
-        "number": 29,
+        "name": "Beto",
+        "number": 23,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "C. Inao OulaÃ¯",
-        "number": 42,
+        "name": "A. Atta",
+        "number": 14,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "L. Lezzerini",
-        "number": 19,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Pote",
-        "number": 28,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "N. Turnone",
-        "number": 77,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Valde",
-        "number": 21,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "B. Mazzeo",
-        "number": 72,
-        "pos": "F",
         "grid": null
       }
     ]
