@@ -12,9 +12,9 @@
     "#DD0741"
   ],
   "formation": {
-    "shape": "4-2-3-1",
+    "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-12-05T14:30:00.000Z"
+    "updated": "2026-12-08T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -54,28 +54,28 @@
     }
   ],
   "lineup": {
-    "formation": "4-2-3-1",
-    "match": "hl-1340530024",
-    "kickoff": "2026-12-05T14:30:00.000Z",
-    "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "mainz",
+    "formation": "4-3-3",
+    "match": "hl-1391978080",
+    "kickoff": "2026-12-08T20:00:00.000Z",
+    "comp": "UCL",
+    "side": "away",
+    "opponent": "manchester-united",
     "startXI": [
       {
-        "name": "Ø. Nyland",
-        "number": 1,
+        "name": "M. Vandevoordt",
+        "number": 26,
         "pos": "G",
         "grid": "1:1"
       },
       {
-        "name": "Max Finkgräfe",
-        "number": 35,
+        "name": "D. Raum",
+        "number": 22,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "M. Estève",
-        "number": 3,
+        "name": "C. Lukeba",
+        "number": 23,
         "pos": "D",
         "grid": "2:2"
       },
@@ -86,101 +86,107 @@
         "grid": "2:3"
       },
       {
-        "name": "B. Henrichs",
-        "number": 39,
-        "pos": "D",
-        "grid": "2:4"
-      },
-      {
-        "name": "N. Seiwald",
-        "number": 13,
-        "pos": "M",
-        "grid": "3:1"
-      },
-      {
-        "name": "R. Reitz",
-        "number": 20,
-        "pos": "M",
-        "grid": "3:2"
-      },
-      {
-        "name": "T. Gomis",
-        "number": 27,
-        "pos": "M",
-        "grid": "4:1"
-      },
-      {
-        "name": "C. Nkunku",
-        "number": 28,
-        "pos": "M",
-        "grid": "4:2"
-      },
-      {
-        "name": "A. MaksimoviÄ",
-        "number": 30,
-        "pos": "M",
-        "grid": "4:3"
-      },
-      {
-        "name": "Rômulo",
-        "number": 40,
-        "pos": "F",
-        "grid": "5:1"
-      }
-    ],
-    "substitutes": [
-      {
         "name": "R. Baku",
         "number": 17,
         "pos": "D",
-        "grid": null
+        "grid": "2:4"
       },
       {
         "name": "E. Banzuzi",
         "number": 6,
         "pos": "M",
-        "grid": null
+        "grid": "3:1"
       },
       {
         "name": "C. Baumgartner",
         "number": 14,
         "pos": "M",
-        "grid": null
+        "grid": "3:2"
       },
       {
         "name": "N. El Aynaoui",
         "number": 21,
         "pos": "M",
-        "grid": null
+        "grid": "3:3"
+      },
+      {
+        "name": "A. Nusa",
+        "number": 7,
+        "pos": "F",
+        "grid": "4:1"
+      },
+      {
+        "name": "Rômulo",
+        "number": 40,
+        "pos": "F",
+        "grid": "4:2"
       },
       {
         "name": "B. Gruda",
         "number": 10,
         "pos": "F",
-        "grid": null
-      },
+        "grid": "4:3"
+      }
+    ],
+    "substitutes": [
       {
-        "name": "C. Lukeba",
-        "number": 23,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Nusa",
-        "number": 7,
+        "name": "R. Reitz",
+        "number": 20,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "D. Raum",
-        "number": 22,
+        "name": "Ø. Nyland",
+        "number": 1,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "C. Nkunku",
+        "number": 28,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Koné",
+        "number": 2,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "M. Vandevoordt",
-        "number": 26,
-        "pos": "G",
+        "name": "L. Klostermann",
+        "number": 16,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "B. Henrichs",
+        "number": 39,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "T. Gomis",
+        "number": 27,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Max Finkgräfe",
+        "number": 35,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "J. Bakayoko",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. MaksimoviÄ",
+        "number": 30,
+        "pos": "M",
         "grid": null
       }
     ]

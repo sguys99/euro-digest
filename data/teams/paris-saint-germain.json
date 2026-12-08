@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-12-04T19:45:00.000Z"
+    "updated": "2026-12-08T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1321463369",
-    "kickoff": "2026-11-28T19:45:00.000Z",
-    "comp": "LIGUE1",
-    "side": "home",
-    "opponent": "lorient",
+    "match": "hl-1391911702",
+    "kickoff": "2026-12-08T20:00:00.000Z",
+    "comp": "UCL",
+    "side": "away",
+    "opponent": "aston-villa",
     "startXI": [
       {
         "name": "M. Safonov",
@@ -62,8 +62,8 @@
         "grid": "1:1"
       },
       {
-        "name": "L. Hernández",
-        "number": 21,
+        "name": "Nuno Mendes",
+        "number": 25,
         "pos": "D",
         "grid": "2:1"
       },
@@ -74,8 +74,8 @@
         "grid": "2:2"
       },
       {
-        "name": "Marquinhos",
-        "number": 5,
+        "name": "I. Zabarnyi",
+        "number": 6,
         "pos": "D",
         "grid": "2:3"
       },
@@ -86,8 +86,8 @@
         "grid": "2:4"
       },
       {
-        "name": "Pedro Fernández",
-        "number": 27,
+        "name": "João Neves",
+        "number": 87,
         "pos": "M",
         "grid": "3:1"
       },
@@ -104,8 +104,8 @@
         "grid": "3:3"
       },
       {
-        "name": "M. Godts",
-        "number": 22,
+        "name": "Senny Mayulu",
+        "number": 24,
         "pos": "F",
         "grid": "4:1"
       },
@@ -116,41 +116,17 @@
         "grid": "4:2"
       },
       {
-        "name": "Senny Mayulu",
-        "number": 24,
+        "name": "M. Akliouche",
+        "number": 11,
         "pos": "F",
         "grid": "4:3"
       }
     ],
     "substitutes": [
       {
-        "name": "M. Akliouche",
-        "number": 11,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "L. Chevalier",
-        "number": 30,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "L. Digne",
-        "number": 12,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "João Neves",
-        "number": 87,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Beraldo",
-        "number": 4,
-        "pos": "D",
+        "name": "Ferran Torres",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
@@ -160,21 +136,57 @@
         "grid": null
       },
       {
-        "name": "Fabián Ruiz",
-        "number": 8,
-        "pos": "M",
+        "name": "Marquinhos",
+        "number": 5,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "Ferran Torres",
-        "number": 9,
+        "name": "L. Hernández",
+        "number": 21,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Godts",
+        "number": 22,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "I. Zabarnyi",
-        "number": 6,
+        "name": "Pedro Fernández",
+        "number": 27,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "L. Digne",
+        "number": 12,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "L. Chevalier",
+        "number": 30,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "D. Boly",
+        "number": 42,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Beraldo",
+        "number": 4,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Arthur Bar",
+        "number": 90,
+        "pos": "G",
         "grid": null
       }
     ]

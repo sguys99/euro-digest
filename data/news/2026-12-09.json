@@ -1,0 +1,1281 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T22:12:37.242Z",
+  "runId": "collect-prod-20261208T221231Z-1525",
+  "cards": [
+    {
+      "id": "c_eb6a7b7cb1",
+      "t": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 5,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-08T21:06:21.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_585f6fc228",
+      "t": "Napoli-Club Brugge, il VAR assegna un rigore agli azzurri: De Bruyne firma il 2-1",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli",
+        "club-brugge"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-club-brugge-fallo-mano-lee-rigore-azzurri-de-bruyne-firma-2-1-500470",
+          "at": "2026-12-08T21:37:26.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_529eb6f566",
+      "t": "Why is Crystal Palace v Man United at 7pm on Sunday?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "crystal-palace",
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-08T16:52:06.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_82a5846807",
+      "t": "“액자에 넣어 간직할 만한 골이었다!” 이강인, 환상적인 바이시클킥에도 오프사이드에 울었다…“커리어 최고의 골 중 하나가 될 수 있었다”",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700254",
+          "at": "2026-12-08T16:15:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_84a4fdad15",
+      "t": "Manchester City say their defence is irrefutable - this is their argument",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-08T16:11:05.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_74312d4c86",
+      "t": "이강인만의 문제가 아니었다…출전 기회 찾아 PSG 떠난 18세 유망주, 엔리케도 인정 “자신의 차례를 기다리는 데 지쳤다”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA",
+        "LIGUE1"
+      ],
+      "teams": [
+        "paris-saint-germain"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700245",
+          "at": "2026-12-08T13:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_80c6e851cb",
+      "t": "韓 축구 희소식, 日 축구 비상! 김민재, 뮌헨 잔류에 무게→‘일본 국대’ 이토는 방출 가능성…옌스가 뛰는 ‘강등 위기’ 묀헨글라트바흐 영입 후보로",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "bayern-munchen",
+        "borussia-monchengladbach"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700247",
+          "at": "2026-12-08T12:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_fc67b903cf",
+      "t": "[오피셜] 韓 축구 대형 희소식! ‘아시아 발롱도르’ 품은 이강인, 또 개인상 수상 기회 찾아왔다…글로브 사커 ‘최고의 영입상’ 최종 후보 10인 선정",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700246",
+          "at": "2026-12-08T12:10:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_4bbad45ba0",
+      "t": "이강인이 아틀레티코를 선택한 이유인데…시메오네, 15년 동행 끝나나 “아틀레티코에는 시메오네가 대화하지 않는 선수들이 많다”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700244",
+          "at": "2026-12-08T11:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_978ea4c123",
+      "t": "Is Rodri Barca's missing piece of Champions League jigsaw?",
+      "s": [],
+      "cat": "ucl",
+      "comp": [
+        "LALIGA",
+        "UCL"
+      ],
+      "teams": [
+        "barcelona"
+      ],
+      "players": [
+        "rodri"
+      ],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-08T08:46:12.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_a319ec847a",
+      "t": "Arsenal midfielder Rice commits to new long-term contract",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-08T08:11:06.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_eb77d7f9e0",
+      "t": "“선수들 로봇 아니야” 맨유 포체티노 감독 분노 폭발! “준비할 시간 부족해서 다쳤다고 하더라”",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700263",
+          "at": "2026-12-08T21:40:00.000Z",
+          "tier": 3
+        },
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314755",
+          "at": "2026-12-08T17:53:28.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_afffb49665",
+      "t": "Napoli-Club Brugge, dal possibile raddoppio di Hojlund al pareggio di Tresoldi",
+      "s": [],
+      "cat": "result",
+      "comp": [],
+      "teams": [
+        "napoli",
+        "club-brugge"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-club-brugge-possibile-raddoppio-hojlund-pareggio-tresoldi-500468",
+          "at": "2026-12-08T20:40:37.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_a160829a04",
+      "t": "Napoli-Club Brugge, Hojlund segna e zittisce tutti: il gesto durante l’esultanza",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli",
+        "club-brugge"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-club-brugge-hojlund-segna-zittisce-tutti-gesto-l-esultanza-500466",
+          "at": "2026-12-08T20:15:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_3bb758df48",
+      "t": "Napoli-Club Brugge, fischi per Allegri al Maradona",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli",
+        "club-brugge"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-club-brugge-fischi-allegri-maradona-500465",
+          "at": "2026-12-08T20:00:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_30cf4a3a1f",
+      "t": "Napoli, Manna: \"De Bruyne? Bisogna parlare di meno e fare di più\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/manna-napoli-intervista-de-bruyne-500462",
+          "at": "2026-12-08T19:30:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_a71d689759",
+      "t": "[오피셜] ‘챔피언’ 아스널의 확실한 내부 단속…3시즌 연속 PFA 올해의 팀 선정된 라이스와 장기 재계약 체결",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [
+        "declan-rice"
+      ],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700257",
+          "at": "2026-12-08T19:00:00.000Z",
+          "tier": 3
+        },
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314751",
+          "at": "2026-12-08T11:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_a7418757e4",
+      "t": "Napoli-Club Brugge, le formazioni ufficiali: De Bruyne titolare",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli",
+        "club-brugge",
+        "roma"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-club-brugge-formazioni-ufficiali-500452",
+          "at": "2026-12-08T18:48:47.000Z",
+          "tier": 2
+        },
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/roma-sporting-formazioni-ufficiali-dove-vedere-champions-league-2026-2027-500451",
+          "at": "2026-12-08T18:45:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_d57751d994",
+      "t": "Keane in talks over New York City FC head coach job",
+      "s": [],
+      "cat": "transfer",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-08T18:38:32.000Z",
+          "tier": 2
+        },
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7847294/2026/12/08/nycfc-robbie-keane-coach-contract-talks-mls/",
+          "at": "2026-12-08T13:58:35.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_298374bebb",
+      "t": "황희찬이 얼마나 위협적이었으면…‘월드클래스 GK’ 코벨도 혀 내둘렀다 “내가 지금까지 해낸 최고의 선방 중 하나”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700248",
+          "at": "2026-12-08T13:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_a93b89a89e",
+      "t": "'He changed everything' - the man who had Juve adopt Notts' black & white",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "juventus"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-08T11:01:45.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_6cbf0b1820",
+      "t": "Premier League",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/iplayer/episode/m0036dhq?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-08T11:00:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_16f5543a21",
+      "t": "‘韓 국가대표 수비수’ 김민재, 대체 얼마나 더 보여줘야 하나…수비진 줄부상 속 맹활약에도 우파메카노 복귀하면 또 벤치행?",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700241",
+          "at": "2026-12-08T10:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_a7ce4b76e1",
+      "t": "“팀 성공과 개인 득점 가뭄 사이 극명한 대조” 이강인 향한 날카로운 지적, ‘1,139일’ 동안 UCL 득점이 없다… PSV전서 골망 흔들까",
+      "s": [],
+      "cat": "ucl",
+      "comp": [
+        "LALIGA",
+        "UCL"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314750",
+          "at": "2026-12-08T10:20:46.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_6c59f6bea5",
+      "t": "‘韓 국가대표’ 이강인, 챔피언스리그 2연패까지 달성했는데…PSG 데뷔골이 마지막 득점이었다 “1,000일 넘게 이어진 득점 가뭄”",
+      "s": [],
+      "cat": "ucl",
+      "comp": [
+        "LALIGA",
+        "LIGUE1",
+        "UCL"
+      ],
+      "teams": [
+        "paris-saint-germain"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700240",
+          "at": "2026-12-08T09:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_ae2e2b5c03",
+      "t": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
+      "s": [],
+      "cat": "ucl",
+      "comp": [
+        "EPL",
+        "UCL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cqzjrgnevpy0o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-08T08:59:42.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_17229335b5",
+      "t": "'이강인 보고 싶다'...PSG 줄부상에도 \"절대 영입 안 해\"→\"선수단 개선해야, 단 장기적 관점에서\" 입장 바꾼 엔리케",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA",
+        "LIGUE1"
+      ],
+      "teams": [
+        "paris-saint-germain"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700238",
+          "at": "2026-12-08T08:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_fdf3dded1e",
+      "t": "김민재 챔스 선발 명단에 이름 올릴까… 우파메카노 부상에 대해 설명한 콤파니 바이에른 감독, “출전할 수도 있다”",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "BUNDESLIGA",
+        "UCL"
+      ],
+      "teams": [
+        "bayern-munchen"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314745",
+          "at": "2026-12-08T06:32:31.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_75a8ac9c83",
+      "t": "6실점 대패가 '환상골 실패' 이강인 탓인가...아틀레티코 리그 충격 연패→UCL 앞두고 선발 변화 예고! 이강인, PSV전 선발 제외 유력",
+      "s": [],
+      "cat": "ucl",
+      "comp": [
+        "LALIGA",
+        "UCL"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700221",
+          "at": "2026-12-08T04:55:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_d28c2bf2f1",
+      "t": "이강인보다 득점 적은 비니시우스, 12경기 2골 최악 부진→재계약 4개월 만에 방출설 나왔다...\"레알, 1,857억이면 매각 의향 있어\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "real-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700197",
+          "at": "2026-12-08T03:10:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_407bc507c1",
+      "t": "Barcelona 2 Manchester City 1 - Can anyone keep up with Raphinha? How were Maresca's side frustrated?",
+      "s": [],
+      "cat": "result",
+      "comp": [],
+      "teams": [
+        "barcelona",
+        "manchester-city"
+      ],
+      "players": [
+        "raphinha"
+      ],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7837437/2026/12/08/barcelona-2-manchester-city-1-raphinha-haaland/",
+          "at": "2026-12-08T21:58:28.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_0d824d58f6",
+      "t": "Man United 1 RB Leipzig 1 - Mount and Zirkzee shine, but how did Leipzig only score once?",
+      "s": [],
+      "cat": "result",
+      "comp": [],
+      "teams": [
+        "manchester-united",
+        "rb-leipzig"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7837458/2026/12/08/man-united-champions-league-result-analysis-leipzig-mount/",
+          "at": "2026-12-08T21:58:05.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_a346527897",
+      "t": "Clamoroso all'Allianz Arena: risultato incredibile",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/bayern-monaco-slavia-praga-champions-league-risultato-500469",
+          "at": "2026-12-08T21:50:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_10aa6db7f3",
+      "t": "‘역사상 이런 한국 선수가 있었나’ 아직도 손흥민 못 잊었다! “또 다른 공격수가 내면에 있는 SON 끌어내야”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700261",
+          "at": "2026-12-08T21:25:00.000Z",
+          "tier": 3
+        },
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700259",
+          "at": "2026-12-08T19:30:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_8faac00471",
+      "t": "David Ornstein's The Athletic FC Q&A: Will Man Utd protests affect Glazers? Are clubs circling City players?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7847622/2026/12/08/david-ornstein-transfer-news-premier-league/",
+          "at": "2026-12-08T21:03:29.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_0faa1b8679",
+      "t": "“방금 모든 결과 확인했는데”…‘정글’에 있느라 맨유 성적 몰랐던 루니, “조만간 이야기하겠다” 반응",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700260",
+          "at": "2026-12-08T20:51:03.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_147fcb0637",
+      "t": "Altro infortunio muscolare per Insigne: finisce in lacrime la partita contro il Modena",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/insigne-infortunio-sampdoria-modena-serie-b-500467",
+          "at": "2026-12-08T20:30:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_cf2afa5771",
+      "t": "Mourinho: \"Endrick? Vorrei finire la stagione con questi giocatori, ma l'allenatore non deve avere il controllo di tutto\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [
+        "endrick"
+      ],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/mourinho-real-madrid-endrick-futuro-dichiarazioni-500461",
+          "at": "2026-12-08T19:00:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_1232884a77",
+      "t": "Messi considering future 'year by year'",
+      "s": [],
+      "cat": "result",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6rrgpldlqk9o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-08T07:22:25.000Z",
+          "tier": 2
+        },
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7846900/2026/12/08/lionel-messi-soccer-future-father-mls/",
+          "at": "2026-12-08T08:53:51.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_7c55fd3624",
+      "t": "Speed merchant Mbaye only getting started at Villa",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-08T08:22:28.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_b362996ea1",
+      "t": "'0골' 황희찬 떠나라는 말인가...경기당 0.5골에 샬케 감독마저 \"결정력 말도 안 돼\" 한숨→단장은 \"변화 주면 살아날 수도 있어\" 밝혀",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700222",
+          "at": "2026-12-08T08:15:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_986640f9e5",
+      "t": "김민재-이강인-이한범-황인범, 챔피언스리그 뜬다...16강 위해 승리 목표로!",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA",
+        "BUNDESLIGA",
+        "UCL"
+      ],
+      "teams": [],
+      "players": [
+        "kim-min-jae",
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700233",
+          "at": "2026-12-08T07:15:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_a351a3bd50",
+      "t": "황희찬 입지 더 줄어드나… 獨 스카이스포츠, “샬케는 득점력 부족 해결 위해 선수 영입 계획 중”→ 감독도 공격 보강 시사",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314737",
+          "at": "2026-12-08T06:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_d7eab21135",
+      "t": "'11경기 0골' 韓 국가대표 황희찬 굴욕 지속...도르트문트전 나와 침묵! \"동점골 기회 놓치고, 실점 위기 실수까지\"→샬케 최악 부진 맞물려 혹평 계속",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "borussia-dortmund"
+      ],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700220",
+          "at": "2026-12-08T05:15:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    },
+    {
+      "id": "c_8d75046eb6",
+      "t": "Arsenal finances: New contracts, redundancies and Kroenkes loan explained",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7844772/2026/12/08/arsenal-finances-contracts-transfers-kroenke-loan/",
+          "at": "2026-12-08T05:12:35.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-08T22:12:31.407Z"
+    }
+  ]
+}

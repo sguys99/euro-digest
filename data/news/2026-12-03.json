@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-02T17:30:09.362Z",
-  "runId": "collect-prod-20261202T173003Z-1c57",
+  "generatedAt": "2026-12-08T22:12:31.517Z",
+  "runId": "collect-prod-20261208T221231Z-1525",
   "cards": [
     {
       "id": "c_f60085a424",
@@ -546,33 +546,6 @@
       "created": "2026-12-02T17:30:03.833Z"
     },
     {
-      "id": "c_05118630ee",
-      "t": "Arsenal planning return to North America for 2027 pre-season tour",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "arsenal"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7827884/2026/12/02/arsenal-pre-season-2027-north-america/",
-          "at": "2026-12-02T17:00:43.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-02T17:30:03.833Z"
-    },
-    {
       "id": "c_2e87b884d5",
       "t": "Scotland confirm Docherty leg break in Sweden defeat",
       "s": [],
@@ -832,60 +805,6 @@
       "created": "2026-12-02T17:30:03.833Z"
     },
     {
-      "id": "c_d879d69895",
-      "t": "Inside Jason Wilcox's downfall as Manchester United director of football",
-      "s": [],
-      "cat": "club",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7830367/2026/12/02/jason-wilcox-manchester-united-exit-inside-story/",
-          "at": "2026-12-02T12:00:31.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-02T17:30:03.833Z"
-    },
-    {
-      "id": "c_7de9c0c500",
-      "t": "Manchester United are the best thing on TV right now. This is why",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7827401/2026/12/02/manchester-united-tv-channel-live/",
-          "at": "2026-12-02T11:00:48.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-02T17:30:03.833Z"
-    },
-    {
       "id": "c_75c5442751",
       "t": "🚨 EXCL: What sources are saying about Marcus Rashford’s Manchester United future",
       "s": [],
@@ -971,39 +890,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-12-02T17:30:03.833Z"
-    },
-    {
-      "id": "c_99616e7d06",
-      "t": "Transfers for 2027: Which players will be most prominent in the market?",
-      "s": [],
-      "cat": "transfer",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7824488/2026/12/02/big-transfers-2027-football/",
-          "at": "2026-12-02T05:10:16.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7830389/2026/12/02/manchester-united-wilcox-2027-transfers/",
-          "at": "2026-12-02T05:01:11.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-12-02T17:30:03.833Z"
     },

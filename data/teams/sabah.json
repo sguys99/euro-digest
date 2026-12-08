@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-25T17:45:00.000Z"
+    "updated": "2026-12-08T17:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -37,11 +37,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1391996802",
-    "kickoff": "2026-11-25T17:45:00.000Z",
+    "match": "hl-1392023183",
+    "kickoff": "2026-12-08T17:45:00.000Z",
     "comp": "UCL",
-    "side": "home",
-    "opponent": "barcelona",
+    "side": "away",
+    "opponent": "villarreal",
     "startXI": [
       {
         "name": "S. Pokatilov",
@@ -92,8 +92,8 @@
         "grid": "4:1"
       },
       {
-        "name": "Du Queiroz",
-        "number": 37,
+        "name": "V. Simić",
+        "number": 21,
         "pos": "M",
         "grid": "4:2"
       },
@@ -104,55 +104,13 @@
         "grid": "4:3"
       },
       {
-        "name": "K. Aliyev",
-        "number": 9,
+        "name": "J. Mickels",
+        "number": 20,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
-      {
-        "name": "V. Simić",
-        "number": 21,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "R. Daşdəmirov",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Rodrigo Fernandes",
-        "number": 88,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Isaev",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Xaybulayev",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "P. Mbina",
-        "number": 99,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "J. Mickels",
-        "number": 20,
-        "pos": "F",
-        "grid": null
-      },
       {
         "name": "R. Mirzəmmədov",
         "number": 94,
@@ -172,6 +130,12 @@
         "grid": null
       },
       {
+        "name": "Rodrigo Fernandes",
+        "number": 88,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "A. Ramazanov",
         "number": 1,
         "pos": "G",
@@ -181,6 +145,42 @@
         "name": "R. Rüstəmli",
         "number": 16,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Du Queiroz",
+        "number": 37,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Xaybulayev",
+        "number": 6,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Isaev",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "K. Aliyev",
+        "number": 9,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "P. Mbina",
+        "number": 99,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "R. Daşdəmirov",
+        "number": 5,
+        "pos": "D",
         "grid": null
       }
     ]

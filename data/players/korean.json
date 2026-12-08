@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "since": "2026-10-19",
-  "generatedAt": "2026-12-06T22:16:52.691Z",
+  "generatedAt": "2026-12-08T22:16:18.611Z",
   "players": [
     {
       "slug": "kim-ji-soo",
@@ -394,8 +394,8 @@
         },
         {
           "comp": "UCL",
-          "apps": 3,
-          "minutes": 145,
+          "apps": 4,
+          "minutes": 235,
           "goals": 0,
           "assists": 0
         },
@@ -409,6 +409,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-575417",
+          "comp": "UCL",
+          "kickoff": "2026-12-08T20:00:00.000Z",
+          "opponent": {
+            "slug": "slavia-praha",
+            "name": "Slavia Praha"
+          },
+          "home": true,
+          "result": {
+            "for": 3,
+            "against": 5
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-565882",
           "comp": "BUNDESLIGA",
@@ -485,38 +504,19 @@
           "minutes": 89,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-565859",
-          "comp": "BUNDESLIGA",
-          "kickoff": "2026-11-20T19:30:00.000Z",
-          "opponent": {
-            "slug": "koln",
-            "name": "FC Koln"
-          },
-          "home": true,
-          "result": {
-            "for": 1,
-            "against": 1
-          },
-          "status": "sub",
-          "started": false,
-          "minutes": 20,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-575417",
-        "comp": "UCL",
-        "kickoff": "2026-12-08T20:00:00Z",
+        "matchId": "fd-565891",
+        "comp": "BUNDESLIGA",
+        "kickoff": "2026-12-13T16:30:00Z",
         "opponent": {
-          "slug": "slavia-praha",
-          "name": "SK Slavia Praha"
+          "slug": "hoffenheim",
+          "name": "TSG 1899 Hoffenheim"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-12-04T22:16:04.850Z"
+      "updatedAt": "2026-12-08T22:16:18.611Z"
     },
     {
       "slug": "jeong-woo-yeong",

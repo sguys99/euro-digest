@@ -10,13 +10,23 @@
     "#FFFFFF"
   ],
   "formation": {
-    "shape": "4-4-2",
+    "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-11-25T17:45:00.000Z"
+    "updated": "2026-12-08T20:00:00.000Z"
   },
   "topPlayers": [
     {
+      "name": "David Jurásek",
+      "goals": 2,
+      "assists": 3
+    },
+    {
       "name": "Danijel Sturm",
+      "goals": 2,
+      "assists": null
+    },
+    {
+      "name": "Oskar Kubiak",
       "goals": 2,
       "assists": null
     }
@@ -36,12 +46,12 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "4-4-2",
-    "match": "hl-1392005312",
-    "kickoff": "2026-11-25T17:45:00.000Z",
+    "formation": "3-4-2-1",
+    "match": "hl-1391924467",
+    "kickoff": "2026-12-08T20:00:00.000Z",
     "comp": "UCL",
-    "side": "home",
-    "opponent": "villarreal",
+    "side": "away",
+    "opponent": "bayern-munchen",
     "startXI": [
       {
         "name": "J. Markovič",
@@ -68,12 +78,6 @@
         "grid": "2:3"
       },
       {
-        "name": "T. Vlček",
-        "number": 27,
-        "pos": "D",
-        "grid": "2:4"
-      },
-      {
         "name": "D. Jurásek",
         "number": 39,
         "pos": "M",
@@ -92,22 +96,28 @@
         "grid": "3:3"
       },
       {
+        "name": "T. Vlček",
+        "number": 27,
+        "pos": "M",
+        "grid": "3:4"
+      },
+      {
         "name": "M. E. Suleiman",
         "number": 15,
         "pos": "M",
-        "grid": "3:4"
+        "grid": "4:1"
+      },
+      {
+        "name": "O. Kubiak",
+        "number": 8,
+        "pos": "M",
+        "grid": "4:2"
       },
       {
         "name": "E. Ayaosi",
         "number": 20,
         "pos": "F",
-        "grid": "4:1"
-      },
-      {
-        "name": "M. Chytil",
-        "number": 13,
-        "pos": "F",
-        "grid": "4:2"
+        "grid": "5:1"
       }
     ],
     "substitutes": [
@@ -148,7 +158,7 @@
         "grid": null
       },
       {
-        "name": "Matěj Kotrba",
+        "name": "M. Kotrba",
         "number": 53,
         "pos": "F",
         "grid": null
@@ -172,9 +182,9 @@
         "grid": null
       },
       {
-        "name": "O. Kubiak",
-        "number": 8,
-        "pos": "D",
+        "name": "M. Chytil",
+        "number": 13,
+        "pos": "F",
         "grid": null
       }
     ]

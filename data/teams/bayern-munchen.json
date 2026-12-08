@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-04T19:30:00.000Z"
+    "updated": "2026-12-08T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -51,11 +51,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340529173",
-    "kickoff": "2026-12-04T19:30:00.000Z",
-    "comp": "BUNDESLIGA",
+    "match": "hl-1391924467",
+    "kickoff": "2026-12-08T20:00:00.000Z",
+    "comp": "UCL",
     "side": "home",
-    "opponent": "paderborn",
+    "opponent": "slavia-praha",
     "startXI": [
       {
         "name": "S. Ulreich",
@@ -64,8 +64,8 @@
         "grid": "1:1"
       },
       {
-        "name": "J. Stanišić",
-        "number": 44,
+        "name": "H. Ito",
+        "number": 21,
         "pos": "D",
         "grid": "2:1"
       },
@@ -77,38 +77,38 @@
         "korean": "kim-min-jae"
       },
       {
-        "name": "J. Tah",
-        "number": 4,
+        "name": "D. Upamecano",
+        "number": 2,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "S. Boey",
-        "number": 23,
+        "name": "J. Stanišić",
+        "number": 44,
         "pos": "D",
         "grid": "2:4"
-      },
-      {
-        "name": "T. Bischof",
-        "number": 8,
-        "pos": "M",
-        "grid": "3:1"
       },
       {
         "name": "A. Pavlović",
         "number": 45,
         "pos": "M",
-        "grid": "3:2"
+        "grid": "3:1"
       },
       {
-        "name": "N. Brown",
-        "number": 11,
+        "name": "J. Kimmich",
+        "number": 6,
         "pos": "M",
-        "grid": "4:1"
+        "grid": "3:2"
       },
       {
         "name": "L. Karl",
         "number": 42,
+        "pos": "M",
+        "grid": "4:1"
+      },
+      {
+        "name": "T. Bischof",
+        "number": 8,
         "pos": "M",
         "grid": "4:2"
       },
@@ -119,47 +119,17 @@
         "grid": "4:3"
       },
       {
-        "name": "N. Codjo-Evora",
-        "number": 36,
+        "name": "L. Díaz",
+        "number": 14,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "Bara Ndiaye",
-        "number": 39,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "D. Podar-Stiube",
-        "number": 38,
+        "name": "Jannis Bärtl",
+        "number": 35,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "H. Ito",
-        "number": 21,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "L. Díaz",
-        "number": 14,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "David Daiber",
-        "number": 47,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Cardozo",
-        "number": 49,
-        "pos": "M",
         "grid": null
       },
       {
@@ -169,15 +139,45 @@
         "grid": null
       },
       {
-        "name": "Jannis Bärtl",
-        "number": 35,
+        "name": "S. Boey",
+        "number": 23,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "N. Brown",
+        "number": 11,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "N. Codjo-Evora",
+        "number": 36,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Davies",
+        "number": 19,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "D. Podar-Stiube",
+        "number": 38,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "B. Assomo",
-        "number": 33,
-        "pos": "F",
+        "name": "Bara Ndiaye",
+        "number": 39,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Tah",
+        "number": 4,
+        "pos": "D",
         "grid": null
       }
     ]

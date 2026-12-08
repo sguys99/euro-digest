@@ -12,18 +12,18 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-25T20:00:00.000Z"
+    "updated": "2026-12-08T20:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Nicolo Tresoldi",
-      "goals": 5,
+      "goals": 6,
       "assists": null
     },
     {
       "name": "Carlos Forbs",
       "goals": 2,
-      "assists": 2
+      "assists": 3
     }
   ],
   "profile": {
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1391932126",
-    "kickoff": "2026-11-25T20:00:00.000Z",
+    "match": "hl-1391980633",
+    "kickoff": "2026-12-08T20:00:00.000Z",
     "comp": "UCL",
-    "side": "home",
-    "opponent": "liverpool",
+    "side": "away",
+    "opponent": "napoli",
     "startXI": [
       {
         "name": "Y. Sommer",
@@ -67,8 +67,8 @@
         "grid": "2:2"
       },
       {
-        "name": "J. Spileers",
-        "number": 58,
+        "name": "Lee Han-Beom",
+        "number": 3,
         "pos": "D",
         "grid": "2:3"
       },
@@ -97,8 +97,8 @@
         "grid": "4:1"
       },
       {
-        "name": "H. Vetlesen",
-        "number": 10,
+        "name": "C. Tsawa",
+        "number": 16,
         "pos": "M",
         "grid": "4:2"
       },
@@ -117,39 +117,21 @@
     ],
     "substitutes": [
       {
-        "name": "H. Siquet",
-        "number": 41,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "L. Audoor",
-        "number": 62,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "M. Robberechts",
         "number": 39,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Lee Han-Beom",
-        "number": 3,
+        "name": "H. Siquet",
+        "number": 41,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "C. Tsawa",
-        "number": 16,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "N. Jackers",
-        "number": 29,
-        "pos": "G",
+        "name": "J. Spileers",
+        "number": 58,
+        "pos": "D",
         "grid": null
       },
       {
@@ -165,14 +147,32 @@
         "grid": null
       },
       {
-        "name": "M. Diakhon",
-        "number": 67,
+        "name": "R. Vermant",
+        "number": 17,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "R. Vermant",
-        "number": 17,
+        "name": "H. Vetlesen",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Jan Virgili",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "N. Jackers",
+        "number": 29,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "M. Diakhon",
+        "number": 67,
         "pos": "F",
         "grid": null
       },
@@ -183,9 +183,9 @@
         "grid": null
       },
       {
-        "name": "Jan Virgili",
-        "number": 11,
-        "pos": "F",
+        "name": "T. N. Koren",
+        "number": 85,
+        "pos": "M",
         "grid": null
       }
     ]

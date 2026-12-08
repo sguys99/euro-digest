@@ -12,11 +12,16 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-11-24T20:00:00.000Z"
+    "updated": "2026-12-08T20:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Stavros Pilios",
+      "goals": 2,
+      "assists": 1
+    },
+    {
+      "name": "Zini",
       "goals": 2,
       "assists": 1
     }
@@ -37,20 +42,20 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1391938083",
-    "kickoff": "2026-11-24T20:00:00.000Z",
+    "match": "hl-1391903192",
+    "kickoff": "2026-12-08T20:00:00.000Z",
     "comp": "UCL",
-    "side": "away",
-    "opponent": "como",
+    "side": "home",
+    "opponent": "galatasaray",
     "startXI": [
       {
-        "name": "Thomas Strakosha",
+        "name": "T. Strakosha",
         "number": 1,
         "pos": "G",
         "grid": "1:1"
       },
       {
-        "name": "Stavros Pilios",
+        "name": "S. Pilios",
         "number": 3,
         "pos": "D",
         "grid": "2:1"
@@ -62,50 +67,50 @@
         "grid": "2:2"
       },
       {
-        "name": "Harold Moukoudi",
+        "name": "H. Moukoudi",
         "number": 2,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Lazaros Rota",
+        "name": "L. Rota",
         "number": 12,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "Mijat Gaćinović",
-        "number": 8,
+        "name": "D. Kutesa",
+        "number": 7,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Răzvan Marin",
+        "name": "R. Marin",
         "number": 18,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Milán Vitális",
+        "name": "M. Vitális",
         "number": 27,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "Lovro Majer",
+        "name": "L. Majer",
         "number": 14,
         "pos": "M",
         "grid": "3:4"
       },
       {
-        "name": "Luka Jović",
+        "name": "L. Jović",
         "number": 9,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "Dereck Kutesa",
-        "number": 7,
+        "name": "M. Gaćinović",
+        "number": 8,
         "pos": "F",
         "grid": "4:2"
       }
@@ -118,33 +123,9 @@
         "grid": null
       },
       {
-        "name": "Alberto Brignoli",
+        "name": "A. Brignoli",
         "number": 91,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Domagoj Vida",
-        "number": 21,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Charalampos Lykogiannis",
-        "number": 22,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Kaan Kairinen",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Petros Mantalos",
-        "number": 20,
-        "pos": "M",
         "grid": null
       },
       {
@@ -154,9 +135,33 @@
         "grid": null
       },
       {
-        "name": "Barnabás Varga",
+        "name": "K. Kairinen",
+        "number": 6,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "C. Lykogiannis",
+        "number": 22,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "P. Mantalos",
+        "number": 20,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "B. Varga",
         "number": 19,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "D. Vida",
+        "number": 21,
+        "pos": "D",
         "grid": null
       },
       {

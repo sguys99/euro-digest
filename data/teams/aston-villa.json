@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-05T15:00:00.000Z"
+    "updated": "2026-12-08T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325430731",
-    "kickoff": "2026-12-05T15:00:00.000Z",
-    "comp": "EPL",
+    "match": "hl-1391911702",
+    "kickoff": "2026-12-08T20:00:00.000Z",
+    "comp": "UCL",
     "side": "home",
-    "opponent": "crystal-palace",
+    "opponent": "paris-saint-germain",
     "startXI": [
       {
         "name": "Z. Suzuki",
@@ -80,20 +80,20 @@
         "grid": "2:3"
       },
       {
-        "name": "M. Cash",
-        "number": 2,
+        "name": "T. Harwood-Bellis",
+        "number": 4,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "João Gomes",
-        "number": 35,
+        "name": "L. Goretzka",
+        "number": 27,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "T. Harwood-Bellis",
-        "number": 4,
+        "name": "B. Kamara",
+        "number": 8,
         "pos": "M",
         "grid": "3:2"
       },
@@ -104,14 +104,14 @@
         "grid": "4:1"
       },
       {
-        "name": "E. Buendía",
-        "number": 10,
+        "name": "J.  McGinn",
+        "number": 7,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "J.  McGinn",
-        "number": 7,
+        "name": "I. Mbaye",
+        "number": 19,
         "pos": "M",
         "grid": "4:3"
       },
@@ -124,14 +124,14 @@
     ],
     "substitutes": [
       {
-        "name": "Brian Madjo",
-        "number": 39,
-        "pos": "F",
+        "name": "J. Wright",
+        "number": 42,
+        "pos": "G",
         "grid": null
       },
       {
-        "name": "I. Mbaye",
-        "number": 19,
+        "name": "T. Abraham",
+        "number": 18,
         "pos": "F",
         "grid": null
       },
@@ -142,26 +142,50 @@
         "grid": null
       },
       {
-        "name": "L. Goretzka",
-        "number": 27,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "B. Kamara",
-        "number": 8,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "R. Barkley",
         "number": 6,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "M. Cissé",
-        "number": 48,
+        "name": "M. Bizot",
+        "number": 40,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "L. Bogarde",
+        "number": 26,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "E. Buendía",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Cash",
+        "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "George Hemmings",
+        "number": 53,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "João Gomes",
+        "number": 35,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "T. Mings",
+        "number": 5,
         "pos": "D",
         "grid": null
       },
@@ -169,12 +193,6 @@
         "name": "A. Wan-Bissaka",
         "number": 29,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "M. Bizot",
-        "number": 40,
-        "pos": "G",
         "grid": null
       }
     ]

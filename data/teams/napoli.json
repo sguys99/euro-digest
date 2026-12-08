@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-12-05T19:45:00.000Z"
+    "updated": "2026-12-08T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1319242259",
-    "kickoff": "2026-12-05T19:45:00.000Z",
-    "comp": "SERIEA",
+    "match": "hl-1391980633",
+    "kickoff": "2026-12-08T20:00:00.000Z",
+    "comp": "UCL",
     "side": "home",
-    "opponent": "lecce",
+    "opponent": "club-brugge",
     "startXI": [
       {
         "name": "V. Milinković-Savić",
@@ -62,14 +62,14 @@
         "grid": "1:1"
       },
       {
-        "name": "M. Olivera",
-        "number": 17,
+        "name": "L. Spinazzola",
+        "number": 37,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "Amir Rrahmani",
-        "number": 13,
+        "name": "B. Badiashile",
+        "number": 5,
         "pos": "D",
         "grid": "2:2"
       },
@@ -98,8 +98,8 @@
         "grid": "3:2"
       },
       {
-        "name": "A. Zambo Anguissa",
-        "number": 99,
+        "name": "K. De Bruyne",
+        "number": 11,
         "pos": "M",
         "grid": "3:3"
       },
@@ -116,16 +116,22 @@
         "grid": "4:2"
       },
       {
-        "name": "C. Favasuli",
-        "number": 2,
+        "name": "M. Politano",
+        "number": 21,
         "pos": "F",
         "grid": "4:3"
       }
     ],
     "substitutes": [
       {
-        "name": "B. Badiashile",
-        "number": 5,
+        "name": "A. Zambo Anguissa",
+        "number": 99,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Amir Rrahmani",
+        "number": 13,
         "pos": "D",
         "grid": null
       },
@@ -136,15 +142,9 @@
         "grid": null
       },
       {
-        "name": "David Neres",
-        "number": 7,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Giovane",
-        "number": 23,
-        "pos": "F",
+        "name": "C. Favasuli",
+        "number": 2,
+        "pos": "D",
         "grid": null
       },
       {
@@ -154,26 +154,14 @@
         "grid": null
       },
       {
-        "name": "Luca Marianucci",
-        "number": 35,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "Rafa Marín",
         "number": 16,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "M. Politano",
-        "number": 21,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "L. Spinazzola",
-        "number": 37,
+        "name": "M. Olivera",
+        "number": 17,
         "pos": "D",
         "grid": null
       },

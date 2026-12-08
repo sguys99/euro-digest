@@ -2,7 +2,7 @@
   "comp": "SERIEA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-07T22:14:51.742Z",
+  "updatedAt": "2026-12-08T22:15:10.524Z",
   "standings": [
     {
       "pos": 1,
@@ -326,7 +326,7 @@
     },
     {
       "pos": 17,
-      "prevPos": 20,
+      "prevPos": 17,
       "team": "venezia",
       "played": 14,
       "w": 3,
@@ -346,7 +346,7 @@
     },
     {
       "pos": 18,
-      "prevPos": 17,
+      "prevPos": 18,
       "team": "sassuolo",
       "played": 14,
       "w": 2,
@@ -366,7 +366,7 @@
     },
     {
       "pos": 19,
-      "prevPos": 18,
+      "prevPos": 19,
       "team": "udinese",
       "played": 14,
       "w": 2,
@@ -386,7 +386,7 @@
     },
     {
       "pos": 20,
-      "prevPos": 19,
+      "prevPos": 20,
       "team": "parma",
       "played": 14,
       "w": 2,
