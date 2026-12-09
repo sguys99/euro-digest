@@ -2,7 +2,7 @@
   "comp": "LALIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-08T22:14:35.611Z",
+  "updatedAt": "2026-12-09T22:15:00.177Z",
   "standings": [
     {
       "pos": 1,
@@ -106,6 +106,26 @@
     },
     {
       "pos": 6,
+      "prevPos": 8,
+      "team": "athletic",
+      "played": 15,
+      "w": 6,
+      "d": 5,
+      "l": 4,
+      "gf": 25,
+      "ga": 16,
+      "pts": 23,
+      "form": [
+        "D",
+        "L",
+        "W",
+        "D",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 7,
       "prevPos": 6,
       "team": "real-sociedad",
       "played": 16,
@@ -125,7 +145,7 @@
       "zone": "none"
     },
     {
-      "pos": 7,
+      "pos": 8,
       "prevPos": 7,
       "team": "villarreal",
       "played": 15,
@@ -141,26 +161,6 @@
         "L",
         "W",
         "W"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 8,
-      "prevPos": 8,
-      "team": "athletic",
-      "played": 14,
-      "w": 5,
-      "d": 5,
-      "l": 4,
-      "gf": 20,
-      "ga": 16,
-      "pts": 20,
-      "form": [
-        "W",
-        "D",
-        "L",
-        "W",
-        "D"
       ],
       "zone": "none"
     },
@@ -248,19 +248,19 @@
       "pos": 13,
       "prevPos": 13,
       "team": "rayo-vallecano",
-      "played": 14,
+      "played": 15,
       "w": 5,
       "d": 3,
-      "l": 6,
+      "l": 7,
       "gf": 18,
-      "ga": 23,
+      "ga": 28,
       "pts": 18,
       "form": [
-        "W",
         "L",
         "L",
         "W",
-        "W"
+        "W",
+        "L"
       ],
       "zone": "none"
     },
@@ -2376,8 +2376,11 @@
       "kickoff": "2026-12-09T19:00:00Z",
       "home": "rayo-vallecano",
       "away": "athletic",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 0,
+        "a": 5
+      },
+      "status": "finished"
     },
     {
       "id": "fd-564783",
@@ -4988,6 +4991,14 @@
       "played": 15
     },
     {
+      "player": "Álex Berenguer",
+      "team": "athletic",
+      "goals": 6,
+      "assists": 6,
+      "penalties": 2,
+      "played": 15
+    },
+    {
       "player": "Isaac",
       "team": "sevilla",
       "goals": 5,
@@ -5018,14 +5029,6 @@
       "assists": 1,
       "penalties": null,
       "played": 14
-    },
-    {
-      "player": "Álex Berenguer",
-      "team": "athletic",
-      "goals": 5,
-      "assists": 5,
-      "penalties": 2,
-      "played": 15
     },
     {
       "player": "Jonathan David",
@@ -5145,7 +5148,15 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "played": 13
+      "played": 14
+    },
+    {
+      "player": "Oihan Sancet",
+      "team": "athletic",
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "played": 12
     },
     {
       "player": "Canales",
@@ -5167,7 +5178,7 @@
       "player": "Iñaki Williams",
       "team": "athletic",
       "goals": 3,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
       "played": 15
     },
@@ -5388,14 +5399,6 @@
       "played": 14
     },
     {
-      "player": "Oihan Sancet",
-      "team": "athletic",
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "played": 11
-    },
-    {
       "player": "Carlos Dotor",
       "team": "malaga",
       "goals": 2,
@@ -5532,6 +5535,14 @@
       "played": 14
     },
     {
+      "player": "Aymeric Laporte",
+      "team": "athletic",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played": 14
+    },
+    {
       "player": "Arnaut Danjuma",
       "team": "valencia",
       "goals": 2,
@@ -5650,14 +5661,6 @@
       "assists": 1,
       "penalties": null,
       "played": 12
-    },
-    {
-      "player": "Jon Olasagasti",
-      "team": "levante",
-      "goals": 1,
-      "assists": 2,
-      "penalties": null,
-      "played": 15
     }
   ]
 }

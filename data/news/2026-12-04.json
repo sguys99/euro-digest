@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T11:06:52.451Z",
-  "runId": "collect-prod-20261204T110647Z-4f90",
+  "generatedAt": "2026-12-09T22:13:00.588Z",
+  "runId": "collect-prod-20261209T221300Z-09ee",
   "cards": [
     {
       "id": "c_b960471b25",
@@ -1029,12 +1029,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/news/articles/cr3wg72nzjq7o?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-02T21:12:25.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7833449/2026/12/03/norwich-hugh-jackman-attanasio-owners/",
-          "at": "2026-12-03T09:44:11.000Z",
           "tier": 2
         }
       ],

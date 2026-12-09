@@ -12,23 +12,23 @@
   "formation": {
     "shape": "3-4-3",
     "source": "api",
-    "updated": "2026-11-24T17:45:00.000Z"
+    "updated": "2026-12-09T20:00:00.000Z"
   },
   "topPlayers": [
+    {
+      "name": "Robert Ljubicic",
+      "goals": 2,
+      "assists": 2
+    },
     {
       "name": "Kasper Jørgensen",
       "goals": 2,
       "assists": 1
     },
     {
-      "name": "Robert Ljubicic",
+      "name": "Samuel Adeniran",
       "goals": 2,
       "assists": 1
-    },
-    {
-      "name": "Florian Flecker",
-      "goals": 2,
-      "assists": null
     }
   ],
   "profile": {
@@ -47,20 +47,20 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-3",
-    "match": "hl-1391931275",
-    "kickoff": "2026-11-24T17:45:00.000Z",
+    "match": "hl-1391961060",
+    "kickoff": "2026-12-09T20:00:00.000Z",
     "comp": "UCL",
-    "side": "away",
-    "opponent": "bodo-glimt",
+    "side": "home",
+    "opponent": "fenerbahce",
     "startXI": [
       {
-        "name": "Lukas Jungwirth",
-        "number": 1,
+        "name": "T. Schützenauer",
+        "number": 33,
         "pos": "G",
         "grid": "1:1"
       },
       {
-        "name": "Miguel Freckleton",
+        "name": "M. Freckleton",
         "number": 3,
         "pos": "D",
         "grid": "2:1"
@@ -72,71 +72,65 @@
         "grid": "2:2"
       },
       {
-        "name": "Xavier Mbuyamba",
+        "name": "X. Mbuyamba",
         "number": 4,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Yvan Dibango",
+        "name": "Y. Dibango",
         "number": 25,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Alessandro Schöpf",
-        "number": 18,
+        "name": "M. Bogarde",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Robert Ljubičić",
-        "number": 10,
+        "name": "S. Horvath",
+        "number": 30,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "Kasper Jørgensen",
+        "name": "K. Jørgensen",
         "number": 20,
         "pos": "M",
         "grid": "3:4"
       },
       {
-        "name": "Christoph Lang",
-        "number": 27,
+        "name": "S. Adeniran",
+        "number": 7,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "Samuel Adeniran",
-        "number": 7,
+        "name": "R. Ljubičić",
+        "number": 10,
         "pos": "F",
         "grid": "4:2"
       },
       {
-        "name": "Krystof Daněk",
-        "number": 9,
+        "name": "M. Usor",
+        "number": 8,
         "pos": "F",
         "grid": "4:3"
       }
     ],
     "substitutes": [
       {
-        "name": "Fabian Schillinger",
-        "number": 50,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Tobias Schützenauer",
-        "number": 33,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Manoël Verhaeghe",
-        "number": 21,
+        "name": "G. Bello",
+        "number": 2,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "K. Daněk",
+        "number": 9,
+        "pos": "M",
         "grid": null
       },
       {
@@ -146,33 +140,39 @@
         "grid": null
       },
       {
-        "name": "Melayro Bogarde",
-        "number": 6,
-        "pos": "D",
+        "name": "F. Flecker",
+        "number": 29,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "Sascha Horvath",
-        "number": 30,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Saša Kalajdžić",
+        "name": "S. Kalajdzic",
         "number": 11,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Moses Usor",
-        "number": 8,
+        "name": "N. Kane",
+        "number": 45,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Nael Kane",
-        "number": 45,
+        "name": "Christof Katzmayr",
+        "number": 39,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "C. Lang",
+        "number": 27,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Fabian Schillinger",
+        "number": 50,
+        "pos": "G",
         "grid": null
       }
     ]

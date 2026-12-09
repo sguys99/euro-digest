@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-06T15:15:00.000Z"
+    "updated": "2026-12-09T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1336474158",
-    "kickoff": "2026-12-06T15:15:00.000Z",
-    "comp": "LALIGA",
+    "match": "hl-1391904894",
+    "kickoff": "2026-12-09T20:00:00.000Z",
+    "comp": "UCL",
     "side": "away",
-    "opponent": "athletic",
+    "opponent": "arsenal",
     "startXI": [
       {
         "name": "T. Courtois",
@@ -74,8 +74,8 @@
         "grid": "2:2"
       },
       {
-        "name": "A. Rüdiger",
-        "number": 22,
+        "name": "I. Konaté",
+        "number": 16,
         "pos": "D",
         "grid": "2:3"
       },
@@ -86,14 +86,14 @@
         "grid": "2:4"
       },
       {
-        "name": "A. Tchouaméni",
-        "number": 14,
+        "name": "E. Camavinga",
+        "number": 6,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "E. Camavinga",
-        "number": 6,
+        "name": "A. Tchouaméni",
+        "number": 14,
         "pos": "M",
         "grid": "3:2"
       },
@@ -116,70 +116,16 @@
         "grid": "4:3"
       },
       {
-        "name": "Vinícius Júnior",
-        "number": 7,
+        "name": "Kylian Mbappé",
+        "number": 10,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "Carlos Espí",
-        "number": 19,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "D. Dumfries",
-        "number": 24,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "T. Alexander-Arnold",
-        "number": 12,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Brahim Díaz",
-        "number": 21,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Álvaro Fernández",
-        "number": 18,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Lunin",
-        "number": 13,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Kylian Mbappé",
-        "number": 10,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "F. Mendy",
-        "number": 23,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Éder Militão",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Endrick",
-        "number": 9,
+        "name": "Vinícius Júnior",
+        "number": 7,
         "pos": "F",
         "grid": null
       },
@@ -190,9 +136,63 @@
         "grid": null
       },
       {
+        "name": "A. Rüdiger",
+        "number": 22,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "Thiago Pitarch",
         "number": 27,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Lunin",
+        "number": 13,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Carlos Espí",
+        "number": 19,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Endrick",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Éder Militão",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "D. Dumfries",
+        "number": 24,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Brahim Díaz",
+        "number": 21,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "T. Alexander-Arnold",
+        "number": 12,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Álvaro Fernández",
+        "number": 18,
+        "pos": "D",
         "grid": null
       }
     ]

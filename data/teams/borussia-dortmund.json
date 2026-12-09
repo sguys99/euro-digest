@@ -14,7 +14,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-06T14:30:00.000Z"
+    "updated": "2026-12-09T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -55,148 +55,136 @@
   ],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1391905745",
-    "kickoff": "2026-11-24T20:00:00.000Z",
+    "match": "hl-1391938934",
+    "kickoff": "2026-12-09T20:00:00.000Z",
     "comp": "UCL",
-    "side": "away",
-    "opponent": "arsenal",
+    "side": "home",
+    "opponent": "inter",
     "startXI": [
       {
-        "name": "Gregor Kobel",
+        "name": "G. Kobel",
         "number": 1,
         "pos": "G",
         "grid": "1:1"
       },
       {
-        "name": "Nico Schlotterbeck",
+        "name": "N. Schlotterbeck",
         "number": 4,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "Waldemar Anton",
-        "number": 3,
+        "name": "F. Mané",
+        "number": 39,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "Joane Gadou",
+        "name": "Kouakou Joane Gadou",
         "number": 22,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Daniel Svensson",
-        "number": 24,
+        "name": "R. Bensebaïni",
+        "number": 5,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Joey Veerman",
+        "name": "J. Veerman",
         "number": 25,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Felix Nmecha",
+        "name": "F. Nmecha",
         "number": 8,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "Julian Ryerson",
+        "name": "J. Ryerson",
         "number": 26,
         "pos": "M",
         "grid": "3:4"
       },
       {
-        "name": "Maximilian Beier",
-        "number": 14,
-        "pos": "F",
+        "name": "C. Chukwuemeka",
+        "number": 17,
+        "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "Jobe Bellingham",
-        "number": 7,
-        "pos": "F",
+        "name": "E. Nwaneri",
+        "number": 18,
+        "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "Fábio Silva",
-        "number": 21,
+        "name": "S. Guirassy",
+        "number": 9,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "Patrick Drewes",
-        "number": 30,
-        "pos": "G",
+        "name": "M. Adje",
+        "number": 47,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "Alexander Meyer",
+        "name": "Fábio Silva",
+        "number": 21,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Riedl",
+        "number": 42,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Kauã Prates",
+        "number": 36,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Meyer",
         "number": 33,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "Ramy Bensebaini",
-        "number": 5,
-        "pos": "D",
+        "name": "P. Drewes",
+        "number": 30,
+        "pos": "G",
         "grid": null
       },
       {
-        "name": "Filippo Mané",
-        "number": 39,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Luca Reggiani",
-        "number": 49,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Carney Chukwuemeka",
-        "number": 17,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Ethan Nwaneri",
-        "number": 18,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Marcel Sabitzer",
-        "number": 20,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Konstantinos Karetsas",
-        "number": 19,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Enzo dos Santos",
+        "name": "E. de Pina Duarte dos Santos",
         "number": 44,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Serhou Guirassy",
-        "number": 9,
+        "name": "J. Bellingham",
+        "number": 7,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Beier",
+        "number": 14,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Mathis Albert",
+        "name": "M. Albert",
         "number": 41,
         "pos": "F",
         "grid": null

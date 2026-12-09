@@ -12,18 +12,18 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-11-25T20:00:00.000Z"
+    "updated": "2026-12-09T20:00:00.000Z"
   },
   "topPlayers": [
     {
-      "name": "Archie Brown",
-      "goals": 2,
+      "name": "Mason Greenwood",
+      "goals": 3,
       "assists": 1
     },
     {
-      "name": "Mason Greenwood",
+      "name": "Archie Brown",
       "goals": 2,
-      "assists": 1
+      "assists": 2
     },
     {
       "name": "Vedat Muriqi",

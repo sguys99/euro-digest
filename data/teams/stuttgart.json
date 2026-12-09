@@ -12,9 +12,9 @@
     "#E32219"
   ],
   "formation": {
-    "shape": "3-4-2-1",
+    "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-06T16:30:00.000Z"
+    "updated": "2026-12-09T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -48,12 +48,12 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "3-4-2-1",
-    "match": "hl-1340522365",
-    "kickoff": "2026-11-28T17:30:00.000Z",
-    "comp": "BUNDESLIGA",
+    "formation": "4-2-3-1",
+    "match": "hl-1392015524",
+    "kickoff": "2026-12-09T20:00:00.000Z",
+    "comp": "UCL",
     "side": "home",
-    "opponent": "eintracht-frankfurt",
+    "opponent": "lille",
     "startXI": [
       {
         "name": "D. Seimen",
@@ -62,50 +62,44 @@
         "grid": "1:1"
       },
       {
-        "name": "L. Jaquez",
-        "number": 14,
+        "name": "R. Hendriks",
+        "number": 3,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "J. Chabot",
-        "number": 24,
+        "name": "L. Jaquez",
+        "number": 14,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "R. Hendriks",
-        "number": 3,
+        "name": "A. Al Dakhil",
+        "number": 2,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "M. Mittelstädt",
-        "number": 7,
+        "name": "J. Vagnoman",
+        "number": 4,
+        "pos": "D",
+        "grid": "2:4"
+      },
+      {
+        "name": "A. Stiller",
+        "number": 6,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "A. Karazor",
-        "number": 16,
+        "name": "N. Nartey",
+        "number": 28,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "G. Prömel",
-        "number": 21,
-        "pos": "M",
-        "grid": "3:3"
-      },
-      {
-        "name": "J. Leweling",
-        "number": 18,
-        "pos": "M",
-        "grid": "3:4"
-      },
-      {
-        "name": "N. Nartey",
-        "number": 28,
+        "name": "C. Führich",
+        "number": 10,
         "pos": "M",
         "grid": "4:1"
       },
@@ -116,6 +110,12 @@
         "grid": "4:2"
       },
       {
+        "name": "B. El Khannouss",
+        "number": 11,
+        "pos": "M",
+        "grid": "4:3"
+      },
+      {
         "name": "E. Demirović",
         "number": 9,
         "pos": "F",
@@ -124,45 +124,9 @@
     ],
     "substitutes": [
       {
-        "name": "J. Vagnoman",
-        "number": 4,
+        "name": "L. Assignon",
+        "number": 22,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Tiago Tomás",
-        "number": 8,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Stiller",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "D. Pejčinović",
-        "number": 17,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Finn Jeltsch",
-        "number": 29,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "C. Führich",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "B. El Khannouss",
-        "number": 11,
-        "pos": "M",
         "grid": null
       },
       {
@@ -172,9 +136,51 @@
         "grid": null
       },
       {
-        "name": "A. Al Dakhil",
-        "number": 2,
+        "name": "M. Funk",
+        "number": 33,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Finn Jeltsch",
+        "number": 29,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Karazor",
+        "number": 16,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Leweling",
+        "number": 18,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "D. Pejčinović",
+        "number": 17,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "G. Prömel",
+        "number": 21,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "L. Sauer",
+        "number": 44,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Tiago Tomás",
+        "number": 8,
+        "pos": "F",
         "grid": null
       }
     ]

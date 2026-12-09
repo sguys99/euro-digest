@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-11-24T20:00:00.000Z"
+    "updated": "2026-12-09T17:45:00.000Z"
   },
   "topPlayers": [],
   "profile": {
@@ -31,15 +31,15 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1392007865",
-    "kickoff": "2026-11-24T20:00:00.000Z",
+    "match": "hl-1392008716",
+    "kickoff": "2026-12-09T17:45:00.000Z",
     "comp": "UCL",
     "side": "home",
-    "opponent": "real-betis",
+    "opponent": "shakhtar-donetsk",
     "startXI": [
       {
-        "name": "Dominik Takáč",
-        "number": 71,
+        "name": "A. Popović",
+        "number": 1,
         "pos": "G",
         "grid": "1:1"
       },
@@ -50,130 +50,130 @@
         "grid": "2:1"
       },
       {
-        "name": "Svetozar Marković",
+        "name": "S. Marković",
         "number": 15,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "Kenan Bajrić",
+        "name": "K. Bajrič",
         "number": 12,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "César Blackman",
-        "number": 28,
+        "name": "D. Matsuoka",
+        "number": 88,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "Rahim Ibrahim",
+        "name": "R. Ibrahim",
         "number": 5,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Peter Pokorný",
+        "name": "P. Pokorný",
         "number": 3,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Daiki Matsuoka",
-        "number": 88,
+        "name": "A. Gajdoš",
+        "number": 8,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "Nino Marcelli",
+        "name": "N. Marcelli",
         "number": 10,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "Andraž Šporar",
-        "number": 99,
+        "name": "A. Griger",
+        "number": 30,
         "pos": "F",
         "grid": "4:2"
       },
       {
-        "name": "Tigran Barseghyan",
-        "number": 11,
+        "name": "Suleiman Camara",
+        "number": 21,
         "pos": "F",
         "grid": "4:3"
       }
     ],
     "substitutes": [
       {
-        "name": "Aleksandar Popović",
-        "number": 1,
-        "pos": "G",
+        "name": "T. Barseghyan",
+        "number": 11,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "Daniel Gramblička",
-        "number": 31,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Samuel Kozlovský",
-        "number": 2,
+        "name": "C. Blackman",
+        "number": 28,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Sahmkou Camara",
+        "name": "S. Camara",
         "number": 49,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Robert Tomanek",
-        "number": 26,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Leo Hofstädter",
-        "number": 7,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Alasana Yirajang",
-        "number": 14,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Alexej Maros",
-        "number": 29,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Cristian Martínez",
-        "number": 70,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Maximilian Marko",
-        "number": 23,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Roman Čerepkai",
+        "name": "R. Čerepkai",
         "number": 13,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Adam Griger",
-        "number": 30,
+        "name": "L. Hofstadter",
+        "number": 7,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "S. Kozlovský",
+        "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Macík",
+        "number": 44,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Cristian Jesús Martínez",
+        "number": 70,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "D. Takáč",
+        "number": 71,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "R. Tománek",
+        "number": 26,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "K. Wimmer",
+        "number": 6,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Maroš",
+        "number": 29,
         "pos": "F",
         "grid": null
       }

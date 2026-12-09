@@ -14,7 +14,7 @@
   "formation": {
     "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-12-05T17:00:00.000Z"
+    "updated": "2026-12-09T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,33 +49,33 @@
   "reading": [],
   "lineup": {
     "formation": "3-5-2",
-    "match": "hl-1319238004",
-    "kickoff": "2026-12-05T17:00:00.000Z",
-    "comp": "SERIEA",
+    "match": "hl-1391938934",
+    "kickoff": "2026-12-09T20:00:00.000Z",
+    "comp": "UCL",
     "side": "away",
-    "opponent": "frosinone",
+    "opponent": "borussia-dortmund",
     "startXI": [
       {
-        "name": "I. Provedel",
-        "number": 49,
+        "name": "Josep Martínez",
+        "number": 1,
         "pos": "G",
         "grid": "1:1"
       },
       {
-        "name": "Carlos Augusto",
-        "number": 30,
+        "name": "Y. Bisseck",
+        "number": 31,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "J. Stones",
-        "number": 6,
+        "name": "M. Akanji",
+        "number": 25,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "M. Akanji",
-        "number": 25,
+        "name": "B. Pavard",
+        "number": 28,
         "pos": "D",
         "grid": "2:3"
       },
@@ -104,70 +104,40 @@
         "grid": "3:4"
       },
       {
-        "name": "D. Spence",
-        "number": 99,
+        "name": "A. Diouf",
+        "number": 17,
         "pos": "M",
         "grid": "3:5"
       },
       {
-        "name": "Lautaro Martínez",
-        "number": 10,
+        "name": "M. Thuram",
+        "number": 9,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "M. Thuram",
-        "number": 9,
+        "name": "Lautaro Martínez",
+        "number": 10,
         "pos": "F",
         "grid": "4:2"
       }
     ],
     "substitutes": [
       {
-        "name": "R. Di Gennaro",
-        "number": 12,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Y. Bisseck",
-        "number": 31,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Bonny",
-        "number": 14,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "L. Bovio",
-        "number": 46,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Diouf",
-        "number": 17,
+        "name": "A. Stanković",
+        "number": 5,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "F. Esposito",
-        "number": 94,
-        "pos": "F",
+        "name": "D. Spence",
+        "number": 99,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "C. Jones",
-        "number": 21,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Josep Martínez",
-        "number": 1,
+        "name": "I. Provedel",
+        "number": 49,
         "pos": "G",
         "grid": null
       },
@@ -178,21 +148,51 @@
         "grid": null
       },
       {
-        "name": "B. Pavard",
-        "number": 28,
-        "pos": "D",
+        "name": "Luis Henrique",
+        "number": 11,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "A. Stanković",
-        "number": 5,
+        "name": "C. Jones",
+        "number": 21,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Luis Henrique",
-        "number": 11,
+        "name": "F. Esposito",
+        "number": 94,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "R. Di Gennaro",
+        "number": 12,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "L. Bovio",
+        "number": 46,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Bonny",
+        "number": 14,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Stones",
+        "number": 6,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "F. Stante",
+        "number": 45,
+        "pos": "D",
         "grid": null
       }
     ]

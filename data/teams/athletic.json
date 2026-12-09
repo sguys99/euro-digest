@@ -12,18 +12,18 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-06T15:15:00.000Z"
+    "updated": "2026-12-09T19:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Álex Berenguer",
-      "goals": 5,
-      "assists": 5
+      "goals": 6,
+      "assists": 6
     },
     {
       "name": "Iñaki Williams",
       "goals": 3,
-      "assists": 3
+      "assists": 4
     },
     {
       "name": "Nico Williams",
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1336474158",
-    "kickoff": "2026-12-06T15:15:00.000Z",
+    "match": "hl-1336419694",
+    "kickoff": "2026-12-09T19:00:00.000Z",
     "comp": "LALIGA",
-    "side": "home",
-    "opponent": "real-madrid",
+    "side": "away",
+    "opponent": "rayo-vallecano",
     "startXI": [
       {
         "name": "Unai Simón",
@@ -66,20 +66,20 @@
         "grid": "2:1"
       },
       {
-        "name": "Aymeric Laporte",
-        "number": 14,
+        "name": "Aitor Paredes",
+        "number": 4,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "Aitor Paredes",
-        "number": 4,
+        "name": "Yeray",
+        "number": 5,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Hugo Rincón",
-        "number": 15,
+        "name": "Jesús Areso",
+        "number": 12,
         "pos": "D",
         "grid": "2:4"
       },
@@ -90,20 +90,20 @@
         "grid": "3:1"
       },
       {
-        "name": "Peio Canales",
-        "number": 28,
+        "name": "Ruíz de Galarreta",
+        "number": 16,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Nico Williams",
-        "number": 10,
+        "name": "Robert Navarro",
+        "number": 23,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "Oihan Sancet",
-        "number": 8,
+        "name": "Peio Canales",
+        "number": 28,
         "pos": "M",
         "grid": "4:2"
       },
@@ -122,21 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "T. Vizcay",
-        "number": 34,
+        "name": "Gorka Guruzeta",
+        "number": 11,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Yeray",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "B. Larrea",
-        "number": 36,
-        "pos": "D",
         "grid": null
       },
       {
@@ -146,27 +134,9 @@
         "grid": null
       },
       {
-        "name": "Álvaro Djaló",
-        "number": 25,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Jesús Areso",
-        "number": 12,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "J. Louis-Jean",
         "number": 31,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Robert Navarro",
-        "number": 23,
-        "pos": "M",
         "grid": null
       },
       {
@@ -188,8 +158,38 @@
         "grid": null
       },
       {
+        "name": "Hugo Rincón",
+        "number": 15,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Maroan Sannadi",
+        "number": 21,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "Nico Serrano",
         "number": 22,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Dani Vivian",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Álvaro Djaló",
+        "number": 25,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Christian Imga",
+        "number": 33,
         "pos": "F",
         "grid": null
       }

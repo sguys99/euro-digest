@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-05T14:00:00.000Z"
+    "updated": "2026-12-09T17:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1319241408",
-    "kickoff": "2026-12-05T14:00:00.000Z",
-    "comp": "SERIEA",
+    "match": "hl-1391927871",
+    "kickoff": "2026-12-09T17:45:00.000Z",
+    "comp": "UCL",
     "side": "away",
-    "opponent": "monza",
+    "opponent": "real-betis",
     "startXI": [
       {
         "name": "J. Butez",
@@ -68,8 +68,8 @@
         "grid": "2:1"
       },
       {
-        "name": "T. Chalobah",
-        "number": 99,
+        "name": "M. Kempf",
+        "number": 2,
         "pos": "D",
         "grid": "2:2"
       },
@@ -86,14 +86,14 @@
         "grid": "2:4"
       },
       {
-        "name": "S. Ricci",
-        "number": 21,
+        "name": "M. Perrone",
+        "number": 5,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "M. Perrone",
-        "number": 5,
+        "name": "T. Chalobah",
+        "number": 99,
         "pos": "M",
         "grid": "3:2"
       },
@@ -116,17 +116,17 @@
         "grid": "4:3"
       },
       {
-        "name": "T. Douvikas",
-        "number": 9,
+        "name": "Assane Diao",
+        "number": 11,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "Robert Sánchez",
-        "number": 97,
-        "pos": "G",
+        "name": "T. Douvikas",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
@@ -136,9 +136,15 @@
         "grid": null
       },
       {
-        "name": "M. Vigorito",
-        "number": 22,
+        "name": "Robert Sánchez",
+        "number": 97,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "S. Ricci",
+        "number": 21,
+        "pos": "M",
         "grid": null
       },
       {
@@ -154,33 +160,9 @@
         "grid": null
       },
       {
-        "name": "A. Lahdo",
-        "number": 15,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Kempf",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Willy Kambwala Ndengushi",
-        "number": 53,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Kaiki",
-        "number": 16,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "E. Goldaniga",
-        "number": 18,
-        "pos": "D",
+        "name": "Lorenzo Luigi Ginelli",
+        "number": 12,
+        "pos": "G",
         "grid": null
       },
       {
@@ -196,15 +178,9 @@
         "grid": null
       },
       {
-        "name": "J. Addai",
-        "number": 42,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Assane Diao",
-        "number": 11,
-        "pos": "F",
+        "name": "Kaiki",
+        "number": 16,
+        "pos": "D",
         "grid": null
       }
     ]

@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "since": "2026-10-19",
-  "generatedAt": "2026-12-08T22:16:18.611Z",
+  "generatedAt": "2026-12-09T22:16:33.801Z",
   "players": [
     {
       "slug": "kim-ji-soo",
@@ -264,13 +264,32 @@
         },
         {
           "comp": "UCL",
-          "apps": 2,
-          "minutes": 88,
+          "apps": 3,
+          "minutes": 146,
           "goals": 0,
           "assists": 0
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-575290",
+          "comp": "UCL",
+          "kickoff": "2026-12-09T20:00:00.000Z",
+          "opponent": {
+            "slug": "psv",
+            "name": "PSV Eindhoven"
+          },
+          "home": false,
+          "result": {
+            "for": 1,
+            "against": 1
+          },
+          "status": "sub",
+          "started": false,
+          "minutes": 58,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-564771",
           "comp": "LALIGA",
@@ -346,38 +365,19 @@
           "minutes": 57,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-564753",
-          "comp": "LALIGA",
-          "kickoff": "2026-11-22T20:00:00.000Z",
-          "opponent": {
-            "slug": "getafe",
-            "name": "Getafe"
-          },
-          "home": false,
-          "result": {
-            "for": 3,
-            "against": 0
-          },
-          "status": "sub",
-          "started": false,
-          "minutes": 45,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-575290",
-        "comp": "UCL",
-        "kickoff": "2026-12-09T20:00:00Z",
+        "matchId": "fd-564787",
+        "comp": "LALIGA",
+        "kickoff": "2026-12-13T13:00:00Z",
         "opponent": {
-          "slug": "psv",
-          "name": "PSV"
+          "slug": "valencia",
+          "name": "Valencia CF"
         },
-        "home": false
+        "home": true
       },
-      "updatedAt": "2026-12-06T22:16:52.691Z"
+      "updatedAt": "2026-12-09T22:16:33.801Z"
     },
     {
       "slug": "kim-min-jae",

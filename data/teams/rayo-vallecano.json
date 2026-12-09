@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-12-05T15:15:00.000Z"
+    "updated": "2026-12-09T19:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1336479264",
-    "kickoff": "2026-12-05T15:15:00.000Z",
+    "match": "hl-1336419694",
+    "kickoff": "2026-12-09T19:00:00.000Z",
     "comp": "LALIGA",
     "side": "home",
-    "opponent": "levante",
+    "opponent": "athletic",
     "startXI": [
       {
         "name": "E. Audero",
@@ -66,8 +66,8 @@
         "grid": "2:1"
       },
       {
-        "name": "P. Ciss",
-        "number": 6,
+        "name": "Mujaid Sadick",
+        "number": 15,
         "pos": "D",
         "grid": "2:2"
       },
@@ -78,8 +78,8 @@
         "grid": "2:3"
       },
       {
-        "name": "A. Rațiu",
-        "number": 2,
+        "name": "I. Balliu",
+        "number": 20,
         "pos": "D",
         "grid": "2:4"
       },
@@ -90,8 +90,8 @@
         "grid": "3:1"
       },
       {
-        "name": "G. Bouare",
-        "number": 36,
+        "name": "P. Ciss",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
@@ -108,23 +108,29 @@
         "grid": "4:1"
       },
       {
-        "name": "Jorge de Frutos",
-        "number": 19,
+        "name": "Sergio Camello",
+        "number": 10,
         "pos": "F",
         "grid": "4:2"
       },
       {
-        "name": "Isi Palazón",
-        "number": 7,
+        "name": "Jorge de Frutos",
+        "number": 19,
         "pos": "F",
         "grid": "4:3"
       }
     ],
     "substitutes": [
       {
-        "name": "Rayane Belid",
-        "number": 37,
+        "name": "Alemão",
+        "number": 9,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "G. Bouare",
+        "number": 36,
+        "pos": "M",
         "grid": null
       },
       {
@@ -134,20 +140,26 @@
         "grid": null
       },
       {
-        "name": "Pelayo Fernández",
-        "number": 22,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "M. Kumbulla",
         "number": 3,
         "pos": "D",
         "grid": null
       },
       {
+        "name": "Luiz Felipe",
+        "number": 5,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "R. Nteka",
         "number": 11,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Isi Palazón",
+        "number": 7,
         "pos": "M",
         "grid": null
       },
@@ -176,15 +188,9 @@
         "grid": null
       },
       {
-        "name": "Alemão",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "I. Balliu",
-        "number": 20,
-        "pos": "D",
+        "name": "Iván Alonso Martín",
+        "number": 34,
+        "pos": "M",
         "grid": null
       }
     ]

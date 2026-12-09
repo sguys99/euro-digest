@@ -1,5 +1,21 @@
 [
   {
+    "id": "antonio-nusa:arsenal",
+    "player": "antonio-nusa",
+    "to": "arsenal",
+    "status": "rumor",
+    "bestTier": 3,
+    "updated": "2026-12-09T20:00:00.000Z",
+    "quiet": false,
+    "history": [
+      {
+        "at": "2026-12-09T20:00:00.000Z",
+        "status": "rumor",
+        "card": "c_d9b2ecbdbd"
+      }
+    ]
+  },
+  {
     "id": "nico-paz:-",
     "player": "nico-paz",
     "status": "rumor",

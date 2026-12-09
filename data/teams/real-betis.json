@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-06T20:00:00.000Z"
+    "updated": "2026-12-09T17:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1336475009",
-    "kickoff": "2026-12-06T20:00:00.000Z",
-    "comp": "LALIGA",
-    "side": "away",
-    "opponent": "atletico-madrid",
+    "match": "hl-1391927871",
+    "kickoff": "2026-12-09T17:45:00.000Z",
+    "comp": "UCL",
+    "side": "home",
+    "opponent": "como",
     "startXI": [
       {
         "name": "Álvaro Vallés",
@@ -74,26 +74,26 @@
         "grid": "2:2"
       },
       {
-        "name": "Marc Bartra",
-        "number": 5,
+        "name": "Diego Llorente",
+        "number": 3,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Héctor Bellerín",
-        "number": 2,
+        "name": "Aitor Ruibal",
+        "number": 24,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "Marc Roca",
-        "number": 21,
+        "name": "Dani Ceballos",
+        "number": 25,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Pablo Fornals",
-        "number": 8,
+        "name": "F. Bernal",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
@@ -110,41 +110,53 @@
         "grid": "4:2"
       },
       {
-        "name": "N. Deossa",
-        "number": 18,
+        "name": "Antony",
+        "number": 7,
         "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "C. Hernández",
-        "number": 9,
+        "name": "T. Parrott",
+        "number": 19,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "F. Bernal",
-        "number": 6,
+        "name": "Rodrigo Riquelme",
+        "number": 17,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Aitor Ruibal",
-        "number": 24,
-        "pos": "F",
+        "name": "Ángel Ortiz",
+        "number": 12,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "Dani Ceballos",
-        "number": 25,
+        "name": "Marc Roca",
+        "number": 21,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Marc Bartra",
+        "number": 5,
+        "pos": "D",
         "grid": null
       },
       {
         "name": "Diego Conde",
         "number": 13,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "N. Deossa",
+        "number": 18,
+        "pos": "M",
         "grid": null
       },
       {
@@ -160,38 +172,26 @@
         "grid": null
       },
       {
+        "name": "Pablo Fornals",
+        "number": 8,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "V. Gómez",
         "number": 16,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Diego Llorente",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Ángel Ortiz",
-        "number": 12,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "T. Parrott",
-        "number": 19,
+        "name": "C. Hernández",
+        "number": 9,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Rodrigo Riquelme",
-        "number": 17,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Antony",
-        "number": 7,
+        "name": "J. A. Morante",
+        "number": 27,
         "pos": "F",
         "grid": null
       }
