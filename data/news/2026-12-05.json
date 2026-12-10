@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-04T22:12:53.215Z",
-  "runId": "collect-prod-20261204T221248Z-4ad6",
+  "generatedAt": "2026-12-10T10:28:50.934Z",
+  "runId": "collect-prod-20261210T102850Z-7651",
   "cards": [
     {
       "id": "c_22a6cdd93b",
@@ -841,35 +841,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-04T15:37:59.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-04T22:12:48.127Z"
-    },
-    {
-      "id": "c_214ec64bf3",
-      "t": "Man City found form and Newcastle bullied Man United. Who won the Premier League gameweek?",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-city",
-        "newcastle-united",
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7833585/2026/12/04/premier-league-gameweek-13-results-analysis-performance/",
-          "at": "2026-12-04T10:00:16.000Z",
           "tier": 2
         }
       ],

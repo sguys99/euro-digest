@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-09T22:13:06.044Z",
-  "runId": "collect-prod-20261209T221300Z-09ee",
+  "generatedAt": "2026-12-10T10:28:55.965Z",
+  "runId": "collect-prod-20261210T102850Z-7651",
   "cards": [
     {
       "id": "c_8540d8b964",
@@ -42,6 +42,38 @@
         }
       ],
       "lang": "ko",
+      "ai": false,
+      "created": "2026-12-09T22:13:00.504Z"
+    },
+    {
+      "id": "c_4fe7b5f635",
+      "t": "Barcelona strike late to beat Manchester City",
+      "s": [],
+      "cat": "result",
+      "comp": [],
+      "teams": [
+        "barcelona",
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/ck0jx65p8l3vo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-09T21:59:38.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cr1ewq9ppw6qo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-09T22:19:05.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
       "ai": false,
       "created": "2026-12-09T22:13:00.504Z"
     },
@@ -119,32 +151,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/videos/cx4gnvn9ddzro?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-09T21:59:44.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-09T22:13:00.504Z"
-    },
-    {
-      "id": "c_4fe7b5f635",
-      "t": "Barcelona strike late to beat Manchester City",
-      "s": [],
-      "cat": "result",
-      "comp": [],
-      "teams": [
-        "barcelona",
-        "manchester-city"
-      ],
-      "players": [],
-      "imp": 4,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "BBC Sport",
-          "u": "https://www.bbc.co.uk/sport/football/videos/ck0jx65p8l3vo?at_medium=RSS&at_campaign=rss",
-          "at": "2026-12-09T21:59:38.000Z",
           "tier": 2
         }
       ],
