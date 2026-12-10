@@ -2,7 +2,7 @@
   "comp": "LALIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-09T22:15:00.177Z",
+  "updatedAt": "2026-12-10T22:14:00.065Z",
   "standings": [
     {
       "pos": 1,
@@ -106,7 +106,7 @@
     },
     {
       "pos": 6,
-      "prevPos": 8,
+      "prevPos": 6,
       "team": "athletic",
       "played": 15,
       "w": 6,
@@ -126,7 +126,7 @@
     },
     {
       "pos": 7,
-      "prevPos": 6,
+      "prevPos": 7,
       "team": "real-sociedad",
       "played": 16,
       "w": 7,
@@ -146,7 +146,7 @@
     },
     {
       "pos": 8,
-      "prevPos": 7,
+      "prevPos": 8,
       "team": "villarreal",
       "played": 15,
       "w": 6,

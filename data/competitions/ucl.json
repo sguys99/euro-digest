@@ -2,10 +2,30 @@
   "comp": "UCL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-09T22:16:33.722Z",
+  "updatedAt": "2026-12-10T22:15:33.837Z",
   "standings": [
     {
       "pos": 1,
+      "prevPos": 2,
+      "team": "real-madrid",
+      "played": 6,
+      "w": 6,
+      "d": 0,
+      "l": 0,
+      "gf": 22,
+      "ga": 10,
+      "pts": 18,
+      "form": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "W"
+      ],
+      "zone": "knockout"
+    },
+    {
+      "pos": 2,
       "prevPos": 1,
       "team": "barcelona",
       "played": 6,
@@ -18,26 +38,6 @@
       "form": [
         "W",
         "L",
-        "W",
-        "W",
-        "W"
-      ],
-      "zone": "knockout"
-    },
-    {
-      "pos": 2,
-      "prevPos": 2,
-      "team": "real-madrid",
-      "played": 5,
-      "w": 5,
-      "d": 0,
-      "l": 0,
-      "gf": 18,
-      "ga": 8,
-      "pts": 15,
-      "form": [
-        "W",
-        "W",
         "W",
         "W",
         "W"
@@ -68,13 +68,13 @@
       "pos": 4,
       "prevPos": 4,
       "team": "como",
-      "played": 5,
+      "played": 6,
       "w": 4,
-      "d": 0,
+      "d": 1,
       "l": 1,
       "gf": 20,
       "ga": 6,
-      "pts": 12,
+      "pts": 13,
       "form": [
         "L",
         "W",
@@ -86,35 +86,15 @@
     },
     {
       "pos": 5,
-      "prevPos": 5,
-      "team": "liverpool",
-      "played": 5,
-      "w": 4,
-      "d": 0,
-      "l": 1,
-      "gf": 17,
-      "ga": 10,
-      "pts": 12,
-      "form": [
-        "W",
-        "W",
-        "L",
-        "W",
-        "L"
-      ],
-      "zone": "knockout"
-    },
-    {
-      "pos": 6,
       "prevPos": 6,
       "team": "real-betis",
-      "played": 5,
+      "played": 6,
       "w": 4,
-      "d": 0,
+      "d": 1,
       "l": 1,
       "gf": 10,
       "ga": 6,
-      "pts": 12,
+      "pts": 13,
       "form": [
         "W",
         "W",
@@ -125,21 +105,41 @@
       "zone": "knockout"
     },
     {
+      "pos": 6,
+      "prevPos": 11,
+      "team": "borussia-dortmund",
+      "played": 6,
+      "w": 4,
+      "d": 1,
+      "l": 1,
+      "gf": 10,
+      "ga": 7,
+      "pts": 13,
+      "form": [
+        "L",
+        "W",
+        "W",
+        "D",
+        "W"
+      ],
+      "zone": "knockout"
+    },
+    {
       "pos": 7,
-      "prevPos": 7,
-      "team": "arsenal",
-      "played": 5,
-      "w": 3,
-      "d": 2,
-      "l": 0,
-      "gf": 9,
-      "ga": 4,
-      "pts": 11,
+      "prevPos": 5,
+      "team": "liverpool",
+      "played": 6,
+      "w": 4,
+      "d": 0,
+      "l": 2,
+      "gf": 18,
+      "ga": 12,
+      "pts": 12,
       "form": [
         "W",
-        "D",
         "W",
-        "D",
+        "L",
+        "W",
         "L"
       ],
       "zone": "knockout"
@@ -166,6 +166,26 @@
     },
     {
       "pos": 9,
+      "prevPos": 7,
+      "team": "arsenal",
+      "played": 6,
+      "w": 3,
+      "d": 2,
+      "l": 1,
+      "gf": 11,
+      "ga": 8,
+      "pts": 11,
+      "form": [
+        "W",
+        "D",
+        "W",
+        "D",
+        "L"
+      ],
+      "zone": "playoff"
+    },
+    {
+      "pos": 10,
       "prevPos": 9,
       "team": "aston-villa",
       "played": 6,
@@ -185,7 +205,7 @@
       "zone": "playoff"
     },
     {
-      "pos": 10,
+      "pos": 11,
       "prevPos": 10,
       "team": "manchester-city",
       "played": 6,
@@ -201,26 +221,6 @@
         "W",
         "D",
         "L"
-      ],
-      "zone": "playoff"
-    },
-    {
-      "pos": 11,
-      "prevPos": 11,
-      "team": "borussia-dortmund",
-      "played": 5,
-      "w": 3,
-      "d": 1,
-      "l": 1,
-      "gf": 8,
-      "ga": 6,
-      "pts": 10,
-      "form": [
-        "L",
-        "W",
-        "W",
-        "D",
-        "W"
       ],
       "zone": "playoff"
     },
@@ -248,12 +248,12 @@
       "pos": 13,
       "prevPos": 13,
       "team": "inter",
-      "played": 5,
+      "played": 6,
       "w": 3,
       "d": 0,
-      "l": 2,
-      "gf": 10,
-      "ga": 6,
+      "l": 3,
+      "gf": 11,
+      "ga": 8,
       "pts": 9,
       "form": [
         "L",
@@ -266,6 +266,26 @@
     },
     {
       "pos": 14,
+      "prevPos": 27,
+      "team": "porto",
+      "played": 6,
+      "w": 3,
+      "d": 0,
+      "l": 3,
+      "gf": 9,
+      "ga": 8,
+      "pts": 9,
+      "form": [
+        "L",
+        "L",
+        "W",
+        "W",
+        "W"
+      ],
+      "zone": "playoff"
+    },
+    {
+      "pos": 15,
       "prevPos": 14,
       "team": "club-brugge",
       "played": 6,
@@ -285,7 +305,7 @@
       "zone": "playoff"
     },
     {
-      "pos": 15,
+      "pos": 16,
       "prevPos": 15,
       "team": "villarreal",
       "played": 6,
@@ -305,7 +325,27 @@
       "zone": "playoff"
     },
     {
-      "pos": 16,
+      "pos": 17,
+      "prevPos": 18,
+      "team": "fenerbahce",
+      "played": 6,
+      "w": 2,
+      "d": 3,
+      "l": 1,
+      "gf": 9,
+      "ga": 13,
+      "pts": 9,
+      "form": [
+        "L",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "zone": "playoff"
+    },
+    {
+      "pos": 18,
       "prevPos": 16,
       "team": "bayern-munchen",
       "played": 6,
@@ -325,7 +365,27 @@
       "zone": "playoff"
     },
     {
-      "pos": 17,
+      "pos": 19,
+      "prevPos": 20,
+      "team": "atletico-madrid",
+      "played": 6,
+      "w": 2,
+      "d": 2,
+      "l": 2,
+      "gf": 7,
+      "ga": 6,
+      "pts": 8,
+      "form": [
+        "W",
+        "D",
+        "L",
+        "W",
+        "D"
+      ],
+      "zone": "playoff"
+    },
+    {
+      "pos": 20,
       "prevPos": 17,
       "team": "manchester-united",
       "played": 6,
@@ -345,35 +405,55 @@
       "zone": "playoff"
     },
     {
-      "pos": 18,
-      "prevPos": 18,
-      "team": "fenerbahce",
-      "played": 5,
+      "pos": 21,
+      "prevPos": 28,
+      "team": "shakhtar-donetsk",
+      "played": 6,
       "w": 2,
-      "d": 2,
-      "l": 1,
+      "d": 1,
+      "l": 3,
       "gf": 7,
-      "ga": 11,
-      "pts": 8,
+      "ga": 5,
+      "pts": 7,
+      "form": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "zone": "playoff"
+    },
+    {
+      "pos": 22,
+      "prevPos": 26,
+      "team": "lask",
+      "played": 6,
+      "w": 2,
+      "d": 1,
+      "l": 3,
+      "gf": 12,
+      "ga": 12,
+      "pts": 7,
       "form": [
         "L",
-        "D",
         "W",
         "W",
+        "L",
         "D"
       ],
       "zone": "playoff"
     },
     {
-      "pos": 19,
+      "pos": 23,
       "prevPos": 19,
       "team": "stuttgart",
-      "played": 5,
+      "played": 6,
       "w": 2,
       "d": 1,
-      "l": 2,
+      "l": 3,
       "gf": 7,
-      "ga": 6,
+      "ga": 7,
       "pts": 7,
       "form": [
         "W",
@@ -385,27 +465,7 @@
       "zone": "playoff"
     },
     {
-      "pos": 20,
-      "prevPos": 20,
-      "team": "atletico-madrid",
-      "played": 5,
-      "w": 2,
-      "d": 1,
-      "l": 2,
-      "gf": 6,
-      "ga": 5,
-      "pts": 7,
-      "form": [
-        "W",
-        "D",
-        "L",
-        "W",
-        "D"
-      ],
-      "zone": "playoff"
-    },
-    {
-      "pos": 21,
+      "pos": 24,
       "prevPos": 21,
       "team": "viking",
       "played": 6,
@@ -425,7 +485,7 @@
       "zone": "playoff"
     },
     {
-      "pos": 22,
+      "pos": 25,
       "prevPos": 22,
       "team": "napoli",
       "played": 6,
@@ -442,10 +502,10 @@
         "D",
         "W"
       ],
-      "zone": "playoff"
+      "zone": "none"
     },
     {
-      "pos": 23,
+      "pos": 26,
       "prevPos": 23,
       "team": "rb-leipzig",
       "played": 6,
@@ -462,18 +522,38 @@
         "W",
         "D"
       ],
-      "zone": "playoff"
+      "zone": "none"
     },
     {
-      "pos": 24,
-      "prevPos": 24,
-      "team": "bodo-glimt",
-      "played": 5,
+      "pos": 27,
+      "prevPos": 30,
+      "team": "lille",
+      "played": 6,
       "w": 2,
       "d": 1,
-      "l": 2,
+      "l": 3,
+      "gf": 7,
+      "ga": 11,
+      "pts": 7,
+      "form": [
+        "L",
+        "L",
+        "D",
+        "W",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 28,
+      "prevPos": 24,
+      "team": "bodo-glimt",
+      "played": 6,
+      "w": 2,
+      "d": 1,
+      "l": 3,
       "gf": 5,
-      "ga": 9,
+      "ga": 13,
       "pts": 7,
       "form": [
         "W",
@@ -482,10 +562,10 @@
         "W",
         "L"
       ],
-      "zone": "playoff"
+      "zone": "none"
     },
     {
-      "pos": 25,
+      "pos": 29,
       "prevPos": 25,
       "team": "roma",
       "played": 6,
@@ -505,67 +585,47 @@
       "zone": "none"
     },
     {
-      "pos": 26,
-      "prevPos": 26,
-      "team": "lask",
-      "played": 5,
+      "pos": 30,
+      "prevPos": 35,
+      "team": "lens",
+      "played": 6,
       "w": 2,
       "d": 0,
-      "l": 3,
-      "gf": 10,
-      "ga": 10,
+      "l": 4,
+      "gf": 9,
+      "ga": 19,
       "pts": 6,
       "form": [
         "L",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 31,
+      "prevPos": 31,
+      "team": "psv",
+      "played": 6,
+      "w": 1,
+      "d": 2,
+      "l": 3,
+      "gf": 5,
+      "ga": 10,
+      "pts": 5,
+      "form": [
+        "L",
         "W",
-        "W",
+        "L",
         "L",
         "D"
       ],
       "zone": "none"
     },
     {
-      "pos": 27,
-      "prevPos": 27,
-      "team": "porto",
-      "played": 5,
-      "w": 2,
-      "d": 0,
-      "l": 3,
-      "gf": 7,
-      "ga": 7,
-      "pts": 6,
-      "form": [
-        "L",
-        "L",
-        "W",
-        "W",
-        "W"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 28,
-      "prevPos": 28,
-      "team": "shakhtar-donetsk",
-      "played": 5,
-      "w": 1,
-      "d": 1,
-      "l": 3,
-      "gf": 4,
-      "ga": 5,
-      "pts": 4,
-      "form": [
-        "W",
-        "L",
-        "L",
-        "L",
-        "W"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 29,
+      "pos": 32,
       "prevPos": 29,
       "team": "slavia-praha",
       "played": 6,
@@ -585,47 +645,7 @@
       "zone": "none"
     },
     {
-      "pos": 30,
-      "prevPos": 30,
-      "team": "lille",
-      "played": 5,
-      "w": 1,
-      "d": 1,
-      "l": 3,
-      "gf": 6,
-      "ga": 11,
-      "pts": 4,
-      "form": [
-        "L",
-        "L",
-        "D",
-        "W",
-        "W"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 31,
-      "prevPos": 31,
-      "team": "psv",
-      "played": 5,
-      "w": 1,
-      "d": 1,
-      "l": 3,
-      "gf": 4,
-      "ga": 9,
-      "pts": 4,
-      "form": [
-        "L",
-        "W",
-        "L",
-        "L",
-        "D"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 32,
+      "pos": 33,
       "prevPos": 32,
       "team": "aek-athens",
       "played": 6,
@@ -645,7 +665,7 @@
       "zone": "none"
     },
     {
-      "pos": 33,
+      "pos": 34,
       "prevPos": 33,
       "team": "feyenoord",
       "played": 6,
@@ -665,7 +685,7 @@
       "zone": "none"
     },
     {
-      "pos": 34,
+      "pos": 35,
       "prevPos": 34,
       "team": "sabah",
       "played": 6,
@@ -685,35 +705,15 @@
       "zone": "none"
     },
     {
-      "pos": 35,
-      "prevPos": 35,
-      "team": "lens",
-      "played": 5,
-      "w": 1,
-      "d": 0,
-      "l": 4,
-      "gf": 5,
-      "ga": 19,
-      "pts": 3,
-      "form": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "W"
-      ],
-      "zone": "none"
-    },
-    {
       "pos": 36,
       "prevPos": 36,
       "team": "slovan-bratislava",
-      "played": 5,
+      "played": 6,
       "w": 0,
       "d": 0,
-      "l": 5,
+      "l": 6,
       "gf": 1,
-      "ga": 19,
+      "ga": 22,
       "pts": 0,
       "form": [
         "L",
