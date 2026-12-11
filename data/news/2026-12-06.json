@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-05T22:12:34.245Z",
-  "runId": "collect-prod-20261205T221228Z-05f6",
+  "generatedAt": "2026-12-11T11:37:37.562Z",
+  "runId": "collect-prod-20261211T113737Z-5651",
   "cards": [
     {
       "id": "c_50f5ef3de3",
@@ -266,12 +266,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-05T14:34:01.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7836780/2026/12/05/chelsea-3-liverpool-0-alonso-barcola/",
-          "at": "2026-12-05T14:31:37.000Z",
           "tier": 2
         }
       ],
@@ -1091,34 +1085,6 @@
           "n": "the Daily Briefing",
           "u": "https://thedailybriefing.io/p/shock-chelsea-exclusive-liverpool",
           "at": "2026-12-05T08:07:58.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-05T22:12:28.759Z"
-    },
-    {
-      "id": "c_2397b38bd1",
-      "t": "Barcelona packed PlayStations for GTA VI downtime on a Champions League trip",
-      "s": [],
-      "cat": "ucl",
-      "comp": [
-        "LALIGA",
-        "UCL"
-      ],
-      "teams": [
-        "barcelona"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7836820/2026/12/05/barcelona-gta-champions-league-lamine-yamal/",
-          "at": "2026-12-05T05:20:02.000Z",
           "tier": 2
         }
       ],

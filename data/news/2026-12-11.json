@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-10T22:13:08.110Z",
-  "runId": "collect-prod-20261210T221302Z-d4cf",
+  "generatedAt": "2026-12-11T11:37:43.115Z",
+  "runId": "collect-prod-20261211T113737Z-5651",
   "cards": [
     {
       "id": "c_2140704c72",
@@ -36,6 +36,39 @@
         }
       ],
       "lang": "ko",
+      "ai": false,
+      "created": "2026-12-10T22:13:02.450Z"
+    },
+    {
+      "id": "c_1ad06ecfa0",
+      "t": "Galbraith 'wasn't ready' for Man Utd pressure",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cjwy523317qyo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-10T14:08:50.000Z",
+          "tier": 2
+        },
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7852912/2026/12/11/man-united-vietnam-hanoi-trong-dong-stadium-biggest-world/",
+          "at": "2026-12-11T05:15:18.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
       "ai": false,
       "created": "2026-12-10T22:13:02.450Z"
     },
@@ -115,33 +148,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-12-10T22:13:02.450Z"
-    },
-    {
-      "id": "c_1ad06ecfa0",
-      "t": "Galbraith 'wasn't ready' for Man Utd pressure",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 4,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "BBC Sport",
-          "u": "https://www.bbc.co.uk/sport/football/articles/cjwy523317qyo?at_medium=RSS&at_campaign=rss",
-          "at": "2026-12-10T14:08:50.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-12-10T22:13:02.450Z"
     },
