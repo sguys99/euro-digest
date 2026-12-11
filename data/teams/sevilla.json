@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-07T20:00:00.000Z"
+    "updated": "2026-12-11T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1336480115",
-    "kickoff": "2026-12-07T20:00:00.000Z",
+    "match": "hl-1336484370",
+    "kickoff": "2026-12-11T20:00:00.000Z",
     "comp": "LALIGA",
-    "side": "home",
-    "opponent": "malaga",
+    "side": "away",
+    "opponent": "elche",
     "startXI": [
       {
         "name": "O. Vlachodimos",
@@ -122,42 +122,6 @@
     ],
     "substitutes": [
       {
-        "name": "A. Sangante",
-        "number": 12,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Marc Scuri Martí",
-        "number": 46,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Isaac",
-        "number": 16,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "R. Ure",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Manu Bueno",
-        "number": 14,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Fábio Cardoso",
-        "number": 15,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "Julio Díaz del Romo",
         "number": 3,
         "pos": "D",
@@ -182,14 +146,50 @@
         "grid": null
       },
       {
+        "name": "Jon Guridi",
+        "number": 18,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "Adrián Francisco Pérez Monreal",
         "number": 48,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "N. Guillen",
-        "number": 27,
+        "name": "Fábio Cardoso",
+        "number": 15,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Isaac",
+        "number": 16,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Sangante",
+        "number": 12,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Marc Scuri Martí",
+        "number": 46,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "R. Ure",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Manu Bueno",
+        "number": 14,
         "pos": "M",
         "grid": null
       }

@@ -2,7 +2,7 @@
   "comp": "BUNDESLIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-10T22:14:47.081Z",
+  "updatedAt": "2026-12-11T22:15:17.422Z",
   "standings": [
     {
       "pos": 1,
@@ -208,12 +208,12 @@
       "pos": 11,
       "prevPos": 11,
       "team": "hamburg",
-      "played": 12,
+      "played": 13,
       "w": 5,
       "d": 1,
-      "l": 6,
-      "gf": 12,
-      "ga": 25,
+      "l": 7,
+      "gf": 13,
+      "ga": 28,
       "pts": 16,
       "form": [
         "L",
@@ -308,13 +308,13 @@
       "pos": 16,
       "prevPos": 16,
       "team": "schalke",
-      "played": 12,
-      "w": 1,
+      "played": 13,
+      "w": 2,
       "d": 4,
       "l": 7,
-      "gf": 6,
-      "ga": 20,
-      "pts": 7,
+      "gf": 9,
+      "ga": 21,
+      "pts": 10,
       "form": [
         "L",
         "L",
@@ -4365,7 +4365,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Adam Hložek",
@@ -4421,7 +4421,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 8
+      "played": 9
     },
     {
       "player": "Yussuf Poulsen",
@@ -4485,7 +4485,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Nathaniel Brown",
@@ -4659,9 +4659,9 @@
       "player": "Robin Gosens",
       "team": "schalke",
       "goals": 1,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Maximilian Wöber",

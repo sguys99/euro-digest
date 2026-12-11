@@ -2,7 +2,7 @@
   "comp": "LIGUE1",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-10T22:15:10.923Z",
+  "updatedAt": "2026-12-11T22:15:40.255Z",
   "standings": [
     {
       "pos": 1,
@@ -206,6 +206,26 @@
     },
     {
       "pos": 11,
+      "prevPos": 12,
+      "team": "toulouse",
+      "played": 14,
+      "w": 4,
+      "d": 6,
+      "l": 4,
+      "gf": 20,
+      "ga": 20,
+      "pts": 18,
+      "form": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "L"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 12,
       "prevPos": 11,
       "team": "lens",
       "played": 13,
@@ -218,26 +238,6 @@
       "form": [
         "L",
         "L",
-        "D",
-        "W",
-        "L"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 12,
-      "prevPos": 12,
-      "team": "toulouse",
-      "played": 13,
-      "w": 4,
-      "d": 5,
-      "l": 4,
-      "gf": 19,
-      "ga": 19,
-      "pts": 17,
-      "form": [
-        "L",
-        "W",
         "D",
         "W",
         "L"
@@ -288,13 +288,13 @@
       "pos": 15,
       "prevPos": 15,
       "team": "auxerre",
-      "played": 13,
+      "played": 14,
       "w": 3,
-      "d": 3,
+      "d": 4,
       "l": 7,
-      "gf": 15,
-      "ga": 28,
-      "pts": 12,
+      "gf": 16,
+      "ga": 29,
+      "pts": 13,
       "form": [
         "L",
         "L",
@@ -3957,7 +3957,7 @@
       "goals": 7,
       "assists": null,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Louis Mafouta",
@@ -3989,7 +3989,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": 3,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Abdallah Sima",
@@ -4085,7 +4085,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Matthis Abline",
@@ -4117,7 +4117,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": 1,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Olivier Giroud",
@@ -4141,7 +4141,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Mamadou Koné",
@@ -4413,7 +4413,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Dario Essugo",
@@ -4605,7 +4605,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 9
+      "played": 10
     },
     {
       "player": "Harouna Djibirin",
@@ -4621,7 +4621,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Samir Chergui",

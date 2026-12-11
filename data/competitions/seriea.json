@@ -2,7 +2,7 @@
   "comp": "SERIEA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-10T22:14:24.263Z",
+  "updatedAt": "2026-12-11T22:14:54.974Z",
   "standings": [
     {
       "pos": 1,
@@ -108,19 +108,19 @@
       "pos": 6,
       "prevPos": 6,
       "team": "frosinone",
-      "played": 14,
-      "w": 7,
+      "played": 15,
+      "w": 8,
       "d": 3,
       "l": 4,
-      "gf": 32,
-      "ga": 24,
-      "pts": 24,
+      "gf": 35,
+      "ga": 26,
+      "pts": 27,
       "form": [
-        "W",
         "L",
         "L",
         "W",
-        "D"
+        "D",
+        "W"
       ],
       "zone": "none"
     },
@@ -368,18 +368,18 @@
       "pos": 19,
       "prevPos": 19,
       "team": "udinese",
-      "played": 14,
+      "played": 15,
       "w": 2,
       "d": 3,
-      "l": 9,
-      "gf": 14,
-      "ga": 30,
+      "l": 10,
+      "gf": 16,
+      "ga": 33,
       "pts": 9,
       "form": [
         "L",
-        "L",
         "D",
         "W",
+        "L",
         "L"
       ],
       "zone": "relegation"
@@ -2233,8 +2233,11 @@
       "kickoff": "2026-12-11T19:45:00Z",
       "home": "udinese",
       "away": "frosinone",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 3
+      },
+      "status": "finished"
     },
     {
       "id": "fd-558494",
@@ -4864,7 +4867,7 @@
       "goals": 8,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Anastasios Douvikas",
@@ -4966,9 +4969,9 @@
       "player": "Giacomo Calò",
       "team": "frosinone",
       "goals": 5,
-      "assists": 1,
+      "assists": 2,
       "penalties": 1,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Christian Pulisic",
@@ -5024,7 +5027,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Hakan Çalhanoğlu",
@@ -5064,7 +5067,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Martin Baturina",
@@ -5104,7 +5107,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Vasilije Adzic",
@@ -5179,6 +5182,14 @@
       "played": 11
     },
     {
+      "player": "Romano Schmid",
+      "team": "frosinone",
+      "goals": 3,
+      "assists": 4,
+      "penalties": null,
+      "played": 15
+    },
+    {
       "player": "Eljif Elmas",
       "team": "atalanta",
       "goals": 3,
@@ -5211,6 +5222,22 @@
       "played": 14
     },
     {
+      "player": "Nicolò Zaniolo",
+      "team": "udinese",
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "played": 10
+    },
+    {
+      "player": "Farés Ghedjemis",
+      "team": "frosinone",
+      "goals": 3,
+      "assists": 5,
+      "penalties": null,
+      "played": 13
+    },
+    {
       "player": "Nick Woltemade",
       "team": "juventus",
       "goals": 3,
@@ -5224,7 +5251,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Piotr Zieliński",
@@ -5363,6 +5390,14 @@
       "played": 12
     },
     {
+      "player": "James Abankwah",
+      "team": "udinese",
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "played": 15
+    },
+    {
       "player": "Carlos Augusto Lobaton",
       "team": "inter",
       "goals": 2,
@@ -5491,14 +5526,6 @@
       "played": 12
     },
     {
-      "player": "Romano Schmid",
-      "team": "frosinone",
-      "goals": 2,
-      "assists": 4,
-      "penalties": null,
-      "played": 14
-    },
-    {
       "player": "Mikael Egill Ellertsson",
       "team": "genoa",
       "goals": 2,
@@ -5531,28 +5558,12 @@
       "played": 10
     },
     {
-      "player": "Nicolò Zaniolo",
-      "team": "udinese",
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "played": 9
-    },
-    {
       "player": "Lucas Da Cunha",
       "team": "como",
       "goals": 2,
       "assists": null,
       "penalties": 1,
       "played": 14
-    },
-    {
-      "player": "Farés Ghedjemis",
-      "team": "frosinone",
-      "goals": 2,
-      "assists": 4,
-      "penalties": null,
-      "played": 12
     },
     {
       "player": "Kerim Alajbegović",
@@ -5609,14 +5620,6 @@
       "assists": 1,
       "penalties": null,
       "played": 14
-    },
-    {
-      "player": "Antonio Vergara",
-      "team": "napoli",
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "played": 10
     }
   ]
 }

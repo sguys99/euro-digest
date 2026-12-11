@@ -10,9 +10,9 @@
     "#E3000F"
   ],
   "formation": {
-    "shape": "3-5-2",
+    "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-05T14:30:00.000Z"
+    "updated": "2026-12-11T19:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -46,12 +46,12 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "3-5-2",
-    "match": "hl-1340525769",
-    "kickoff": "2026-11-28T14:30:00.000Z",
+    "formation": "3-4-2-1",
+    "match": "hl-1340541087",
+    "kickoff": "2026-12-11T19:30:00.000Z",
     "comp": "BUNDESLIGA",
     "side": "home",
-    "opponent": "bayern-munchen",
+    "opponent": "schalke",
     "startXI": [
       {
         "name": "Daniel Heuer Fernandes",
@@ -60,32 +60,32 @@
         "grid": "1:1"
       },
       {
-        "name": "W. Omari",
-        "number": 17,
-        "pos": "D",
+        "name": "N. Capaldo",
+        "number": 24,
+        "pos": "M",
         "grid": "2:1"
-      },
-      {
-        "name": "S. Bornauw",
-        "number": 33,
-        "pos": "D",
-        "grid": "2:2"
       },
       {
         "name": "Mario Vušković",
         "number": 44,
         "pos": "D",
-        "grid": "2:3"
+        "grid": "2:2"
       },
       {
-        "name": "L. Lemke",
-        "number": 37,
-        "pos": "M",
-        "grid": "3:1"
+        "name": "S. Bornauw",
+        "number": 33,
+        "pos": "D",
+        "grid": "2:3"
       },
       {
         "name": "D. Møller Wolfe",
         "number": 3,
+        "pos": "D",
+        "grid": "3:1"
+      },
+      {
+        "name": "A. Grønbæk",
+        "number": 11,
         "pos": "M",
         "grid": "3:2"
       },
@@ -96,35 +96,47 @@
         "grid": "3:3"
       },
       {
-        "name": "A. Grønbæk",
-        "number": 11,
-        "pos": "M",
+        "name": "Z. El Ouahdi",
+        "number": 7,
+        "pos": "D",
         "grid": "3:4"
       },
       {
-        "name": "Z. El Ouahdi",
-        "number": 7,
+        "name": "Fábio Vieira",
+        "number": 20,
         "pos": "M",
-        "grid": "3:5"
+        "grid": "4:1"
       },
       {
         "name": "Alexander Røssing-Lelesiit",
         "number": 38,
-        "pos": "F",
-        "grid": "4:1"
+        "pos": "D",
+        "grid": "4:2"
       },
       {
-        "name": "P. Daka",
-        "number": 27,
+        "name": "Otto Emerson Stange",
+        "number": 19,
         "pos": "F",
-        "grid": "4:2"
+        "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "S. Nandja",
-        "number": 43,
+        "name": "B. Jatta",
+        "number": 18,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "L. Lemke",
+        "number": 37,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Sambi Lokonga",
+        "number": 6,
+        "pos": "M",
         "grid": null
       },
       {
@@ -134,44 +146,32 @@
         "grid": null
       },
       {
-        "name": "B. Jatta",
-        "number": 18,
-        "pos": "M",
+        "name": "P. Daka",
+        "number": 27,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "J. Bissi Mouelle",
-        "number": 48,
+        "name": "S. Nandja",
+        "number": 43,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "I. Pherai",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "S. Tangvik",
+        "name": "N. Holm",
         "number": 12,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "Fábio Vieira",
-        "number": 20,
-        "pos": "M",
+        "name": "J. Torunarigha",
+        "number": 23,
+        "pos": "D",
         "grid": null
       },
       {
         "name": "J. von Diczelski",
         "number": 47,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Otto Emerson Stange",
-        "number": 19,
         "pos": "F",
         "grid": null
       }

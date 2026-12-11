@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-05T17:00:00.000Z"
+    "updated": "2026-12-11T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "Giacomo Calò",
       "goals": 5,
-      "assists": 1
+      "assists": 2
     },
     {
       "name": "Tomáš Bobček",
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1319238004",
-    "kickoff": "2026-12-05T17:00:00.000Z",
+    "match": "hl-1319251620",
+    "kickoff": "2026-12-11T19:45:00.000Z",
     "comp": "SERIEA",
-    "side": "home",
-    "opponent": "inter",
+    "side": "away",
+    "opponent": "udinese",
     "startXI": [
       {
         "name": "L. Palmisani",
@@ -84,14 +84,14 @@
         "grid": "2:4"
       },
       {
-        "name": "G. Calò",
-        "number": 14,
+        "name": "P. Masini",
+        "number": 73,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "P. Masini",
-        "number": 73,
+        "name": "G. Calò",
+        "number": 14,
         "pos": "M",
         "grid": "3:2"
       },
@@ -122,9 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "Matteo Cichella",
-        "number": 16,
-        "pos": "M",
+        "name": "G. Calvani",
+        "number": 3,
+        "pos": "D",
         "grid": null
       },
       {
@@ -134,9 +134,9 @@
         "grid": null
       },
       {
-        "name": "W. Amey",
-        "number": 5,
-        "pos": "D",
+        "name": "A. El Azzouzi",
+        "number": 34,
+        "pos": "M",
         "grid": null
       },
       {
@@ -164,6 +164,12 @@
         "grid": null
       },
       {
+        "name": "G. Kvernadze",
+        "number": 17,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "M. Pisseri",
         "number": 12,
         "pos": "G",
@@ -188,15 +194,21 @@
         "grid": null
       },
       {
+        "name": "W. Amey",
+        "number": 5,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "K. Akpoguma",
         "number": 25,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "G. Calvani",
-        "number": 3,
-        "pos": "D",
+        "name": "Matteo Cichella",
+        "number": 16,
+        "pos": "M",
         "grid": null
       }
     ]

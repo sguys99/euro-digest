@@ -1,0 +1,1229 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-11T22:12:58.889Z",
+  "runId": "collect-prod-20261211T221253Z-f85d",
+  "cards": [
+    {
+      "id": "c_53b20349a0",
+      "t": "이강인 아틀레티코 초비상! 레알 마드리드 더 강력해진다...\"'십자인대 파열' 호드리구, 283일 만에 팀 훈련 복귀→더 강하고 날렵해졌어\"",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid",
+        "real-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 5,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700507",
+          "at": "2026-12-11T17:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_775183aac3",
+      "t": "Former France and Spurs keeper Lloris retires at 39",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T22:03:32.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_648e381cbd",
+      "t": "Burnham releases list of 54 events showing dealings with Manchester City",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T21:30:04.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_05ed457fd7",
+      "t": "[속보] 황희찬 드디어 골 넣었다...'손흥민 친정' 함부르크 상대 샬케 데뷔골! 3-0 리드",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "hamburg"
+      ],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700511",
+          "at": "2026-12-11T20:30:17.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_2f579ae30b",
+      "t": "Man City auditor investigated by finance regulator",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T20:17:01.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_5fbde943f7",
+      "t": "'대한민국 국가대표' 황희찬에게는 문제 없었다...\"최다득점자보다 샬케 공격에 더 큰 활력 불어넣었다\"",
+      "s": [],
+      "cat": "national",
+      "comp": [],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700509",
+          "at": "2026-12-11T19:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_5416e36d27",
+      "t": "Man Utd in 'a race to believe' - Pochettino",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T16:19:28.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_777dc701a8",
+      "t": "Coventry to file report over Man Utd delay",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "coventry-city",
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T15:59:58.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_74a24b9ce8",
+      "t": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur",
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T14:42:38.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_ce0335a1b8",
+      "t": "Fox loses World Cup rights amid Netflix deal reports",
+      "s": [],
+      "cat": "result",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cw30g4lge94lo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T21:20:47.000Z",
+          "tier": 2
+        },
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7855589/2026/12/11/netflix-fifa-world-cup-2030-tv-rights-deal/",
+          "at": "2026-12-11T17:05:22.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_cc61982703",
+      "t": "England drawn with Colombia for 2027 Women's World Cup",
+      "s": [],
+      "cat": "national",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T17:44:45.000Z",
+          "tier": 2
+        },
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7853577/2026/12/11/womens-world-cup-draw-team-guide-2027/",
+          "at": "2026-12-11T18:26:21.000Z",
+          "tier": 2
+        },
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/interactive/womens-world-cup-2027-draw-group-stage-live-results/",
+          "at": "2026-12-11T10:00:38.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_a993838a13",
+      "t": "Clubs reminded kicking spare balls will be punished",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T17:42:04.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_86e6337b17",
+      "t": "Rosenior, a Paris derby and the Ligue 1 title race",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LIGUE1"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T16:57:15.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_a964599425",
+      "t": "Resurgent Wirtz named Premier League player of month",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T12:46:58.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_af5c675a0d",
+      "t": "이강인은 1,000일 넘게 득점 없는데...'절친' 쿠보, UEL서 2골 1도움 맹활약! 감독도 \"정말 훌륭했다, 고맙다고 일본어로 말했다\" 극찬",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700493",
+          "at": "2026-12-11T10:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_669c213de9",
+      "t": "韓 축구 희소식! '대한민국 국가대표' 황희찬, 1시즌 만에 프리미어리거로 돌아오나...울버햄튼, 11경기 무패 속 승격 가능성 64%! 트리피어 \"팬들에게 미소 안겨드릴 것\"",
+      "s": [],
+      "cat": "national",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700492",
+          "at": "2026-12-11T10:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_2495171775",
+      "t": "207? 77? 42? Calculating how many points Man City could be deducted",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T09:48:36.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_59b3e2efbc",
+      "t": "Udinese, Zaniolo: \"Bisognerà lottare per la salvezza ma alcuni in spogliatoio non l'hanno capito\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "udinese"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/udinese-zaniolo-dichiarazioni-post-frosinone-serie-a-500614",
+          "at": "2026-12-11T22:00:29.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_95bd69698b",
+      "t": "[오피셜] '1786억' 비르츠 드디어 돈값 중...11월 4경기 2골 3도움→개인 최초 PL 이달의 선수상 수상",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700513",
+          "at": "2026-12-11T21:35:00.000Z",
+          "tier": 3
+        },
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700497",
+          "at": "2026-12-11T12:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_d7f78e2230",
+      "t": "Roma, la probabile formazione per il derby della Capitale: Gasperini sorprende",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "roma",
+        "lazio"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/roma-lazio-probabile-formazione-derby-capitale-gasperini-news-500580",
+          "at": "2026-12-11T21:17:52.000Z",
+          "tier": 2
+        },
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/lazio-probabile-formazione-derby-roma-news-500583",
+          "at": "2026-12-11T20:35:46.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_8baded6483",
+      "t": "[오피셜] 손흥민 충격 공식발표...토트넘-LAFC부터 함께 한 전설의 골키퍼 요리스, 2026시즌 끝으로 은퇴 \"LA에서 뛰어 영광\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700512",
+          "at": "2026-12-11T21:15:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_18cf3092d7",
+      "t": "\"포체티노가 강력히 원한다\"...토트넘 2군으로 밀린 히샬리송, 깜짝 맨유 이적설에 모두 당황",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700510",
+          "at": "2026-12-11T20:21:49.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_7ef76afcbf",
+      "t": "Frosinone scatenato a Udine: 0-2 dopo appena 10'",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "frosinone"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/frosinone-scatenato-udine-0-2-appena-10-500610",
+          "at": "2026-12-11T20:00:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_022cf2d6f8",
+      "t": "Udinese, Nani: \"Cerchiamo una punta. Lucca? È un giocatore forte\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "udinese"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/udinese-nani-intervista-mercato-serie-a-500609",
+          "at": "2026-12-11T19:35:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_7dfa00ffe7",
+      "t": "Malta fail in request to switch Scotland date",
+      "s": [],
+      "cat": "national",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cvze72kx04y1o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T19:27:27.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_82e168287c",
+      "t": "How quiet man Morrison put the boing back in the Baggies",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T19:03:27.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_9cf0d08362",
+      "t": "Mancini: \"A 16 anni giocavo già in Serie A. Croci e Cassano? Giocatori che già conoscevamo\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/mancini-italia-mondiale-u17-intervista-dichiarazioni-500608",
+          "at": "2026-12-11T19:00:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_e2576b427a",
+      "t": "Udinese-Frosinone, le formazioni ufficiali: Alaba dal 1'",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "udinese",
+        "frosinone"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/udinese-frosinone-formazioni-ufficiali-serie-a-500602",
+          "at": "2026-12-11T18:50:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_376778ae31",
+      "t": "Cagliari, Pisacane: \"Sento grande responsabilità. È il momento di dare, non di chiedere\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "cagliari"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/cagliari-pisacane-conferenza-stampa-pre-venezia-serie-a-500611",
+          "at": "2026-12-11T18:40:50.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_8699a0079c",
+      "t": "Lloris lascia il calcio giocato: \"Ho deciso di mettere fine alla mia carriera\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/lloris-ritiro-annuncio-comunicato-ufficiale-500606",
+          "at": "2026-12-11T18:30:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_7596f98964",
+      "t": "Albania, Maran: \"Un'emozione giocare contro l'Italia. Hysaj? Grande professionista\"",
+      "s": [],
+      "cat": "national",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/maran-albania-italia-intervista-hysaj-500604",
+          "at": "2026-12-11T18:15:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_68b2b259a9",
+      "t": "Libya bids to host Afcon in 2031 or 2033",
+      "s": [],
+      "cat": "transfer",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/ck05322ln8jro?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T13:44:45.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_0687d541d9",
+      "t": "'19위' 맨유 어쩌나...'3시즌 연속 10골↑' 마테타 영입 불가능 통보! 팰리스 사령탑 \"우리의 핵심 선수, 1월에 팀 떠날 수 없어\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700500",
+          "at": "2026-12-11T13:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_d529525bd9",
+      "t": "'5경기 연속 무승부→레알에 대패' 아스널, 결국 칼 빼 들었다...'노르웨이 초신성' 안토니오 누사 영입 박차! \"이적료 협상 필요\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "real-madrid",
+        "arsenal"
+      ],
+      "players": [
+        "antonio-nusa"
+      ],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700499",
+          "at": "2026-12-11T12:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_7477271dd7",
+      "t": "How Barcelona's Dani Alves decision caused a crisis at the Camp Nou",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "barcelona"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7854943/2026/12/11/barcelona-dani-alves-supreme-court/",
+          "at": "2026-12-11T12:15:41.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_ac8c86fc34",
+      "t": "Fulham lose King and Sessegnon for several weeks",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "fulham"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cqvg250ejgz3o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T12:06:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_b63acf1098",
+      "t": "지난 시즌 토트넘 구한 히샬리송, 이번엔 맨유 구하러 간다!...\"포체티노가 높이 평가하고 있어, 343억이면 영입할 수 있을 것\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur",
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700491",
+          "at": "2026-12-11T09:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_373b0463f9",
+      "t": "🚨 EXCL: Man United aim to trigger contract option but player is being offered to Chelsea & Liverpool",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "chelsea",
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/excl-man-united-aim-to-trigger-contract",
+          "at": "2026-12-11T08:44:11.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_8f58e7eb8b",
+      "t": "Football Daily",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sounds/play/m0035lts?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T16:10:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_6829a48c9f",
+      "t": "Hibs & Rangers investigated over pyro incidents",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/ckz7457pqxw8o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T16:02:01.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T14:58:46.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_af3a28cd5e",
+      "t": "Gray guards against 'knee-jerk' Kilmarnock decisions in January",
+      "s": [],
+      "cat": "injury",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmkgd0glye7no?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-11T15:47:41.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_2d70188acb",
+      "t": "중국 5-0 대파한 '스페인 U-17 에이스' 툰카라 포부 대단하다...\"바르셀로나에서 야말과 함께 뛰고 싶다\"",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "barcelona"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700505",
+          "at": "2026-12-11T15:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_900777708e",
+      "t": "이것이 바로 손흥민 은사의 리더십!...\"포체티노, 맨유에 안정감 가져오기 시작했어! 경기력 발전 조짐도 나타나\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700504",
+          "at": "2026-12-11T15:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_d402da3094",
+      "t": "맨유 강등권으로 떨어뜨리고 위약금 85억 받은 캐릭 소박하다...\"함께 경질된 코치진과 1인당 11만 원 레스토랑서 식사\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700502",
+          "at": "2026-12-11T14:20:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_ea0c01db6b",
+      "t": "\"강인아, 넌 골 넣을 거야!\" 예측한 호세 히메네스, 아틀레티코 팬들 까무러칠 발언...\"세계에서 가장 위대한 팀은 레알 마드리드\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid",
+        "real-madrid"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700501",
+          "at": "2026-12-11T13:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    }
+  ]
+}

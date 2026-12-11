@@ -2,7 +2,7 @@
   "comp": "LALIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-10T22:14:00.065Z",
+  "updatedAt": "2026-12-11T22:14:30.848Z",
   "standings": [
     {
       "pos": 1,
@@ -88,13 +88,13 @@
       "pos": 5,
       "prevPos": 5,
       "team": "sevilla",
-      "played": 15,
+      "played": 16,
       "w": 7,
-      "d": 4,
+      "d": 5,
       "l": 4,
       "gf": 28,
       "ga": 23,
-      "pts": 25,
+      "pts": 26,
       "form": [
         "L",
         "D",
@@ -368,13 +368,13 @@
       "pos": 19,
       "prevPos": 19,
       "team": "elche",
-      "played": 15,
+      "played": 16,
       "w": 2,
-      "d": 5,
+      "d": 6,
       "l": 8,
       "gf": 17,
       "ga": 26,
-      "pts": 11,
+      "pts": 12,
       "form": [
         "L",
         "L",
@@ -4988,7 +4988,7 @@
       "goals": 6,
       "assists": null,
       "penalties": 1,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Álex Berenguer",
@@ -5004,7 +5004,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Jude Bellingham",
@@ -5220,7 +5220,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Anthony Gordon",
@@ -5260,7 +5260,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Mikel Oyarzabal",
@@ -5276,7 +5276,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 9
+      "played": 10
     },
     {
       "player": "Peque",
@@ -5284,7 +5284,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": 1,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Nicolas Pépé",
@@ -5348,7 +5348,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Adrián de la Fuente",
@@ -5420,7 +5420,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Antonio Rüdiger",
@@ -5500,7 +5500,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Tajon Buchanan",
@@ -5572,7 +5572,7 @@
       "goals": 1,
       "assists": null,
       "penalties": 1,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Andrés Martín",
@@ -5604,7 +5604,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Oso",
@@ -5620,7 +5620,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Álex Calatrava",

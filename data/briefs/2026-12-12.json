@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-11T22:13:49.858Z",
+  "runId": "collect-prod-20261211T221253Z-f85d",
+  "mode": "llm",
+  "lines": [
+    {
+      "text": "샬케04가 함부르크 원정에서 3-1로 이겼다.",
+      "ai": true,
+      "refs": [
+        "m565888"
+      ],
+      "comps": [
+        "BUNDESLIGA"
+      ]
+    },
+    {
+      "text": "샬케04의 황희찬이 전반 45+4분 골을 넣었다.",
+      "ai": true,
+      "refs": [
+        "k4007122",
+        "m565888"
+      ],
+      "comps": [
+        "BUNDESLIGA"
+      ]
+    },
+    {
+      "text": "프로시노네가 Ilario Monterisi의 90+3분 결승골로 우디네세 원정에서 3-2로 이겼다.",
+      "ai": true,
+      "refs": [
+        "m558491"
+      ],
+      "comps": [
+        "SERIEA"
+      ]
+    },
+    {
+      "text": "툴루즈의 Ismaïl Diallo가 후반 49분 선제골을 넣었다.",
+      "ai": true,
+      "refs": [
+        "m559602"
+      ],
+      "comps": [
+        "LIGUE1"
+      ]
+    },
+    {
+      "text": "오세르가 툴루즈와 1-1로 비겼다.",
+      "ai": true,
+      "refs": [
+        "m559602"
+      ],
+      "comps": [
+        "LIGUE1"
+      ]
+    }
+  ]
+}
