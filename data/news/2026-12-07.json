@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-06T22:12:42.495Z",
-  "runId": "collect-prod-20261206T221237Z-d640",
+  "generatedAt": "2026-12-12T11:54:32.407Z",
+  "runId": "collect-prod-20261212T115432Z-7194",
   "cards": [
     {
       "id": "c_b78c98b6a8",
@@ -23,12 +23,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-06T19:23:54.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7840953/2026/12/06/manchester-city-transfers-charges/",
-          "at": "2026-12-06T16:01:27.000Z",
           "tier": 2
         }
       ],

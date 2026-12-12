@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-11T22:12:58.889Z",
-  "runId": "collect-prod-20261211T221253Z-f85d",
+  "generatedAt": "2026-12-12T11:54:38.073Z",
+  "runId": "collect-prod-20261212T115432Z-7194",
   "cards": [
     {
       "id": "c_53b20349a0",
@@ -26,6 +26,53 @@
           "n": "인터풋볼",
           "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700507",
           "at": "2026-12-11T17:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
+      "id": "c_05ed457fd7",
+      "t": "[속보] 황희찬 드디어 골 넣었다...'손흥민 친정' 함부르크 상대 샬케 데뷔골! 3-0 리드",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "hamburg"
+      ],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700511",
+          "at": "2026-12-11T20:30:17.000Z",
+          "tier": 3
+        },
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700524",
+          "at": "2026-12-12T02:00:00.000Z",
+          "tier": 3
+        },
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700516",
+          "at": "2026-12-11T23:19:22.000Z",
+          "tier": 3
+        },
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314832",
+          "at": "2026-12-11T22:14:36.000Z",
           "tier": 3
         }
       ],
@@ -84,35 +131,6 @@
         }
       ],
       "lang": "en",
-      "ai": false,
-      "created": "2026-12-11T22:12:53.480Z"
-    },
-    {
-      "id": "c_05ed457fd7",
-      "t": "[속보] 황희찬 드디어 골 넣었다...'손흥민 친정' 함부르크 상대 샬케 데뷔골! 3-0 리드",
-      "s": [],
-      "cat": "result",
-      "comp": [
-        "BUNDESLIGA"
-      ],
-      "teams": [
-        "hamburg"
-      ],
-      "players": [
-        "hwang-hee-chan"
-      ],
-      "imp": 4,
-      "kr": true,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "인터풋볼",
-          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700511",
-          "at": "2026-12-11T20:30:17.000Z",
-          "tier": 3
-        }
-      ],
-      "lang": "ko",
       "ai": false,
       "created": "2026-12-11T22:12:53.480Z"
     },
@@ -472,6 +490,45 @@
       "created": "2026-12-11T22:12:53.480Z"
     },
     {
+      "id": "c_95bd69698b",
+      "t": "[오피셜] '1786억' 비르츠 드디어 돈값 중...11월 4경기 2골 3도움→개인 최초 PL 이달의 선수상 수상",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700513",
+          "at": "2026-12-11T21:35:00.000Z",
+          "tier": 3
+        },
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314840",
+          "at": "2026-12-12T03:59:53.000Z",
+          "tier": 3
+        },
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700497",
+          "at": "2026-12-11T12:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-11T22:12:53.480Z"
+    },
+    {
       "id": "c_59b3e2efbc",
       "t": "Udinese, Zaniolo: \"Bisognerà lottare per la salvezza ma alcuni in spogliatoio non l'hanno capito\"",
       "s": [],
@@ -495,39 +552,6 @@
         }
       ],
       "lang": "it",
-      "ai": false,
-      "created": "2026-12-11T22:12:53.480Z"
-    },
-    {
-      "id": "c_95bd69698b",
-      "t": "[오피셜] '1786억' 비르츠 드디어 돈값 중...11월 4경기 2골 3도움→개인 최초 PL 이달의 선수상 수상",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "liverpool"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "인터풋볼",
-          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700513",
-          "at": "2026-12-11T21:35:00.000Z",
-          "tier": 3
-        },
-        {
-          "n": "인터풋볼",
-          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700497",
-          "at": "2026-12-11T12:05:00.000Z",
-          "tier": 3
-        }
-      ],
-      "lang": "ko",
       "ai": false,
       "created": "2026-12-11T22:12:53.480Z"
     },
