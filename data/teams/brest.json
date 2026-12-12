@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-06T16:15:00.000Z"
+    "updated": "2026-12-12T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1321469326",
-    "kickoff": "2026-12-06T16:15:00.000Z",
+    "match": "hl-1321474432",
+    "kickoff": "2026-12-12T19:45:00.000Z",
     "comp": "LIGUE1",
-    "side": "away",
-    "opponent": "rennes",
+    "side": "home",
+    "opponent": "troyes",
     "startXI": [
       {
         "name": "E. Selvik",
@@ -96,20 +96,20 @@
         "grid": "3:2"
       },
       {
-        "name": "P. Mboup",
-        "number": 9,
+        "name": "G. Versini",
+        "number": 10,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "K. Doumbia",
-        "number": 23,
+        "name": "J. Nonge Boende",
+        "number": 7,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "G. Versini",
-        "number": 10,
+        "name": "Mama Baldé",
+        "number": 17,
         "pos": "M",
         "grid": "4:3"
       },
@@ -122,15 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "R. Cagnon",
-        "number": 49,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "K. Lala",
-        "number": 70,
-        "pos": "D",
+        "name": "K. Doumbia",
+        "number": 23,
+        "pos": "M",
         "grid": null
       },
       {
@@ -140,14 +134,32 @@
         "grid": null
       },
       {
-        "name": "J. Nonge Boende",
-        "number": 7,
-        "pos": "M",
+        "name": "J. Bourgault",
+        "number": 18,
+        "pos": "D",
         "grid": null
       },
       {
         "name": "N. Edjouma",
         "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "I. Kanté",
+        "number": 21,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "K. Lala",
+        "number": 70,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "P. Mboup",
+        "number": 9,
         "pos": "F",
         "grid": null
       },
@@ -158,21 +170,9 @@
         "grid": null
       },
       {
-        "name": "Mama Baldé",
-        "number": 17,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "M. Patouillet",
         "number": 30,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "I. Kanté",
-        "number": 21,
-        "pos": "F",
         "grid": null
       }
     ]

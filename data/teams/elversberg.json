@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-06T16:30:00.000Z"
+    "updated": "2026-12-12T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -22,13 +22,13 @@
     },
     {
       "name": "Noel Futkeu",
-      "goals": 3,
-      "assists": 1
+      "goals": 4,
+      "assists": 3
     },
     {
-      "name": "Lukas Petkov",
-      "goals": 2,
-      "assists": 2
+      "name": "Francis Onyeka",
+      "goals": 4,
+      "assists": 1
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340535981",
-    "kickoff": "2026-12-06T16:30:00.000Z",
+    "match": "hl-1340543640",
+    "kickoff": "2026-12-12T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "stuttgart",
+    "side": "away",
+    "opponent": "paderborn",
     "startXI": [
       {
         "name": "N. Kristof",
@@ -146,6 +146,12 @@
         "grid": null
       },
       {
+        "name": "J. Gyamerah",
+        "number": 30,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "M. Krattenmacher",
         "number": 7,
         "pos": "M",
@@ -154,12 +160,6 @@
       {
         "name": "F. Le Joncour",
         "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "N. Mickelson",
-        "number": 2,
         "pos": "D",
         "grid": null
       },

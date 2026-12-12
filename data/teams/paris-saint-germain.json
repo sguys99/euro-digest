@@ -14,13 +14,13 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-12-08T20:00:00.000Z"
+    "updated": "2026-12-12T16:15:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Ferrán Torres",
       "goals": 6,
-      "assists": 1
+      "assists": 2
     },
     {
       "name": "Senny Mayulu",
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1391911702",
-    "kickoff": "2026-12-08T20:00:00.000Z",
-    "comp": "UCL",
-    "side": "away",
-    "opponent": "aston-villa",
+    "match": "hl-1321477836",
+    "kickoff": "2026-12-12T16:15:00.000Z",
+    "comp": "LIGUE1",
+    "side": "home",
+    "opponent": "paris-fc",
     "startXI": [
       {
         "name": "M. Safonov",
@@ -62,8 +62,8 @@
         "grid": "1:1"
       },
       {
-        "name": "Nuno Mendes",
-        "number": 25,
+        "name": "L. Hernández",
+        "number": 21,
         "pos": "D",
         "grid": "2:1"
       },
@@ -74,8 +74,8 @@
         "grid": "2:2"
       },
       {
-        "name": "I. Zabarnyi",
-        "number": 6,
+        "name": "Marquinhos",
+        "number": 5,
         "pos": "D",
         "grid": "2:3"
       },
@@ -86,8 +86,8 @@
         "grid": "2:4"
       },
       {
-        "name": "João Neves",
-        "number": 87,
+        "name": "Pedro Fernández",
+        "number": 27,
         "pos": "M",
         "grid": "3:1"
       },
@@ -104,59 +104,29 @@
         "grid": "3:3"
       },
       {
-        "name": "Senny Mayulu",
-        "number": 24,
+        "name": "M. Godts",
+        "number": 22,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "O. Dembélé",
-        "number": 10,
+        "name": "Ferran Torres",
+        "number": 9,
         "pos": "F",
         "grid": "4:2"
       },
       {
-        "name": "M. Akliouche",
-        "number": 11,
+        "name": "Quentin Ndjantou Mbitcha",
+        "number": 47,
         "pos": "F",
         "grid": "4:3"
       }
     ],
     "substitutes": [
       {
-        "name": "Ferran Torres",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Quentin Ndjantou Mbitcha",
-        "number": 47,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Marquinhos",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "L. Hernández",
-        "number": 21,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "M. Godts",
-        "number": 22,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Pedro Fernández",
-        "number": 27,
-        "pos": "M",
+        "name": "L. Chevalier",
+        "number": 30,
+        "pos": "G",
         "grid": null
       },
       {
@@ -166,27 +136,45 @@
         "grid": null
       },
       {
-        "name": "L. Chevalier",
-        "number": 30,
-        "pos": "G",
+        "name": "I. Zabarnyi",
+        "number": 6,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Nuno Mendes",
+        "number": 25,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Akliouche",
+        "number": 11,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Fabián Ruiz",
+        "number": 8,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "João Neves",
+        "number": 87,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "O. Dembélé",
+        "number": 10,
+        "pos": "F",
         "grid": null
       },
       {
         "name": "D. Boly",
         "number": 42,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Beraldo",
-        "number": 4,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Arthur Bar",
-        "number": 90,
-        "pos": "G",
         "grid": null
       }
     ]

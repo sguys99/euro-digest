@@ -10,9 +10,9 @@
     "#FFFFFF"
   ],
   "formation": {
-    "shape": "3-4-2-1",
+    "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-12-05T14:30:00.000Z"
+    "updated": "2026-12-12T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -43,12 +43,12 @@
   ],
   "reading": [],
   "lineup": {
-    "formation": "3-4-2-1",
-    "match": "hl-1340534279",
-    "kickoff": "2026-12-05T14:30:00.000Z",
+    "formation": "3-5-2",
+    "match": "hl-1340539385",
+    "kickoff": "2026-12-12T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "hamburg",
+    "side": "away",
+    "opponent": "stuttgart",
     "startXI": [
       {
         "name": "F. Rønnow",
@@ -69,8 +69,8 @@
         "grid": "2:2"
       },
       {
-        "name": "Z. Van Den Bosch",
-        "number": 4,
+        "name": "M. Friedrich",
+        "number": 5,
         "pos": "D",
         "grid": "2:3"
       },
@@ -93,62 +93,32 @@
         "grid": "3:3"
       },
       {
-        "name": "J. Haberer",
-        "number": 19,
-        "pos": "M",
-        "grid": "3:4"
-      },
-      {
-        "name": "A. Ilić",
-        "number": 23,
-        "pos": "M",
-        "grid": "4:1"
-      },
-      {
         "name": "Jeong Woo-Yeong",
         "number": 11,
         "pos": "M",
-        "grid": "4:2",
+        "grid": "3:4",
         "korean": "jeong-woo-yeong"
+      },
+      {
+        "name": "J. Haberer",
+        "number": 19,
+        "pos": "M",
+        "grid": "3:5"
       },
       {
         "name": "E. Latte Lath",
         "number": 29,
         "pos": "F",
-        "grid": "5:1"
+        "grid": "4:1"
+      },
+      {
+        "name": "A. Ilić",
+        "number": 23,
+        "pos": "F",
+        "grid": "4:2"
       }
     ],
     "substitutes": [
-      {
-        "name": "Livan Burcu",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "O. Burke",
-        "number": 7,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "M. Friedrich",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "K. Imeri",
-        "number": 30,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Kemlein",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
       {
         "name": "M. LjubiÄiÄ",
         "number": 27,
@@ -171,6 +141,36 @@
         "name": "C. Trimmel",
         "number": 28,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Z. Van Den Bosch",
+        "number": 4,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Kemlein",
+        "number": 6,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Linus Guther",
+        "number": 49,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "O. Burke",
+        "number": 7,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Livan Burcu",
+        "number": 9,
+        "pos": "F",
         "grid": null
       }
     ]

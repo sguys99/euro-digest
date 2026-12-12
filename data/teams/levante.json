@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-12-05T15:15:00.000Z"
+    "updated": "2026-12-12T13:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -26,8 +26,8 @@
       "assists": null
     },
     {
-      "name": "Adrián de la Fuente",
-      "goals": 2,
+      "name": "Petar Ratkov",
+      "goals": 3,
       "assists": 1
     }
   ],
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1336479264",
-    "kickoff": "2026-12-05T15:15:00.000Z",
+    "match": "hl-1336486072",
+    "kickoff": "2026-12-12T13:00:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "rayo-vallecano",
+    "side": "home",
+    "opponent": "alaves",
     "startXI": [
       {
         "name": "M. Ryan",
@@ -66,14 +66,14 @@
         "grid": "2:1"
       },
       {
-        "name": "Dela",
-        "number": 4,
+        "name": "A. Mandi",
+        "number": 2,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "A. Mandi",
-        "number": 2,
+        "name": "Dela",
+        "number": 4,
         "pos": "D",
         "grid": "2:3"
       },
@@ -84,8 +84,8 @@
         "grid": "2:4"
       },
       {
-        "name": "T. Fernández",
-        "number": 24,
+        "name": "Brugui",
+        "number": 7,
         "pos": "M",
         "grid": "3:1"
       },
@@ -102,14 +102,14 @@
         "grid": "3:3"
       },
       {
-        "name": "Víctor García",
-        "number": 17,
+        "name": "E. Bardeli",
+        "number": 18,
         "pos": "M",
         "grid": "3:4"
       },
       {
-        "name": "Brugui",
-        "number": 7,
+        "name": "P. Ratkov",
+        "number": 10,
         "pos": "F",
         "grid": "4:1"
       },
@@ -122,39 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "Hugo Sotelo",
-        "number": 5,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "P. Ratkov",
-        "number": 10,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Primo",
-        "number": 32,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Ifeanyi Ndukwe",
-        "number": 3,
+        "name": "Jorge Cabello",
+        "number": 14,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Yanis Musuayi",
-        "number": 11,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Etta Eyong",
-        "number": 21,
-        "pos": "F",
         "grid": null
       },
       {
@@ -170,14 +140,44 @@
         "grid": null
       },
       {
-        "name": "Jorge Cabello",
-        "number": 14,
+        "name": "Etta Eyong",
+        "number": 21,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "T. Fernández",
+        "number": 24,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Víctor García",
+        "number": 17,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "E. Bardeli",
-        "number": 18,
+        "name": "Yanis Musuayi",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Ifeanyi Ndukwe",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Primo",
+        "number": 32,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Hugo Sotelo",
+        "number": 5,
         "pos": "M",
         "grid": null
       },

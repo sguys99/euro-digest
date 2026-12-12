@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-1-4-2",
     "source": "api",
-    "updated": "2026-12-05T19:45:00.000Z"
+    "updated": "2026-12-12T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-1-4-2",
-    "match": "hl-1321468475",
-    "kickoff": "2026-12-05T19:45:00.000Z",
+    "match": "hl-1321475283",
+    "kickoff": "2026-12-12T19:45:00.000Z",
     "comp": "LIGUE1",
     "side": "away",
-    "opponent": "paris-fc",
+    "opponent": "le-havre",
     "startXI": [
       {
         "name": "N. Kocik",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "Raúl Torrente",
-        "number": 16,
+        "name": "H. Voyer",
+        "number": 5,
         "pos": "D",
         "grid": "2:1"
       },
@@ -90,14 +90,14 @@
         "grid": "4:1"
       },
       {
-        "name": "J. Vercruysse",
-        "number": 10,
+        "name": "D. Traoré",
+        "number": 23,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "D. Traoré",
-        "number": 23,
+        "name": "J. Vercruysse",
+        "number": 10,
         "pos": "M",
         "grid": "4:3"
       },
@@ -108,34 +108,34 @@
         "grid": "4:4"
       },
       {
-        "name": "D. Guèye",
-        "number": 25,
+        "name": "L. Mafouta",
+        "number": 14,
         "pos": "F",
         "grid": "5:1"
       },
       {
-        "name": "L. Mafouta",
-        "number": 14,
+        "name": "D. Guèye",
+        "number": 25,
         "pos": "F",
         "grid": "5:2"
       }
     ],
     "substitutes": [
       {
-        "name": "N. Boissé",
-        "number": 15,
+        "name": "A. Lauray",
+        "number": 8,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Y. Larouci",
+        "number": 76,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "E. Colas",
-        "number": 28,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "W. Harhouz",
-        "number": 20,
+        "name": "Adnane Kharroubi",
+        "number": 37,
         "pos": "F",
         "grid": null
       },
@@ -146,27 +146,27 @@
         "grid": null
       },
       {
-        "name": "Adnane Kharroubi",
-        "number": 37,
+        "name": "W. Harhouz",
+        "number": 20,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "H. Voyer",
-        "number": 5,
-        "pos": "D",
+        "name": "H. Diallo",
+        "number": 13,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "Y. Larouci",
-        "number": 76,
-        "pos": "D",
+        "name": "E. Colas",
+        "number": 28,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "A. Lauray",
-        "number": 8,
-        "pos": "M",
+        "name": "N. Boissé",
+        "number": 15,
+        "pos": "D",
         "grid": null
       },
       {

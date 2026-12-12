@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-12-07T17:30:00.000Z"
+    "updated": "2026-12-12T14:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,16 +47,16 @@
   "reading": [],
   "lineup": {
     "formation": "3-5-2",
-    "match": "hl-1319243110",
-    "kickoff": "2026-12-07T17:30:00.000Z",
+    "match": "hl-1319244812",
+    "kickoff": "2026-12-12T14:00:00.000Z",
     "comp": "SERIEA",
-    "side": "home",
-    "opponent": "sassuolo",
+    "side": "away",
+    "opponent": "cagliari",
     "startXI": [
       {
-        "name": "F. Stanković",
-        "number": 1,
-        "pos": "G",
+        "name": "J. Yeboah",
+        "number": 10,
+        "pos": "M",
         "grid": "1:1"
       },
       {
@@ -66,65 +66,65 @@
         "grid": "2:1"
       },
       {
-        "name": "M. Moreno",
-        "number": 2,
+        "name": "P. Mazzocchi",
+        "number": 70,
         "pos": "D",
         "grid": "2:2"
-      },
-      {
-        "name": "R. Halhal",
-        "number": 25,
-        "pos": "D",
-        "grid": "2:3"
-      },
-      {
-        "name": "R. Haps",
-        "number": 5,
-        "pos": "M",
-        "grid": "3:1"
-      },
-      {
-        "name": "G. Busio",
-        "number": 6,
-        "pos": "M",
-        "grid": "3:2"
       },
       {
         "name": "S. Sohm",
         "number": 19,
         "pos": "M",
-        "grid": "3:3"
+        "grid": "2:3"
       },
       {
-        "name": "Kike Pérez",
-        "number": 71,
+        "name": "T. Bašić",
+        "number": 26,
         "pos": "M",
-        "grid": "3:4"
+        "grid": "3:1"
+      },
+      {
+        "name": "A. Bella-Kotchap",
+        "number": 17,
+        "pos": "D",
+        "grid": "3:2"
+      },
+      {
+        "name": "G. Busio",
+        "number": 6,
+        "pos": "M",
+        "grid": "3:3"
       },
       {
         "name": "A. Hainaut",
         "number": 18,
         "pos": "M",
+        "grid": "3:4"
+      },
+      {
+        "name": "R. Halhal",
+        "number": 25,
+        "pos": "D",
         "grid": "3:5"
+      },
+      {
+        "name": "F. Stanković",
+        "number": 1,
+        "pos": "G",
+        "grid": "4:1"
       },
       {
         "name": "A. Adams",
         "number": 45,
-        "pos": "F",
-        "grid": "4:1"
-      },
-      {
-        "name": "J. Yeboah",
-        "number": 10,
         "pos": "F",
         "grid": "4:2"
       }
     ],
     "substitutes": [
       {
-        "name": "Lamine Dabo",
-        "number": 8,
-        "pos": "M",
+        "name": "Toni Fernández",
+        "number": 77,
+        "pos": "F",
         "grid": null
       },
       {
@@ -134,45 +134,15 @@
         "grid": null
       },
       {
-        "name": "R. Sagrado",
-        "number": 20,
+        "name": "A. Gomes",
+        "number": 95,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "A. Rrahmani",
-        "number": 7,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Thierry Correia",
-        "number": 14,
+        "name": "R. Haps",
+        "number": 5,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "L. Montipò",
-        "number": 96,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "P. Mazzocchi",
-        "number": 70,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "K. Lisman",
-        "number": 56,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "L. Lauberbach",
-        "number": 29,
-        "pos": "F",
         "grid": null
       },
       {
@@ -182,8 +152,56 @@
         "grid": null
       },
       {
-        "name": "Toni Fernández",
-        "number": 77,
+        "name": "L. Lauberbach",
+        "number": 29,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "K. Lisman",
+        "number": 56,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "L. Montipò",
+        "number": 96,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "M. Moreno",
+        "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Kike Pérez",
+        "number": 71,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Pozzi",
+        "number": 28,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "A. Rrahmani",
+        "number": 7,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "R. Sagrado",
+        "number": 20,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Lamine Dabo",
+        "number": 8,
         "pos": "M",
         "grid": null
       },
@@ -194,15 +212,9 @@
         "grid": null
       },
       {
-        "name": "A. Bella-Kotchap",
-        "number": 17,
+        "name": "Thierry Correia",
+        "number": 14,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "T. Bašić",
-        "number": 26,
-        "pos": "M",
         "grid": null
       },
       {

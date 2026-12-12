@@ -12,12 +12,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-05T20:00:00.000Z"
+    "updated": "2026-12-12T15:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Keane Lewis-Potter",
-      "goals": 4,
+      "goals": 5,
       "assists": 1
     },
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325432433",
-    "kickoff": "2026-12-05T20:00:00.000Z",
+    "match": "hl-1325442645",
+    "kickoff": "2026-12-12T15:00:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "manchester-city",
+    "side": "away",
+    "opponent": "fulham",
     "startXI": [
       {
         "name": "C. Kelleher",
@@ -74,8 +74,8 @@
         "grid": "2:2"
       },
       {
-        "name": "K. Ajer",
-        "number": 20,
+        "name": "M. Sangaré",
+        "number": 18,
         "pos": "D",
         "grid": "2:3"
       },
@@ -92,8 +92,8 @@
         "grid": "3:1"
       },
       {
-        "name": "M. Sangaré",
-        "number": 18,
+        "name": "Y. Yarmolyuk",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
@@ -124,12 +124,6 @@
     ],
     "substitutes": [
       {
-        "name": "Gustavo Gomes",
-        "number": 39,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "Fábio Carvalho",
         "number": 14,
         "pos": "M",
@@ -154,15 +148,9 @@
         "grid": null
       },
       {
-        "name": "Y. Yarmolyuk",
-        "number": 6,
+        "name": "A. Milambo",
+        "number": 17,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Jannik Schuster",
-        "number": 44,
-        "pos": "D",
         "grid": null
       },
       {
@@ -172,10 +160,23 @@
         "grid": null
       },
       {
+        "name": "Gustavo Gomes",
+        "number": 39,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "H. Valdimarsson",
         "number": 12,
         "pos": "G",
         "grid": null
+      },
+      {
+        "name": "Kim Ji-Soo",
+        "number": 36,
+        "pos": "D",
+        "grid": null,
+        "korean": "kim-ji-soo"
       }
     ]
   }

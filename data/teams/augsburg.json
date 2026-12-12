@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-05T14:30:00.000Z"
+    "updated": "2026-12-12T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -22,13 +22,13 @@
     },
     {
       "name": "Fabian Rieder",
-      "goals": 3,
+      "goals": 4,
       "assists": 6
     },
     {
-      "name": "Robin Fellhauer",
+      "name": "Anton Kade",
       "goals": 3,
-      "assists": null
+      "assists": 1
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1340533428",
-    "kickoff": "2026-12-05T14:30:00.000Z",
+    "match": "hl-1340538534",
+    "kickoff": "2026-12-12T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "koln",
+    "side": "away",
+    "opponent": "borussia-dortmund",
     "startXI": [
       {
         "name": "F. Dahmen",
@@ -68,8 +68,8 @@
         "grid": "2:1"
       },
       {
-        "name": "Y. Keitel",
-        "number": 14,
+        "name": "C. Matsima",
+        "number": 5,
         "pos": "D",
         "grid": "2:2"
       },
@@ -104,8 +104,8 @@
         "grid": "3:4"
       },
       {
-        "name": "A. Claude-Maurice",
-        "number": 20,
+        "name": "M. Kömür",
+        "number": 10,
         "pos": "M",
         "grid": "4:1"
       },
@@ -124,14 +124,14 @@
     ],
     "substitutes": [
       {
-        "name": "U. Ogundu",
-        "number": 39,
-        "pos": "F",
+        "name": "A. Ibrahimović",
+        "number": 21,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "H. Massengo",
-        "number": 4,
+        "name": "Y. Keitel",
+        "number": 14,
         "pos": "M",
         "grid": null
       },
@@ -142,26 +142,14 @@
         "grid": null
       },
       {
-        "name": "M. Kömür",
-        "number": 10,
+        "name": "H. Massengo",
+        "number": 4,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "A. Ibrahimović",
-        "number": 21,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Loris Husic",
-        "number": 38,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Gregoritsch",
-        "number": 11,
+        "name": "U. Ogundu",
+        "number": 39,
         "pos": "F",
         "grid": null
       },
@@ -177,6 +165,18 @@
         "pos": "D",
         "grid": null,
         "korean": "seol-young-woo"
+      },
+      {
+        "name": "M. Gregoritsch",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Claude-Maurice",
+        "number": 20,
+        "pos": "M",
+        "grid": null
       }
     ]
   }

@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-05T15:00:00.000Z"
+    "updated": "2026-12-12T15:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1325434986",
-    "kickoff": "2026-12-05T15:00:00.000Z",
+    "match": "hl-1325445198",
+    "kickoff": "2026-12-12T15:00:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "ipswich-town",
+    "side": "away",
+    "opponent": "liverpool",
     "startXI": [
       {
         "name": "J. Trafford",
@@ -102,8 +102,8 @@
         "grid": "3:4"
       },
       {
-        "name": "N. Okafor",
-        "number": 19,
+        "name": "H. Wilson",
+        "number": 10,
         "pos": "M",
         "grid": "4:1"
       },
@@ -122,20 +122,14 @@
     ],
     "substitutes": [
       {
-        "name": "L. Nmecha",
-        "number": 14,
+        "name": "D. James",
+        "number": 7,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "B. Aaronson",
-        "number": 11,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "H. Wilson",
-        "number": 10,
+        "name": "J. Bahoya",
+        "number": 23,
         "pos": "F",
         "grid": null
       },
@@ -146,14 +140,20 @@
         "grid": null
       },
       {
-        "name": "I. Gruev",
-        "number": 44,
-        "pos": "M",
+        "name": "L. Nmecha",
+        "number": 14,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "J. Bijol",
-        "number": 15,
+        "name": "M. Zetterer",
+        "number": 16,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "M. Bard",
+        "number": 26,
         "pos": "D",
         "grid": null
       },
@@ -164,15 +164,15 @@
         "grid": null
       },
       {
-        "name": "M. Bard",
-        "number": 26,
+        "name": "J. Bijol",
+        "number": 15,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "M. Zetterer",
-        "number": 16,
-        "pos": "G",
+        "name": "I. Gruev",
+        "number": 44,
+        "pos": "M",
         "grid": null
       }
     ]

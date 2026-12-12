@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-05T19:45:00.000Z"
+    "updated": "2026-12-12T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1321470177",
-    "kickoff": "2026-12-05T19:45:00.000Z",
+    "match": "hl-1321472730",
+    "kickoff": "2026-12-12T19:45:00.000Z",
     "comp": "LIGUE1",
-    "side": "home",
-    "opponent": "lorient",
+    "side": "away",
+    "opponent": "angers",
     "startXI": [
       {
         "name": "F. Jörgensen",
@@ -72,14 +72,14 @@
         "grid": "2:2"
       },
       {
-        "name": "L. Høgsberg",
-        "number": 24,
+        "name": "J. Mitchell",
+        "number": 4,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Tyrese Noubissie",
-        "number": 28,
+        "name": "L. Høgsberg",
+        "number": 24,
         "pos": "D",
         "grid": "2:4"
       },
@@ -102,8 +102,8 @@
         "grid": "4:1"
       },
       {
-        "name": "S. Nanasi",
-        "number": 11,
+        "name": "G. Reyna",
+        "number": 10,
         "pos": "M",
         "grid": "4:2"
       },
@@ -122,20 +122,38 @@
     ],
     "substitutes": [
       {
-        "name": "G. Reyna",
-        "number": 10,
+        "name": "B. Brantlind",
+        "number": 45,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "M. Piekutowski",
-        "number": 12,
-        "pos": "G",
+        "name": "O. Kellyman",
+        "number": 26,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "M. Oyedele",
-        "number": 8,
+        "name": "Diogo Sousa",
+        "number": 23,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Oso",
+        "number": 36,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "S. Nanasi",
+        "number": 11,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Tyrese Noubissie",
+        "number": 28,
         "pos": "M",
         "grid": null
       },
@@ -146,33 +164,15 @@
         "grid": null
       },
       {
-        "name": "J. Mitchell",
-        "number": 4,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Diogo Sousa",
-        "number": 23,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "S. Amo-Ameyaw",
         "number": 7,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "B. Brantlind",
-        "number": 45,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "O. Kellyman",
-        "number": 26,
-        "pos": "M",
+        "name": "M. Piekutowski",
+        "number": 12,
+        "pos": "G",
         "grid": null
       }
     ]

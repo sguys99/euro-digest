@@ -12,22 +12,22 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-12-05T14:30:00.000Z"
+    "updated": "2026-12-12T14:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Said El Mala",
-      "goals": 5,
-      "assists": 2
+      "goals": 6,
+      "assists": 4
+    },
+    {
+      "name": "Mikey Moore",
+      "goals": 3,
+      "assists": 1
     },
     {
       "name": "Marius Bülter",
       "goals": 3,
-      "assists": null
-    },
-    {
-      "name": "Thijs Dallinga",
-      "goals": 2,
       "assists": null
     }
   ],

@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-12-08T20:00:00.000Z"
+    "updated": "2026-12-12T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -55,11 +55,11 @@
   ],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1391978080",
-    "kickoff": "2026-12-08T20:00:00.000Z",
-    "comp": "UCL",
+    "match": "hl-1340541938",
+    "kickoff": "2026-12-12T14:30:00.000Z",
+    "comp": "BUNDESLIGA",
     "side": "away",
-    "opponent": "manchester-united",
+    "opponent": "koln",
     "startXI": [
       {
         "name": "M. Vandevoordt",
@@ -74,8 +74,8 @@
         "grid": "2:1"
       },
       {
-        "name": "C. Lukeba",
-        "number": 23,
+        "name": "A. Koné",
+        "number": 2,
         "pos": "D",
         "grid": "2:2"
       },
@@ -92,20 +92,20 @@
         "grid": "2:4"
       },
       {
-        "name": "E. Banzuzi",
-        "number": 6,
+        "name": "C. Baumgartner",
+        "number": 14,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "C. Baumgartner",
-        "number": 14,
+        "name": "N. El Aynaoui",
+        "number": 21,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "N. El Aynaoui",
-        "number": 21,
+        "name": "E. Banzuzi",
+        "number": 6,
         "pos": "M",
         "grid": "3:3"
       },
@@ -148,9 +148,9 @@
         "grid": null
       },
       {
-        "name": "A. Koné",
-        "number": 2,
-        "pos": "D",
+        "name": "A. MaksimoviÄ",
+        "number": 30,
+        "pos": "M",
         "grid": null
       },
       {
@@ -181,12 +181,6 @@
         "name": "J. Bakayoko",
         "number": 11,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. MaksimoviÄ",
-        "number": 30,
-        "pos": "M",
         "grid": null
       }
     ]

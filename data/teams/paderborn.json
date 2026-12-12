@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-04T19:30:00.000Z"
+    "updated": "2026-12-12T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -24,6 +24,11 @@
       "name": "Steffen Tigges",
       "goals": 3,
       "assists": 2
+    },
+    {
+      "name": "Deniz Zeitler",
+      "goals": 2,
+      "assists": null
     }
   ],
   "profile": {

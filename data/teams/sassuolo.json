@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-12-07T17:30:00.000Z"
+    "updated": "2026-12-12T17:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -21,14 +21,14 @@
       "assists": 1
     },
     {
+      "name": "Kristian Thorstvedt",
+      "goals": 3,
+      "assists": null
+    },
+    {
       "name": "Sebastiano Esposito",
       "goals": 2,
       "assists": 2
-    },
-    {
-      "name": "Armand Lauriente",
-      "goals": 2,
-      "assists": 1
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1319243110",
-    "kickoff": "2026-12-07T17:30:00.000Z",
+    "match": "hl-1319249067",
+    "kickoff": "2026-12-12T17:00:00.000Z",
     "comp": "SERIEA",
     "side": "away",
-    "opponent": "venezia",
+    "opponent": "lecce",
     "startXI": [
       {
         "name": "A. Murić",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "J. Doig",
-        "number": 3,
+        "name": "Rafael Obrador",
+        "number": 33,
         "pos": "D",
         "grid": "2:1"
       },
@@ -78,14 +78,14 @@
         "grid": "2:3"
       },
       {
-        "name": "S. Walukiewicz",
-        "number": 6,
+        "name": "I. Van der Brempt",
+        "number": 20,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "D. Bakola",
-        "number": 50,
+        "name": "K. Thorstvedt",
+        "number": 42,
         "pos": "M",
         "grid": "3:1"
       },
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "K. Thorstvedt",
-        "number": 42,
+        "name": "I. Sulemana",
+        "number": 55,
         "pos": "M",
         "grid": "3:3"
       },
@@ -108,8 +108,8 @@
         "grid": "4:1"
       },
       {
-        "name": "K. Bowie",
-        "number": 9,
+        "name": "S. Esposito",
+        "number": 94,
         "pos": "F",
         "grid": "4:2"
       },
@@ -122,15 +122,15 @@
     ],
     "substitutes": [
       {
-        "name": "Fali Candé",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "S. Cinquegrano",
         "number": 46,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Doig",
+        "number": 3,
+        "pos": "D",
         "grid": null
       },
       {
@@ -140,15 +140,15 @@
         "grid": null
       },
       {
-        "name": "S. Esposito",
-        "number": 94,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "A. Ghion",
         "number": 8,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "G. Kulla",
+        "number": 14,
+        "pos": "F",
         "grid": null
       },
       {
@@ -164,21 +164,15 @@
         "grid": null
       },
       {
-        "name": "Rafael Obrador",
-        "number": 33,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "C. Odenthal",
         "number": 26,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "N. Pierini",
-        "number": 77,
-        "pos": "F",
+        "name": "E. Pieragnolo",
+        "number": 70,
+        "pos": "D",
         "grid": null
       },
       {
@@ -188,15 +182,9 @@
         "grid": null
       },
       {
-        "name": "I. Sulemana",
-        "number": 55,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "I. Van der Brempt",
-        "number": 20,
-        "pos": "D",
+        "name": "L. Skjellerup",
+        "number": 19,
+        "pos": "F",
         "grid": null
       },
       {
@@ -206,9 +194,21 @@
         "grid": null
       },
       {
-        "name": "L. Skjellerup",
-        "number": 19,
-        "pos": "F",
+        "name": "S. Walukiewicz",
+        "number": 6,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Fali Candé",
+        "number": 5,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "D. Bakola",
+        "number": 50,
+        "pos": "M",
         "grid": null
       }
     ]

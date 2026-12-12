@@ -10,9 +10,9 @@
     "#002350"
   ],
   "formation": {
-    "shape": "4-3-2-1",
+    "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-12-07T19:45:00.000Z"
+    "updated": "2026-12-12T14:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -46,47 +46,41 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "4-3-2-1",
-    "match": "hl-1319237153",
-    "kickoff": "2026-12-07T19:45:00.000Z",
+    "formation": "3-5-2",
+    "match": "hl-1319244812",
+    "kickoff": "2026-12-12T14:00:00.000Z",
     "comp": "SERIEA",
-    "side": "away",
-    "opponent": "fiorentina",
+    "side": "home",
+    "opponent": "venezia",
     "startXI": [
       {
-        "name": "E. Caprile",
-        "number": 1,
-        "pos": "G",
+        "name": "M. Adopo",
+        "number": 8,
+        "pos": "M",
         "grid": "1:1"
       },
       {
-        "name": "A. Obert",
-        "number": 33,
-        "pos": "D",
+        "name": "M&apos;Bala Nzola",
+        "number": 18,
+        "pos": "F",
         "grid": "2:1"
       },
       {
-        "name": "J. Rodríguez",
-        "number": 15,
-        "pos": "D",
+        "name": "D. Maldini",
+        "number": 70,
+        "pos": "M",
         "grid": "2:2"
       },
       {
-        "name": "A. Deiola",
-        "number": 14,
-        "pos": "D",
+        "name": "N. Grandu",
+        "number": 36,
+        "pos": "M",
         "grid": "2:3"
       },
       {
-        "name": "Zé Pedro",
-        "number": 2,
+        "name": "Y. Sugawara",
+        "number": 28,
         "pos": "D",
-        "grid": "2:4"
-      },
-      {
-        "name": "J. Fazzini",
-        "number": 10,
-        "pos": "M",
         "grid": "3:1"
       },
       {
@@ -96,46 +90,76 @@
         "grid": "3:2"
       },
       {
-        "name": "H. Winks",
-        "number": 6,
-        "pos": "M",
+        "name": "J. Rodríguez",
+        "number": 15,
+        "pos": "D",
         "grid": "3:3"
       },
       {
-        "name": "D. Maldini",
-        "number": 70,
-        "pos": "M",
+        "name": "Zé Pedro",
+        "number": 2,
+        "pos": "D",
+        "grid": "3:4"
+      },
+      {
+        "name": "A. Obert",
+        "number": 33,
+        "pos": "D",
+        "grid": "3:5"
+      },
+      {
+        "name": "E. Caprile",
+        "number": 1,
+        "pos": "G",
         "grid": "4:1"
       },
       {
-        "name": "M. Adopo",
-        "number": 8,
+        "name": "H. Winks",
+        "number": 6,
         "pos": "M",
         "grid": "4:2"
-      },
-      {
-        "name": "P. Mendy",
-        "number": 31,
-        "pos": "F",
-        "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "A. Fadera",
-        "number": 39,
+        "name": "Y. Trepy",
+        "number": 19,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "R. Gagliardini",
-        "number": 21,
+        "name": "Ivan Stoyanov Sulev",
+        "number": 32,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "N. Grandu",
-        "number": 36,
+        "name": "A. Sugamele",
+        "number": 35,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Sherri",
+        "number": 12,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "B. Radunović",
+        "number": 23,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Y. Massolin",
+        "number": 79,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "R. Kofler",
+        "number": 22,
         "pos": "M",
         "grid": null
       },
@@ -146,50 +170,20 @@
         "grid": null
       },
       {
-        "name": "Kevin Carlos",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Y. Massolin",
-        "number": 79,
+        "name": "R. Gagliardini",
+        "number": 21,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "M&apos;Bala Nzola",
-        "number": 18,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "B. Radunović",
-        "number": 23,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "A. Sherri",
-        "number": 12,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Y. Sugawara",
-        "number": 28,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Ivan Stoyanov Sulev",
-        "number": 32,
+        "name": "J. Fazzini",
+        "number": 10,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Y. Trepy",
-        "number": 19,
+        "name": "A. Fadera",
+        "number": 39,
         "pos": "F",
         "grid": null
       },
@@ -202,13 +196,7 @@
       {
         "name": "G. Aurelio",
         "number": 24,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Sugamele",
-        "number": 35,
-        "pos": "F",
+        "pos": "M",
         "grid": null
       }
     ]

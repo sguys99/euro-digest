@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-12-08T17:45:00.000Z"
+    "updated": "2026-12-12T15:15:00.000Z"
   },
   "topPlayers": [
     {
@@ -24,13 +24,13 @@
     },
     {
       "name": "Pape Gueye",
-      "goals": 3,
+      "goals": 4,
       "assists": 1
     },
     {
-      "name": "Alberto Moleiro",
-      "goals": 2,
-      "assists": 6
+      "name": "Nicolas Pépé",
+      "goals": 3,
+      "assists": 1
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1392023183",
-    "kickoff": "2026-12-08T17:45:00.000Z",
-    "comp": "UCL",
+    "match": "hl-1336489476",
+    "kickoff": "2026-12-12T15:15:00.000Z",
+    "comp": "LALIGA",
     "side": "home",
-    "opponent": "sabah",
+    "opponent": "rayo-vallecano",
     "startXI": [
       {
         "name": "Luíz Júnior",
@@ -74,8 +74,8 @@
         "grid": "2:2"
       },
       {
-        "name": "Pau Navarro",
-        "number": 6,
+        "name": "S. Mouriño",
+        "number": 15,
         "pos": "D",
         "grid": "2:3"
       },
@@ -86,79 +86,43 @@
         "grid": "2:4"
       },
       {
-        "name": "Ayoze Pérez",
-        "number": 22,
+        "name": "Carlos Romero",
+        "number": 20,
         "pos": "M",
         "grid": "3:1"
-      },
-      {
-        "name": "P. Gueye",
-        "number": 18,
-        "pos": "M",
-        "grid": "3:2"
       },
       {
         "name": "Santi Comesaña",
         "number": 14,
         "pos": "M",
-        "grid": "3:3"
+        "grid": "3:2"
       },
       {
-        "name": "T. Buchanan",
-        "number": 17,
+        "name": "C. Macia",
+        "number": 16,
         "pos": "M",
-        "grid": "3:4"
-      },
-      {
-        "name": "Gerard Moreno",
-        "number": 7,
-        "pos": "F",
-        "grid": "4:1"
+        "grid": "3:3"
       },
       {
         "name": "N. Pépé",
         "number": 19,
-        "pos": "F",
-        "grid": "4:2"
-      }
-    ],
-    "substitutes": [
-      {
-        "name": "T. Oluwaseyi",
-        "number": 21,
-        "pos": "F",
-        "grid": null
+        "pos": "M",
+        "grid": "3:4"
       },
       {
         "name": "G. Mikautadze",
         "number": 9,
         "pos": "F",
-        "grid": null
+        "grid": "4:1"
       },
       {
         "name": "Alberto Moleiro",
         "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Carlos Romero",
-        "number": 20,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "C. Tidiane Thiam",
-        "number": 30,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Ilias Akhomach",
-        "number": 11,
         "pos": "F",
-        "grid": null
-      },
+        "grid": "4:2"
+      }
+    ],
+    "substitutes": [
       {
         "name": "N. El Jmili",
         "number": 27,
@@ -178,21 +142,51 @@
         "grid": null
       },
       {
+        "name": "P. Gueye",
+        "number": 18,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "P. Gulácsi",
         "number": 25,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "C. Macia",
-        "number": 16,
+        "name": "Rubén Gómez",
+        "number": 13,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Gerard Moreno",
+        "number": 7,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Pau Navarro",
+        "number": 6,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Ayoze Pérez",
+        "number": 22,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "C. Tidiane Thiam",
+        "number": 30,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "S. Mouriño",
-        "number": 15,
-        "pos": "D",
+        "name": "Ilias Akhomach",
+        "number": 11,
+        "pos": "F",
         "grid": null
       }
     ]

@@ -12,18 +12,18 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-05T14:30:00.000Z"
+    "updated": "2026-12-12T17:30:00.000Z"
   },
   "topPlayers": [
+    {
+      "name": "Wael Mohya",
+      "goals": 4,
+      "assists": 2
+    },
     {
       "name": "Joseph Scally",
       "goals": 4,
       "assists": 1
-    },
-    {
-      "name": "Wael Mohya",
-      "goals": 3,
-      "assists": 2
     },
     {
       "name": "Franck Honorat",
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1340530875",
-    "kickoff": "2026-12-05T14:30:00.000Z",
+    "match": "hl-1340537683",
+    "kickoff": "2026-12-12T17:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "leverkusen",
+    "side": "home",
+    "opponent": "eintracht-frankfurt",
     "startXI": [
       {
         "name": "D. Batz",
@@ -125,14 +125,14 @@
     ],
     "substitutes": [
       {
-        "name": "K. Stöger",
-        "number": 7,
+        "name": "H. Bolin",
+        "number": 38,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "H. Bolin",
-        "number": 38,
+        "name": "R. Hack",
+        "number": 25,
         "pos": "M",
         "grid": null
       },
@@ -155,12 +155,6 @@
         "grid": null
       },
       {
-        "name": "N. Kühn",
-        "number": 19,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "I. Lidberg",
         "number": 3,
         "pos": "F",
@@ -176,6 +170,12 @@
         "name": "M. Nicolas",
         "number": 1,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "K. Stöger",
+        "number": 7,
+        "pos": "M",
         "grid": null
       }
     ]

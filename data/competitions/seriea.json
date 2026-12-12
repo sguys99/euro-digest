@@ -2,7 +2,7 @@
   "comp": "SERIEA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-11T22:14:54.974Z",
+  "updatedAt": "2026-12-12T22:16:11.569Z",
   "standings": [
     {
       "pos": 1,
@@ -88,19 +88,19 @@
       "pos": 5,
       "prevPos": 5,
       "team": "como",
-      "played": 14,
-      "w": 9,
+      "played": 15,
+      "w": 10,
       "d": 2,
       "l": 3,
-      "gf": 23,
-      "ga": 12,
-      "pts": 29,
+      "gf": 25,
+      "ga": 13,
+      "pts": 32,
       "form": [
-        "W",
         "L",
         "W",
         "W",
-        "L"
+        "L",
+        "W"
       ],
       "zone": "none"
     },
@@ -116,11 +116,11 @@
       "ga": 26,
       "pts": 27,
       "form": [
+        "W",
         "L",
         "L",
         "W",
-        "D",
-        "W"
+        "D"
       ],
       "zone": "none"
     },
@@ -148,19 +148,19 @@
       "pos": 8,
       "prevPos": 8,
       "team": "bologna",
-      "played": 14,
+      "played": 15,
       "w": 6,
       "d": 4,
-      "l": 4,
-      "gf": 18,
-      "ga": 15,
+      "l": 5,
+      "gf": 19,
+      "ga": 17,
       "pts": 22,
       "form": [
         "W",
+        "D",
+        "D",
         "W",
-        "D",
-        "D",
-        "W"
+        "L"
       ],
       "zone": "none"
     },
@@ -228,19 +228,19 @@
       "pos": 12,
       "prevPos": 12,
       "team": "cagliari",
-      "played": 14,
+      "played": 15,
       "w": 5,
-      "d": 1,
+      "d": 2,
       "l": 8,
       "gf": 11,
       "ga": 21,
-      "pts": 16,
+      "pts": 17,
       "form": [
-        "L",
         "W",
         "L",
         "L",
-        "L"
+        "L",
+        "D"
       ],
       "zone": "none"
     },
@@ -288,19 +288,19 @@
       "pos": 15,
       "prevPos": 15,
       "team": "lecce",
-      "played": 14,
+      "played": 15,
       "w": 4,
       "d": 1,
-      "l": 9,
+      "l": 10,
       "gf": 14,
-      "ga": 27,
+      "ga": 28,
       "pts": 13,
       "form": [
-        "L",
         "D",
         "L",
         "L",
-        "W"
+        "W",
+        "L"
       ],
       "zone": "none"
     },
@@ -326,41 +326,41 @@
     },
     {
       "pos": 17,
-      "prevPos": 17,
-      "team": "venezia",
-      "played": 14,
+      "prevPos": 18,
+      "team": "sassuolo",
+      "played": 15,
       "w": 3,
-      "d": 1,
-      "l": 10,
-      "gf": 10,
-      "ga": 26,
-      "pts": 10,
+      "d": 3,
+      "l": 9,
+      "gf": 18,
+      "ga": 33,
+      "pts": 12,
       "form": [
         "L",
-        "W",
         "L",
         "D",
+        "L",
         "W"
       ],
       "zone": "none"
     },
     {
       "pos": 18,
-      "prevPos": 18,
-      "team": "sassuolo",
-      "played": 14,
-      "w": 2,
-      "d": 3,
-      "l": 9,
-      "gf": 17,
-      "ga": 33,
-      "pts": 9,
+      "prevPos": 17,
+      "team": "venezia",
+      "played": 15,
+      "w": 3,
+      "d": 2,
+      "l": 10,
+      "gf": 10,
+      "ga": 26,
+      "pts": 11,
       "form": [
-        "L",
-        "L",
+        "W",
         "L",
         "D",
-        "L"
+        "W",
+        "D"
       ],
       "zone": "relegation"
     },
@@ -377,9 +377,9 @@
       "pts": 9,
       "form": [
         "L",
+        "L",
         "D",
         "W",
-        "L",
         "L"
       ],
       "zone": "relegation"
@@ -2233,11 +2233,8 @@
       "kickoff": "2026-12-11T19:45:00Z",
       "home": "udinese",
       "away": "frosinone",
-      "score": {
-        "h": 2,
-        "a": 3
-      },
-      "status": "finished"
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-558494",
@@ -2246,8 +2243,11 @@
       "kickoff": "2026-12-12T14:00:00Z",
       "home": "cagliari",
       "away": "venezia",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 0,
+        "a": 0
+      },
+      "status": "finished"
     },
     {
       "id": "fd-558492",
@@ -2256,8 +2256,11 @@
       "kickoff": "2026-12-12T17:00:00Z",
       "home": "lecce",
       "away": "sassuolo",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 0,
+        "a": 1
+      },
+      "status": "finished"
     },
     {
       "id": "fd-558490",
@@ -2266,8 +2269,11 @@
       "kickoff": "2026-12-12T19:45:00Z",
       "home": "como",
       "away": "bologna",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 1
+      },
+      "status": "finished"
     },
     {
       "id": "fd-558498",
@@ -4873,9 +4879,9 @@
       "player": "Anastasios Douvikas",
       "team": "como",
       "goals": 7,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Alphadjo Cisse",
@@ -4963,7 +4969,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 1,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Giacomo Calò",
@@ -5001,9 +5007,9 @@
       "player": "Nico Paz",
       "team": "como",
       "goals": 4,
-      "assists": 4,
+      "assists": 5,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Franco Mastantuono",
@@ -5020,6 +5026,14 @@
       "assists": 4,
       "penalties": null,
       "played": 12
+    },
+    {
+      "player": "Jacobo Ramón",
+      "team": "como",
+      "goals": 4,
+      "assists": null,
+      "penalties": null,
+      "played": 15
     },
     {
       "player": "Tomáš Bobček",
@@ -5075,7 +5089,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Rasmus Højlund",
@@ -5118,20 +5132,12 @@
       "played": 11
     },
     {
-      "player": "Jacobo Ramón",
-      "team": "como",
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "played": 14
-    },
-    {
       "player": "Federico Bernardeschi",
       "team": "bologna",
       "goals": 3,
       "assists": null,
       "penalties": 2,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Mattia Zaccagni",
@@ -5166,12 +5172,20 @@
       "played": 8
     },
     {
+      "player": "Kristian Thorstvedt",
+      "team": "sassuolo",
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "played": 14
+    },
+    {
       "player": "Tommaso Pobega",
       "team": "bologna",
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Scott McTominay",
@@ -5203,7 +5217,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Charles De Ketelaere",
@@ -5267,7 +5281,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Cas Odenthal",
@@ -5275,7 +5289,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Domenico Berardi",
@@ -5283,7 +5297,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Teun Koopmeiners",
@@ -5299,7 +5313,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 8
+      "played": 9
     },
     {
       "player": "Matteo Politano",
@@ -5331,7 +5345,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Antoine Hainaut",
@@ -5339,7 +5353,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Lassana Coulibaly",
@@ -5347,7 +5361,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Ricardo Mangas",
@@ -5363,7 +5377,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Edon Zhegrova",
@@ -5443,7 +5457,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "played": 9
+      "played": 10
     },
     {
       "player": "Andrea Pinamonti",
@@ -5459,14 +5473,6 @@
       "goals": 2,
       "assists": 2,
       "penalties": 1,
-      "played": 13
-    },
-    {
-      "player": "Kristian Thorstvedt",
-      "team": "sassuolo",
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
       "played": 13
     },
     {
@@ -5491,7 +5497,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Oliver Nielsen",
@@ -5547,7 +5553,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "played": 8
+      "played": 9
     },
     {
       "player": "Daniel Birligea",
@@ -5563,7 +5569,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Kerim Alajbegović",
@@ -5587,7 +5593,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Michel Adopo",
@@ -5595,7 +5601,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Ardon Jasari",
@@ -5611,7 +5617,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 2
+      "played": 3
     },
     {
       "player": "Yann Aurel Bisseck",

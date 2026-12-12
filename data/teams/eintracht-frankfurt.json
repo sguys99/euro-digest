@@ -12,12 +12,12 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-12-05T17:30:00.000Z"
+    "updated": "2026-12-12T17:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Younes Ebnoutalib",
-      "goals": 7,
+      "goals": 8,
       "assists": 2
     },
     {
@@ -28,7 +28,7 @@
     {
       "name": "Can Uzun",
       "goals": 2,
-      "assists": 1
+      "assists": 2
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1340532577",
-    "kickoff": "2026-12-05T17:30:00.000Z",
+    "match": "hl-1340537683",
+    "kickoff": "2026-12-12T17:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "werder-bremen",
+    "side": "away",
+    "opponent": "borussia-monchengladbach",
     "startXI": [
       {
         "name": "N. Atubolu",
@@ -72,8 +72,8 @@
         "grid": "2:2"
       },
       {
-        "name": "R. Koch",
-        "number": 4,
+        "name": "J. Maluze",
+        "number": 37,
         "pos": "D",
         "grid": "2:3"
       },
@@ -84,8 +84,8 @@
         "grid": "2:4"
       },
       {
-        "name": "F. Chaïbi",
-        "number": 8,
+        "name": "C. Uzun",
+        "number": 42,
         "pos": "M",
         "grid": "3:1"
       },
@@ -96,14 +96,14 @@
         "grid": "3:2"
       },
       {
-        "name": "M. Götze",
-        "number": 27,
+        "name": "N. Aséko Nkili",
+        "number": 15,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "C. Uzun",
-        "number": 42,
+        "name": "F. Chaïbi",
+        "number": 8,
         "pos": "M",
         "grid": "3:4"
       },
@@ -122,8 +122,8 @@
     ],
     "substitutes": [
       {
-        "name": "N. Aséko Nkili",
-        "number": 15,
+        "name": "N. Ilicevic",
+        "number": 23,
         "pos": "M",
         "grid": null
       },
@@ -134,14 +134,20 @@
         "grid": null
       },
       {
-        "name": "T. Chandler",
-        "number": 22,
-        "pos": "D",
+        "name": "M. Pimpong",
+        "number": 35,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "N. Ilicevic",
-        "number": 23,
+        "name": "M. Götze",
+        "number": 27,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "R. Dōan",
+        "number": 20,
         "pos": "M",
         "grid": null
       },
@@ -152,21 +158,15 @@
         "grid": null
       },
       {
-        "name": "M. Pimpong",
-        "number": 35,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "J. Maluze",
-        "number": 37,
+        "name": "T. Chandler",
+        "number": 22,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "K. Kosugi",
-        "number": 26,
-        "pos": "D",
+        "name": "L. Arrhov",
+        "number": 31,
+        "pos": "M",
         "grid": null
       },
       {

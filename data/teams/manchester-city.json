@@ -14,12 +14,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-08T20:00:00.000Z"
+    "updated": "2026-12-12T17:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Erling Haaland",
-      "goals": 12,
+      "goals": 13,
       "assists": null
     },
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1391918510",
-    "kickoff": "2026-12-08T20:00:00.000Z",
-    "comp": "UCL",
-    "side": "away",
-    "opponent": "barcelona",
+    "match": "hl-1325446049",
+    "kickoff": "2026-12-12T17:30:00.000Z",
+    "comp": "EPL",
+    "side": "home",
+    "opponent": "chelsea",
     "startXI": [
       {
         "name": "G. Donnarumma",
@@ -74,14 +74,14 @@
         "grid": "2:2"
       },
       {
-        "name": "A. Khusanov",
-        "number": 45,
+        "name": "Rúben Dias",
+        "number": 3,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Matheus Nunes",
-        "number": 27,
+        "name": "A. Khusanov",
+        "number": 45,
         "pos": "D",
         "grid": "2:4"
       },
@@ -110,8 +110,8 @@
         "grid": "4:2"
       },
       {
-        "name": "I. Ndiaye",
-        "number": 7,
+        "name": "A. Semenyo",
+        "number": 42,
         "pos": "M",
         "grid": "4:3"
       },
@@ -124,20 +124,26 @@
     ],
     "substitutes": [
       {
-        "name": "Vitor Nunes",
-        "number": 22,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Semenyo",
-        "number": 42,
+        "name": "I. Ndiaye",
+        "number": 7,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "F. Samba",
-        "number": 75,
+        "name": "R. Cherki",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Allan",
+        "number": 37,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "P. Foden",
+        "number": 47,
         "pos": "M",
         "grid": null
       },
@@ -148,51 +154,27 @@
         "grid": null
       },
       {
+        "name": "Vitor Nunes",
+        "number": 22,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "N. O&apos;Reilly",
         "number": 33,
         "pos": "D",
         "grid": null
       },
       {
+        "name": "Matheus Nunes",
+        "number": 27,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "R. Lewis",
         "number": 82,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "P. Foden",
-        "number": 47,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Rúben Dias",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "R. Cherki",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Bettinelli",
-        "number": 13,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "R. Aït-Nouri",
-        "number": 21,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Allan",
-        "number": 37,
-        "pos": "F",
         "grid": null
       }
     ]
