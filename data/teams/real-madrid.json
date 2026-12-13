@@ -14,22 +14,22 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-09T20:00:00.000Z"
+    "updated": "2026-12-13T20:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Kylian Mbappé",
-      "goals": 14,
+      "goals": 15,
       "assists": 3
+    },
+    {
+      "name": "Arda Guler",
+      "goals": 5,
+      "assists": 7
     },
     {
       "name": "Jude Bellingham",
       "goals": 5,
-      "assists": 4
-    },
-    {
-      "name": "Arda Guler",
-      "goals": 4,
       "assists": 6
     }
   ],
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1391904894",
-    "kickoff": "2026-12-09T20:00:00.000Z",
-    "comp": "UCL",
-    "side": "away",
-    "opponent": "arsenal",
+    "match": "hl-1336487774",
+    "kickoff": "2026-12-13T20:00:00.000Z",
+    "comp": "LALIGA",
+    "side": "home",
+    "opponent": "osasuna",
     "startXI": [
       {
         "name": "T. Courtois",
@@ -62,8 +62,8 @@
         "grid": "1:1"
       },
       {
-        "name": "Marc Cucurella",
-        "number": 17,
+        "name": "Álvaro Fernández",
+        "number": 18,
         "pos": "D",
         "grid": "2:1"
       },
@@ -74,8 +74,8 @@
         "grid": "2:2"
       },
       {
-        "name": "I. Konaté",
-        "number": 16,
+        "name": "A. Rüdiger",
+        "number": 22,
         "pos": "D",
         "grid": "2:3"
       },
@@ -86,20 +86,20 @@
         "grid": "2:4"
       },
       {
-        "name": "E. Camavinga",
-        "number": 6,
+        "name": "Bernardo Silva",
+        "number": 20,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "A. Tchouaméni",
-        "number": 14,
+        "name": "E. Camavinga",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Y. Diomande",
-        "number": 25,
+        "name": "Vinícius Júnior",
+        "number": 7,
         "pos": "M",
         "grid": "4:1"
       },
@@ -124,56 +124,8 @@
     ],
     "substitutes": [
       {
-        "name": "Vinícius Júnior",
-        "number": 7,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Bernardo Silva",
-        "number": 20,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Rüdiger",
-        "number": 22,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Thiago Pitarch",
-        "number": 27,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Lunin",
-        "number": 13,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Carlos Espí",
-        "number": 19,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Endrick",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Éder Militão",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "D. Dumfries",
-        "number": 24,
+        "name": "T. Alexander-Arnold",
+        "number": 12,
         "pos": "D",
         "grid": null
       },
@@ -184,15 +136,63 @@
         "grid": null
       },
       {
-        "name": "T. Alexander-Arnold",
-        "number": 12,
+        "name": "Y. Diomande",
+        "number": 25,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "D. Dumfries",
+        "number": 24,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Álvaro Fernández",
-        "number": 18,
+        "name": "Marc Cucurella",
+        "number": 17,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Éder Militão",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Endrick",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Carlos Espí",
+        "number": 19,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "I. Konaté",
+        "number": 16,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Lunin",
+        "number": 13,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "F. Mendy",
+        "number": 23,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Thiago Pitarch",
+        "number": 27,
+        "pos": "M",
         "grid": null
       }
     ]

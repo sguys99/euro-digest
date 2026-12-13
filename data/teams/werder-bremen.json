@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-05T17:30:00.000Z"
+    "updated": "2026-12-13T18:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340532577",
-    "kickoff": "2026-12-05T17:30:00.000Z",
+    "match": "hl-1340542789",
+    "kickoff": "2026-12-13T18:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "eintracht-frankfurt",
+    "side": "home",
+    "opponent": "leverkusen",
     "startXI": [
       {
         "name": "K. Hein",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "O. Deman",
-        "number": 2,
+        "name": "Mick Schmetgens",
+        "number": 33,
         "pos": "D",
         "grid": "2:1"
       },
@@ -78,8 +78,8 @@
         "grid": "2:3"
       },
       {
-        "name": "Mick Schmetgens",
-        "number": 33,
+        "name": "Arthur",
+        "number": 13,
         "pos": "D",
         "grid": "2:4"
       },
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "E. Dinkçi",
-        "number": 18,
+        "name": "M. Grüll",
+        "number": 17,
         "pos": "M",
         "grid": "4:1"
       },
@@ -108,8 +108,8 @@
         "grid": "4:2"
       },
       {
-        "name": "M. Weiser",
-        "number": 8,
+        "name": "E. Dinkçi",
+        "number": 18,
         "pos": "M",
         "grid": "4:3"
       },
@@ -122,20 +122,26 @@
     ],
     "substitutes": [
       {
-        "name": "M. Grüll",
-        "number": 17,
-        "pos": "F",
+        "name": "O. Wójcik",
+        "number": 3,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "C. Itten",
-        "number": 26,
-        "pos": "F",
+        "name": "N. Stark",
+        "number": 4,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "S. Lynen",
-        "number": 14,
+        "name": "Dariusz Stalmach",
+        "number": 23,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "D. Soylu",
+        "number": 34,
         "pos": "M",
         "grid": null
       },
@@ -146,21 +152,21 @@
         "grid": null
       },
       {
-        "name": "Dariusz Stalmach",
-        "number": 23,
+        "name": "J. Njinmah",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "S. Lynen",
+        "number": 14,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "S. Alvero",
-        "number": 28,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "O. Wójcik",
-        "number": 3,
-        "pos": "D",
+        "name": "C. Itten",
+        "number": 26,
+        "pos": "F",
         "grid": null
       },
       {

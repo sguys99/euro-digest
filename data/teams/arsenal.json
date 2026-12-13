@@ -14,21 +14,21 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-09T20:00:00.000Z"
+    "updated": "2026-12-13T14:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Kai Havertz",
-      "goals": 4,
+      "goals": 5,
       "assists": 1
     },
     {
       "name": "Martin Ødegaard",
-      "goals": 3,
+      "goals": 5,
       "assists": 1
     },
     {
-      "name": "Bukayo Saka",
+      "name": "Bruno Guimarães",
       "goals": 3,
       "assists": null
     }
@@ -60,11 +60,11 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1391904894",
-    "kickoff": "2026-12-09T20:00:00.000Z",
-    "comp": "UCL",
+    "match": "hl-1325439241",
+    "kickoff": "2026-12-13T14:00:00.000Z",
+    "comp": "EPL",
     "side": "home",
-    "opponent": "real-madrid",
+    "opponent": "bournemouth",
     "startXI": [
       {
         "name": "David Raya",
@@ -73,8 +73,8 @@
         "grid": "1:1"
       },
       {
-        "name": "P. Hincapié",
-        "number": 5,
+        "name": "R. Calafiori",
+        "number": 33,
         "pos": "D",
         "grid": "2:1"
       },
@@ -85,20 +85,20 @@
         "grid": "2:2"
       },
       {
-        "name": "E. Konsa",
-        "number": 15,
+        "name": "W. Saliba",
+        "number": 2,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "J. Timber",
-        "number": 12,
+        "name": "B. White",
+        "number": 4,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "M. Lewis-Skelly",
-        "number": 49,
+        "name": "Bruno Guimarães",
+        "number": 39,
         "pos": "M",
         "grid": "3:1"
       },
@@ -127,47 +127,17 @@
         "grid": "4:3"
       },
       {
-        "name": "V. Gyökeres",
-        "number": 14,
+        "name": "K. Havertz",
+        "number": 29,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "Kepa",
-        "number": 13,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "R. Calafiori",
-        "number": 33,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "M. Dowman",
-        "number": 56,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "E. Eze",
         "number": 10,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Bruno Guimarães",
-        "number": 39,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "K. Havertz",
-        "number": 29,
-        "pos": "F",
         "grid": null
       },
       {
@@ -177,26 +147,44 @@
         "grid": null
       },
       {
-        "name": "I. Meslier",
-        "number": 30,
+        "name": "V. Gyökeres",
+        "number": 14,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "M. Dowman",
+        "number": 56,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Kepa",
+        "number": 13,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "Cristhian Mosquera",
-        "number": 3,
+        "name": "P. Hincapié",
+        "number": 5,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "W. Saliba",
-        "number": 2,
+        "name": "J. Timber",
+        "number": 12,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "B. White",
-        "number": 4,
+        "name": "E. Konsa",
+        "number": 15,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Lewis-Skelly",
+        "number": 49,
         "pos": "D",
         "grid": null
       }

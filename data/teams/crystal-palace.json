@@ -12,9 +12,14 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-05T15:00:00.000Z"
+    "updated": "2026-12-13T19:00:00.000Z"
   },
   "topPlayers": [
+    {
+      "name": "Jean-Philippe Mateta",
+      "goals": 5,
+      "assists": null
+    },
     {
       "name": "Yeremi Pino",
       "goals": 3,
@@ -24,11 +29,6 @@
       "name": "Jørgen Strand Larsen",
       "goals": 3,
       "assists": 1
-    },
-    {
-      "name": "Jean-Philippe Mateta",
-      "goals": 3,
-      "assists": null
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1325430731",
-    "kickoff": "2026-12-05T15:00:00.000Z",
+    "match": "hl-1325441794",
+    "kickoff": "2026-12-13T19:00:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "aston-villa",
+    "side": "home",
+    "opponent": "manchester-united",
     "startXI": [
       {
         "name": "D. Henderson",
@@ -84,14 +84,14 @@
         "grid": "3:1"
       },
       {
-        "name": "D. Kamada",
-        "number": 18,
+        "name": "A. Wharton",
+        "number": 20,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "A. Wharton",
-        "number": 20,
+        "name": "D. Kamada",
+        "number": 18,
         "pos": "M",
         "grid": "3:3"
       },
@@ -134,26 +134,20 @@
         "grid": null
       },
       {
-        "name": "W. Benítez",
-        "number": 44,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "A. Khalaili",
-        "number": 25,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "J. Lerma",
-        "number": 8,
-        "pos": "M",
+        "name": "D. McNeil",
+        "number": 11,
+        "pos": "F",
         "grid": null
       },
       {
         "name": "W. Hughes",
         "number": 19,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Lerma",
+        "number": 8,
         "pos": "M",
         "grid": null
       },
@@ -164,15 +158,21 @@
         "grid": null
       },
       {
-        "name": "Z. Gozo",
-        "number": 12,
-        "pos": "F",
+        "name": "A. Khalaili",
+        "number": 25,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "D. McNeil",
-        "number": 11,
-        "pos": "F",
+        "name": "T. Tomiyasu",
+        "number": 17,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "R. Matthews",
+        "number": 31,
+        "pos": "G",
         "grid": null
       }
     ]

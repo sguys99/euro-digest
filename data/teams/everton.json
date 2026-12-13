@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-06T14:00:00.000Z"
+    "updated": "2026-12-13T14:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325434135",
-    "kickoff": "2026-12-06T14:00:00.000Z",
+    "match": "hl-1325440092",
+    "kickoff": "2026-12-13T14:00:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "fulham",
+    "side": "away",
+    "opponent": "brighton",
     "startXI": [
       {
         "name": "J. Pickford",
@@ -67,8 +67,8 @@
         "grid": "2:2"
       },
       {
-        "name": "M. Keane",
-        "number": 5,
+        "name": "J. Tarkowski",
+        "number": 6,
         "pos": "D",
         "grid": "2:3"
       },
@@ -117,39 +117,9 @@
     ],
     "substitutes": [
       {
-        "name": "B. Graham",
-        "number": 58,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "B. Johnson",
-        "number": 22,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Tyrique George",
-        "number": 19,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "H. Armstrong",
-        "number": 45,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "C. Alcaraz",
-        "number": 24,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "J. O&apos;Brien",
-        "number": 15,
-        "pos": "D",
+        "name": "M. Travers",
+        "number": 12,
+        "pos": "G",
         "grid": null
       },
       {
@@ -159,15 +129,45 @@
         "grid": null
       },
       {
-        "name": "T. King",
-        "number": 31,
-        "pos": "G",
+        "name": "M. Keane",
+        "number": 5,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "M. Travers",
-        "number": 12,
-        "pos": "G",
+        "name": "J. O&apos;Brien",
+        "number": 15,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "C. Alcaraz",
+        "number": 24,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "H. Armstrong",
+        "number": 45,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Tyrique George",
+        "number": 19,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "B. Graham",
+        "number": 58,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "B. Johnson",
+        "number": 22,
+        "pos": "F",
         "grid": null
       }
     ]

@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "since": "2026-10-19",
-  "generatedAt": "2026-12-12T22:17:22.074Z",
+  "generatedAt": "2026-12-13T22:16:55.202Z",
   "players": [
     {
       "slug": "kim-ji-soo",
@@ -257,8 +257,8 @@
       "season": [
         {
           "comp": "LALIGA",
-          "apps": 7,
-          "minutes": 418,
+          "apps": 8,
+          "minutes": 508,
           "goals": 1,
           "assists": 1
         },
@@ -271,6 +271,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-564787",
+          "comp": "LALIGA",
+          "kickoff": "2026-12-13T13:00:00.000Z",
+          "opponent": {
+            "slug": "valencia",
+            "name": "Valencia"
+          },
+          "home": true,
+          "result": {
+            "for": 2,
+            "against": 2
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-575290",
           "comp": "UCL",
@@ -346,38 +365,19 @@
           "minutes": 70,
           "goals": 1,
           "assists": 0
-        },
-        {
-          "matchId": "fd-575407",
-          "comp": "UCL",
-          "kickoff": "2026-11-25T20:00:00.000Z",
-          "opponent": {
-            "slug": "viking",
-            "name": "Viking"
-          },
-          "home": true,
-          "result": {
-            "for": 2,
-            "against": 0
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 57,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-564787",
+        "matchId": "fd-564794",
         "comp": "LALIGA",
-        "kickoff": "2026-12-13T13:00:00Z",
+        "kickoff": "2026-12-20T15:15:00Z",
         "opponent": {
-          "slug": "valencia",
-          "name": "Valencia CF"
+          "slug": "celta-vigo",
+          "name": "RC Celta de Vigo"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-12-09T22:16:33.801Z"
+      "updatedAt": "2026-12-13T22:16:55.202Z"
     },
     {
       "slug": "kim-min-jae",
@@ -409,6 +409,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565891",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-12-13T16:30:00.000Z",
+          "opponent": {
+            "slug": "hoffenheim",
+            "name": "1899 Hoffenheim"
+          },
+          "home": false,
+          "result": {
+            "for": 1,
+            "against": 3
+          },
+          "status": "bench",
+          "started": false,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-575417",
           "comp": "UCL",
@@ -485,38 +504,19 @@
           "minutes": 90,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-575410",
-          "comp": "UCL",
-          "kickoff": "2026-11-25T20:00:00.000Z",
-          "opponent": {
-            "slug": "lille",
-            "name": "Lille"
-          },
-          "home": false,
-          "result": {
-            "for": 1,
-            "against": 2
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 89,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565891",
+        "matchId": "fd-565894",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-12-13T16:30:00Z",
+        "kickoff": "2026-12-18T19:30:00Z",
         "opponent": {
-          "slug": "hoffenheim",
-          "name": "TSG 1899 Hoffenheim"
+          "slug": "werder-bremen",
+          "name": "SV Werder Bremen"
         },
-        "home": false
+        "home": true
       },
-      "updatedAt": "2026-12-08T22:16:18.611Z"
+      "updatedAt": "2026-12-13T22:16:55.202Z"
     },
     {
       "slug": "jeong-woo-yeong",
@@ -657,8 +657,8 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 4,
-          "minutes": 160,
+          "apps": 5,
+          "minutes": 169,
           "goals": 2,
           "assists": 0
         },
@@ -672,6 +672,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565889",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-12-13T14:30:00.000Z",
+          "opponent": {
+            "slug": "freiburg",
+            "name": "SC Freiburg"
+          },
+          "home": true,
+          "result": {
+            "for": 1,
+            "against": 4
+          },
+          "status": "sub",
+          "started": false,
+          "minutes": 9,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-565879",
           "comp": "BUNDESLIGA",
@@ -747,38 +766,19 @@
           "minutes": 63,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-565846",
-          "comp": "BUNDESLIGA",
-          "kickoff": "2026-10-30T19:30:00.000Z",
-          "opponent": {
-            "slug": "elversberg",
-            "name": "SV Elversberg"
-          },
-          "home": false,
-          "result": {
-            "for": 1,
-            "against": 4
-          },
-          "status": "bench",
-          "started": false,
-          "minutes": 0,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565889",
+        "matchId": "fd-565899",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-12-13T14:30:00Z",
+        "kickoff": "2026-12-19T14:30:00Z",
         "opponent": {
-          "slug": "freiburg",
-          "name": "SC Freiburg"
+          "slug": "koln",
+          "name": "1. FC Köln"
         },
         "home": true
       },
-      "updatedAt": "2026-12-05T22:17:00.540Z"
+      "updatedAt": "2026-12-13T22:16:55.202Z"
     },
     {
       "slug": "jens-castrop",

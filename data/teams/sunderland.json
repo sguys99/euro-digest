@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-06T14:00:00.000Z"
+    "updated": "2026-12-13T14:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -27,7 +27,7 @@
     },
     {
       "name": "Wilson Isidor",
-      "goals": 2,
+      "goals": 3,
       "assists": null
     }
   ],
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325436688",
-    "kickoff": "2026-12-06T14:00:00.000Z",
+    "match": "hl-1325446900",
+    "kickoff": "2026-12-13T14:00:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "newcastle-united",
+    "side": "home",
+    "opponent": "nottingham-forest",
     "startXI": [
       {
         "name": "R. Roefs",
@@ -84,8 +84,8 @@
         "grid": "2:4"
       },
       {
-        "name": "N. Sadiki",
-        "number": 27,
+        "name": "C. Rigg",
+        "number": 11,
         "pos": "M",
         "grid": "3:1"
       },
@@ -102,8 +102,8 @@
         "grid": "4:1"
       },
       {
-        "name": "C. Rigg",
-        "number": 11,
+        "name": "N. Angulo",
+        "number": 10,
         "pos": "M",
         "grid": "4:2"
       },
@@ -121,6 +121,12 @@
       }
     ],
     "substitutes": [
+      {
+        "name": "J. Angulo",
+        "number": 50,
+        "pos": "F",
+        "grid": null
+      },
       {
         "name": "M. Ellborg",
         "number": 31,
@@ -146,33 +152,27 @@
         "grid": null
       },
       {
-        "name": "N. Angulo",
-        "number": 10,
-        "pos": "F",
+        "name": "H. Diarra",
+        "number": 19,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "J. Angulo",
-        "number": 50,
+        "name": "B. Brobbey",
+        "number": 9,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Timur Tuterov",
-        "number": 57,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Jenson Jones",
-        "number": 48,
-        "pos": "D",
         "grid": null
       },
       {
         "name": "T. Proctor",
         "number": 77,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Timur Tuterov",
+        "number": 57,
+        "pos": "F",
         "grid": null
       }
     ]

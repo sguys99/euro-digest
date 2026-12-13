@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-05T14:30:00.000Z"
+    "updated": "2026-12-13T18:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -23,12 +23,12 @@
     {
       "name": "Ibrahim Maza",
       "goals": 3,
-      "assists": 3
+      "assists": 4
     },
     {
-      "name": "Nicolás Ezequiel Fernández",
+      "name": "Afonso Moreira",
       "goals": 3,
-      "assists": null
+      "assists": 2
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340530875",
-    "kickoff": "2026-12-05T14:30:00.000Z",
+    "match": "hl-1340542789",
+    "kickoff": "2026-12-13T18:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "borussia-monchengladbach",
+    "side": "away",
+    "opponent": "werder-bremen",
     "startXI": [
       {
         "name": "M. Flekken",
@@ -66,14 +66,14 @@
         "grid": "2:1"
       },
       {
-        "name": "L. Badé",
-        "number": 5,
+        "name": "E. Tapsoba",
+        "number": 12,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "E. Tapsoba",
-        "number": 12,
+        "name": "L. Badé",
+        "number": 5,
         "pos": "D",
         "grid": "2:3"
       },
@@ -84,14 +84,14 @@
         "grid": "2:4"
       },
       {
-        "name": "M. Tillman",
-        "number": 10,
+        "name": "Aleix García",
+        "number": 24,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Aleix García",
-        "number": 24,
+        "name": "E. Fernández",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
@@ -122,6 +122,24 @@
     ],
     "substitutes": [
       {
+        "name": "Lucas Vázquez",
+        "number": 17,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Tillman",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "N. Tella",
+        "number": 23,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "P. Schick",
         "number": 14,
         "pos": "F",
@@ -140,39 +158,21 @@
         "grid": null
       },
       {
-        "name": "E. Fernández",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "G. Doué",
         "number": 20,
         "pos": "D",
         "grid": null
       },
       {
+        "name": "M. Culbreath",
+        "number": 42,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "J. Blaswich",
         "number": 28,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "E. Ben Seghir",
-        "number": 29,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "N. Tella",
-        "number": 23,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Lucas Vázquez",
-        "number": 17,
-        "pos": "D",
         "grid": null
       }
     ]

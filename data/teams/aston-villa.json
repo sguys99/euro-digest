@@ -14,23 +14,23 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-08T20:00:00.000Z"
+    "updated": "2026-12-13T16:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Nicolas Jackson",
-      "goals": 6,
+      "goals": 9,
       "assists": 1
     },
     {
       "name": "Alysson",
-      "goals": 4,
+      "goals": 6,
       "assists": null
     },
     {
       "name": "Johan Manzambi",
-      "goals": 2,
-      "assists": 4
+      "goals": 3,
+      "assists": 5
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1391911702",
-    "kickoff": "2026-12-08T20:00:00.000Z",
-    "comp": "UCL",
-    "side": "home",
-    "opponent": "paris-saint-germain",
+    "match": "hl-1325440943",
+    "kickoff": "2026-12-13T16:30:00.000Z",
+    "comp": "EPL",
+    "side": "away",
+    "opponent": "coventry-city",
     "startXI": [
       {
         "name": "Z. Suzuki",
@@ -68,8 +68,8 @@
         "grid": "2:1"
       },
       {
-        "name": "Pau Torres",
-        "number": 14,
+        "name": "T. Mings",
+        "number": 5,
         "pos": "D",
         "grid": "2:2"
       },
@@ -98,20 +98,20 @@
         "grid": "3:2"
       },
       {
-        "name": "J. Manzambi",
-        "number": 44,
+        "name": "I. Mbaye",
+        "number": 19,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "J.  McGinn",
-        "number": 7,
+        "name": "J. Manzambi",
+        "number": 44,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "I. Mbaye",
-        "number": 19,
+        "name": "J.  McGinn",
+        "number": 7,
         "pos": "M",
         "grid": "4:3"
       },
@@ -124,38 +124,26 @@
     ],
     "substitutes": [
       {
-        "name": "J. Wright",
-        "number": 42,
-        "pos": "G",
+        "name": "M. Cash",
+        "number": 2,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "T. Abraham",
-        "number": 18,
-        "pos": "F",
+        "name": "Pau Torres",
+        "number": 14,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "Alysson Edward",
-        "number": 47,
-        "pos": "F",
+        "name": "A. Wan-Bissaka",
+        "number": 29,
+        "pos": "D",
         "grid": null
       },
       {
         "name": "R. Barkley",
         "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Bizot",
-        "number": 40,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "L. Bogarde",
-        "number": 26,
         "pos": "M",
         "grid": null
       },
@@ -166,33 +154,27 @@
         "grid": null
       },
       {
-        "name": "M. Cash",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "George Hemmings",
-        "number": 53,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "João Gomes",
         "number": 35,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "T. Mings",
-        "number": 5,
-        "pos": "D",
+        "name": "Alysson Edward",
+        "number": 47,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "A. Wan-Bissaka",
-        "number": 29,
-        "pos": "D",
+        "name": "M. Bizot",
+        "number": 40,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Brian Madjo",
+        "number": 39,
+        "pos": "F",
         "grid": null
       }
     ]

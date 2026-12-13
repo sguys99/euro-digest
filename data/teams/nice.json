@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-06T19:45:00.000Z"
+    "updated": "2026-12-12T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1321466773",
-    "kickoff": "2026-12-06T19:45:00.000Z",
+    "match": "hl-1321476985",
+    "kickoff": "2026-12-12T19:45:00.000Z",
     "comp": "LIGUE1",
-    "side": "away",
-    "opponent": "marseille",
+    "side": "home",
+    "opponent": "lens",
     "startXI": [
       {
         "name": "Y. Diouf",
@@ -90,8 +90,8 @@
         "grid": "3:2"
       },
       {
-        "name": "H. Boudaoui",
-        "number": 6,
+        "name": "D. Coulibaly",
+        "number": 39,
         "pos": "M",
         "grid": "3:3"
       },
@@ -122,14 +122,38 @@
     ],
     "substitutes": [
       {
-        "name": "A. Camara",
-        "number": 38,
+        "name": "X. Mandza Tsiendi",
+        "number": 35,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "D. Coulibaly",
-        "number": 39,
+        "name": "N. Ngoumou",
+        "number": 29,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "E. Pereira",
+        "number": 87,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Sanson",
+        "number": 8,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "T. Boulhendi",
+        "number": 77,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "A. Camara",
+        "number": 38,
         "pos": "M",
         "grid": null
       },
@@ -149,30 +173,6 @@
         "name": "H. Koutoune",
         "number": 84,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "X. Mandza Tsiendi",
-        "number": 35,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "N. Ngoumou",
-        "number": 29,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "T. Boulhendi",
-        "number": 77,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "M. Sanson",
-        "number": 8,
-        "pos": "M",
         "grid": null
       }
     ]

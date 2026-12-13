@@ -12,23 +12,23 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-05T17:30:00.000Z"
+    "updated": "2026-12-13T14:00:00.000Z"
   },
   "topPlayers": [
+    {
+      "name": "Liam Delap",
+      "goals": 4,
+      "assists": null
+    },
     {
       "name": "Morgan Gibbs-White",
       "goals": 3,
       "assists": 4
     },
     {
-      "name": "Liam Delap",
-      "goals": 3,
-      "assists": null
-    },
-    {
       "name": "Dan Ndoye",
-      "goals": 2,
-      "assists": null
+      "goals": 3,
+      "assists": 1
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1325437539",
-    "kickoff": "2026-12-05T17:30:00.000Z",
+    "match": "hl-1325446900",
+    "kickoff": "2026-12-13T14:00:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "brighton",
+    "side": "away",
+    "opponent": "sunderland",
     "startXI": [
       {
         "name": "M. Sels",
@@ -114,19 +114,13 @@
         "grid": "4:2"
       },
       {
-        "name": "Igor Jesus",
-        "number": 11,
+        "name": "L. Delap",
+        "number": 19,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
-      {
-        "name": "C. Wood",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
       {
         "name": "A. Kalimuendo",
         "number": 15,
@@ -134,15 +128,27 @@
         "grid": null
       },
       {
-        "name": "John",
-        "number": 12,
-        "pos": "G",
+        "name": "C. Wood",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "L. Netz",
-        "number": 25,
-        "pos": "D",
+        "name": "Grady Mcdonnell",
+        "number": 49,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "C. Hudson-Odoi",
+        "number": 7,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "I. Sangaré",
+        "number": 6,
+        "pos": "M",
         "grid": null
       },
       {
@@ -158,21 +164,15 @@
         "grid": null
       },
       {
-        "name": "I. Sangaré",
-        "number": 6,
-        "pos": "M",
+        "name": "L. Netz",
+        "number": 25,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "C. Hudson-Odoi",
-        "number": 7,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Grady Mcdonnell",
-        "number": 49,
-        "pos": "M",
+        "name": "John",
+        "number": 12,
+        "pos": "G",
         "grid": null
       }
     ]

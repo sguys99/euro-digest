@@ -14,12 +14,12 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-08T20:00:00.000Z"
+    "updated": "2026-12-13T11:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Donyell Malen",
-      "goals": 13,
+      "goals": 14,
       "assists": 3
     },
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1391909149",
-    "kickoff": "2026-12-08T20:00:00.000Z",
-    "comp": "UCL",
-    "side": "home",
-    "opponent": "sporting-cp",
+    "match": "hl-1319248216",
+    "kickoff": "2026-12-13T11:30:00.000Z",
+    "comp": "SERIEA",
+    "side": "away",
+    "opponent": "lazio",
     "startXI": [
       {
         "name": "M. Svilar",
@@ -104,14 +104,14 @@
         "grid": "3:4"
       },
       {
-        "name": "Rodrigo Mora",
-        "number": 86,
+        "name": "M. Soulé",
+        "number": 18,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "M. Soulé",
-        "number": 18,
+        "name": "P. Dybala",
+        "number": 21,
         "pos": "M",
         "grid": "4:2"
       },
@@ -124,15 +124,9 @@
     ],
     "substitutes": [
       {
-        "name": "M. de Roon",
-        "number": 15,
+        "name": "N. Pisilli",
+        "number": 61,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "G. De Marzi",
-        "number": 70,
-        "pos": "G",
         "grid": null
       },
       {
@@ -142,9 +136,15 @@
         "grid": null
       },
       {
-        "name": "P. Dybala",
-        "number": 21,
-        "pos": "F",
+        "name": "G. De Marzi",
+        "number": 70,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "M. de Roon",
+        "number": 15,
+        "pos": "M",
         "grid": null
       },
       {
@@ -166,14 +166,8 @@
         "grid": null
       },
       {
-        "name": "G. Mancini",
-        "number": 23,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "N. Pisilli",
-        "number": 61,
+        "name": "Rodrigo Mora",
+        "number": 86,
         "pos": "M",
         "grid": null
       }

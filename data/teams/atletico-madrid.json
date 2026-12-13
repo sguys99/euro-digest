@@ -14,18 +14,18 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-12-09T20:00:00.000Z"
+    "updated": "2026-12-13T13:00:00.000Z"
   },
   "topPlayers": [
+    {
+      "name": "Alejandro Grimaldo",
+      "goals": 8,
+      "assists": 2
+    },
     {
       "name": "Álex Baena",
       "goals": 7,
       "assists": 4
-    },
-    {
-      "name": "Alejandro Grimaldo",
-      "goals": 7,
-      "assists": 2
     },
     {
       "name": "Giuliano Simeone",
@@ -51,11 +51,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1391986590",
-    "kickoff": "2026-12-09T20:00:00.000Z",
-    "comp": "UCL",
-    "side": "away",
-    "opponent": "psv",
+    "match": "hl-1336481817",
+    "kickoff": "2026-12-13T13:00:00.000Z",
+    "comp": "LALIGA",
+    "side": "home",
+    "opponent": "valencia",
     "startXI": [
       {
         "name": "J. Oblak",
@@ -70,19 +70,19 @@
         "grid": "2:1"
       },
       {
-        "name": "Robin Le Normand",
-        "number": 24,
+        "name": "D. Hancko",
+        "number": 17,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "Marc Pubill",
-        "number": 18,
+        "name": "C. Romero",
+        "number": 21,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "M. Llorente",
+        "name": "Marcos Llorente",
         "number": 14,
         "pos": "D",
         "grid": "2:4"
@@ -94,14 +94,14 @@
         "grid": "3:1"
       },
       {
-        "name": "J. Cardoso",
-        "number": 5,
+        "name": "Koke",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Koke",
-        "number": 6,
+        "name": "J. Cardoso",
+        "number": 5,
         "pos": "M",
         "grid": "3:3"
       },
@@ -112,16 +112,17 @@
         "grid": "3:4"
       },
       {
-        "name": "J. Álvarez",
-        "number": 19,
+        "name": "J. David",
+        "number": 15,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "Álex Baena",
-        "number": 10,
+        "name": "Lee Kang-In",
+        "number": 7,
         "pos": "F",
-        "grid": "4:2"
+        "grid": "4:2",
+        "korean": "lee-kang-in"
       }
     ],
     "substitutes": [
@@ -129,6 +130,12 @@
         "name": "O. Vargas",
         "number": 3,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Marc Pubill",
+        "number": 18,
+        "pos": "D",
         "grid": null
       },
       {
@@ -156,11 +163,10 @@
         "grid": null
       },
       {
-        "name": "Lee Kang-In",
-        "number": 7,
-        "pos": "M",
-        "grid": null,
-        "korean": "lee-kang-in"
+        "name": "Robin Le Normand",
+        "number": 24,
+        "pos": "D",
+        "grid": null
       },
       {
         "name": "R. Hueso",
@@ -175,21 +181,21 @@
         "grid": null
       },
       {
-        "name": "D. Hancko",
-        "number": 17,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "Salvador Esquivel",
         "number": 25,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "J. David",
-        "number": 15,
+        "name": "Marc Domenech",
+        "number": 43,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Castillo",
+        "number": 46,
+        "pos": "M",
         "grid": null
       }
     ]

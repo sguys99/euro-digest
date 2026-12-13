@@ -12,12 +12,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-06T19:45:00.000Z"
+    "updated": "2026-12-13T19:45:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Amine Gouiri",
-      "goals": 9,
+      "goals": 11,
       "assists": 4
     },
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1321466773",
-    "kickoff": "2026-12-06T19:45:00.000Z",
+    "match": "hl-1321479538",
+    "kickoff": "2026-12-13T19:45:00.000Z",
     "comp": "LIGUE1",
-    "side": "home",
-    "opponent": "nice",
+    "side": "away",
+    "opponent": "lyon",
     "startXI": [
       {
         "name": "J. de Lange",
@@ -66,14 +66,14 @@
         "grid": "2:1"
       },
       {
-        "name": "N. Aguerd",
-        "number": 21,
+        "name": "C. Egan-Riley",
+        "number": 4,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "C. Egan-Riley",
-        "number": 4,
+        "name": "N. Aguerd",
+        "number": 21,
         "pos": "D",
         "grid": "2:3"
       },
@@ -84,14 +84,14 @@
         "grid": "2:4"
       },
       {
-        "name": "P. Højbjerg",
-        "number": 23,
+        "name": "T. Nnadi",
+        "number": 6,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "T. Nnadi",
-        "number": 6,
+        "name": "P. Højbjerg",
+        "number": 23,
         "pos": "M",
         "grid": "3:2"
       },
@@ -122,12 +122,6 @@
     ],
     "substitutes": [
       {
-        "name": "T. Vermot",
-        "number": 92,
-        "pos": "G",
-        "grid": null
-      },
-      {
         "name": "K. Abdallah",
         "number": 48,
         "pos": "F",
@@ -146,15 +140,15 @@
         "grid": null
       },
       {
-        "name": "Nouhoum Kamissoko",
-        "number": 42,
+        "name": "G. Kondogbia",
+        "number": 19,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "G. Kondogbia",
-        "number": 19,
-        "pos": "M",
+        "name": "N. Maupay",
+        "number": 11,
+        "pos": "F",
         "grid": null
       },
       {
@@ -164,15 +158,21 @@
         "grid": null
       },
       {
+        "name": "T. Vermot",
+        "number": 92,
+        "pos": "G",
+        "grid": null
+      },
+      {
         "name": "U. Lamare El Kadmiri",
         "number": 84,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "N. Maupay",
-        "number": 11,
-        "pos": "F",
+        "name": "E. Mbondo",
+        "number": 46,
+        "pos": "D",
         "grid": null
       }
     ]

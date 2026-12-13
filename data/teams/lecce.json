@@ -14,23 +14,7 @@
     "source": "api",
     "updated": "2026-12-12T17:00:00.000Z"
   },
-  "topPlayers": [
-    {
-      "name": "Lassana Coulibaly",
-      "goals": 2,
-      "assists": 2
-    },
-    {
-      "name": "Tiago Gabriel",
-      "goals": 2,
-      "assists": 1
-    },
-    {
-      "name": "Konan N'Dri",
-      "goals": 2,
-      "assists": null
-    }
-  ],
+  "topPlayers": [],
   "profile": {
     "oneLiner": "리그 15위로 승점 13이며 14골을 넣고 27실점을 기록했다.",
     "strengths": [

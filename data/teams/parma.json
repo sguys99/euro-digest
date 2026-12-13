@@ -12,17 +12,12 @@
   "formation": {
     "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-12-06T19:45:00.000Z"
+    "updated": "2026-12-13T17:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Simone Lontani",
       "goals": 3,
-      "assists": null
-    },
-    {
-      "name": "José Romero",
-      "goals": 2,
       "assists": null
     }
   ],

@@ -14,7 +14,7 @@
   "formation": {
     "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-12-09T20:00:00.000Z"
+    "updated": "2026-12-13T14:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -29,8 +29,8 @@
     },
     {
       "name": "Lautaro Martínez",
-      "goals": 5,
-      "assists": 2
+      "goals": 7,
+      "assists": 3
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-5-2",
-    "match": "hl-1391938934",
-    "kickoff": "2026-12-09T20:00:00.000Z",
-    "comp": "UCL",
-    "side": "away",
-    "opponent": "borussia-dortmund",
+    "match": "hl-1319246514",
+    "kickoff": "2026-12-13T14:00:00.000Z",
+    "comp": "SERIEA",
+    "side": "home",
+    "opponent": "torino",
     "startXI": [
       {
         "name": "Josep Martínez",
@@ -62,14 +62,14 @@
         "grid": "1:1"
       },
       {
-        "name": "Y. Bisseck",
-        "number": 31,
+        "name": "M. Akanji",
+        "number": 25,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "M. Akanji",
-        "number": 25,
+        "name": "J. Stones",
+        "number": 6,
         "pos": "D",
         "grid": "2:2"
       },
@@ -86,14 +86,14 @@
         "grid": "3:1"
       },
       {
-        "name": "P. Zieliński",
-        "number": 7,
+        "name": "P. Sučić",
+        "number": 8,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "P. Sučić",
-        "number": 8,
+        "name": "A. Stanković",
+        "number": 5,
         "pos": "M",
         "grid": "3:3"
       },
@@ -110,23 +110,29 @@
         "grid": "3:5"
       },
       {
-        "name": "M. Thuram",
-        "number": 9,
+        "name": "Lautaro Martínez",
+        "number": 10,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "Lautaro Martínez",
-        "number": 10,
+        "name": "F. Esposito",
+        "number": 94,
         "pos": "F",
         "grid": "4:2"
       }
     ],
     "substitutes": [
       {
-        "name": "A. Stanković",
-        "number": 5,
-        "pos": "M",
+        "name": "M. Mosconi",
+        "number": 48,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Bonny",
+        "number": 14,
+        "pos": "F",
         "grid": null
       },
       {
@@ -142,14 +148,26 @@
         "grid": null
       },
       {
-        "name": "H. Mkhitaryan",
-        "number": 22,
-        "pos": "M",
+        "name": "F. Stante",
+        "number": 45,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "Luis Henrique",
-        "number": 11,
+        "name": "L. Bovio",
+        "number": 46,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "R. Di Gennaro",
+        "number": 12,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "M. Thuram",
+        "number": 9,
         "pos": "F",
         "grid": null
       },
@@ -160,39 +178,15 @@
         "grid": null
       },
       {
-        "name": "F. Esposito",
-        "number": 94,
+        "name": "Luis Henrique",
+        "number": 11,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "R. Di Gennaro",
-        "number": 12,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "L. Bovio",
-        "number": 46,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Bonny",
-        "number": 14,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "J. Stones",
-        "number": 6,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "F. Stante",
-        "number": 45,
-        "pos": "D",
+        "name": "H. Mkhitaryan",
+        "number": 22,
+        "pos": "M",
         "grid": null
       }
     ]

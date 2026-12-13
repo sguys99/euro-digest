@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-12-06T14:00:00.000Z"
+    "updated": "2026-12-13T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -21,14 +21,14 @@
       "assists": 1
     },
     {
+      "name": "Zachary Athekame",
+      "goals": 3,
+      "assists": 3
+    },
+    {
       "name": "Corentin Tolisso",
       "goals": 2,
       "assists": 4
-    },
-    {
-      "name": "Zachary Athekame",
-      "goals": 2,
-      "assists": 3
     }
   ],
   "profile": {

@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-05T13:00:00.000Z"
+    "updated": "2026-12-12T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1336478413",
-    "kickoff": "2026-12-05T13:00:00.000Z",
+    "match": "hl-1336482668",
+    "kickoff": "2026-12-12T20:00:00.000Z",
     "comp": "LALIGA",
-    "side": "home",
-    "opponent": "deportivo-la-coruna",
+    "side": "away",
+    "opponent": "real-betis",
     "startXI": [
       {
         "name": "Julen Agirrezabala",
@@ -60,14 +60,14 @@
         "grid": "1:1"
       },
       {
-        "name": "Jorge Salinas",
-        "number": 17,
+        "name": "Aarón Martín",
+        "number": 3,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "J. Belocian",
-        "number": 24,
+        "name": "Facundo González",
+        "number": 16,
         "pos": "D",
         "grid": "2:2"
       },
@@ -78,14 +78,14 @@
         "grid": "2:3"
       },
       {
-        "name": "Pablo Ramón",
-        "number": 5,
+        "name": "Jorge Salinas",
+        "number": 17,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "Iván Martín",
-        "number": 23,
+        "name": "André Almeida",
+        "number": 8,
         "pos": "M",
         "grid": "3:1"
       },
@@ -122,9 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "S. Eriksson",
-        "number": 1,
-        "pos": "G",
+        "name": "J. Belocian",
+        "number": 24,
+        "pos": "D",
         "grid": null
       },
       {
@@ -134,9 +134,9 @@
         "grid": null
       },
       {
-        "name": "Facundo González",
-        "number": 16,
-        "pos": "D",
+        "name": "S. Eriksson",
+        "number": 1,
+        "pos": "G",
         "grid": null
       },
       {
@@ -152,9 +152,9 @@
         "grid": null
       },
       {
-        "name": "Aarón Martín",
-        "number": 3,
-        "pos": "D",
+        "name": "Iván Martín",
+        "number": 23,
+        "pos": "M",
         "grid": null
       },
       {
@@ -164,20 +164,8 @@
         "grid": null
       },
       {
-        "name": "André Almeida",
-        "number": 8,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "Íñigo Sainz-Maza",
         "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Vallecillo",
-        "number": 29,
         "pos": "M",
         "grid": null
       },

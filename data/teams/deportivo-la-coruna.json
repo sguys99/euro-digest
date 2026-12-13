@@ -10,9 +10,9 @@
     "#FFFFFF"
   ],
   "formation": {
-    "shape": "5-3-2",
+    "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-12-05T13:00:00.000Z"
+    "updated": "2026-12-13T15:15:00.000Z"
   },
   "topPlayers": [
     {
@@ -21,14 +21,14 @@
       "assists": 2
     },
     {
+      "name": "Nsongo Tonfack",
+      "goals": 3,
+      "assists": null
+    },
+    {
       "name": "Mario Soriano",
       "goals": 2,
       "assists": 2
-    },
-    {
-      "name": "Nsongo Tonfack",
-      "goals": 2,
-      "assists": null
     }
   ],
   "profile": {
@@ -46,12 +46,12 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "5-3-2",
-    "match": "hl-1336478413",
-    "kickoff": "2026-12-05T13:00:00.000Z",
+    "formation": "4-4-2",
+    "match": "hl-1336483519",
+    "kickoff": "2026-12-13T15:15:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "racing-santander",
+    "side": "home",
+    "opponent": "athletic",
     "startXI": [
       {
         "name": "Leo Román",
@@ -66,14 +66,14 @@
         "grid": "2:1"
       },
       {
-        "name": "J. Giménez",
-        "number": 20,
+        "name": "Miguel Loureiro",
+        "number": 15,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "Miguel Loureiro",
-        "number": 15,
+        "name": "J. Giménez",
+        "number": 20,
         "pos": "D",
         "grid": "2:3"
       },
@@ -84,14 +84,8 @@
         "grid": "2:4"
       },
       {
-        "name": "David Mella",
-        "number": 11,
-        "pos": "D",
-        "grid": "2:5"
-      },
-      {
-        "name": "L. Amatucci",
-        "number": 16,
+        "name": "Mario Soriano",
+        "number": 21,
         "pos": "M",
         "grid": "3:1"
       },
@@ -102,10 +96,16 @@
         "grid": "3:2"
       },
       {
-        "name": "Mario Soriano",
-        "number": 21,
+        "name": "L. Amatucci",
+        "number": 16,
         "pos": "M",
         "grid": "3:3"
+      },
+      {
+        "name": "David Mella",
+        "number": 11,
+        "pos": "M",
+        "grid": "3:4"
       },
       {
         "name": "P. Aubameyang",
@@ -122,21 +122,33 @@
     ],
     "substitutes": [
       {
-        "name": "Luismi Cruz",
-        "number": 19,
-        "pos": "F",
+        "name": "Jonathan Asp Jensen",
+        "number": 18,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "Z. Eddahchouri",
-        "number": 9,
-        "pos": "F",
+        "name": "Diego Villares",
+        "number": 8,
+        "pos": "M",
         "grid": null
       },
       {
         "name": "Angeliño",
         "number": 17,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Arnau Comas",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Z. Eddahchouri",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
@@ -152,9 +164,9 @@
         "grid": null
       },
       {
-        "name": "Jonathan Asp Jensen",
-        "number": 18,
-        "pos": "M",
+        "name": "Luismi Cruz",
+        "number": 19,
+        "pos": "F",
         "grid": null
       },
       {
@@ -179,18 +191,6 @@
         "name": "Adama Traoré",
         "number": 24,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Diego Villares",
-        "number": 8,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Arnau Comas",
-        "number": 3,
-        "pos": "D",
         "grid": null
       }
     ]

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-07T22:13:06.000Z",
-  "runId": "collect-prod-20261207T221300Z-d06c",
+  "generatedAt": "2026-12-13T22:12:51.904Z",
+  "runId": "collect-prod-20261213T221251Z-6f6f",
   "cards": [
     {
       "id": "c_b3214d4eb7",
@@ -23,12 +23,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/c6792jjx47w4o?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-07T17:31:57.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7842441/2026/12/07/manchester-city-innocent-premier-league-charges/",
-          "at": "2026-12-07T05:15:48.000Z",
           "tier": 2
         }
       ],
@@ -951,61 +945,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-12-07T22:13:00.391Z"
-    },
-    {
-      "id": "c_9b55d1e906",
-      "t": "Premier League Briefing: Who will challenge Arsenal? Will Man Utd protest work?",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "arsenal",
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7841864/2026/12/07/premier-league-briefing-arsenal-man-united-protest/",
-          "at": "2026-12-07T11:00:40.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-07T22:13:00.391Z"
-    },
-    {
-      "id": "c_2556b56ab9",
-      "t": "Pochettino's Man United powder keg underscores how different USMNT role he vacated is",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7842769/2026/12/07/mauricio-pochettino-manchester-united-protesters-usmnt-coach-search/",
-          "at": "2026-12-07T10:00:34.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-12-07T22:13:00.391Z"
     },

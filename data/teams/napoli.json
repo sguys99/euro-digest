@@ -14,21 +14,21 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-12-08T20:00:00.000Z"
+    "updated": "2026-12-13T19:45:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Kevin De Bruyne",
       "goals": 4,
-      "assists": 1
-    },
-    {
-      "name": "Rasmus Højlund",
-      "goals": 3,
-      "assists": null
+      "assists": 2
     },
     {
       "name": "Scott McTominay",
+      "goals": 4,
+      "assists": null
+    },
+    {
+      "name": "Rasmus Højlund",
       "goals": 3,
       "assists": null
     }
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1391980633",
-    "kickoff": "2026-12-08T20:00:00.000Z",
-    "comp": "UCL",
+    "match": "hl-1319249918",
+    "kickoff": "2026-12-13T19:45:00.000Z",
+    "comp": "SERIEA",
     "side": "home",
-    "opponent": "club-brugge",
+    "opponent": "milan",
     "startXI": [
       {
         "name": "V. Milinković-Savić",
@@ -62,20 +62,20 @@
         "grid": "1:1"
       },
       {
-        "name": "L. Spinazzola",
-        "number": 37,
+        "name": "M. Olivera",
+        "number": 17,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "B. Badiashile",
-        "number": 5,
+        "name": "S. Beukema",
+        "number": 31,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "S. Beukema",
-        "number": 31,
+        "name": "Amir Rrahmani",
+        "number": 13,
         "pos": "D",
         "grid": "2:3"
       },
@@ -116,22 +116,40 @@
         "grid": "4:2"
       },
       {
-        "name": "M. Politano",
-        "number": 21,
+        "name": "Giovane",
+        "number": 23,
         "pos": "F",
         "grid": "4:3"
       }
     ],
     "substitutes": [
       {
-        "name": "A. Zambo Anguissa",
-        "number": 99,
+        "name": "L. Spinazzola",
+        "number": 37,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Alisson Santos",
+        "number": 27,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "L. Lucca",
+        "number": 20,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "S. Lobotka",
+        "number": 68,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Amir Rrahmani",
-        "number": 13,
+        "name": "C. Favasuli",
+        "number": 2,
         "pos": "D",
         "grid": null
       },
@@ -142,15 +160,9 @@
         "grid": null
       },
       {
-        "name": "C. Favasuli",
-        "number": 2,
+        "name": "Luca Marianucci",
+        "number": 35,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "L. Lucca",
-        "number": 20,
-        "pos": "F",
         "grid": null
       },
       {
@@ -160,15 +172,27 @@
         "grid": null
       },
       {
-        "name": "M. Olivera",
-        "number": 17,
+        "name": "B. Badiashile",
+        "number": 5,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Politano",
+        "number": 21,
+        "pos": "F",
         "grid": null
       },
       {
         "name": "Claudio Pugliese",
         "number": 12,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "A. Zambo Anguissa",
+        "number": 99,
+        "pos": "M",
         "grid": null
       }
     ]

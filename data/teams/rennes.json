@@ -10,19 +10,19 @@
     "#000000"
   ],
   "formation": {
-    "shape": "5-3-2",
+    "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-12-06T16:15:00.000Z"
+    "updated": "2026-12-13T16:15:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Esteban Lepaul",
-      "goals": 11,
-      "assists": 1
+      "goals": 12,
+      "assists": 2
     },
     {
       "name": "Boulaye Dia",
-      "goals": 6,
+      "goals": 7,
       "assists": null
     },
     {
@@ -46,12 +46,12 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "5-3-2",
-    "match": "hl-1321464220",
-    "kickoff": "2026-11-29T16:15:00.000Z",
+    "formation": "4-3-3",
+    "match": "hl-1321478687",
+    "kickoff": "2026-12-13T16:15:00.000Z",
     "comp": "LIGUE1",
-    "side": "away",
-    "opponent": "toulouse",
+    "side": "home",
+    "opponent": "monaco",
     "startXI": [
       {
         "name": "Kilian Belazzoug",
@@ -66,32 +66,26 @@
         "grid": "2:1"
       },
       {
-        "name": "A. Rouault",
-        "number": 24,
+        "name": "Gonçalo Oliveira",
+        "number": 5,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "H. Do Marcolino",
-        "number": 65,
+        "name": "A. Rouault",
+        "number": 24,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "A. Ait Boudlal",
-        "number": 48,
+        "name": "P. Frankowski",
+        "number": 95,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "Q. Merlin",
-        "number": 26,
-        "pos": "D",
-        "grid": "2:5"
-      },
-      {
-        "name": "Mousa Tamari",
-        "number": 11,
+        "name": "A. Thomasson",
+        "number": 28,
         "pos": "M",
         "grid": "3:1"
       },
@@ -108,25 +102,25 @@
         "grid": "3:3"
       },
       {
-        "name": "E. Lepaul",
-        "number": 9,
+        "name": "B. Dia",
+        "number": 22,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "B. Dia",
-        "number": 22,
+        "name": "E. Lepaul",
+        "number": 9,
         "pos": "F",
         "grid": "4:2"
+      },
+      {
+        "name": "Eliezer Mayenda",
+        "number": 12,
+        "pos": "F",
+        "grid": "4:3"
       }
     ],
     "substitutes": [
-      {
-        "name": "I. Soumaré",
-        "number": 90,
-        "pos": "F",
-        "grid": null
-      },
       {
         "name": "L. Blas",
         "number": 10,
@@ -134,14 +128,20 @@
         "grid": null
       },
       {
-        "name": "P. Frankowski",
-        "number": 95,
-        "pos": "M",
+        "name": "B. Reynolds",
+        "number": 14,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "Elias Legendre Quiñonez",
-        "number": 35,
+        "name": "I. Soumaré",
+        "number": 90,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Mousa Tamari",
+        "number": 11,
         "pos": "F",
         "grid": null
       },
@@ -152,27 +152,27 @@
         "grid": null
       },
       {
-        "name": "Eliezer Mayenda",
-        "number": 12,
+        "name": "Elias Legendre Quiñonez",
+        "number": 35,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "C. Cresswell",
+        "number": 4,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "D. Cissé",
+        "number": 6,
+        "pos": "M",
         "grid": null
       },
       {
         "name": "A. Nordin",
         "number": 70,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Gonçalo Oliveira",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "B. Reynolds",
-        "number": 14,
-        "pos": "D",
         "grid": null
       }
     ]

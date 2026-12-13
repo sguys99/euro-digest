@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-12-05T14:30:00.000Z"
+    "updated": "2026-12-13T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -26,9 +26,9 @@
       "assists": 3
     },
     {
-      "name": "Sheraldo Becker",
-      "goals": 2,
-      "assists": 4
+      "name": "Ransford Königsdörffer",
+      "goals": 3,
+      "assists": null
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-5-2",
-    "match": "hl-1340524918",
-    "kickoff": "2026-11-28T14:30:00.000Z",
+    "match": "hl-1340540236",
+    "kickoff": "2026-12-13T14:30:00.000Z",
     "comp": "BUNDESLIGA",
     "side": "home",
-    "opponent": "union-berlin",
+    "opponent": "freiburg",
     "startXI": [
       {
         "name": "R. Zentner",
@@ -62,8 +62,8 @@
         "grid": "1:1"
       },
       {
-        "name": "K. Potulski",
-        "number": 48,
+        "name": "S. Posch",
+        "number": 4,
         "pos": "D",
         "grid": "2:1"
       },
@@ -74,14 +74,14 @@
         "grid": "2:2"
       },
       {
-        "name": "S. Posch",
-        "number": 4,
+        "name": "D. da Costa",
+        "number": 21,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "S. Widmer",
-        "number": 30,
+        "name": "A. Caci",
+        "number": 19,
         "pos": "M",
         "grid": "3:1"
       },
@@ -104,35 +104,41 @@
         "grid": "3:4"
       },
       {
-        "name": "A. Caci",
-        "number": 19,
+        "name": "S. Widmer",
+        "number": 30,
         "pos": "M",
         "grid": "3:5"
       },
       {
-        "name": "R. Königsdörffer",
-        "number": 11,
+        "name": "P. Tietz",
+        "number": 9,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "S. Becker",
-        "number": 23,
+        "name": "R. Königsdörffer",
+        "number": 11,
         "pos": "F",
         "grid": "4:2"
       }
     ],
     "substitutes": [
       {
-        "name": "P. Tietz",
-        "number": 9,
+        "name": "S. Bell",
+        "number": 16,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "B. Hollerbach",
+        "number": 17,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "A. Schwolow",
-        "number": 1,
-        "pos": "G",
+        "name": "P. Mwene",
+        "number": 2,
+        "pos": "D",
         "grid": null
       },
       {
@@ -142,15 +148,15 @@
         "grid": null
       },
       {
-        "name": "R. Nakuzola",
-        "number": 47,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "L. Maloney",
         "number": 15,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Schwolow",
+        "number": 1,
+        "pos": "G",
         "grid": null
       },
       {
@@ -161,21 +167,15 @@
         "korean": "lee-jae-sung"
       },
       {
-        "name": "S. Kawasaki",
-        "number": 24,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "B. Hollerbach",
-        "number": 17,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "D. da Costa",
-        "number": 21,
+        "name": "D. Kohr",
+        "number": 31,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "S. Becker",
+        "number": 23,
+        "pos": "F",
         "grid": null
       }
     ]

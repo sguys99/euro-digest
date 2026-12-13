@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-05T15:00:00.000Z"
+    "updated": "2026-12-13T14:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -28,7 +28,7 @@
     {
       "name": "Justin Kluivert",
       "goals": 3,
-      "assists": 2
+      "assists": 3
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325431582",
-    "kickoff": "2026-12-05T15:00:00.000Z",
+    "match": "hl-1325439241",
+    "kickoff": "2026-12-13T14:00:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "hull-city",
+    "side": "away",
+    "opponent": "arsenal",
     "startXI": [
       {
         "name": "Đ. Petrović",
@@ -122,36 +122,6 @@
     ],
     "substitutes": [
       {
-        "name": "R. Christie",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Adli",
-        "number": 21,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Á. Rodríguez",
-        "number": 30,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "E. Kroupi",
-        "number": 22,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "M. Di Gregorio",
-        "number": 20,
-        "pos": "G",
-        "grid": null
-      },
-      {
         "name": "J. Soler",
         "number": 6,
         "pos": "D",
@@ -173,6 +143,36 @@
         "name": "D. Brooks",
         "number": 7,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "R. Christie",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "B. Doak",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Adli",
+        "number": 21,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "M. Di Gregorio",
+        "number": 20,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "E. Kroupi",
+        "number": 22,
+        "pos": "F",
         "grid": null
       }
     ]

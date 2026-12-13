@@ -1,0 +1,1324 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-13T22:12:57.380Z",
+  "runId": "collect-prod-20261213T221251Z-6f6f",
+  "cards": [
+    {
+      "id": "c_bd04beb98a",
+      "t": "Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal",
+        "bournemouth"
+      ],
+      "players": [],
+      "imp": 5,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T15:56:27.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cm2d982gd0k0o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T16:46:05.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cr20vd275wd8o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T16:44:36.000Z",
+          "tier": 2
+        },
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7859050/2026/12/13/arsenal-bournemouth-result-analysis-odegaard-adams-penalties/",
+          "at": "2026-12-13T15:53:17.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_afabc76502",
+      "t": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T21:37:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_ac81258577",
+      "t": "Arsenal thrash Bournemouth to extend lead at top of table",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal",
+        "bournemouth"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T21:29:13.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_37f2497a93",
+      "t": "이강인, 자신 버린 발렌시아 앞 무력시위! '자책골 유도+골대 강타'...준수한 평가 속 \"공 소유권 17차례 잃어\" 아쉬움도",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700614",
+          "at": "2026-12-13T21:25:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_79eb83e58f",
+      "t": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "crystal-palace",
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T21:01:31.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_8349130eb0",
+      "t": "Burnham rejects claims his Man City dealings look 'dodgy'",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T21:00:24.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_0c70e1a7fe",
+      "t": "Bayern want Spurs winger Moore - Monday's gossip",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "bayern-munchen",
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T20:40:15.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_be1ee25fc0",
+      "t": "“이강인은 내 아들”이라던 아기레, 재회 후 애정 어린 돌직구 “시메오네 밑에서 많이 배울 것…머리만 손보면 된다, 미용사들은 감옥에 가야 해”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700608",
+          "at": "2026-12-13T20:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_58b7396b17",
+      "t": "Olsson scores four in 16 minutes as Liverpool beat Birmingham",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cqglr79yz5dlo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T19:59:55.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_d0f5bc4063",
+      "t": "Title feels like a formality for Arsenal side yet to hit top gear",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T18:24:49.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_2ad2e4cefa",
+      "t": "Le Tissier scores at both ends as Man Utd held by Brighton",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "brighton"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T18:04:34.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_1a334d8680",
+      "t": "Palace hold defending champions Man City in entertaining draw",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cwnv4l3d146ro?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T18:03:08.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_c45db00aa1",
+      "t": "골대 강타에 자책골 유도까지 했는데…이강인, 아쉬움 삼켰다 “우리가 잘못한 부분을 개선하고 잘했던 부분도 더욱 발전시켜야 한다”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700607",
+          "at": "2026-12-13T16:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_83a741ad90",
+      "t": "[라리가 REVIEW] ‘ATM 레전드’ 그리즈만 앞에서 존재감 뽐낸 이강인…친정팀 발렌시아 상대 골대 강타→자책골 유도에도 2-2 무승부, 리그 3G째 승리 불발",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid",
+        "valencia"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700605",
+          "at": "2026-12-13T15:00:00.000Z",
+          "tier": 3
+        },
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700601",
+          "at": "2026-12-13T13:56:17.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_ca61d786cf",
+      "t": "15경기 만에 ‘풀타임’ 활약했다… 韓 에이스 이강인, 자책골 유도하며 선제골 기여→ 아틀레티코는 4경기째 무승",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314867",
+          "at": "2026-12-13T14:56:50.000Z",
+          "tier": 3
+        },
+        {
+          "n": "풋볼리스트",
+          "u": "http://www.footballist.co.kr/news/articleView.html?idxno=217943",
+          "at": "2026-12-13T14:57:46.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_60857806fc",
+      "t": "국가대표팀 제자 김민재 있었는데…클린스만 쓴소리 “뮌헨다운 수비 아니었다, 새로운 센터백 영입할 수도”",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700599",
+          "at": "2026-12-13T13:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_fd93b01c30",
+      "t": "[라리가 LINE UP] 이강인 어깨가 무겁다…바에나-알바레스 부상 이탈 속 친정팀 발렌시아전 선발 출격→로메로는 부상 복귀",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "valencia"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700598",
+          "at": "2026-12-13T11:56:18.000Z",
+          "tier": 3
+        },
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314865",
+          "at": "2026-12-13T12:17:39.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_b0cbb2985e",
+      "t": "Bundesliga",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/iplayer/episode/l005953j?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T21:50:21.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_40977dc030",
+      "t": "Tensione tra le panchine di Napoli e Milan: espulso Magnanelli, l'assistente di Allegri",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli",
+        "milan"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/tensione-panchine-napoli-milan-espulso-magnanelli-assistente-allegri-500693",
+          "at": "2026-12-13T21:45:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_f71a9cf5d4",
+      "t": "Jackson hits hat-trick as Aston Villa demolish Coventry",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "aston-villa",
+        "coventry-city"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T21:28:12.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_1ef342b130",
+      "t": "Brighton end winless run with victory against Everton",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "brighton",
+        "everton"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T21:28:04.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c699e5lv0z75o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T16:56:22.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c8y5x12y4nq0o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T16:53:16.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_d37d3dea9c",
+      "t": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "sunderland",
+        "nottingham-forest"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T21:27:54.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/ck30gr2ll18go?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T17:16:41.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/crly59p4dvdyo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T17:13:38.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_d97921f1d7",
+      "t": "Napoli, doppio cambio per Allegri: Gilmour lascia il campo per problemi intestinali",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli",
+        "milan"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-cambio-allegri-gilmour-lascia-campo-problemi-intestinali-500692",
+          "at": "2026-12-13T21:16:24.000Z",
+          "tier": 2
+        },
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-milan-infortunio-beukema-allegri-costretto-cambio-500687",
+          "at": "2026-12-13T20:00:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_7283b97af7",
+      "t": "Napoli-Milan, De Bruyne esce per infortunio: proteste contro arbitro e quarto ufficiale",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli",
+        "milan"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-milan-de-bruyne-esce-infortunio-proteste-arbitro-500691",
+          "at": "2026-12-13T21:10:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_2beae314f5",
+      "t": "Napoli-Milan, botta e risposta in sei minuti: McTominay replica a Pulisic",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli",
+        "milan"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-milan-botta-risposta-minuti-mctominay-replica-pulisic-500690",
+          "at": "2026-12-13T21:00:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_8d7a7a3050",
+      "t": "Gago scores twice as West Ham win against Aston Villa",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "aston-villa"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/ckz74zqeze8qo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T19:56:35.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_40e9de39aa",
+      "t": "Napoli, De Laurentiis sul tema stadio: \"O compro il Maradona oppure c'è un altro progetto\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-de-laurentiis-stadio-dichiarazioni-500688",
+          "at": "2026-12-13T19:46:46.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_1a1709efcb",
+      "t": "Villa thrashing can't define Coventry - Lampard",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "coventry-city"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c9x2e310l2pno?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T19:44:02.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c9x2e310nmdvo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T19:42:34.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_02a275ffe6",
+      "t": "Napoli, Allegri: \"De Bruyne? Il futuro lo deciderà lui, insieme alla società\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-milan-manna-dichiarazioni-13-dicembre-2026-500679",
+          "at": "2026-12-13T19:30:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_170a1fb65b",
+      "t": "‘韓 에이스’ 이강인을 공짜로 내보낸 게 얼마나 큰 실수였나…페란 토레스보다 높은 평가 받았는데 “이강인의 이별만큼 이해할 수 없는 이별은 없었다”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in",
+        "ferran-torres"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700602",
+          "at": "2026-12-13T14:15:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_ef02ba7b77",
+      "t": "대한민국 국가대표 풀백 대신 선택한 선수가 평점 3점이라니…아우크스부르크 전반 4실점 참사, 외신은 “설영우가 더욱 안정적이었다”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "augsburg"
+      ],
+      "players": [
+        "seol-young-woo"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700595",
+          "at": "2026-12-13T11:30:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_5a12ec304b",
+      "t": "한국 박살 내고 16강 가더니…이강인과 또 적으로 만나는 아기레 “축구 인생에서 아버지 같은 존재”→“LEE를 정말 아낀다”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700593",
+          "at": "2026-12-13T11:10:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_7c278679e3",
+      "t": "How fans versus owners battle gives Pochettino opportunity at Man Utd",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T07:39:01.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_f329f0bcd0",
+      "t": "‘다시 잉글랜드로 돌아갈래’ 한 때는 바르셀로나만 보더니, 이젠 아스널 선호한다! ‘이강인 동료’ 훌리안 알바레스 ”아스널과 협상 열린 태도“",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "barcelona",
+        "arsenal"
+      ],
+      "players": [
+        "lee-kang-in",
+        "julian-alvarez"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700580",
+          "at": "2026-12-13T04:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_b8de7e6a02",
+      "t": "Should Liverpool be concerned about a lack of goals at home?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cmzx9eq01kv4o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-13T00:08:02.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_4358138ce1",
+      "t": "MacPhee proves key as Chelsea enjoy set-piece success - analysis",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "chelsea"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cqp9delrkm3po?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-12T23:30:45.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_a784fa2d27",
+      "t": "Crystal Palace 2 Man Utd 1 - Was this United's worst result this season? Did clash of heads impact Heaven?",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "crystal-palace",
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7858873/2026/12/13/man-united-pochettino-palace-premier-league-heaven-head-clash-maguire/",
+          "at": "2026-12-13T21:02:14.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_34b911cf8d",
+      "t": "Lazio, Lotito: \"Ha ancora senso parlare di quota salvezza. Contento dello stadio pieno\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "lazio"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/lazio-roma-lotito-dichiarazioni-500689",
+          "at": "2026-12-13T20:19:19.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_9364a3925f",
+      "t": "Daffara eroe del Parma: decisivo sul rigore parato a Mastantuono",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "parma"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/daffara-parma-decisivo-serie-a-500686",
+          "at": "2026-12-13T19:45:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_45ac439e99",
+      "t": "L'appello di Ranieri: \"Ci sono troppi stranieri. I ragazzi meritano uno sbocco migliore\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/ranieri-italia-mondiale-u17-proposta-500685",
+          "at": "2026-12-13T19:20:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_d00472d501",
+      "t": "친정팀에 비수 꽂는 자책골 유도… 韓 에이스 이강인, 날카로운 킥으로 골대 강타·선제골 기점 활약→ 경기는 2-2 균형(전반 종료)",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314866",
+          "at": "2026-12-13T13:51:23.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_15bfd6f519",
+      "t": "'韓 국가대표' 황희찬 향한 기다림 헛되지 않았다…280일 만에 득점포 가동→감독도 반색 “공격수들에게 자신감이 있다면 나오는 골”",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700591",
+          "at": "2026-12-13T10:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_3711a07509",
+      "t": "[오피셜] 이강인에게 너무 가혹하다! 바에나 쓰러진 지 얼마나 됐다고 알바레스까지 부상 이탈…구단 공식 발표 “발에 입은 외상으로 팀 훈련 불참”",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700590",
+          "at": "2026-12-13T09:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_f5c8d91359",
+      "t": "공격진 줄부상 아틀레티코 구할 마지막 카드 이강인, 이제는 증명할 시간...현지 언론 냉혹 평가 “그리즈만 7번달고 기대만큼 활약 못해”",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700583",
+          "at": "2026-12-13T06:10:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    },
+    {
+      "id": "c_24fc7f226d",
+      "t": "이강인 첫 시즌 우승 완전히 물 건너갔나...'ATM와 승점 14점 차' 바르셀로나 사령탑 \"정말 잘하고 있지만, 아직 결정된 것 없다\" 방심도 안 한다",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid",
+        "barcelona"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700574",
+          "at": "2026-12-13T00:47:09.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-13T22:12:51.794Z"
+    }
+  ]
+}

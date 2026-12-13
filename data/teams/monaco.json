@@ -10,25 +10,25 @@
     "#FFFFFF"
   ],
   "formation": {
-    "shape": "4-2-3-1",
+    "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-05T19:45:00.000Z"
+    "updated": "2026-12-13T16:15:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Matthis Abline",
       "goals": 4,
-      "assists": 1
+      "assists": 2
+    },
+    {
+      "name": "Folarin Balogun",
+      "goals": 4,
+      "assists": null
     },
     {
       "name": "Paris Brunner",
       "goals": 4,
       "assists": null
-    },
-    {
-      "name": "Edan Diop",
-      "goals": 3,
-      "assists": 1
     }
   ],
   "profile": {
@@ -46,12 +46,12 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "4-2-3-1",
-    "match": "hl-1321453157",
-    "kickoff": "2026-11-21T19:45:00.000Z",
+    "formation": "3-4-2-1",
+    "match": "hl-1321478687",
+    "kickoff": "2026-12-13T16:15:00.000Z",
     "comp": "LIGUE1",
-    "side": "home",
-    "opponent": "auxerre",
+    "side": "away",
+    "opponent": "rennes",
     "startXI": [
       {
         "name": "L. Hrádecký",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "Flávio Nazinho",
-        "number": 20,
+        "name": "C. Mawissa Elebi",
+        "number": 13,
         "pos": "D",
         "grid": "2:1"
       },
@@ -78,65 +78,59 @@
         "grid": "2:3"
       },
       {
-        "name": "Vanderson",
-        "number": 2,
-        "pos": "D",
-        "grid": "2:4"
+        "name": "L. Camara",
+        "number": 8,
+        "pos": "M",
+        "grid": "3:1"
+      },
+      {
+        "name": "E. Diop",
+        "number": 37,
+        "pos": "M",
+        "grid": "3:2"
       },
       {
         "name": "D. Zakaria",
         "number": 6,
         "pos": "M",
-        "grid": "3:1"
+        "grid": "3:3"
       },
       {
-        "name": "L. Camara",
-        "number": 8,
+        "name": "J. Teze",
+        "number": 4,
         "pos": "M",
-        "grid": "3:2"
+        "grid": "3:4"
       },
       {
         "name": "M. Abline",
         "number": 11,
-        "pos": "F",
+        "pos": "M",
         "grid": "4:1"
       },
       {
         "name": "T. Minamino",
         "number": 18,
-        "pos": "F",
+        "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "J. Teze",
-        "number": 4,
-        "pos": "D",
-        "grid": "4:3"
-      },
-      {
-        "name": "Paris Josua  Brunner",
-        "number": 29,
+        "name": "F. Balogun",
+        "number": 9,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "F. Balogun",
-        "number": 9,
+        "name": "Ilies Belmokhtar",
+        "number": 48,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Ilies Belmokhtar",
-        "number": 48,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Pape Cabral",
-        "number": 19,
-        "pos": "M",
+        "name": "M. Biereth",
+        "number": 14,
+        "pos": "F",
         "grid": null
       },
       {
@@ -152,27 +146,33 @@
         "grid": null
       },
       {
-        "name": "E. Diop",
-        "number": 37,
+        "name": "Ansu Fati",
+        "number": 31,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Melvin Gomes Da Veiga",
+        "number": 52,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "S. Idumbo-Muzambo",
+        "number": 17,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Flávio Nazinho",
+        "number": 20,
+        "pos": "D",
         "grid": null
       },
       {
         "name": "P. Köhn",
         "number": 16,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "M. Salisu",
-        "number": 22,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "I. Touré",
-        "number": 49,
-        "pos": "M",
         "grid": null
       }
     ]

@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-12-06T17:30:00.000Z"
+    "updated": "2026-12-13T17:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1336458840",
-    "kickoff": "2026-11-22T20:00:00.000Z",
+    "match": "hl-1336488625",
+    "kickoff": "2026-12-13T17:30:00.000Z",
     "comp": "LALIGA",
-    "side": "home",
-    "opponent": "atletico-madrid",
+    "side": "away",
+    "opponent": "real-sociedad",
     "startXI": [
       {
         "name": "David Soria",
@@ -61,71 +61,71 @@
         "grid": "2:1"
       },
       {
-        "name": "J. Valou",
-        "number": 26,
+        "name": "Z. Romero",
+        "number": 24,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "Z. Romero",
-        "number": 24,
+        "name": "N. Gudelj",
+        "number": 8,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "D. Dakonam",
-        "number": 2,
+        "name": "Andrés García",
+        "number": 21,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "Ramón Terrats",
-        "number": 11,
+        "name": "Iván Azón",
+        "number": 20,
         "pos": "M",
         "grid": "3:1"
+      },
+      {
+        "name": "Mario Martín",
+        "number": 6,
+        "pos": "M",
+        "grid": "3:2"
       },
       {
         "name": "Francho Serrano",
         "number": 16,
         "pos": "M",
-        "grid": "3:2"
-      },
-      {
-        "name": "O. Mangala",
-        "number": 23,
-        "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "Andrés García",
-        "number": 21,
+        "name": "Ramón Terrats",
+        "number": 11,
         "pos": "M",
         "grid": "3:4"
       },
       {
-        "name": "E. Ünal",
-        "number": 19,
+        "name": "M. Satriano",
+        "number": 10,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "Iván Azón",
-        "number": 20,
+        "name": "E. Ünal",
+        "number": 19,
         "pos": "F",
         "grid": "4:2"
       }
     ],
     "substitutes": [
       {
-        "name": "S. Sazonov",
-        "number": 4,
+        "name": "J. Valou",
+        "number": 26,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "M. Satriano",
-        "number": 10,
-        "pos": "F",
+        "name": "S. Sazonov",
+        "number": 4,
+        "pos": "D",
         "grid": null
       },
       {
@@ -141,21 +141,9 @@
         "grid": null
       },
       {
-        "name": "Mario Martín",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "J. Letáček",
         "number": 1,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Kiko Femenía",
-        "number": 17,
-        "pos": "D",
         "grid": null
       },
       {
@@ -173,18 +161,6 @@
       {
         "name": "A. Abqar",
         "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Mady Macalou Soumano",
-        "number": 39,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Bafode Gassama Gassama",
-        "number": 40,
         "pos": "D",
         "grid": null
       }

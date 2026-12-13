@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-06T19:45:00.000Z"
+    "updated": "2026-12-13T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -21,14 +21,14 @@
       "assists": 6
     },
     {
+      "name": "Christian Pulisic",
+      "goals": 6,
+      "assists": 1
+    },
+    {
       "name": "Alphadjo Cisse",
       "goals": 6,
       "assists": null
-    },
-    {
-      "name": "Christian Pulisic",
-      "goals": 5,
-      "assists": 1
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1319235451",
-    "kickoff": "2026-12-06T19:45:00.000Z",
+    "match": "hl-1319249918",
+    "kickoff": "2026-12-13T19:45:00.000Z",
     "comp": "SERIEA",
-    "side": "home",
-    "opponent": "parma",
+    "side": "away",
+    "opponent": "napoli",
     "startXI": [
       {
         "name": "M. Maignan",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "S. Bocoum",
-        "number": 13,
+        "name": "S. Pavlović",
+        "number": 31,
         "pos": "D",
         "grid": "2:1"
       },
@@ -72,14 +72,14 @@
         "grid": "2:2"
       },
       {
-        "name": "F. Tomori",
-        "number": 23,
+        "name": "Mario Gila",
+        "number": 34,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "D. Bartesaghi",
-        "number": 33,
+        "name": "Diego Moreira",
+        "number": 22,
         "pos": "M",
         "grid": "3:1"
       },
@@ -96,8 +96,8 @@
         "grid": "3:3"
       },
       {
-        "name": "Diego Moreira",
-        "number": 22,
+        "name": "F. Tomori",
+        "number": 23,
         "pos": "M",
         "grid": "3:4"
       },
@@ -108,8 +108,8 @@
         "grid": "4:1"
       },
       {
-        "name": "A. Rabiot",
-        "number": 12,
+        "name": "O. Hutchinson",
+        "number": 20,
         "pos": "M",
         "grid": "4:2"
       },
@@ -122,8 +122,50 @@
     ],
     "substitutes": [
       {
-        "name": "L. Torriani",
-        "number": 96,
+        "name": "F. Camarda",
+        "number": 73,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "V. Vladimirov",
+        "number": 35,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Cissè",
+        "number": 70,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "C. Comotto",
+        "number": 28,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "S. Bocoum",
+        "number": 13,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Jashari",
+        "number": 30,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "L. Ossola",
+        "number": 40,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Pittarella",
+        "number": 37,
         "pos": "G",
         "grid": null
       },
@@ -134,57 +176,15 @@
         "grid": null
       },
       {
-        "name": "M. Pittarella",
-        "number": 37,
+        "name": "L. Torriani",
+        "number": 96,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "S. Pavlović",
-        "number": 31,
+        "name": "D. Bartesaghi",
+        "number": 33,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "L. Ossola",
-        "number": 40,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Jashari",
-        "number": 30,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "O. Hutchinson",
-        "number": 20,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "P. Estupiñán",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "C. Comotto",
-        "number": 28,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Cissè",
-        "number": 70,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "F. Camarda",
-        "number": 73,
-        "pos": "F",
         "grid": null
       }
     ]

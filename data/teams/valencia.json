@@ -12,21 +12,21 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-12-06T17:30:00.000Z"
+    "updated": "2026-12-13T13:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Arnaut Danjuma",
-      "goals": 2,
+      "goals": 3,
       "assists": 1
     },
     {
-      "name": "Pepelu",
-      "goals": 2,
+      "name": "Umar Sadiq",
+      "goals": 3,
       "assists": null
     },
     {
-      "name": "Umar Sadiq",
+      "name": "Pepelu",
       "goals": 2,
       "assists": null
     }
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1336476711",
-    "kickoff": "2026-12-06T17:30:00.000Z",
+    "match": "hl-1336481817",
+    "kickoff": "2026-12-13T13:00:00.000Z",
     "comp": "LALIGA",
     "side": "away",
-    "opponent": "getafe",
+    "opponent": "atletico-madrid",
     "startXI": [
       {
         "name": "S. Dimitrievski",
@@ -90,20 +90,20 @@
         "grid": "3:1"
       },
       {
-        "name": "Pepelu",
-        "number": 18,
+        "name": "F. Ugrinic",
+        "number": 23,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "F. Ugrinic",
-        "number": 23,
+        "name": "G. Rodríguez",
+        "number": 2,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "Pablo Maffeo",
-        "number": 24,
+        "name": "Luis Rioja",
+        "number": 11,
         "pos": "M",
         "grid": "3:4"
       },
@@ -122,21 +122,15 @@
     ],
     "substitutes": [
       {
-        "name": "H. Elliott",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Aimar Blázquez",
-        "number": 37,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "J. de Haas",
         "number": 12,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "K. van Oevelen",
+        "number": 25,
+        "pos": "G",
         "grid": null
       },
       {
@@ -152,8 +146,20 @@
         "grid": null
       },
       {
+        "name": "H. Elliott",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "D. Foulquier",
         "number": 20,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Pablo Maffeo",
+        "number": 24,
         "pos": "D",
         "grid": null
       },
@@ -170,27 +176,21 @@
         "grid": null
       },
       {
+        "name": "Pepelu",
+        "number": 18,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "Dani Raba",
         "number": 19,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Luis Rioja",
-        "number": 11,
+        "name": "Aimar Blázquez",
+        "number": 37,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "R. Sato",
-        "number": 39,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "K. van Oevelen",
-        "number": 25,
-        "pos": "G",
         "grid": null
       }
     ]

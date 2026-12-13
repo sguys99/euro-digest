@@ -12,9 +12,14 @@
   "formation": {
     "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-12-05T14:30:00.000Z"
+    "updated": "2026-12-13T16:30:00.000Z"
   },
   "topPlayers": [
+    {
+      "name": "Adam Hložek",
+      "goals": 4,
+      "assists": 1
+    },
     {
       "name": "Adam Daghim",
       "goals": 3,
@@ -24,11 +29,6 @@
       "name": "Bambase Conte",
       "goals": 2,
       "assists": 2
-    },
-    {
-      "name": "Adam Hložek",
-      "goals": 2,
-      "assists": 1
     }
   ],
   "profile": {
