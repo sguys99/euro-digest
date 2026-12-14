@@ -2,7 +2,7 @@
   "comp": "BUNDESLIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-13T22:16:10.600Z",
+  "updatedAt": "2026-12-14T22:14:50.385Z",
   "standings": [
     {
       "pos": 1,
@@ -26,7 +26,7 @@
     },
     {
       "pos": 2,
-      "prevPos": 3,
+      "prevPos": 2,
       "team": "leverkusen",
       "played": 13,
       "w": 9,
@@ -46,7 +46,7 @@
     },
     {
       "pos": 3,
-      "prevPos": 4,
+      "prevPos": 3,
       "team": "freiburg",
       "played": 13,
       "w": 8,
@@ -66,7 +66,7 @@
     },
     {
       "pos": 4,
-      "prevPos": 2,
+      "prevPos": 4,
       "team": "bayern-munchen",
       "played": 13,
       "w": 7,
@@ -246,7 +246,7 @@
     },
     {
       "pos": 13,
-      "prevPos": 15,
+      "prevPos": 13,
       "team": "hoffenheim",
       "played": 13,
       "w": 5,
@@ -266,7 +266,7 @@
     },
     {
       "pos": 14,
-      "prevPos": 13,
+      "prevPos": 14,
       "team": "hamburg",
       "played": 13,
       "w": 5,
@@ -286,7 +286,7 @@
     },
     {
       "pos": 15,
-      "prevPos": 14,
+      "prevPos": 15,
       "team": "paderborn",
       "played": 13,
       "w": 3,

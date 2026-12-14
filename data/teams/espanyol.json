@@ -12,13 +12,13 @@
   "formation": {
     "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-12-04T20:00:00.000Z"
+    "updated": "2026-12-14T20:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Roberto Fernández",
       "goals": 8,
-      "assists": null
+      "assists": 1
     }
   ],
   "profile": {
@@ -37,11 +37,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-5-2",
-    "match": "hl-1336473307",
-    "kickoff": "2026-12-04T20:00:00.000Z",
+    "match": "hl-1336485221",
+    "kickoff": "2026-12-14T20:00:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "alaves",
+    "side": "home",
+    "opponent": "celta-vigo",
     "startXI": [
       {
         "name": "Ángel Fortuño",
@@ -50,38 +50,38 @@
         "grid": "1:1"
       },
       {
+        "name": "Q. Hartman",
+        "number": 3,
+        "pos": "D",
+        "grid": "2:1"
+      },
+      {
         "name": "V. Drkušić",
         "number": 16,
         "pos": "D",
-        "grid": "2:1"
+        "grid": "2:2"
       },
       {
         "name": "C. Riedel",
         "number": 5,
         "pos": "D",
-        "grid": "2:2"
-      },
-      {
-        "name": "O. El Hilali",
-        "number": 23,
-        "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "T. Dolan",
-        "number": 24,
+        "name": "Roger Hinojo",
+        "number": 21,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Edu Expósito",
-        "number": 8,
+        "name": "Bryan Zaragoza",
+        "number": 15,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Gabriel Moscardo",
-        "number": 20,
+        "name": "Edu Expósito",
+        "number": 8,
         "pos": "M",
         "grid": "3:3"
       },
@@ -98,14 +98,14 @@
         "grid": "3:5"
       },
       {
-        "name": "Roberto Fernández",
-        "number": 9,
+        "name": "Marcos Fernández",
+        "number": 18,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "Pere Milla",
-        "number": 11,
+        "name": "Roberto Fernández",
+        "number": 9,
         "pos": "F",
         "grid": "4:2"
       }
@@ -118,32 +118,8 @@
         "grid": null
       },
       {
-        "name": "M. Dmitrović",
-        "number": 13,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Q. Hartman",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Unai Núñez",
-        "number": 14,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Gorosabel",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Pol Lozano",
-        "number": 10,
+        "name": "Rafel Bauzà",
+        "number": 26,
         "pos": "M",
         "grid": null
       },
@@ -154,15 +130,27 @@
         "grid": null
       },
       {
-        "name": "Rafel Bauzà",
-        "number": 26,
+        "name": "M. Dmitrović",
+        "number": 13,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "T. Dolan",
+        "number": 24,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Urko González",
+        "number": 4,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Javi Puado",
-        "number": 7,
-        "pos": "F",
+        "name": "Gorosabel",
+        "number": 2,
+        "pos": "D",
         "grid": null
       },
       {
@@ -172,14 +160,26 @@
         "grid": null
       },
       {
-        "name": "Marcos Fernández",
-        "number": 18,
-        "pos": "F",
+        "name": "Pol Lozano",
+        "number": 10,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "Bryan Zaragoza",
-        "number": 15,
+        "name": "Pere Milla",
+        "number": 11,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Unai Núñez",
+        "number": 14,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Javi Puado",
+        "number": 7,
         "pos": "F",
         "grid": null
       }

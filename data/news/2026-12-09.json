@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-08T22:12:37.242Z",
-  "runId": "collect-prod-20261208T221231Z-1525",
+  "generatedAt": "2026-12-14T22:12:19.980Z",
+  "runId": "collect-prod-20261214T221219Z-9811",
   "cards": [
     {
       "id": "c_eb6a7b7cb1",
@@ -543,12 +543,6 @@
           "u": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-08T18:38:32.000Z",
           "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7847294/2026/12/08/nycfc-robbie-keane-coach-contract-talks-mls/",
-          "at": "2026-12-08T13:58:35.000Z",
-          "tier": 2
         }
       ],
       "lang": "en",
@@ -868,60 +862,6 @@
       "created": "2026-12-08T22:12:31.407Z"
     },
     {
-      "id": "c_407bc507c1",
-      "t": "Barcelona 2 Manchester City 1 - Can anyone keep up with Raphinha? How were Maresca's side frustrated?",
-      "s": [],
-      "cat": "result",
-      "comp": [],
-      "teams": [
-        "barcelona",
-        "manchester-city"
-      ],
-      "players": [
-        "raphinha"
-      ],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7837437/2026/12/08/barcelona-2-manchester-city-1-raphinha-haaland/",
-          "at": "2026-12-08T21:58:28.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-08T22:12:31.407Z"
-    },
-    {
-      "id": "c_0d824d58f6",
-      "t": "Man United 1 RB Leipzig 1 - Mount and Zirkzee shine, but how did Leipzig only score once?",
-      "s": [],
-      "cat": "result",
-      "comp": [],
-      "teams": [
-        "manchester-united",
-        "rb-leipzig"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7837458/2026/12/08/man-united-champions-league-result-analysis-leipzig-mount/",
-          "at": "2026-12-08T21:58:05.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-08T22:12:31.407Z"
-    },
-    {
       "id": "c_a346527897",
       "t": "Clamoroso all'Allianz Arena: risultato incredibile",
       "s": [],
@@ -976,33 +916,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-12-08T22:12:31.407Z"
-    },
-    {
-      "id": "c_8faac00471",
-      "t": "David Ornstein's The Athletic FC Q&A: Will Man Utd protests affect Glazers? Are clubs circling City players?",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7847622/2026/12/08/david-ornstein-transfer-news-premier-league/",
-          "at": "2026-12-08T21:03:29.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-12-08T22:12:31.407Z"
     },
@@ -1101,12 +1014,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/c6rrgpldlqk9o?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-08T07:22:25.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7846900/2026/12/08/lionel-messi-soccer-future-father-mls/",
-          "at": "2026-12-08T08:53:51.000Z",
           "tier": 2
         }
       ],
@@ -1247,33 +1154,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-12-08T22:12:31.407Z"
-    },
-    {
-      "id": "c_8d75046eb6",
-      "t": "Arsenal finances: New contracts, redundancies and Kroenkes loan explained",
-      "s": [],
-      "cat": "transfer",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "arsenal"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7844772/2026/12/08/arsenal-finances-contracts-transfers-kroenke-loan/",
-          "at": "2026-12-08T05:12:35.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-12-08T22:12:31.407Z"
     }

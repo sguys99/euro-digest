@@ -2,7 +2,7 @@
   "comp": "LIGUE1",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-13T22:16:31.902Z",
+  "updatedAt": "2026-12-14T22:15:13.463Z",
   "standings": [
     {
       "pos": 1,
@@ -106,7 +106,7 @@
     },
     {
       "pos": 6,
-      "prevPos": 10,
+      "prevPos": 6,
       "team": "rennes",
       "played": 14,
       "w": 7,
@@ -126,7 +126,7 @@
     },
     {
       "pos": 7,
-      "prevPos": 6,
+      "prevPos": 7,
       "team": "lille",
       "played": 14,
       "w": 6,
@@ -146,7 +146,7 @@
     },
     {
       "pos": 8,
-      "prevPos": 11,
+      "prevPos": 8,
       "team": "lorient",
       "played": 14,
       "w": 6,
@@ -166,7 +166,7 @@
     },
     {
       "pos": 9,
-      "prevPos": 7,
+      "prevPos": 9,
       "team": "brest",
       "played": 14,
       "w": 6,
@@ -186,7 +186,7 @@
     },
     {
       "pos": 10,
-      "prevPos": 8,
+      "prevPos": 10,
       "team": "lens",
       "played": 14,
       "w": 6,
@@ -206,7 +206,7 @@
     },
     {
       "pos": 11,
-      "prevPos": 9,
+      "prevPos": 11,
       "team": "nice",
       "played": 14,
       "w": 6,

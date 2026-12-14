@@ -12,23 +12,23 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-06T14:00:00.000Z"
+    "updated": "2026-12-14T17:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Nikola Krstović",
-      "goals": 9,
+      "goals": 10,
       "assists": 2
+    },
+    {
+      "name": "Eljif Elmas",
+      "goals": 4,
+      "assists": 1
     },
     {
       "name": "Charles De Ketelaere",
       "goals": 3,
       "assists": 3
-    },
-    {
-      "name": "Eljif Elmas",
-      "goals": 3,
-      "assists": 1
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1319240557",
-    "kickoff": "2026-12-06T14:00:00.000Z",
+    "match": "hl-1319243961",
+    "kickoff": "2026-12-14T17:30:00.000Z",
     "comp": "SERIEA",
-    "side": "away",
-    "opponent": "lazio",
+    "side": "home",
+    "opponent": "genoa",
     "startXI": [
       {
         "name": "M. Sportiello",
@@ -96,20 +96,20 @@
         "grid": "3:2"
       },
       {
-        "name": "N. Zalewski",
-        "number": 59,
+        "name": "E. Elmas",
+        "number": 99,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "E. Elmas",
-        "number": 99,
+        "name": "C. De Ketelaere",
+        "number": 17,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "C. De Ketelaere",
-        "number": 17,
+        "name": "N. Zalewski",
+        "number": 59,
         "pos": "M",
         "grid": "4:3"
       },
@@ -122,38 +122,20 @@
     ],
     "substitutes": [
       {
-        "name": "M. Sonzogni",
-        "number": 51,
-        "pos": "G",
+        "name": "L. Bernasconi",
+        "number": 47,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "G. Scamacca",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "L. Samardžić",
-        "number": 10,
+        "name": "Éderson",
+        "number": 13,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "J. Rowe",
-        "number": 11,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "P. Pardel",
-        "number": 60,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "R. ObriÄ",
-        "number": 40,
+        "name": "S. Kolašinac",
+        "number": 23,
         "pos": "D",
         "grid": null
       },
@@ -164,33 +146,45 @@
         "grid": null
       },
       {
-        "name": "S. Kolašinac",
-        "number": 23,
+        "name": "R. ObriÄ",
+        "number": 40,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "G. Gaetano",
-        "number": 70,
+        "name": "P. Pardel",
+        "number": 60,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "J. Rowe",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "L. Samardžić",
+        "number": 10,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Éderson",
-        "number": 13,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "L. Bernasconi",
-        "number": 47,
-        "pos": "D",
+        "name": "G. Scamacca",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
         "name": "K. Sulemana",
         "number": 7,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Thomas Pompei",
+        "number": 22,
+        "pos": "G",
         "grid": null
       }
     ]

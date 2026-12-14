@@ -2,7 +2,7 @@
   "comp": "EPL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-13T22:14:58.961Z",
+  "updatedAt": "2026-12-14T22:13:35.179Z",
   "standings": [
     {
       "pos": 1,
@@ -46,7 +46,7 @@
     },
     {
       "pos": 3,
-      "prevPos": 5,
+      "prevPos": 3,
       "team": "brighton",
       "played": 15,
       "w": 8,
@@ -66,7 +66,7 @@
     },
     {
       "pos": 4,
-      "prevPos": 3,
+      "prevPos": 4,
       "team": "liverpool",
       "played": 15,
       "w": 7,
@@ -86,7 +86,7 @@
     },
     {
       "pos": 5,
-      "prevPos": 4,
+      "prevPos": 5,
       "team": "brentford",
       "played": 15,
       "w": 6,
@@ -106,6 +106,26 @@
     },
     {
       "pos": 6,
+      "prevPos": 11,
+      "team": "hull-city",
+      "played": 15,
+      "w": 6,
+      "d": 6,
+      "l": 3,
+      "gf": 21,
+      "ga": 14,
+      "pts": 24,
+      "form": [
+        "W",
+        "W",
+        "D",
+        "W",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 7,
       "prevPos": 6,
       "team": "leeds-united",
       "played": 15,
@@ -125,7 +145,7 @@
       "zone": "none"
     },
     {
-      "pos": 7,
+      "pos": 8,
       "prevPos": 7,
       "team": "chelsea",
       "played": 15,
@@ -145,8 +165,8 @@
       "zone": "none"
     },
     {
-      "pos": 8,
-      "prevPos": 12,
+      "pos": 9,
+      "prevPos": 8,
       "team": "aston-villa",
       "played": 15,
       "w": 5,
@@ -165,7 +185,7 @@
       "zone": "none"
     },
     {
-      "pos": 9,
+      "pos": 10,
       "prevPos": 9,
       "team": "newcastle-united",
       "played": 15,
@@ -185,8 +205,8 @@
       "zone": "none"
     },
     {
-      "pos": 10,
-      "prevPos": 8,
+      "pos": 11,
+      "prevPos": 10,
       "team": "bournemouth",
       "played": 15,
       "w": 6,
@@ -205,42 +225,22 @@
       "zone": "none"
     },
     {
-      "pos": 11,
-      "prevPos": 10,
-      "team": "hull-city",
-      "played": 14,
-      "w": 5,
-      "d": 6,
-      "l": 3,
-      "gf": 19,
-      "ga": 14,
-      "pts": 21,
-      "form": [
-        "L",
-        "W",
-        "W",
-        "D",
-        "W"
-      ],
-      "zone": "none"
-    },
-    {
       "pos": 12,
-      "prevPos": 11,
+      "prevPos": 12,
       "team": "tottenham-hotspur",
-      "played": 14,
+      "played": 15,
       "w": 5,
       "d": 5,
-      "l": 4,
+      "l": 5,
       "gf": 16,
-      "ga": 13,
+      "ga": 15,
       "pts": 20,
       "form": [
-        "L",
         "W",
         "W",
         "D",
-        "D"
+        "D",
+        "L"
       ],
       "zone": "none"
     },
@@ -266,7 +266,7 @@
     },
     {
       "pos": 14,
-      "prevPos": 15,
+      "prevPos": 14,
       "team": "nottingham-forest",
       "played": 15,
       "w": 3,
@@ -286,7 +286,7 @@
     },
     {
       "pos": 15,
-      "prevPos": 14,
+      "prevPos": 15,
       "team": "coventry-city",
       "played": 15,
       "w": 5,
@@ -2350,8 +2350,11 @@
       "kickoff": "2026-12-14T20:00:00Z",
       "home": "hull-city",
       "away": "tottenham-hotspur",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 0
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560695",
@@ -4836,6 +4839,14 @@
       "played": 15
     },
     {
+      "player": "Oliver McBurnie",
+      "team": "hull-city",
+      "goals": 7,
+      "assists": 3,
+      "penalties": 3,
+      "played": 14
+    },
+    {
       "player": "Marcus Tavernier",
       "team": "bournemouth",
       "goals": 6,
@@ -4874,14 +4885,6 @@
       "assists": 5,
       "penalties": null,
       "played": 15
-    },
-    {
-      "player": "Oliver McBurnie",
-      "team": "hull-city",
-      "goals": 6,
-      "assists": 3,
-      "penalties": 2,
-      "played": 13
     },
     {
       "player": "Kai Havertz",
@@ -4993,7 +4996,7 @@
       "goals": 4,
       "assists": 3,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Charalampos Kostoulas",
@@ -5217,7 +5220,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Florian Wirtz",
@@ -5369,7 +5372,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Diego Gómez",
@@ -5513,7 +5516,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Nobel Mendy",
@@ -5521,7 +5524,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Nilson Angulo",

@@ -10,18 +10,18 @@
     "#000000"
   ],
   "formation": {
-    "shape": "4-4-2",
+    "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-06T17:00:00.000Z"
+    "updated": "2026-12-14T19:45:00.000Z"
   },
   "topPlayers": [
     {
-      "name": "Bremer",
-      "goals": 3,
+      "name": "Nick Woltemade",
+      "goals": 4,
       "assists": 1
     },
     {
-      "name": "Nick Woltemade",
+      "name": "Bremer",
       "goals": 3,
       "assists": 1
     }
@@ -41,12 +41,12 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "4-4-2",
-    "match": "hl-1319221835",
-    "kickoff": "2026-11-22T11:30:00.000Z",
+    "formation": "3-4-2-1",
+    "match": "hl-1319247365",
+    "kickoff": "2026-12-14T19:45:00.000Z",
     "comp": "SERIEA",
     "side": "home",
-    "opponent": "venezia",
+    "opponent": "monza",
     "startXI": [
       {
         "name": "G. Vicario",
@@ -55,32 +55,26 @@
         "grid": "1:1"
       },
       {
-        "name": "J. Cabal",
-        "number": 32,
+        "name": "J. Lucumí",
+        "number": 26,
         "pos": "D",
         "grid": "2:1"
-      },
-      {
-        "name": "L. Kelly",
-        "number": 6,
-        "pos": "D",
-        "grid": "2:2"
       },
       {
         "name": "Bremer",
         "number": 3,
         "pos": "D",
+        "grid": "2:2"
+      },
+      {
+        "name": "P. Kalulu",
+        "number": 15,
+        "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Z. Çelik",
-        "number": 2,
-        "pos": "D",
-        "grid": "2:4"
-      },
-      {
-        "name": "Kerim-Sam Alajbegović",
-        "number": 17,
+        "name": "A. Cambiaso",
+        "number": 20,
         "pos": "M",
         "grid": "3:1"
       },
@@ -91,37 +85,37 @@
         "grid": "3:2"
       },
       {
-        "name": "Douglas Luiz",
-        "number": 12,
+        "name": "W. McKennie",
+        "number": 22,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "W. McKennie",
-        "number": 22,
+        "name": "Z. Çelik",
+        "number": 2,
         "pos": "M",
         "grid": "3:4"
       },
       {
-        "name": "E. Zhegrova",
-        "number": 11,
-        "pos": "F",
+        "name": "Kerim-Sam Alajbegović",
+        "number": 17,
+        "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "R. Kolo Muani",
-        "number": 9,
-        "pos": "F",
+        "name": "Francisco Conceição",
+        "number": 7,
+        "pos": "M",
         "grid": "4:2"
+      },
+      {
+        "name": "N. Woltemade",
+        "number": 27,
+        "pos": "F",
+        "grid": "5:1"
       }
     ],
     "substitutes": [
-      {
-        "name": "A. Cambiaso",
-        "number": 20,
-        "pos": "D",
-        "grid": null
-      },
       {
         "name": "J. Ekhator",
         "number": 18,
@@ -135,20 +129,20 @@
         "grid": null
       },
       {
-        "name": "Francisco Conceição",
-        "number": 7,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "F. Gatti",
         "number": 4,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "J. Lucumí",
-        "number": 26,
+        "name": "N. González",
+        "number": 31,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "L. Kelly",
+        "number": 6,
         "pos": "D",
         "grid": null
       },
@@ -159,8 +153,8 @@
         "grid": null
       },
       {
-        "name": "C. Pinsoglio",
-        "number": 23,
+        "name": "Riccardo Adrian Radu",
+        "number": 40,
         "pos": "G",
         "grid": null
       },
@@ -177,8 +171,20 @@
         "grid": null
       },
       {
-        "name": "N. Woltemade",
-        "number": 27,
+        "name": "Douglas Luiz",
+        "number": 12,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "K. Yıldız",
+        "number": 10,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "E. Zhegrova",
+        "number": 11,
         "pos": "F",
         "grid": null
       }

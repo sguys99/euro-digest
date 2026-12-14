@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-05T14:00:00.000Z"
+    "updated": "2026-12-14T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1319241408",
-    "kickoff": "2026-12-05T14:00:00.000Z",
+    "match": "hl-1319247365",
+    "kickoff": "2026-12-14T19:45:00.000Z",
     "comp": "SERIEA",
-    "side": "home",
-    "opponent": "como",
+    "side": "away",
+    "opponent": "juventus",
     "startXI": [
       {
         "name": "D. Thiam",
@@ -55,8 +55,8 @@
         "grid": "1:1"
       },
       {
-        "name": "L. Lucchesi",
-        "number": 3,
+        "name": "A. Carboni",
+        "number": 44,
         "pos": "D",
         "grid": "2:1"
       },
@@ -91,8 +91,8 @@
         "grid": "3:3"
       },
       {
-        "name": "S. Birindelli",
-        "number": 19,
+        "name": "I. Touré",
+        "number": 27,
         "pos": "M",
         "grid": "3:4"
       },
@@ -117,15 +117,15 @@
     ],
     "substitutes": [
       {
-        "name": "A. Carboni",
-        "number": 44,
+        "name": "A. Bakoune",
+        "number": 24,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "A. Bakoune",
-        "number": 24,
-        "pos": "D",
+        "name": "E. Zeballos",
+        "number": 22,
+        "pos": "F",
         "grid": null
       },
       {
@@ -183,15 +183,15 @@
         "grid": null
       },
       {
-        "name": "I. Touré",
-        "number": 27,
-        "pos": "M",
+        "name": "V. Antov",
+        "number": 6,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "E. Zeballos",
-        "number": 22,
-        "pos": "F",
+        "name": "E. Akinsanmiro",
+        "number": 14,
+        "pos": "M",
         "grid": null
       }
     ]
