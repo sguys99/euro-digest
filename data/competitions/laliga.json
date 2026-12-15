@@ -2,7 +2,7 @@
   "comp": "LALIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-14T22:13:58.742Z",
+  "updatedAt": "2026-12-15T16:05:48.306Z",
   "standings": [
     {
       "pos": 1,
@@ -246,7 +246,7 @@
     },
     {
       "pos": 13,
-      "prevPos": 14,
+      "prevPos": 13,
       "team": "espanyol",
       "played": 16,
       "w": 4,
@@ -256,9 +256,9 @@
       "ga": 17,
       "pts": 18,
       "form": [
-        "D",
         "W",
         "D",
+        "W",
         "D",
         "D"
       ],
@@ -266,7 +266,7 @@
     },
     {
       "pos": 14,
-      "prevPos": 13,
+      "prevPos": 14,
       "team": "rayo-vallecano",
       "played": 16,
       "w": 5,
@@ -316,11 +316,11 @@
       "ga": 19,
       "pts": 14,
       "form": [
+        "L",
         "D",
         "L",
         "L",
-        "L",
-        "D"
+        "L"
       ],
       "zone": "none"
     },
@@ -2506,11 +2506,8 @@
       "kickoff": "2026-12-14T20:00:00Z",
       "home": "espanyol",
       "away": "celta-vigo",
-      "score": {
-        "h": 1,
-        "a": 1
-      },
-      "status": "finished"
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-564797",

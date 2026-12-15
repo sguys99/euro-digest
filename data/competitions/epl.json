@@ -2,7 +2,7 @@
   "comp": "EPL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-14T22:13:35.179Z",
+  "updatedAt": "2026-12-15T16:05:26.185Z",
   "standings": [
     {
       "pos": 1,
@@ -106,7 +106,7 @@
     },
     {
       "pos": 6,
-      "prevPos": 11,
+      "prevPos": 6,
       "team": "hull-city",
       "played": 15,
       "w": 6,
@@ -116,17 +116,17 @@
       "ga": 14,
       "pts": 24,
       "form": [
+        "L",
         "W",
         "W",
         "D",
-        "W",
         "W"
       ],
       "zone": "none"
     },
     {
       "pos": 7,
-      "prevPos": 6,
+      "prevPos": 7,
       "team": "leeds-united",
       "played": 15,
       "w": 6,
@@ -146,7 +146,7 @@
     },
     {
       "pos": 8,
-      "prevPos": 7,
+      "prevPos": 8,
       "team": "chelsea",
       "played": 15,
       "w": 7,
@@ -166,7 +166,7 @@
     },
     {
       "pos": 9,
-      "prevPos": 8,
+      "prevPos": 9,
       "team": "aston-villa",
       "played": 15,
       "w": 5,
@@ -186,7 +186,7 @@
     },
     {
       "pos": 10,
-      "prevPos": 9,
+      "prevPos": 10,
       "team": "newcastle-united",
       "played": 15,
       "w": 6,
@@ -206,7 +206,7 @@
     },
     {
       "pos": 11,
-      "prevPos": 10,
+      "prevPos": 11,
       "team": "bournemouth",
       "played": 15,
       "w": 6,
@@ -236,11 +236,11 @@
       "ga": 15,
       "pts": 20,
       "form": [
+        "L",
         "W",
         "W",
         "D",
-        "D",
-        "L"
+        "D"
       ],
       "zone": "none"
     },
@@ -2350,11 +2350,8 @@
       "kickoff": "2026-12-14T20:00:00Z",
       "home": "hull-city",
       "away": "tottenham-hotspur",
-      "score": {
-        "h": 2,
-        "a": 0
-      },
-      "status": "finished"
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-560695",

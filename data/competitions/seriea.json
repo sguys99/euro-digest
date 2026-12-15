@@ -2,7 +2,7 @@
   "comp": "SERIEA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-14T22:14:25.995Z",
+  "updatedAt": "2026-12-15T16:06:16.425Z",
   "standings": [
     {
       "pos": 1,
@@ -136,11 +136,11 @@
       "ga": 17,
       "pts": 24,
       "form": [
+        "W",
         "D",
         "W",
         "L",
-        "W",
-        "L"
+        "W"
       ],
       "zone": "none"
     },
@@ -166,7 +166,7 @@
     },
     {
       "pos": 9,
-      "prevPos": 10,
+      "prevPos": 9,
       "team": "atalanta",
       "played": 15,
       "w": 6,
@@ -176,17 +176,17 @@
       "ga": 27,
       "pts": 22,
       "form": [
+        "L",
         "W",
         "D",
         "W",
-        "D",
-        "W"
+        "D"
       ],
       "zone": "none"
     },
     {
       "pos": 10,
-      "prevPos": 9,
+      "prevPos": 10,
       "team": "napoli",
       "played": 15,
       "w": 5,
@@ -216,11 +216,11 @@
       "ga": 25,
       "pts": 17,
       "form": [
+        "W",
         "L",
         "W",
         "L",
-        "D",
-        "L"
+        "D"
       ],
       "zone": "none"
     },
@@ -277,9 +277,9 @@
       "pts": 16,
       "form": [
         "L",
-        "W",
         "L",
         "W",
+        "L",
         "W"
       ],
       "zone": "none"
@@ -2337,11 +2337,8 @@
       "kickoff": "2026-12-14T17:30:00Z",
       "home": "atalanta",
       "away": "genoa",
-      "score": {
-        "h": 3,
-        "a": 0
-      },
-      "status": "finished"
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-558496",
@@ -2350,11 +2347,8 @@
       "kickoff": "2026-12-14T19:45:00Z",
       "home": "juventus",
       "away": "monza",
-      "score": {
-        "h": 1,
-        "a": 2
-      },
-      "status": "finished"
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-558482",

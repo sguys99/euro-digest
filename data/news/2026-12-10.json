@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T10:28:55.965Z",
-  "runId": "collect-prod-20261210T102850Z-7651",
+  "generatedAt": "2026-12-15T16:04:46.383Z",
+  "runId": "collect-prod-20261215T160446Z-48db",
   "cards": [
     {
       "id": "c_8540d8b964",
@@ -546,36 +546,6 @@
       "created": "2026-12-09T22:13:00.504Z"
     },
     {
-      "id": "c_b548fbe20d",
-      "t": "Barcelona changed against Man City. Hansi Flick made a key move for Champions League success",
-      "s": [],
-      "cat": "ucl",
-      "comp": [
-        "EPL",
-        "LALIGA",
-        "UCL"
-      ],
-      "teams": [
-        "barcelona",
-        "manchester-city"
-      ],
-      "players": [],
-      "imp": 3,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7850052/2026/12/09/barcelona-man-city-champions-league-defence/",
-          "at": "2026-12-09T15:35:22.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-09T22:13:00.504Z"
-    },
-    {
       "id": "c_57ce1de4d8",
       "t": "'더 낮게 줄 점수조차 없는 최악의 밤!' 안방 5실점 참사 중심에 선 김민재, 유럽 진출 후 최악의 경기력... 캡틴 키미히 폭발 \"스스로를 속일 때가 아니다\"",
       "s": [],
@@ -792,34 +762,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/videos/cry861lxdd45o?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-09T22:03:55.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-09T22:13:00.504Z"
-    },
-    {
-      "id": "c_bc32fec908",
-      "t": "Arsenal 2 Real Madrid 4 - How good is Kylian Mbappe? How poor was Arsenal's defending?",
-      "s": [],
-      "cat": "result",
-      "comp": [],
-      "teams": [
-        "arsenal",
-        "real-madrid"
-      ],
-      "players": [
-        "kylian-mbappe"
-      ],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7845008/2026/12/09/arsenal-real-madrid-champions-league-recap-analysis/",
-          "at": "2026-12-09T21:59:17.000Z",
           "tier": 2
         }
       ],
