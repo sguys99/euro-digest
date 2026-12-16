@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T11:37:43.115Z",
-  "runId": "collect-prod-20261211T113737Z-5651",
+  "generatedAt": "2026-12-16T09:54:04.310Z",
+  "runId": "collect-prod-20261216T095404Z-a8b7",
   "cards": [
     {
       "id": "c_2140704c72",
@@ -729,116 +729,6 @@
           "n": "The Athletic",
           "u": "https://www.nytimes.com/athletic/7852557/2026/12/10/mbappe-ronaldo-chop-arsenal-real-madrid/",
           "at": "2026-12-10T16:12:21.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-10T22:13:02.450Z"
-    },
-    {
-      "id": "c_ab19c1ebae",
-      "t": "Sublime and ridiculous: How Kylian Mbappe's movement mesmerised Arsenal",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "arsenal"
-      ],
-      "players": [
-        "kylian-mbappe"
-      ],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7852186/2026/12/10/kylian-mbappe-arsenal-performance-tactics/",
-          "at": "2026-12-10T13:05:38.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-10T22:13:02.450Z"
-    },
-    {
-      "id": "c_229589a0ec",
-      "t": "What we've learned from Champions League so far: England's coefficient drop, more goals, worse goalkeeping",
-      "s": [],
-      "cat": "national",
-      "comp": [
-        "UCL"
-      ],
-      "teams": [],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7852176/2026/12/10/champions-league-data-trends-analysis/",
-          "at": "2026-12-10T12:14:13.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-10T22:13:02.450Z"
-    },
-    {
-      "id": "c_8db0725bc9",
-      "t": "Real Madrid's Champions League win at Arsenal proves Jose Mourinho has still got it",
-      "s": [],
-      "cat": "result",
-      "comp": [
-        "UCL"
-      ],
-      "teams": [
-        "real-madrid",
-        "arsenal"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7852248/2026/12/10/real-madrid-arsenal-jose-mourinho-vindication/",
-          "at": "2026-12-10T12:04:30.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-10T22:13:02.450Z"
-    },
-    {
-      "id": "c_9b33a3a477",
-      "t": "Inside Unai Emery's new Aston Villa contract: Man Utd interest, ownership talks, dynasty building",
-      "s": [],
-      "cat": "transfer",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "aston-villa",
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7767203/2026/12/10/inside-unai-emery-new-aston-villa-contract/",
-          "at": "2026-12-10T10:30:36.000Z",
           "tier": 2
         }
       ],
