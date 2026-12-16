@@ -2,7 +2,7 @@
   "comp": "EPL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-15T16:05:26.185Z",
+  "updatedAt": "2026-12-16T22:13:08.675Z",
   "standings": [
     {
       "pos": 1,
@@ -116,10 +116,10 @@
       "ga": 14,
       "pts": 24,
       "form": [
-        "L",
         "W",
         "W",
         "D",
+        "W",
         "W"
       ],
       "zone": "none"
@@ -236,11 +236,11 @@
       "ga": 15,
       "pts": 20,
       "form": [
-        "L",
         "W",
         "W",
         "D",
-        "D"
+        "D",
+        "L"
       ],
       "zone": "none"
     },
@@ -2350,8 +2350,11 @@
       "kickoff": "2026-12-14T20:00:00Z",
       "home": "hull-city",
       "away": "tottenham-hotspur",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 0
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560695",

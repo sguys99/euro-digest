@@ -1,0 +1,1242 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T22:12:39.776Z",
+  "runId": "collect-prod-20261216T221234Z-9072",
+  "cards": [
+    {
+      "id": "c_0cad717b69",
+      "t": "[코파 델 레이 리뷰] ‘역시 韓 에이스’ 이강인 멀티 도움 작렬! 아틀레티코 마드리드, 아로사 원정서 5-0 대승…오르티스 포트트릭",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 5,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700873",
+          "at": "2026-12-16T21:48:04.000Z",
+          "tier": 3
+        },
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314953",
+          "at": "2026-12-16T21:48:08.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_23bf49e86d",
+      "t": "시즌 3호 도움에 이어 4호까지 올렸다!… 韓 이강인, 이적 후 첫 멀티 도움 기록→ ATM 3-0 리드(후반 진행 중)",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314952",
+          "at": "2026-12-16T21:21:36.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_24bbfe467c",
+      "t": "Man Utd target Schlotterbeck move - Thursday's gossip",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-16T20:49:20.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_4aa93cf78d",
+      "t": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-16T19:05:54.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_9cfb3bcd26",
+      "t": "韓 축구 호재! 이대로면 '국가대표' 황희찬, 1시즌 만에 PL로 복귀한다...울버햄튼, 2위로 떨어졌지만 여전히 승격 가능성 58%",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL",
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700867",
+          "at": "2026-12-16T18:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_a10660d115",
+      "t": "Arsenal won title despite most injuries in Europe",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-16T15:00:09.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_f81b9ce168",
+      "t": "韓 축구 초비상! \"시메오네와 함께여서 기뻐\" 이강인, 한 시즌 만에 결별하나...\"아틀레티코 미래 이끌 적임자인가?\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700863",
+          "at": "2026-12-16T14:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_56449f4bfc",
+      "t": "Man City will still qualify for Europe if they win EFL Cup",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-16T13:25:47.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_a5ae546b75",
+      "t": "이강인도 희생양 됐었는데...前 바르셀로나 MF, 레알의 심판 압박 작심 비판! \"팀의 부족한 점 가리기 위한 것\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "barcelona",
+        "real-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700855",
+          "at": "2026-12-16T11:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_0514145c89",
+      "t": "Coppa Italia, Napoli-Fiorentina si decide ai calci di rigore: 1-1 al termine dei tempi regolamentari",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli",
+        "fiorentina"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/coppa-italia-napoli-fiorentina-decide-calci-rigore-1-1-termine-tempi-regolamentari-500812",
+          "at": "2026-12-16T22:02:33.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_339469ad45",
+      "t": "Napoli-Fiorentina, tensione nel finale: rissa tra McTominay e Viery, entrambi espulsi",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli",
+        "fiorentina"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-fiorentina-tensione-finale-rissa-mctominay-viery-espulsi-500811",
+          "at": "2026-12-16T21:59:21.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_d924e4ac76",
+      "t": "Napoli, si ferma anche Anguissa: problema muscolare contro la Fiorentina",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli",
+        "fiorentina"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-ferma-anguissa-problema-muscolare-fiorentina-500810",
+          "at": "2026-12-16T21:50:34.000Z",
+          "tier": 2
+        },
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-ferma-giovane-infortunio-muscolare-fiorentina-entra-politano-500806",
+          "at": "2026-12-16T20:46:02.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_dca5201baf",
+      "t": "Napoli-Fiorentina, Favasuli firma il pareggio: primo gol in maglia azzurra",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli",
+        "fiorentina"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-fiorentina-favasuli-firma-pareggio-gol-maglia-azzurra-500809",
+          "at": "2026-12-16T21:34:49.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_c5596a00a3",
+      "t": "Napoli in svantaggio all'intervallo: la reazione del \"Maradona\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/napoli-svantaggio-intervallo-reazione-maradona-500807",
+          "at": "2026-12-16T20:50:08.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_5bd4df21ad",
+      "t": "이강인 코너킥→ 로메로 헤더 선제골… 앞서 나간 아틀레티코, 4부리그 팀 상대 추가 득점 없이 1-0 리드(전반 종료)",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314951",
+          "at": "2026-12-16T20:47:11.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_f89a4d0af6",
+      "t": "11분 만에 선제골 '도움' 작렬!… 韓 에이스 이강인, 코파 델 레이 32강서 3경기 만에 공격포인트→ 시즌 3호 도움(전반 진행 중)",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314950",
+          "at": "2026-12-16T20:22:53.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_96ad0dfa71",
+      "t": "Napoli, Manna: \"Non siamo contenti, Allegri per primo\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/manna-intervista-napoli-fiorentina-coppa-italia-500804",
+          "at": "2026-12-16T19:45:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_6207b0e73a",
+      "t": "Newcastle United announce plan to build new stadium",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "newcastle-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-16T13:03:29.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_1ab5852707",
+      "t": "'It still feels like the beginning' - Timber extends Arsenal deal",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-16T12:18:16.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_34c492a948",
+      "t": "침체된 분위기 속 크리스마스 파티 치른 바이에른, “김민재는 한 시간 남짓 머물다 떠났다”… 목발 없이 걷는 케인도 포착",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "bayern-munchen"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=314940",
+          "at": "2026-12-16T08:30:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_634fb19214",
+      "t": "No win in nine - can O'Neil save big-spending Ipswich?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "ipswich-town"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-16T08:23:02.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_fb388bd5ec",
+      "t": "How Man Utd youngsters can help first-team situation",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-16T07:52:48.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_5993d6a54e",
+      "t": "From Man Utd exit to a 'good moment' - what Amorim did next",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-16T07:28:27.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_a420854721",
+      "t": "박지성도 놀랄 ‘충격’ 주장! 에브라 “맨유가 강등되길 원한다”…왜? “처음부터 다시 시작할 수 있어서”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700872",
+          "at": "2026-12-16T22:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_3fed6c714b",
+      "t": "이강인 2도움 폭발! 아틀레티코, 컵대회에서 하부리그팀 5-0 대파! 이 상승세 쭉 이어간다",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "풋볼리스트",
+          "u": "http://www.footballist.co.kr/news/articleView.html?idxno=218012",
+          "at": "2026-12-16T21:51:23.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_dd37809bb0",
+      "t": "Cagliari, il nuovo presidente Gupta si presenta ai tifosi: \"La forza del club è la sua gente\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "cagliari"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/cagliari-presidente-gupta-lettera-500808",
+          "at": "2026-12-16T20:48:45.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_75e9aa094d",
+      "t": "Rigore per la Fiorentina, ma il Var lo revoca: cos'è successo",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "fiorentina"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/rigore-fiorentina-var-revoca-successo-500805",
+          "at": "2026-12-16T20:35:08.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_ef563c4fa4",
+      "t": "“맨유? 크리스마스엔 프리미어리그 꼴찌!” 리버풀 레전드의 ‘파격’ 예상…“결국엔 강등권에서 벗어날 거야”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700870",
+          "at": "2026-12-16T20:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_03b85d381b",
+      "t": "Vrancken demands 'top level' as Hearts enter defining four days",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-16T19:54:15.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_6291c8243e",
+      "t": "Lazio, la probabile formazione contro il Frosinone: un ballottaggio per reparto",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "lazio",
+        "frosinone"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/lazio-probabile-formazione-frosinone-serie-a-18-dicembre-500802",
+          "at": "2026-12-16T19:05:43.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_4f11d7d745",
+      "t": "\"어떻게 유죄 판결 받고도 이적시장 나설 수 있나\"...'뻔뻔의 극치' 맨시티 두고 PL 구단 분노 터졌다! \"용납할 수 없는 일\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700868",
+          "at": "2026-12-16T19:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_b71ab67ca8",
+      "t": "Watford owner Pozzo in talks to sell Championship club",
+      "s": [],
+      "cat": "club",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-16T17:59:05.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_c1aeb883f7",
+      "t": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+      "s": [],
+      "cat": "national",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-16T17:57:44.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_b6a071e2f5",
+      "t": "'강등권' 맨유 선수단, 역대급 대굴욕...\"1,700원 받더라도 다 내보내라! OT에서 뛰길 원하는 선수들과 다시 시작해야\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700866",
+          "at": "2026-12-16T17:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_32abd5c15f",
+      "t": "🚨 Could wasteful Man United pose a surprise threat to Arsenal, or do the numbers tell a different story?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/could-wasteful-man-united-pose-a",
+          "at": "2026-12-16T16:05:33.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_58dd2b042c",
+      "t": "월드컵서 한국 꺾더니 이젠 PSG까지 넘본다...'아프리카 챔피언' 마멜로디 사령탑 \"믿음과 헌신 갖고 결승전 임할 것\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "LIGUE1"
+      ],
+      "teams": [
+        "paris-saint-germain"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700865",
+          "at": "2026-12-16T16:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_b0c4b6beb0",
+      "t": "[오피셜] \"우리는 챔피언스리그 우승할 능력 있다\"...율리엔 팀버, 아스널과 재계약 후 야망 대박! \"어느 때보다 굶주려 있어\"",
+      "s": [],
+      "cat": "ucl",
+      "comp": [
+        "EPL",
+        "UCL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700864",
+          "at": "2026-12-16T15:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_6cb59d8403",
+      "t": "'19위' 맨유, 이적시장도 안 풀린다...'풀백 영입 후보' 발데, 리버풀 접촉해 이적 타진! \"바르셀로나도 매각 의향 있어\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "manchester-united",
+        "liverpool",
+        "barcelona"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700859",
+          "at": "2026-12-16T12:15:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_d203da02d4",
+      "t": "If Manchester City's appeal fails, what should their punishment be?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7865516/2026/12/16/manchester-city-what-should-punishment-be/",
+          "at": "2026-12-16T10:30:05.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_aa49596e48",
+      "t": "이강인까지 나서서 감쌌는데…위기의 시메오네 향한 동료 감독의 소신 발언 “라리가 역사상 최고, 지금 누구라도 그 자리에 가면 어려울 것”",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700851",
+          "at": "2026-12-16T09:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_a31439c3cb",
+      "t": "🚨 Chelsea plot Man City raid, Arsenal linked with club-record transfer, Man Utd chasing €85m forward, Liverpool in talks over Newcastle raid, & more",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "chelsea",
+        "manchester-city",
+        "arsenal",
+        "manchester-united",
+        "liverpool",
+        "newcastle-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/chelsea-plot-man-city-raid-arsenal",
+          "at": "2026-12-16T08:29:07.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_6e344a5452",
+      "t": "Does being bottom of Premiership at Christmas mean you're doomed?",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cwr5gy9ne006o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-16T16:40:52.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_826f42861e",
+      "t": "Fifa to revamp Peace Prize after Trump controversy",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-16T16:06:39.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_fc0d8de385",
+      "t": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
+      "s": [],
+      "cat": "result",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-16T16:05:17.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    },
+    {
+      "id": "c_a571ffc9ad",
+      "t": "HWG 기자 확인! '설렁 수비' 헤븐, 결국 맨유 떠나나...\"1월에 떠날 수 있는 선수 중 한 명→임대 또는 완전이적일지는 지켜봐야 해\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700852",
+          "at": "2026-12-16T09:30:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-16T22:12:34.369Z"
+    }
+  ]
+}

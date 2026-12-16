@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-16T09:54:04.310Z",
-  "runId": "collect-prod-20261216T095404Z-a8b7",
+  "generatedAt": "2026-12-16T22:12:34.452Z",
+  "runId": "collect-prod-20261216T221234Z-9072",
   "cards": [
     {
       "id": "c_2140704c72",
@@ -59,12 +59,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/cjwy523317qyo?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-10T14:08:50.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7852912/2026/12/11/man-united-vietnam-hanoi-trong-dong-stadium-biggest-world/",
-          "at": "2026-12-11T05:15:18.000Z",
           "tier": 2
         }
       ],
@@ -681,58 +675,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-12-10T22:13:02.450Z"
-    },
-    {
-      "id": "c_fcc3a48c0b",
-      "t": "The Champions League penalty that nobody can agree on",
-      "s": [],
-      "cat": "ucl",
-      "comp": [
-        "UCL"
-      ],
-      "teams": [],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7852384/2026/12/10/dortmund-penalty-inter-goalkeeper-foul-champions-league/",
-          "at": "2026-12-10T17:00:52.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-10T22:13:02.450Z"
-    },
-    {
-      "id": "c_206611d756",
-      "t": "Mbappe's 'spectacular' goal against Arsenal: Run from own half, shorts pull, Ronaldo 'chop'",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "arsenal"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7852557/2026/12/10/mbappe-ronaldo-chop-arsenal-real-madrid/",
-          "at": "2026-12-10T16:12:21.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-12-10T22:13:02.450Z"
     },

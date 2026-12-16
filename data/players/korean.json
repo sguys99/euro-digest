@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "since": "2026-10-19",
-  "generatedAt": "2026-12-13T22:16:55.202Z",
+  "generatedAt": "2026-12-16T22:15:13.805Z",
   "players": [
     {
       "slug": "kim-ji-soo",
@@ -268,9 +268,37 @@
           "minutes": 146,
           "goals": 0,
           "assists": 0
+        },
+        {
+          "comp": "OTHER",
+          "leagueRaw": "Copa del Rey",
+          "apps": 1,
+          "minutes": 77,
+          "goals": 0,
+          "assists": 2
         }
       ],
       "recent": [
+        {
+          "matchId": "hl-1407869654",
+          "comp": "OTHER",
+          "leagueRaw": "Copa del Rey",
+          "kickoff": "2026-12-16T20:00:00.000Z",
+          "opponent": {
+            "slug": null,
+            "name": "Arosa"
+          },
+          "home": false,
+          "result": {
+            "for": 5,
+            "against": 0
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 77,
+          "goals": 0,
+          "assists": 2
+        },
         {
           "matchId": "fd-564787",
           "comp": "LALIGA",
@@ -346,25 +374,6 @@
           "minutes": 53,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-564759",
-          "comp": "LALIGA",
-          "kickoff": "2026-11-28T17:30:00.000Z",
-          "opponent": {
-            "slug": "elche",
-            "name": "Elche"
-          },
-          "home": false,
-          "result": {
-            "for": 3,
-            "against": 2
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 70,
-          "goals": 1,
-          "assists": 0
         }
       ],
       "next": {
@@ -377,7 +386,7 @@
         },
         "home": false
       },
-      "updatedAt": "2026-12-13T22:16:55.202Z"
+      "updatedAt": "2026-12-16T22:15:13.805Z"
     },
     {
       "slug": "kim-min-jae",

@@ -2,7 +2,7 @@
   "comp": "SERIEA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-15T16:06:16.425Z",
+  "updatedAt": "2026-12-16T22:13:56.018Z",
   "standings": [
     {
       "pos": 1,
@@ -136,11 +136,11 @@
       "ga": 17,
       "pts": 24,
       "form": [
-        "W",
         "D",
         "W",
         "L",
-        "W"
+        "W",
+        "L"
       ],
       "zone": "none"
     },
@@ -176,11 +176,11 @@
       "ga": 27,
       "pts": 22,
       "form": [
-        "L",
         "W",
         "D",
         "W",
-        "D"
+        "D",
+        "W"
       ],
       "zone": "none"
     },
@@ -216,11 +216,11 @@
       "ga": 25,
       "pts": 17,
       "form": [
-        "W",
         "L",
         "W",
         "L",
-        "D"
+        "D",
+        "L"
       ],
       "zone": "none"
     },
@@ -277,9 +277,9 @@
       "pts": 16,
       "form": [
         "L",
-        "L",
         "W",
         "L",
+        "W",
         "W"
       ],
       "zone": "none"
@@ -2337,8 +2337,11 @@
       "kickoff": "2026-12-14T17:30:00Z",
       "home": "atalanta",
       "away": "genoa",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 3,
+        "a": 0
+      },
+      "status": "finished"
     },
     {
       "id": "fd-558496",
@@ -2347,8 +2350,11 @@
       "kickoff": "2026-12-14T19:45:00Z",
       "home": "juventus",
       "away": "monza",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 1,
+        "a": 2
+      },
+      "status": "finished"
     },
     {
       "id": "fd-558482",
@@ -2751,224 +2757,204 @@
       "status": "scheduled"
     },
     {
-      "id": "fd-558439",
-      "comp": "SERIEA",
-      "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "milan",
-      "away": "torino",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
       "id": "fd-558440",
       "comp": "SERIEA",
       "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
+      "kickoff": "2027-01-15T17:30:00Z",
       "home": "parma",
       "away": "inter",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-558441",
-      "comp": "SERIEA",
-      "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "juventus",
-      "away": "genoa",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-558442",
-      "comp": "SERIEA",
-      "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "lecce",
-      "away": "udinese",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-558443",
-      "comp": "SERIEA",
-      "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "cagliari",
-      "away": "como",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-558444",
-      "comp": "SERIEA",
-      "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "sassuolo",
-      "away": "monza",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-558445",
-      "comp": "SERIEA",
-      "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "napoli",
-      "away": "fiorentina",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-558446",
-      "comp": "SERIEA",
-      "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "lazio",
-      "away": "bologna",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-558447",
-      "comp": "SERIEA",
-      "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "venezia",
-      "away": "frosinone",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-558448",
       "comp": "SERIEA",
       "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
+      "kickoff": "2027-01-15T19:45:00Z",
       "home": "atalanta",
       "away": "roma",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
-      "id": "fd-558429",
+      "id": "fd-558443",
       "comp": "SERIEA",
-      "round": "21",
-      "kickoff": "2027-01-24T00:00:00Z",
+      "round": "20",
+      "kickoff": "2027-01-16T14:00:00Z",
+      "home": "cagliari",
+      "away": "como",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-558446",
+      "comp": "SERIEA",
+      "round": "20",
+      "kickoff": "2027-01-16T17:00:00Z",
+      "home": "lazio",
+      "away": "bologna",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-558445",
+      "comp": "SERIEA",
+      "round": "20",
+      "kickoff": "2027-01-16T19:45:00Z",
+      "home": "napoli",
+      "away": "fiorentina",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-558442",
+      "comp": "SERIEA",
+      "round": "20",
+      "kickoff": "2027-01-17T11:30:00Z",
       "home": "lecce",
-      "away": "torino",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-558430",
-      "comp": "SERIEA",
-      "round": "21",
-      "kickoff": "2027-01-24T00:00:00Z",
-      "home": "juventus",
-      "away": "cagliari",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-558431",
-      "comp": "SERIEA",
-      "round": "21",
-      "kickoff": "2027-01-24T00:00:00Z",
-      "home": "inter",
-      "away": "venezia",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-558432",
-      "comp": "SERIEA",
-      "round": "21",
-      "kickoff": "2027-01-24T00:00:00Z",
-      "home": "fiorentina",
-      "away": "sassuolo",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-558433",
-      "comp": "SERIEA",
-      "round": "21",
-      "kickoff": "2027-01-24T00:00:00Z",
-      "home": "frosinone",
-      "away": "milan",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-558434",
-      "comp": "SERIEA",
-      "round": "21",
-      "kickoff": "2027-01-24T00:00:00Z",
-      "home": "roma",
       "away": "udinese",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-558444",
+      "comp": "SERIEA",
+      "round": "20",
+      "kickoff": "2027-01-17T14:00:00Z",
+      "home": "sassuolo",
+      "away": "monza",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-558439",
+      "comp": "SERIEA",
+      "round": "20",
+      "kickoff": "2027-01-17T17:00:00Z",
+      "home": "milan",
+      "away": "torino",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-558441",
+      "comp": "SERIEA",
+      "round": "20",
+      "kickoff": "2027-01-17T19:45:00Z",
+      "home": "juventus",
+      "away": "genoa",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-558447",
+      "comp": "SERIEA",
+      "round": "20",
+      "kickoff": "2027-01-18T19:45:00Z",
+      "home": "venezia",
+      "away": "frosinone",
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-558435",
       "comp": "SERIEA",
       "round": "21",
-      "kickoff": "2027-01-24T00:00:00Z",
+      "kickoff": "2027-01-22T19:45:00Z",
       "home": "bologna",
       "away": "atalanta",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-558429",
+      "comp": "SERIEA",
+      "round": "21",
+      "kickoff": "2027-01-23T14:00:00Z",
+      "home": "lecce",
+      "away": "torino",
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-558436",
       "comp": "SERIEA",
       "round": "21",
-      "kickoff": "2027-01-24T00:00:00Z",
+      "kickoff": "2027-01-23T14:00:00Z",
       "home": "genoa",
       "away": "parma",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-558431",
+      "comp": "SERIEA",
+      "round": "21",
+      "kickoff": "2027-01-23T17:00:00Z",
+      "home": "inter",
+      "away": "venezia",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-558434",
+      "comp": "SERIEA",
+      "round": "21",
+      "kickoff": "2027-01-23T19:45:00Z",
+      "home": "roma",
+      "away": "udinese",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-558432",
+      "comp": "SERIEA",
+      "round": "21",
+      "kickoff": "2027-01-24T11:30:00Z",
+      "home": "fiorentina",
+      "away": "sassuolo",
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-558437",
       "comp": "SERIEA",
       "round": "21",
-      "kickoff": "2027-01-24T00:00:00Z",
+      "kickoff": "2027-01-24T14:00:00Z",
       "home": "como",
       "away": "napoli",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-558433",
+      "comp": "SERIEA",
+      "round": "21",
+      "kickoff": "2027-01-24T17:00:00Z",
+      "home": "frosinone",
+      "away": "milan",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-558430",
+      "comp": "SERIEA",
+      "round": "21",
+      "kickoff": "2027-01-24T19:45:00Z",
+      "home": "juventus",
+      "away": "cagliari",
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-558438",
       "comp": "SERIEA",
       "round": "21",
-      "kickoff": "2027-01-24T00:00:00Z",
+      "kickoff": "2027-01-25T19:45:00Z",
       "home": "monza",
       "away": "lazio",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-558419",
