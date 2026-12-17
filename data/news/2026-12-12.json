@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T11:54:38.073Z",
-  "runId": "collect-prod-20261212T115432Z-7194",
+  "generatedAt": "2026-12-17T22:13:07.236Z",
+  "runId": "collect-prod-20261217T221307Z-7085",
   "cards": [
     {
       "id": "c_53b20349a0",
@@ -286,12 +286,6 @@
           "u": "https://www.bbc.co.uk/sport/football/articles/cw30g4lge94lo?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-11T21:20:47.000Z",
           "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7855589/2026/12/11/netflix-fifa-world-cup-2030-tv-rights-deal/",
-          "at": "2026-12-11T17:05:22.000Z",
-          "tier": 2
         }
       ],
       "lang": "en",
@@ -314,18 +308,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-11T17:44:45.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7853577/2026/12/11/womens-world-cup-draw-team-guide-2027/",
-          "at": "2026-12-11T18:26:21.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/interactive/womens-world-cup-2027-draw-group-stage-live-results/",
-          "at": "2026-12-11T10:00:38.000Z",
           "tier": 2
         }
       ],
@@ -951,33 +933,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-12-11T22:12:53.480Z"
-    },
-    {
-      "id": "c_7477271dd7",
-      "t": "How Barcelona's Dani Alves decision caused a crisis at the Camp Nou",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "LALIGA"
-      ],
-      "teams": [
-        "barcelona"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7854943/2026/12/11/barcelona-dani-alves-supreme-court/",
-          "at": "2026-12-11T12:15:41.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-12-11T22:12:53.480Z"
     },
