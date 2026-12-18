@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-13T18:30:00.000Z"
+    "updated": "2026-12-18T19:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340542789",
-    "kickoff": "2026-12-13T18:30:00.000Z",
+    "match": "hl-1340544491",
+    "kickoff": "2026-12-18T19:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "leverkusen",
+    "side": "away",
+    "opponent": "bayern-munchen",
     "startXI": [
       {
         "name": "K. Hein",
@@ -66,14 +66,14 @@
         "grid": "2:1"
       },
       {
-        "name": "M. Friedl",
-        "number": 32,
+        "name": "A. Pieper",
+        "number": 5,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "A. Pieper",
-        "number": 5,
+        "name": "O. Wójcik",
+        "number": 3,
         "pos": "D",
         "grid": "2:3"
       },
@@ -84,8 +84,8 @@
         "grid": "2:4"
       },
       {
-        "name": "Y. Regeer",
-        "number": 44,
+        "name": "S. Lynen",
+        "number": 14,
         "pos": "M",
         "grid": "3:1"
       },
@@ -102,14 +102,14 @@
         "grid": "4:1"
       },
       {
-        "name": "Chuky San José",
-        "number": 20,
+        "name": "E. Dinkçi",
+        "number": 18,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "E. Dinkçi",
-        "number": 18,
+        "name": "J. Njinmah",
+        "number": 11,
         "pos": "M",
         "grid": "4:3"
       },
@@ -122,45 +122,21 @@
     ],
     "substitutes": [
       {
-        "name": "O. Wójcik",
-        "number": 3,
+        "name": "F. Agu",
+        "number": 27,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "N. Stark",
-        "number": 4,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Dariusz Stalmach",
-        "number": 23,
+        "name": "Chuky San José",
+        "number": 20,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "D. Soylu",
-        "number": 34,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Schlager",
-        "number": 30,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "J. Njinmah",
-        "number": 11,
+        "name": "P. Erevbenagie",
+        "number": 38,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "S. Lynen",
-        "number": 14,
-        "pos": "M",
         "grid": null
       },
       {
@@ -170,9 +146,33 @@
         "grid": null
       },
       {
-        "name": "P. Erevbenagie",
-        "number": 38,
-        "pos": "F",
+        "name": "A. Schlager",
+        "number": 30,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "D. Soylu",
+        "number": 34,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Dariusz Stalmach",
+        "number": 23,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "N. Stark",
+        "number": 4,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Mats Ole Heitmann",
+        "number": 36,
+        "pos": "D",
         "grid": null
       }
     ]

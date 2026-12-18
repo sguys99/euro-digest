@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "since": "2026-10-19",
-  "generatedAt": "2026-12-16T22:15:13.805Z",
+  "generatedAt": "2026-12-18T22:16:22.906Z",
   "players": [
     {
       "slug": "kim-ji-soo",
@@ -396,8 +396,8 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 4,
-          "minutes": 290,
+          "apps": 5,
+          "minutes": 380,
           "goals": 0,
           "assists": 0
         },
@@ -418,6 +418,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565894",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-12-18T19:30:00.000Z",
+          "opponent": {
+            "slug": "werder-bremen",
+            "name": "Werder Bremen"
+          },
+          "home": true,
+          "result": {
+            "for": 2,
+            "against": 0
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-565891",
           "comp": "BUNDESLIGA",
@@ -494,38 +513,19 @@
           "minutes": 0,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-565874",
-          "comp": "BUNDESLIGA",
-          "kickoff": "2026-11-28T14:30:00.000Z",
-          "opponent": {
-            "slug": "hamburg",
-            "name": "Hamburger SV"
-          },
-          "home": false,
-          "result": {
-            "for": 0,
-            "against": 0
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565894",
+        "matchId": "fd-565907",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-12-18T19:30:00Z",
+        "kickoff": "2027-01-09T17:30:00Z",
         "opponent": {
-          "slug": "werder-bremen",
-          "name": "SV Werder Bremen"
+          "slug": "borussia-monchengladbach",
+          "name": "Borussia Mönchengladbach"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-12-13T22:16:55.202Z"
+      "updatedAt": "2026-12-18T22:16:22.906Z"
     },
     {
       "slug": "jeong-woo-yeong",

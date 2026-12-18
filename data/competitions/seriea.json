@@ -2,24 +2,24 @@
   "comp": "SERIEA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-17T22:14:29.353Z",
+  "updatedAt": "2026-12-18T22:15:13.215Z",
   "standings": [
     {
       "pos": 1,
       "prevPos": 1,
       "team": "lazio",
-      "played": 15,
-      "w": 12,
+      "played": 16,
+      "w": 13,
       "d": 3,
       "l": 0,
-      "gf": 34,
-      "ga": 13,
-      "pts": 39,
+      "gf": 40,
+      "ga": 15,
+      "pts": 42,
       "form": [
-        "D",
         "W",
         "W",
         "D",
+        "W",
         "W"
       ],
       "zone": "none"
@@ -28,19 +28,19 @@
       "pos": 2,
       "prevPos": 2,
       "team": "inter",
-      "played": 15,
-      "w": 10,
+      "played": 16,
+      "w": 11,
       "d": 4,
       "l": 1,
-      "gf": 43,
-      "ga": 24,
-      "pts": 34,
+      "gf": 48,
+      "ga": 25,
+      "pts": 37,
       "form": [
-        "W",
         "D",
         "W",
         "D",
-        "D"
+        "D",
+        "W"
       ],
       "zone": "none"
     },
@@ -108,19 +108,19 @@
       "pos": 6,
       "prevPos": 6,
       "team": "frosinone",
-      "played": 15,
+      "played": 16,
       "w": 8,
       "d": 3,
-      "l": 4,
-      "gf": 35,
-      "ga": 26,
+      "l": 5,
+      "gf": 37,
+      "ga": 32,
       "pts": 27,
       "form": [
         "L",
-        "L",
         "W",
         "D",
-        "W"
+        "W",
+        "L"
       ],
       "zone": "none"
     },
@@ -288,18 +288,18 @@
       "pos": 15,
       "prevPos": 15,
       "team": "lecce",
-      "played": 15,
+      "played": 16,
       "w": 4,
       "d": 1,
-      "l": 10,
-      "gf": 14,
-      "ga": 28,
+      "l": 11,
+      "gf": 15,
+      "ga": 33,
       "pts": 13,
       "form": [
-        "D",
         "L",
         "L",
         "W",
+        "L",
         "L"
       ],
       "zone": "none"
@@ -2363,8 +2363,11 @@
       "kickoff": "2026-12-18T17:30:00Z",
       "home": "frosinone",
       "away": "lazio",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 6
+      },
+      "status": "finished"
     },
     {
       "id": "fd-558486",
@@ -2373,8 +2376,11 @@
       "kickoff": "2026-12-18T19:45:00Z",
       "home": "lecce",
       "away": "inter",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 1,
+        "a": 5
+      },
+      "status": "finished"
     },
     {
       "id": "fd-558480",
@@ -4855,26 +4861,26 @@
     {
       "player": "Marcus Thuram-Ulien",
       "team": "inter",
-      "goals": 9,
+      "goals": 10,
       "assists": 3,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Francesco Esposito",
       "team": "inter",
-      "goals": 8,
-      "assists": 1,
+      "goals": 9,
+      "assists": 2,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Antonio Raimondo",
       "team": "frosinone",
-      "goals": 8,
+      "goals": 9,
       "assists": null,
-      "penalties": null,
-      "played": 13
+      "penalties": 1,
+      "played": 14
     },
     {
       "player": "Anastasios Douvikas",
@@ -4888,9 +4894,9 @@
       "player": "Lautaro Martínez",
       "team": "inter",
       "goals": 7,
-      "assists": 3,
+      "assists": 5,
       "penalties": null,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Tijjani Noslin",
@@ -4898,7 +4904,7 @@
       "goals": 7,
       "assists": 5,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Alphadjo Cisse",
@@ -4925,6 +4931,14 @@
       "played": 13
     },
     {
+      "player": "Davide Frattesi",
+      "team": "lazio",
+      "goals": 6,
+      "assists": 1,
+      "penalties": null,
+      "played": 16
+    },
+    {
       "player": "Milutin Osmajić",
       "team": "genoa",
       "goals": 6,
@@ -4949,12 +4963,12 @@
       "played": 15
     },
     {
-      "player": "Davide Frattesi",
+      "player": "Gustav Isaksen",
       "team": "lazio",
-      "goals": 5,
-      "assists": null,
+      "goals": 6,
+      "assists": 4,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Matias Soule",
@@ -4981,20 +4995,20 @@
       "played": 15
     },
     {
+      "player": "Mattia Zaccagni",
+      "team": "lazio",
+      "goals": 5,
+      "assists": 7,
+      "penalties": 2,
+      "played": 14
+    },
+    {
       "player": "Giacomo Calò",
       "team": "frosinone",
       "goals": 5,
       "assists": 2,
       "penalties": 1,
-      "played": 15
-    },
-    {
-      "player": "Gustav Isaksen",
-      "team": "lazio",
-      "goals": 5,
-      "assists": 3,
-      "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Kevin De Bruyne",
@@ -5037,12 +5051,12 @@
       "played": 15
     },
     {
-      "player": "Mattia Zaccagni",
-      "team": "lazio",
+      "player": "Nicolò Barella",
+      "team": "inter",
       "goals": 4,
-      "assists": 7,
-      "penalties": 2,
-      "played": 13
+      "assists": 3,
+      "penalties": null,
+      "played": 16
     },
     {
       "player": "Scott McTominay",
@@ -5051,6 +5065,14 @@
       "assists": null,
       "penalties": null,
       "played": 12
+    },
+    {
+      "player": "Romano Schmid",
+      "team": "frosinone",
+      "goals": 4,
+      "assists": 4,
+      "penalties": null,
+      "played": 16
     },
     {
       "player": "Eljif Elmas",
@@ -5074,7 +5096,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Hakan Çalhanoğlu",
@@ -5154,7 +5176,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Vasilije Adzic",
@@ -5163,6 +5185,14 @@
       "assists": 1,
       "penalties": null,
       "played": 11
+    },
+    {
+      "player": "Ange-Yoan Bonny",
+      "team": "inter",
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "played": 14
     },
     {
       "player": "Federico Bernardeschi",
@@ -5186,7 +5216,7 @@
       "goals": 3,
       "assists": null,
       "penalties": 2,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Franck Kessié",
@@ -5217,14 +5247,6 @@
       "team": "torino",
       "goals": 3,
       "assists": 1,
-      "penalties": null,
-      "played": 15
-    },
-    {
-      "player": "Romano Schmid",
-      "team": "frosinone",
-      "goals": 3,
-      "assists": 4,
       "penalties": null,
       "played": 15
     },
@@ -5266,7 +5288,7 @@
       "goals": 3,
       "assists": 5,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Hassane Kamara",
@@ -5290,7 +5312,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Cas Odenthal",
@@ -5386,7 +5408,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Ricardo Mangas",
@@ -5445,22 +5467,6 @@
       "played": 14
     },
     {
-      "player": "Nicolò Barella",
-      "team": "inter",
-      "goals": 2,
-      "assists": 3,
-      "penalties": null,
-      "played": 15
-    },
-    {
-      "player": "Ange-Yoan Bonny",
-      "team": "inter",
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "played": 13
-    },
-    {
       "player": "Sandro Kulenović",
       "team": "torino",
       "goals": 2,
@@ -5498,7 +5504,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Randal Kolo Muani",
@@ -5528,9 +5534,9 @@
       "player": "Konan N'Dri",
       "team": "lecce",
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Oliver Nielsen",
@@ -5538,7 +5544,15 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 15
+      "played": 16
+    },
+    {
+      "player": "Fisayo Dele-Bashiru",
+      "team": "lazio",
+      "goals": 2,
+      "assists": 3,
+      "penalties": null,
+      "played": 11
     },
     {
       "player": "Leonardo Balerdi",
@@ -5554,7 +5568,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Mikael Egill Ellertsson",
@@ -5570,7 +5584,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "M'Bala Nzola",
@@ -5586,7 +5600,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Lucas Da Cunha",
@@ -5617,14 +5631,6 @@
       "team": "sassuolo",
       "goals": 2,
       "assists": 1,
-      "penalties": null,
-      "played": 15
-    },
-    {
-      "player": "Michel Adopo",
-      "team": "cagliari",
-      "goals": 2,
-      "assists": 2,
       "penalties": null,
       "played": 15
     }

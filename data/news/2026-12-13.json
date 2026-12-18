@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-12T22:13:08.015Z",
-  "runId": "collect-prod-20261212T221302Z-421d",
+  "generatedAt": "2026-12-18T22:13:13.207Z",
+  "runId": "collect-prod-20261218T221313Z-0f18",
   "cards": [
     {
       "id": "c_3a6eec6b7d",
@@ -798,34 +798,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-12-12T22:13:02.186Z"
-    },
-    {
-      "id": "c_88e6403602",
-      "t": "Man City 3 Chelsea 3: A perfect set piece, a stunning shimmy and double VAR drama in chaotic finale",
-      "s": [],
-      "cat": "result",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-city",
-        "chelsea"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7852857/2026/12/12/man-city-chelsea-result-var-palmer-rogers-draw/",
-          "at": "2026-12-12T19:51:34.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-12-12T22:13:02.186Z"
     },

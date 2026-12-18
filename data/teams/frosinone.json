@@ -12,12 +12,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-11T19:45:00.000Z"
+    "updated": "2026-12-18T17:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Antonio Raimondo",
-      "goals": 8,
+      "goals": 9,
       "assists": null
     },
     {
@@ -26,9 +26,9 @@
       "assists": 2
     },
     {
-      "name": "Tomáš Bobček",
+      "name": "Romano Schmid",
       "goals": 4,
-      "assists": 1
+      "assists": 4
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1319251620",
-    "kickoff": "2026-12-11T19:45:00.000Z",
+    "match": "hl-1319255875",
+    "kickoff": "2026-12-18T17:30:00.000Z",
     "comp": "SERIEA",
-    "side": "away",
-    "opponent": "udinese",
+    "side": "home",
+    "opponent": "lazio",
     "startXI": [
       {
         "name": "L. Palmisani",
@@ -66,14 +66,14 @@
         "grid": "2:1"
       },
       {
-        "name": "I. Monterisi",
-        "number": 30,
+        "name": "G. Cittadini",
+        "number": 2,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "G. Cittadini",
-        "number": 2,
+        "name": "G. Calvani",
+        "number": 3,
         "pos": "D",
         "grid": "2:3"
       },
@@ -84,20 +84,20 @@
         "grid": "2:4"
       },
       {
-        "name": "P. Masini",
-        "number": 73,
+        "name": "G. Calò",
+        "number": 14,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "G. Calò",
-        "number": 14,
+        "name": "P. Masini",
+        "number": 73,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "A. Zerbin",
-        "number": 24,
+        "name": "G. Kvernadze",
+        "number": 17,
         "pos": "M",
         "grid": "4:1"
       },
@@ -122,9 +122,57 @@
     ],
     "substitutes": [
       {
-        "name": "G. Calvani",
-        "number": 3,
+        "name": "Matteo Cichella",
+        "number": 16,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Zerbin",
+        "number": 24,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Terzić",
+        "number": 71,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "E. Tchato",
+        "number": 90,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Raimondo",
+        "number": 9,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "M. Pisseri",
+        "number": 12,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "K. Akpoguma",
+        "number": 25,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "W. Amey",
+        "number": 5,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "D. Bîrligea",
+        "number": 11,
+        "pos": "F",
         "grid": null
       },
       {
@@ -137,12 +185,6 @@
         "name": "A. El Azzouzi",
         "number": 34,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Omar Fayed",
-        "number": 74,
-        "pos": "D",
         "grid": null
       },
       {
@@ -160,54 +202,6 @@
       {
         "name": "L. Hasa",
         "number": 70,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "G. Kvernadze",
-        "number": 17,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "M. Pisseri",
-        "number": 12,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "A. Raimondo",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "E. Tchato",
-        "number": 90,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Terzić",
-        "number": 71,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "W. Amey",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "K. Akpoguma",
-        "number": 25,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Matteo Cichella",
-        "number": 16,
         "pos": "M",
         "grid": null
       }

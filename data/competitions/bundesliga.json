@@ -2,7 +2,7 @@
   "comp": "BUNDESLIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-17T22:14:54.712Z",
+  "updatedAt": "2026-12-18T22:15:34.968Z",
   "standings": [
     {
       "pos": 1,
@@ -26,6 +26,26 @@
     },
     {
       "pos": 2,
+      "prevPos": 4,
+      "team": "bayern-munchen",
+      "played": 14,
+      "w": 8,
+      "d": 5,
+      "l": 1,
+      "gf": 34,
+      "ga": 13,
+      "pts": 29,
+      "form": [
+        "D",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 3,
       "prevPos": 2,
       "team": "leverkusen",
       "played": 13,
@@ -45,7 +65,7 @@
       "zone": "none"
     },
     {
-      "pos": 3,
+      "pos": 4,
       "prevPos": 3,
       "team": "freiburg",
       "played": 13,
@@ -61,26 +81,6 @@
         "D",
         "D",
         "W"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 4,
-      "prevPos": 4,
-      "team": "bayern-munchen",
-      "played": 13,
-      "w": 7,
-      "d": 5,
-      "l": 1,
-      "gf": 32,
-      "ga": 13,
-      "pts": 26,
-      "form": [
-        "W",
-        "D",
-        "D",
-        "W",
-        "L"
       ],
       "zone": "none"
     },
@@ -128,17 +128,17 @@
       "pos": 7,
       "prevPos": 7,
       "team": "werder-bremen",
-      "played": 13,
+      "played": 14,
       "w": 5,
       "d": 4,
-      "l": 4,
+      "l": 5,
       "gf": 25,
-      "ga": 23,
+      "ga": 25,
       "pts": 19,
       "form": [
-        "L",
         "W",
         "D",
+        "L",
         "L",
         "L"
       ],
@@ -1894,8 +1894,11 @@
       "kickoff": "2026-12-18T19:30:00Z",
       "home": "bayern-munchen",
       "away": "werder-bremen",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 0
+      },
+      "status": "finished"
     },
     {
       "id": "fd-565895",
@@ -2338,400 +2341,364 @@
       "status": "scheduled"
     },
     {
-      "id": "fd-565938",
-      "comp": "BUNDESLIGA",
-      "round": "19",
-      "kickoff": "2027-01-30T00:00:00Z",
-      "home": "elversberg",
-      "away": "borussia-monchengladbach",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
       "id": "fd-565939",
       "comp": "BUNDESLIGA",
       "round": "19",
-      "kickoff": "2027-01-30T00:00:00Z",
+      "kickoff": "2027-01-29T19:30:00Z",
       "home": "augsburg",
       "away": "eintracht-frankfurt",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-565938",
+      "comp": "BUNDESLIGA",
+      "round": "19",
+      "kickoff": "2027-01-30T14:30:00Z",
+      "home": "elversberg",
+      "away": "borussia-monchengladbach",
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-565940",
       "comp": "BUNDESLIGA",
       "round": "19",
-      "kickoff": "2027-01-30T00:00:00Z",
+      "kickoff": "2027-01-30T14:30:00Z",
       "home": "mainz",
       "away": "hamburg",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-565941",
       "comp": "BUNDESLIGA",
       "round": "19",
-      "kickoff": "2027-01-30T00:00:00Z",
+      "kickoff": "2027-01-30T14:30:00Z",
       "home": "rb-leipzig",
       "away": "werder-bremen",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-565942",
-      "comp": "BUNDESLIGA",
-      "round": "19",
-      "kickoff": "2027-01-30T00:00:00Z",
-      "home": "koln",
-      "away": "stuttgart",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-565943",
-      "comp": "BUNDESLIGA",
-      "round": "19",
-      "kickoff": "2027-01-30T00:00:00Z",
-      "home": "union-berlin",
-      "away": "leverkusen",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-565944",
       "comp": "BUNDESLIGA",
       "round": "19",
-      "kickoff": "2027-01-30T00:00:00Z",
+      "kickoff": "2027-01-30T14:30:00Z",
       "home": "freiburg",
       "away": "paderborn",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-565945",
-      "comp": "BUNDESLIGA",
-      "round": "19",
-      "kickoff": "2027-01-30T00:00:00Z",
-      "home": "borussia-dortmund",
-      "away": "hoffenheim",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-565946",
       "comp": "BUNDESLIGA",
       "round": "19",
-      "kickoff": "2027-01-30T00:00:00Z",
+      "kickoff": "2027-01-30T17:30:00Z",
       "home": "bayern-munchen",
       "away": "schalke",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
-      "id": "fd-565947",
+      "id": "fd-565943",
       "comp": "BUNDESLIGA",
-      "round": "20",
-      "kickoff": "2027-02-06T00:00:00Z",
-      "home": "eintracht-frankfurt",
-      "away": "mainz",
+      "round": "19",
+      "kickoff": "2027-01-31T14:30:00Z",
+      "home": "union-berlin",
+      "away": "leverkusen",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
-      "id": "fd-565948",
+      "id": "fd-565945",
       "comp": "BUNDESLIGA",
-      "round": "20",
-      "kickoff": "2027-02-06T00:00:00Z",
-      "home": "borussia-monchengladbach",
-      "away": "freiburg",
+      "round": "19",
+      "kickoff": "2027-01-31T16:30:00Z",
+      "home": "borussia-dortmund",
+      "away": "hoffenheim",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
-      "id": "fd-565949",
+      "id": "fd-565942",
       "comp": "BUNDESLIGA",
-      "round": "20",
-      "kickoff": "2027-02-06T00:00:00Z",
-      "home": "schalke",
-      "away": "union-berlin",
+      "round": "19",
+      "kickoff": "2027-01-31T18:30:00Z",
+      "home": "koln",
+      "away": "stuttgart",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-565950",
-      "comp": "BUNDESLIGA",
-      "round": "20",
-      "kickoff": "2027-02-06T00:00:00Z",
-      "home": "hamburg",
-      "away": "rb-leipzig",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-565951",
-      "comp": "BUNDESLIGA",
-      "round": "20",
-      "kickoff": "2027-02-06T00:00:00Z",
-      "home": "leverkusen",
-      "away": "augsburg",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-565952",
       "comp": "BUNDESLIGA",
       "round": "20",
-      "kickoff": "2027-02-06T00:00:00Z",
+      "kickoff": "2027-02-05T19:30:00Z",
       "home": "werder-bremen",
       "away": "koln",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-565947",
+      "comp": "BUNDESLIGA",
+      "round": "20",
+      "kickoff": "2027-02-06T14:30:00Z",
+      "home": "eintracht-frankfurt",
+      "away": "mainz",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-565948",
+      "comp": "BUNDESLIGA",
+      "round": "20",
+      "kickoff": "2027-02-06T14:30:00Z",
+      "home": "borussia-monchengladbach",
+      "away": "freiburg",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-565949",
+      "comp": "BUNDESLIGA",
+      "round": "20",
+      "kickoff": "2027-02-06T14:30:00Z",
+      "home": "schalke",
+      "away": "union-berlin",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-565951",
+      "comp": "BUNDESLIGA",
+      "round": "20",
+      "kickoff": "2027-02-06T14:30:00Z",
+      "home": "leverkusen",
+      "away": "augsburg",
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-565953",
       "comp": "BUNDESLIGA",
       "round": "20",
-      "kickoff": "2027-02-06T00:00:00Z",
+      "kickoff": "2027-02-06T14:30:00Z",
       "home": "stuttgart",
       "away": "hoffenheim",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-565950",
+      "comp": "BUNDESLIGA",
+      "round": "20",
+      "kickoff": "2027-02-06T17:30:00Z",
+      "home": "hamburg",
+      "away": "rb-leipzig",
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-565954",
       "comp": "BUNDESLIGA",
       "round": "20",
-      "kickoff": "2027-02-06T00:00:00Z",
+      "kickoff": "2027-02-07T14:30:00Z",
       "home": "bayern-munchen",
       "away": "elversberg",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-565955",
       "comp": "BUNDESLIGA",
       "round": "20",
-      "kickoff": "2027-02-06T00:00:00Z",
+      "kickoff": "2027-02-07T16:30:00Z",
       "home": "paderborn",
       "away": "borussia-dortmund",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-565956",
-      "comp": "BUNDESLIGA",
-      "round": "21",
-      "kickoff": "2027-02-13T00:00:00Z",
-      "home": "koln",
-      "away": "hamburg",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-565957",
-      "comp": "BUNDESLIGA",
-      "round": "21",
-      "kickoff": "2027-02-13T00:00:00Z",
-      "home": "mainz",
-      "away": "borussia-monchengladbach",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-565958",
-      "comp": "BUNDESLIGA",
-      "round": "21",
-      "kickoff": "2027-02-13T00:00:00Z",
-      "home": "union-berlin",
-      "away": "bayern-munchen",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-565959",
       "comp": "BUNDESLIGA",
       "round": "21",
-      "kickoff": "2027-02-13T00:00:00Z",
+      "kickoff": "2027-02-12T19:30:00Z",
       "home": "elversberg",
       "away": "schalke",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-565957",
+      "comp": "BUNDESLIGA",
+      "round": "21",
+      "kickoff": "2027-02-13T14:30:00Z",
+      "home": "mainz",
+      "away": "borussia-monchengladbach",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-565958",
+      "comp": "BUNDESLIGA",
+      "round": "21",
+      "kickoff": "2027-02-13T14:30:00Z",
+      "home": "union-berlin",
+      "away": "bayern-munchen",
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-565960",
       "comp": "BUNDESLIGA",
       "round": "21",
-      "kickoff": "2027-02-13T00:00:00Z",
+      "kickoff": "2027-02-13T14:30:00Z",
       "home": "borussia-dortmund",
       "away": "stuttgart",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-565961",
       "comp": "BUNDESLIGA",
       "round": "21",
-      "kickoff": "2027-02-13T00:00:00Z",
+      "kickoff": "2027-02-13T14:30:00Z",
       "home": "hoffenheim",
       "away": "paderborn",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-565962",
-      "comp": "BUNDESLIGA",
-      "round": "21",
-      "kickoff": "2027-02-13T00:00:00Z",
-      "home": "freiburg",
-      "away": "eintracht-frankfurt",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-565963",
-      "comp": "BUNDESLIGA",
-      "round": "21",
-      "kickoff": "2027-02-13T00:00:00Z",
-      "home": "augsburg",
-      "away": "werder-bremen",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-565964",
       "comp": "BUNDESLIGA",
       "round": "21",
-      "kickoff": "2027-02-13T00:00:00Z",
+      "kickoff": "2027-02-13T14:30:00Z",
       "home": "rb-leipzig",
       "away": "leverkusen",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-565956",
+      "comp": "BUNDESLIGA",
+      "round": "21",
+      "kickoff": "2027-02-13T17:30:00Z",
+      "home": "koln",
+      "away": "hamburg",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-565963",
+      "comp": "BUNDESLIGA",
+      "round": "21",
+      "kickoff": "2027-02-14T14:30:00Z",
+      "home": "augsburg",
+      "away": "werder-bremen",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-565962",
+      "comp": "BUNDESLIGA",
+      "round": "21",
+      "kickoff": "2027-02-14T16:30:00Z",
+      "home": "freiburg",
+      "away": "eintracht-frankfurt",
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-565965",
       "comp": "BUNDESLIGA",
       "round": "22",
-      "kickoff": "2027-02-20T00:00:00Z",
+      "kickoff": "2027-02-19T19:30:00Z",
       "home": "schalke",
       "away": "freiburg",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-565966",
       "comp": "BUNDESLIGA",
       "round": "22",
-      "kickoff": "2027-02-20T00:00:00Z",
+      "kickoff": "2027-02-20T14:30:00Z",
       "home": "stuttgart",
       "away": "paderborn",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-565967",
-      "comp": "BUNDESLIGA",
-      "round": "22",
-      "kickoff": "2027-02-20T00:00:00Z",
-      "home": "borussia-monchengladbach",
-      "away": "koln",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-565968",
       "comp": "BUNDESLIGA",
       "round": "22",
-      "kickoff": "2027-02-20T00:00:00Z",
+      "kickoff": "2027-02-20T14:30:00Z",
       "home": "werder-bremen",
       "away": "borussia-dortmund",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-565969",
-      "comp": "BUNDESLIGA",
-      "round": "22",
-      "kickoff": "2027-02-20T00:00:00Z",
-      "home": "hamburg",
-      "away": "hoffenheim",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-565970",
-      "comp": "BUNDESLIGA",
-      "round": "22",
-      "kickoff": "2027-02-20T00:00:00Z",
-      "home": "leverkusen",
-      "away": "mainz",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-565971",
-      "comp": "BUNDESLIGA",
-      "round": "22",
-      "kickoff": "2027-02-20T00:00:00Z",
-      "home": "eintracht-frankfurt",
-      "away": "rb-leipzig",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-565972",
       "comp": "BUNDESLIGA",
       "round": "22",
-      "kickoff": "2027-02-20T00:00:00Z",
+      "kickoff": "2027-02-20T14:30:00Z",
       "home": "bayern-munchen",
       "away": "augsburg",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-565973",
       "comp": "BUNDESLIGA",
       "round": "22",
-      "kickoff": "2027-02-20T00:00:00Z",
+      "kickoff": "2027-02-20T14:30:00Z",
       "home": "elversberg",
       "away": "union-berlin",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-565971",
+      "comp": "BUNDESLIGA",
+      "round": "22",
+      "kickoff": "2027-02-20T17:30:00Z",
+      "home": "eintracht-frankfurt",
+      "away": "rb-leipzig",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-565967",
+      "comp": "BUNDESLIGA",
+      "round": "22",
+      "kickoff": "2027-02-21T14:30:00Z",
+      "home": "borussia-monchengladbach",
+      "away": "koln",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-565969",
+      "comp": "BUNDESLIGA",
+      "round": "22",
+      "kickoff": "2027-02-21T16:30:00Z",
+      "home": "hamburg",
+      "away": "hoffenheim",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-565970",
+      "comp": "BUNDESLIGA",
+      "round": "22",
+      "kickoff": "2027-02-21T18:30:00Z",
+      "home": "leverkusen",
+      "away": "mainz",
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-565974",
@@ -3928,7 +3895,7 @@
       "goals": 11,
       "assists": 1,
       "penalties": 3,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Younes Ebnoutalib",
@@ -3960,7 +3927,7 @@
       "goals": 7,
       "assists": 3,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Michael Gregoritsch",
@@ -4019,6 +3986,14 @@
       "played": 11
     },
     {
+      "player": "Luis Díaz",
+      "team": "bayern-munchen",
+      "goals": 5,
+      "assists": 1,
+      "penalties": null,
+      "played": 10
+    },
+    {
       "player": "Antonio Nusa",
       "team": "rb-leipzig",
       "goals": 5,
@@ -4059,12 +4034,12 @@
       "played": 13
     },
     {
-      "player": "Luis Díaz",
+      "player": "Dayot Upamecano",
       "team": "bayern-munchen",
       "goals": 4,
-      "assists": 1,
+      "assists": null,
       "penalties": null,
-      "played": 9
+      "played": 13
     },
     {
       "player": "Eren Dinkci",
@@ -4072,7 +4047,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Fábio Silva",
@@ -4161,14 +4136,6 @@
       "assists": 3,
       "penalties": null,
       "played": 13
-    },
-    {
-      "player": "Dayot Upamecano",
-      "team": "bayern-munchen",
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "played": 12
     },
     {
       "player": "Ridle Baku",
@@ -4288,7 +4255,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Janik Haberer",
@@ -4392,7 +4359,7 @@
       "goals": 2,
       "assists": 6,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Tim Lemperle",
@@ -4464,7 +4431,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Ismael Saibari",
@@ -4536,7 +4503,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Benedict Hollerbach",
@@ -4632,7 +4599,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 5
+      "played": 6
     },
     {
       "player": "Franck Honorat",
@@ -4688,7 +4655,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Leon Avdullahu",

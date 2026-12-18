@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-12-13T11:30:00.000Z"
+    "updated": "2026-12-18T17:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -22,13 +22,13 @@
     },
     {
       "name": "Gustav Isaksen",
-      "goals": 5,
-      "assists": 3
+      "goals": 6,
+      "assists": 4
     },
     {
       "name": "Davide Frattesi",
-      "goals": 5,
-      "assists": null
+      "goals": 6,
+      "assists": 1
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1319248216",
-    "kickoff": "2026-12-13T11:30:00.000Z",
+    "match": "hl-1319255875",
+    "kickoff": "2026-12-18T17:30:00.000Z",
     "comp": "SERIEA",
-    "side": "home",
-    "opponent": "roma",
+    "side": "away",
+    "opponent": "frosinone",
     "startXI": [
       {
         "name": "C. Mandas",
@@ -84,20 +84,20 @@
         "grid": "2:4"
       },
       {
-        "name": "K. Taylor",
-        "number": 24,
+        "name": "R. Belahyane",
+        "number": 21,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "R. Belahyane",
-        "number": 21,
+        "name": "N. Rovella",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "D. Frattesi",
-        "number": 16,
+        "name": "F. Dele-Bashiru",
+        "number": 7,
         "pos": "M",
         "grid": "3:3"
       },
@@ -122,15 +122,45 @@
     ],
     "substitutes": [
       {
-        "name": "F. Serra",
-        "number": 63,
+        "name": "K. Taylor",
+        "number": 24,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Ricardo Bordon",
+        "number": 33,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Cancellieri",
+        "number": 22,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "N. Rovella",
-        "number": 6,
+        "name": "D. Cataldi",
+        "number": 32,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "D. Doekhi",
+        "number": 5,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "V. Farcomeni",
+        "number": 71,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "F. Serra",
+        "number": 63,
+        "pos": "F",
         "grid": null
       },
       {
@@ -148,12 +178,6 @@
       {
         "name": "L. Pellegrini",
         "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Pedraza",
-        "number": 23,
         "pos": "D",
         "grid": null
       },
@@ -182,33 +206,9 @@
         "grid": null
       },
       {
-        "name": "V. Farcomeni",
-        "number": 71,
+        "name": "D. Frattesi",
+        "number": 16,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "D. Doekhi",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "D. Cataldi",
-        "number": 32,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Cancellieri",
-        "number": 22,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Ricardo Bordon",
-        "number": 33,
-        "pos": "D",
         "grid": null
       }
     ]
