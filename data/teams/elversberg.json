@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-12T14:30:00.000Z"
+    "updated": "2026-12-19T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -21,14 +21,14 @@
       "assists": 2
     },
     {
+      "name": "Francis Onyeka",
+      "goals": 5,
+      "assists": 1
+    },
+    {
       "name": "Noel Futkeu",
       "goals": 4,
       "assists": 3
-    },
-    {
-      "name": "Francis Onyeka",
-      "goals": 4,
-      "assists": 1
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340543640",
-    "kickoff": "2026-12-12T14:30:00.000Z",
+    "match": "hl-1340550448",
+    "kickoff": "2026-12-19T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "paderborn",
+    "side": "home",
+    "opponent": "hamburg",
     "startXI": [
       {
         "name": "N. Kristof",
@@ -122,6 +122,12 @@
     ],
     "substitutes": [
       {
+        "name": "L. Schnellbacher",
+        "number": 24,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "R. Adam",
         "number": 15,
         "pos": "F",
@@ -146,12 +152,6 @@
         "grid": null
       },
       {
-        "name": "J. Gyamerah",
-        "number": 30,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "M. Krattenmacher",
         "number": 7,
         "pos": "M",
@@ -170,8 +170,8 @@
         "grid": null
       },
       {
-        "name": "L. Schnellbacher",
-        "number": 24,
+        "name": "F. Schmahl",
+        "number": 17,
         "pos": "M",
         "grid": null
       }

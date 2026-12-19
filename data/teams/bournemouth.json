@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-13T14:00:00.000Z"
+    "updated": "2026-12-19T15:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325439241",
-    "kickoff": "2026-12-13T14:00:00.000Z",
+    "match": "hl-1325448602",
+    "kickoff": "2026-12-19T15:00:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "arsenal",
+    "side": "home",
+    "opponent": "coventry-city",
     "startXI": [
       {
         "name": "Đ. Petrović",
@@ -108,8 +108,8 @@
         "grid": "4:2"
       },
       {
-        "name": "Rayan",
-        "number": 37,
+        "name": "A. Adli",
+        "number": 21,
         "pos": "M",
         "grid": "4:3"
       },
@@ -122,15 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "J. Soler",
-        "number": 6,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "B. Diakité",
-        "number": 18,
-        "pos": "D",
+        "name": "R. Christie",
+        "number": 10,
+        "pos": "M",
         "grid": null
       },
       {
@@ -140,14 +134,20 @@
         "grid": null
       },
       {
-        "name": "D. Brooks",
-        "number": 7,
-        "pos": "M",
+        "name": "B. Diakité",
+        "number": 18,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "R. Christie",
-        "number": 10,
+        "name": "M. Di Gregorio",
+        "number": 20,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "D. Brooks",
+        "number": 7,
         "pos": "M",
         "grid": null
       },
@@ -158,21 +158,21 @@
         "grid": null
       },
       {
-        "name": "A. Adli",
-        "number": 21,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "M. Di Gregorio",
-        "number": 20,
-        "pos": "G",
-        "grid": null
-      },
-      {
         "name": "E. Kroupi",
         "number": 22,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Rayan",
+        "number": 37,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Soler",
+        "number": 6,
+        "pos": "D",
         "grid": null
       }
     ]

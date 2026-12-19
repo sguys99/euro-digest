@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-11T20:00:00.000Z"
+    "updated": "2026-12-19T13:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -21,14 +21,14 @@
       "assists": 2
     },
     {
-      "name": "Félix Correia",
-      "goals": 3,
-      "assists": 3
+      "name": "Ruben Vargas",
+      "goals": 4,
+      "assists": null
     },
     {
       "name": "Youssouf Fofana",
       "goals": 3,
-      "assists": 3
+      "assists": 4
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1336484370",
-    "kickoff": "2026-12-11T20:00:00.000Z",
+    "match": "hl-1336497135",
+    "kickoff": "2026-12-19T13:00:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "elche",
+    "side": "home",
+    "opponent": "racing-santander",
     "startXI": [
       {
         "name": "O. Vlachodimos",
@@ -84,14 +84,14 @@
         "grid": "2:4"
       },
       {
-        "name": "G. Kochorashvili",
-        "number": 8,
+        "name": "L. Agoumé",
+        "number": 6,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "L. Agoumé",
-        "number": 6,
+        "name": "Y. Fofana",
+        "number": 24,
         "pos": "M",
         "grid": "3:2"
       },
@@ -102,8 +102,8 @@
         "grid": "4:1"
       },
       {
-        "name": "Y. Fofana",
-        "number": 24,
+        "name": "Jon Guridi",
+        "number": 18,
         "pos": "M",
         "grid": "4:2"
       },
@@ -114,8 +114,8 @@
         "grid": "4:3"
       },
       {
-        "name": "L. Stassin",
-        "number": 19,
+        "name": "R. Ure",
+        "number": 9,
         "pos": "F",
         "grid": "5:1"
       }
@@ -128,14 +128,14 @@
         "grid": null
       },
       {
-        "name": "C. Ejuke",
-        "number": 21,
-        "pos": "F",
+        "name": "Manu Bueno",
+        "number": 14,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "Peque Fernández",
-        "number": 10,
+        "name": "C. Ejuke",
+        "number": 21,
         "pos": "F",
         "grid": null
       },
@@ -146,21 +146,27 @@
         "grid": null
       },
       {
-        "name": "Jon Guridi",
-        "number": 18,
+        "name": "G. Kochorashvili",
+        "number": 8,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Adrián Francisco Pérez Monreal",
-        "number": 48,
-        "pos": "F",
+        "name": "T. Kpebane",
+        "number": 45,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "Fábio Cardoso",
-        "number": 15,
+        "name": "I. Munoz",
+        "number": 34,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Adrian Perez",
+        "number": 48,
+        "pos": "F",
         "grid": null
       },
       {
@@ -176,21 +182,15 @@
         "grid": null
       },
       {
-        "name": "Marc Scuri Martí",
+        "name": "M. Scuri",
         "number": 46,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "R. Ure",
-        "number": 9,
+        "name": "L. Stassin",
+        "number": 19,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Manu Bueno",
-        "number": 14,
-        "pos": "M",
         "grid": null
       }
     ]

@@ -14,12 +14,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-12T17:30:00.000Z"
+    "updated": "2026-12-19T15:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Erling Haaland",
-      "goals": 13,
+      "goals": 15,
       "assists": null
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Enzo Fernández",
       "goals": 3,
-      "assists": null
+      "assists": 1
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325446049",
-    "kickoff": "2026-12-12T17:30:00.000Z",
+    "match": "hl-1325453708",
+    "kickoff": "2026-12-19T15:00:00.000Z",
     "comp": "EPL",
     "side": "home",
-    "opponent": "chelsea",
+    "opponent": "hull-city",
     "startXI": [
       {
         "name": "G. Donnarumma",
@@ -86,14 +86,14 @@
         "grid": "2:4"
       },
       {
-        "name": "A. Bouaddi",
-        "number": 32,
+        "name": "E. Anderson",
+        "number": 5,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "E. Anderson",
-        "number": 5,
+        "name": "E. Fernández",
+        "number": 17,
         "pos": "M",
         "grid": "3:2"
       },
@@ -104,14 +104,14 @@
         "grid": "4:1"
       },
       {
-        "name": "E. Fernández",
-        "number": 17,
+        "name": "R. Cherki",
+        "number": 10,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "A. Semenyo",
-        "number": 42,
+        "name": "I. Ndiaye",
+        "number": 7,
         "pos": "M",
         "grid": "4:3"
       },
@@ -124,14 +124,38 @@
     ],
     "substitutes": [
       {
-        "name": "I. Ndiaye",
-        "number": 7,
-        "pos": "F",
+        "name": "Vitor Nunes",
+        "number": 22,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "R. Cherki",
-        "number": 10,
+        "name": "G. Rulli",
+        "number": 28,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Matheus Nunes",
+        "number": 27,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "N. O&apos;Reilly",
+        "number": 33,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "R. Lewis",
+        "number": 82,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Bouaddi",
+        "number": 32,
         "pos": "M",
         "grid": null
       },
@@ -142,39 +166,15 @@
         "grid": null
       },
       {
+        "name": "A. Semenyo",
+        "number": 42,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "P. Foden",
         "number": 47,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "G. Rulli",
-        "number": 28,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Vitor Nunes",
-        "number": 22,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "N. O&apos;Reilly",
-        "number": 33,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Matheus Nunes",
-        "number": 27,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "R. Lewis",
-        "number": 82,
-        "pos": "D",
         "grid": null
       }
     ]

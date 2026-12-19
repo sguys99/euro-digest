@@ -10,14 +10,14 @@
     "#ED1C24"
   ],
   "formation": {
-    "shape": "4-4-2",
+    "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-12-12T14:30:00.000Z"
+    "updated": "2026-12-19T14:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Said El Mala",
-      "goals": 6,
+      "goals": 7,
       "assists": 4
     },
     {
@@ -46,66 +46,66 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "4-4-2",
-    "match": "hl-1340533428",
-    "kickoff": "2026-12-05T14:30:00.000Z",
+    "formation": "3-5-2",
+    "match": "hl-1340551299",
+    "kickoff": "2026-12-19T14:30:00.000Z",
     "comp": "BUNDESLIGA",
     "side": "away",
-    "opponent": "augsburg",
+    "opponent": "mainz",
     "startXI": [
       {
-        "name": "M. Schwäbe",
-        "number": 1,
+        "name": "R. Zieler",
+        "number": 20,
         "pos": "G",
         "grid": "1:1"
-      },
-      {
-        "name": "B. Sosa",
-        "number": 3,
-        "pos": "D",
-        "grid": "2:1"
       },
       {
         "name": "L. Lochoshvili",
         "number": 24,
         "pos": "D",
-        "grid": "2:2"
+        "grid": "2:1"
       },
       {
         "name": "Jahmai Simpson-Pusey",
         "number": 22,
         "pos": "D",
+        "grid": "2:2"
+      },
+      {
+        "name": "T. Krauß",
+        "number": 5,
+        "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "S. Sebulonsen",
-        "number": 28,
-        "pos": "D",
-        "grid": "2:4"
+        "name": "B. Sosa",
+        "number": 3,
+        "pos": "M",
+        "grid": "3:1"
       },
       {
         "name": "M. Moore",
         "number": 47,
         "pos": "M",
-        "grid": "3:1"
+        "grid": "3:2"
       },
       {
         "name": "Paul Michael Junior Okon-Engstler",
         "number": 23,
         "pos": "M",
-        "grid": "3:2"
+        "grid": "3:3"
       },
       {
         "name": "Í. Bergmann Jóhannesson",
         "number": 8,
         "pos": "M",
-        "grid": "3:3"
+        "grid": "3:4"
       },
       {
-        "name": "J. Thielmann",
-        "number": 29,
+        "name": "S. Sebulonsen",
+        "number": 28,
         "pos": "M",
-        "grid": "3:4"
+        "grid": "3:5"
       },
       {
         "name": "S. El Mala",
@@ -114,22 +114,16 @@
         "grid": "4:1"
       },
       {
-        "name": "M. Bülter",
-        "number": 30,
+        "name": "R. Ache",
+        "number": 9,
         "pos": "F",
         "grid": "4:2"
       }
     ],
     "substitutes": [
       {
-        "name": "R. Zieler",
-        "number": 20,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "R. Ache",
-        "number": 9,
+        "name": "M. Bülter",
+        "number": 30,
         "pos": "F",
         "grid": null
       },
@@ -140,9 +134,15 @@
         "grid": null
       },
       {
-        "name": "T. Krauß",
-        "number": 5,
-        "pos": "M",
+        "name": "M. James",
+        "number": 21,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "A. Kotya-Fofana",
+        "number": 46,
+        "pos": "D",
         "grid": null
       },
       {
@@ -158,9 +158,9 @@
         "grid": null
       },
       {
-        "name": "L. Waldschmidt",
-        "number": 7,
-        "pos": "F",
+        "name": "J. Thielmann",
+        "number": 29,
+        "pos": "M",
         "grid": null
       },
       {
@@ -170,9 +170,9 @@
         "grid": null
       },
       {
-        "name": "Luis Magnus Stapelmann",
-        "number": 38,
-        "pos": "D",
+        "name": "Nilas Yacobi",
+        "number": 36,
+        "pos": "F",
         "grid": null
       }
     ]

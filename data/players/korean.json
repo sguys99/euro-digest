@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "since": "2026-10-19",
-  "generatedAt": "2026-12-18T22:16:22.906Z",
+  "generatedAt": "2026-12-19T22:17:13.519Z",
   "players": [
     {
       "slug": "kim-ji-soo",
@@ -18,6 +18,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-560695",
+          "comp": "EPL",
+          "kickoff": "2026-12-19T12:30:00.000Z",
+          "opponent": {
+            "slug": "newcastle-united",
+            "name": "Newcastle United"
+          },
+          "home": true,
+          "result": {
+            "for": 1,
+            "against": 4
+          },
+          "status": "bench",
+          "started": false,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-560691",
           "comp": "EPL",
@@ -93,38 +112,19 @@
           "minutes": 0,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-560649",
-          "comp": "EPL",
-          "kickoff": "2026-11-23T20:00:00.000Z",
-          "opponent": {
-            "slug": "everton",
-            "name": "Everton"
-          },
-          "home": true,
-          "result": {
-            "for": 4,
-            "against": 0
-          },
-          "status": "absent",
-          "started": false,
-          "minutes": 0,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-560695",
+        "matchId": "fd-560711",
         "comp": "EPL",
-        "kickoff": "2026-12-19T12:30:00Z",
+        "kickoff": "2026-12-26T15:00:00Z",
         "opponent": {
-          "slug": "newcastle-united",
-          "name": "Newcastle United FC"
+          "slug": "ipswich-town",
+          "name": "Ipswich Town FC"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-12-12T22:17:22.074Z"
+      "updatedAt": "2026-12-19T22:17:13.519Z"
     },
     {
       "slug": "park-seung-soo",
@@ -141,6 +141,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-560695",
+          "comp": "EPL",
+          "kickoff": "2026-12-19T12:30:00.000Z",
+          "opponent": {
+            "slug": "brentford",
+            "name": "Brentford"
+          },
+          "home": false,
+          "result": {
+            "for": 4,
+            "against": 1
+          },
+          "status": "absent",
+          "started": false,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-560686",
           "comp": "EPL",
@@ -216,38 +235,19 @@
           "minutes": 0,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-560651",
-          "comp": "EPL",
-          "kickoff": "2026-11-21T17:30:00.000Z",
-          "opponent": {
-            "slug": "arsenal",
-            "name": "Arsenal"
-          },
-          "home": true,
-          "result": {
-            "for": 2,
-            "against": 2
-          },
-          "status": "absent",
-          "started": false,
-          "minutes": 0,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-560695",
+        "matchId": "fd-560707",
         "comp": "EPL",
-        "kickoff": "2026-12-19T12:30:00Z",
+        "kickoff": "2026-12-26T20:00:00Z",
         "opponent": {
-          "slug": "brentford",
-          "name": "Brentford FC"
+          "slug": "manchester-city",
+          "name": "Manchester City FC"
         },
-        "home": false
+        "home": true
       },
-      "updatedAt": "2026-12-12T22:17:22.074Z"
+      "updatedAt": "2026-12-19T22:17:13.519Z"
     },
     {
       "slug": "lee-kang-in",
@@ -666,8 +666,8 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 5,
-          "minutes": 169,
+          "apps": 6,
+          "minutes": 240,
           "goals": 2,
           "assists": 0
         },
@@ -681,6 +681,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565899",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-12-19T14:30:00.000Z",
+          "opponent": {
+            "slug": "koln",
+            "name": "FC Koln"
+          },
+          "home": true,
+          "result": {
+            "for": 2,
+            "against": 2
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 71,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-565889",
           "comp": "BUNDESLIGA",
@@ -756,38 +775,19 @@
           "minutes": 0,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-565851",
-          "comp": "BUNDESLIGA",
-          "kickoff": "2026-11-07T14:30:00.000Z",
-          "opponent": {
-            "slug": "bayern-munchen",
-            "name": "Bayern Munich"
-          },
-          "home": true,
-          "result": {
-            "for": 1,
-            "against": 2
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 63,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565899",
+        "matchId": "fd-565908",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-12-19T14:30:00Z",
+        "kickoff": "2027-01-08T19:30:00Z",
         "opponent": {
-          "slug": "koln",
-          "name": "1. FC Köln"
+          "slug": "borussia-dortmund",
+          "name": "Borussia Dortmund"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-12-13T22:16:55.202Z"
+      "updatedAt": "2026-12-19T22:17:13.519Z"
     },
     {
       "slug": "jens-castrop",
@@ -929,8 +929,8 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 4,
-          "minutes": 87,
+          "apps": 5,
+          "minutes": 99,
           "goals": 0,
           "assists": 0
         },
@@ -944,6 +944,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565901",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-12-19T14:30:00.000Z",
+          "opponent": {
+            "slug": "paderborn",
+            "name": "SC Paderborn 07"
+          },
+          "home": true,
+          "result": {
+            "for": 3,
+            "against": 2
+          },
+          "status": "sub",
+          "started": false,
+          "minutes": 12,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-565887",
           "comp": "BUNDESLIGA",
@@ -1020,38 +1039,19 @@
           "minutes": 6,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-565864",
-          "comp": "BUNDESLIGA",
-          "kickoff": "2026-11-22T14:30:00.000Z",
-          "opponent": {
-            "slug": "mainz",
-            "name": "FSV Mainz 05"
-          },
-          "home": true,
-          "result": {
-            "for": 3,
-            "against": 1
-          },
-          "status": "sub",
-          "started": false,
-          "minutes": 17,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565901",
+        "matchId": "fd-565902",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-12-19T14:30:00Z",
+        "kickoff": "2027-01-09T14:30:00Z",
         "opponent": {
-          "slug": "paderborn",
-          "name": "SC Paderborn 07"
+          "slug": "stuttgart",
+          "name": "VfB Stuttgart"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-12-12T22:17:22.074Z"
+      "updatedAt": "2026-12-19T22:17:13.519Z"
     },
     {
       "slug": "hwang-hee-chan",

@@ -12,12 +12,12 @@
   "formation": {
     "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-12-13T14:30:00.000Z"
+    "updated": "2026-12-19T14:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Phillip Tietz",
-      "goals": 8,
+      "goals": 9,
       "assists": null
     },
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-5-2",
-    "match": "hl-1340540236",
-    "kickoff": "2026-12-13T14:30:00.000Z",
+    "match": "hl-1340551299",
+    "kickoff": "2026-12-19T14:30:00.000Z",
     "comp": "BUNDESLIGA",
     "side": "home",
-    "opponent": "freiburg",
+    "opponent": "koln",
     "startXI": [
       {
         "name": "R. Zentner",
@@ -80,8 +80,8 @@
         "grid": "2:3"
       },
       {
-        "name": "A. Caci",
-        "number": 19,
+        "name": "P. Mwene",
+        "number": 2,
         "pos": "M",
         "grid": "3:1"
       },
@@ -92,16 +92,17 @@
         "grid": "3:2"
       },
       {
-        "name": "K. Sano",
-        "number": 6,
+        "name": "E. Martel",
+        "number": 5,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "E. Martel",
-        "number": 5,
+        "name": "Lee Jae-Sung",
+        "number": 7,
         "pos": "M",
-        "grid": "3:4"
+        "grid": "3:4",
+        "korean": "lee-jae-sung"
       },
       {
         "name": "S. Widmer",
@@ -110,14 +111,14 @@
         "grid": "3:5"
       },
       {
-        "name": "P. Tietz",
-        "number": 9,
+        "name": "S. Becker",
+        "number": 23,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "R. Königsdörffer",
-        "number": 11,
+        "name": "P. Tietz",
+        "number": 9,
         "pos": "F",
         "grid": "4:2"
       }
@@ -136,8 +137,26 @@
         "grid": null
       },
       {
-        "name": "P. Mwene",
-        "number": 2,
+        "name": "S. Kawasaki",
+        "number": 24,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "R. Königsdörffer",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "L. Maloney",
+        "number": 15,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "R. Nakuzola",
+        "number": 47,
         "pos": "D",
         "grid": null
       },
@@ -148,8 +167,8 @@
         "grid": null
       },
       {
-        "name": "L. Maloney",
-        "number": 15,
+        "name": "O. Ruoppi",
+        "number": 20,
         "pos": "M",
         "grid": null
       },
@@ -157,25 +176,6 @@
         "name": "A. Schwolow",
         "number": 1,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Lee Jae-Sung",
-        "number": 7,
-        "pos": "M",
-        "grid": null,
-        "korean": "lee-jae-sung"
-      },
-      {
-        "name": "D. Kohr",
-        "number": 31,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "S. Becker",
-        "number": 23,
-        "pos": "F",
         "grid": null
       }
     ]

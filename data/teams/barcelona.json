@@ -14,13 +14,13 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-12-12T17:30:00.000Z"
+    "updated": "2026-12-19T20:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Raphinha",
-      "goals": 22,
-      "assists": 3
+      "goals": 24,
+      "assists": 4
     },
     {
       "name": "Lamine Yamal",
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1336486923",
-    "kickoff": "2026-12-12T17:30:00.000Z",
+    "match": "hl-1336492029",
+    "kickoff": "2026-12-19T20:00:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "malaga",
+    "side": "home",
+    "opponent": "real-sociedad",
     "startXI": [
       {
         "name": "Joan García",
@@ -124,9 +124,45 @@
     ],
     "substitutes": [
       {
-        "name": "W. Szczęsny",
-        "number": 13,
-        "pos": "G",
+        "name": "Marc Bernal",
+        "number": 22,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Campos",
+        "number": 41,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "João Cancelo",
+        "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "X. Espart",
+        "number": 12,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "B. Farinas",
+        "number": 4,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Alejandro Balde",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Pedri",
+        "number": 8,
+        "pos": "M",
         "grid": null
       },
       {
@@ -142,51 +178,15 @@
         "grid": null
       },
       {
+        "name": "W. Szczęsny",
+        "number": 13,
+        "pos": "G",
+        "grid": null
+      },
+      {
         "name": "Gabriel Jesus",
         "number": 9,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "B. Farinas",
-        "number": 4,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "João Cancelo",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Campos",
-        "number": 41,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "J. Bisiwu",
-        "number": 27,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Marc Bernal",
-        "number": 22,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Alejandro Balde",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "O. Goren",
-        "number": 32,
-        "pos": "M",
         "grid": null
       }
     ]

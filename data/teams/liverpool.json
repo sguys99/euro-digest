@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-12T15:00:00.000Z"
+    "updated": "2026-12-19T17:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -25,12 +25,12 @@
     {
       "name": "Florian Wirtz",
       "goals": 3,
-      "assists": 5
+      "assists": 6
     },
     {
-      "name": "Dominik Szoboszlai",
+      "name": "Cody Gakpo",
       "goals": 3,
-      "assists": 1
+      "assists": 3
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325445198",
-    "kickoff": "2026-12-12T15:00:00.000Z",
+    "match": "hl-1325452857",
+    "kickoff": "2026-12-19T17:30:00.000Z",
     "comp": "EPL",
     "side": "home",
-    "opponent": "leeds-united",
+    "opponent": "tottenham-hotspur",
     "startXI": [
       {
         "name": "Alisson Becker",
@@ -68,20 +68,20 @@
         "grid": "2:1"
       },
       {
-        "name": "J. Jacquet",
-        "number": 5,
+        "name": "A. Mac Allister",
+        "number": 10,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "R. Araújo",
-        "number": 33,
+        "name": "J. Jacquet",
+        "number": 5,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "J. Gomez",
-        "number": 2,
+        "name": "R. Araújo",
+        "number": 33,
         "pos": "D",
         "grid": "2:4"
       },
@@ -98,8 +98,8 @@
         "grid": "3:2"
       },
       {
-        "name": "C. Gakpo",
-        "number": 18,
+        "name": "B. Barcola",
+        "number": 29,
         "pos": "M",
         "grid": "4:1"
       },
@@ -110,8 +110,8 @@
         "grid": "4:2"
       },
       {
-        "name": "Víctor Muñoz",
-        "number": 23,
+        "name": "C. Gakpo",
+        "number": 18,
         "pos": "M",
         "grid": "4:3"
       },
@@ -124,14 +124,26 @@
     ],
     "substitutes": [
       {
-        "name": "R. Ngumoha",
-        "number": 73,
+        "name": "J. McConnell",
+        "number": 53,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Víctor Muñoz",
+        "number": 23,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "L. Koumas",
-        "number": 67,
+        "name": "K. Tsimikas",
+        "number": 21,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "R. Ngumoha",
+        "number": 73,
         "pos": "F",
         "grid": null
       },
@@ -142,33 +154,21 @@
         "grid": null
       },
       {
-        "name": "J. McConnell",
-        "number": 53,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "L. Chambers",
-        "number": 44,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "T. Ndiaye",
-        "number": 75,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "J. Frimpong",
         "number": 30,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "K. Tsimikas",
-        "number": 21,
+        "name": "J. Gomez",
+        "number": 2,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "L. Koumas",
+        "number": 67,
+        "pos": "F",
         "grid": null
       },
       {

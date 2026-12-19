@@ -12,18 +12,18 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-13T19:45:00.000Z"
+    "updated": "2026-12-19T17:00:00.000Z"
   },
   "topPlayers": [
+    {
+      "name": "Christian Pulisic",
+      "goals": 7,
+      "assists": 1
+    },
     {
       "name": "Adrien Rabiot",
       "goals": 6,
       "assists": 6
-    },
-    {
-      "name": "Christian Pulisic",
-      "goals": 6,
-      "assists": 1
     },
     {
       "name": "Alphadjo Cisse",
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1319249918",
-    "kickoff": "2026-12-13T19:45:00.000Z",
+    "match": "hl-1319252471",
+    "kickoff": "2026-12-19T17:00:00.000Z",
     "comp": "SERIEA",
-    "side": "away",
-    "opponent": "napoli",
+    "side": "home",
+    "opponent": "como",
     "startXI": [
       {
         "name": "M. Maignan",
@@ -78,38 +78,38 @@
         "grid": "2:3"
       },
       {
-        "name": "Diego Moreira",
-        "number": 22,
+        "name": "D. Bartesaghi",
+        "number": 33,
         "pos": "M",
         "grid": "3:1"
-      },
-      {
-        "name": "L. Modrić",
-        "number": 14,
-        "pos": "M",
-        "grid": "3:2"
       },
       {
         "name": "Y. Musah",
         "number": 80,
         "pos": "M",
+        "grid": "3:2"
+      },
+      {
+        "name": "L. Modrić",
+        "number": 14,
+        "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "F. Tomori",
-        "number": 23,
+        "name": "Diego Moreira",
+        "number": 22,
         "pos": "M",
         "grid": "3:4"
       },
       {
-        "name": "C. Pulišić",
-        "number": 11,
+        "name": "A. Cissè",
+        "number": 70,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "O. Hutchinson",
-        "number": 20,
+        "name": "C. Pulišić",
+        "number": 11,
         "pos": "M",
         "grid": "4:2"
       },
@@ -122,33 +122,21 @@
     ],
     "substitutes": [
       {
-        "name": "F. Camarda",
-        "number": 73,
+        "name": "R. Loftus-Cheek",
+        "number": 8,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "O. Hutchinson",
+        "number": 20,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "V. Vladimirov",
-        "number": 35,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Cissè",
-        "number": 70,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "C. Comotto",
-        "number": 28,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "S. Bocoum",
-        "number": 13,
-        "pos": "D",
+        "name": "F. Camarda",
+        "number": 73,
+        "pos": "F",
         "grid": null
       },
       {
@@ -176,15 +164,39 @@
         "grid": null
       },
       {
+        "name": "S. Bocoum",
+        "number": 13,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "F. Tomori",
+        "number": 23,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "C. Comotto",
+        "number": 28,
+        "pos": "M",
+        "grid": null
+      },
+      {
         "name": "L. Torriani",
         "number": 96,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "D. Bartesaghi",
-        "number": 33,
+        "name": "V. Vladimirov",
+        "number": 35,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "E. Borsani",
+        "number": 45,
+        "pos": "F",
         "grid": null
       }
     ]

@@ -12,12 +12,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-14T20:00:00.000Z"
+    "updated": "2026-12-19T17:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "James Maddison",
-      "goals": 3,
+      "goals": 4,
       "assists": null
     },
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325443496",
-    "kickoff": "2026-12-14T20:00:00.000Z",
+    "match": "hl-1325452857",
+    "kickoff": "2026-12-19T17:30:00.000Z",
     "comp": "EPL",
     "side": "away",
-    "opponent": "hull-city",
+    "opponent": "liverpool",
     "startXI": [
       {
         "name": "A. Kinský",
@@ -72,8 +72,8 @@
         "grid": "2:2"
       },
       {
-        "name": "T. Adarabioyo",
-        "number": 4,
+        "name": "J. van Hecke",
+        "number": 6,
         "pos": "D",
         "grid": "2:3"
       },
@@ -84,20 +84,20 @@
         "grid": "2:4"
       },
       {
-        "name": "R. Bentancur",
-        "number": 30,
+        "name": "Mateus Fernandes",
+        "number": 18,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "A. Gray",
-        "number": 14,
+        "name": "S. Tonali",
+        "number": 16,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "L. Williams-Barnett",
-        "number": 68,
+        "name": "M. Tel",
+        "number": 11,
         "pos": "M",
         "grid": "4:1"
       },
@@ -122,33 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "M. Tel",
-        "number": 11,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Omar Marmoush",
-        "number": 22,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Luca Gunter",
-        "number": 46,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "M. Senesi",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "D. Udogie",
-        "number": 13,
-        "pos": "D",
+        "name": "L. Bergvall",
+        "number": 15,
+        "pos": "M",
         "grid": null
       },
       {
@@ -158,21 +134,45 @@
         "grid": null
       },
       {
-        "name": "L. Bergvall",
-        "number": 15,
+        "name": "A. Gray",
+        "number": 14,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Mateus Fernandes",
-        "number": 18,
-        "pos": "M",
+        "name": "Luca Gunter",
+        "number": 46,
+        "pos": "G",
         "grid": null
       },
       {
         "name": "D. Kulusevski",
         "number": 21,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Omar Marmoush",
+        "number": 22,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "M. Senesi",
+        "number": 5,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "R. Bentancur",
+        "number": 30,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "D. Udogie",
+        "number": 13,
+        "pos": "D",
         "grid": null
       }
     ]

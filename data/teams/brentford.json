@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-12T15:00:00.000Z"
+    "updated": "2026-12-19T12:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -26,9 +26,9 @@
       "assists": null
     },
     {
-      "name": "Thiago",
+      "name": "Dango Ouattara",
       "goals": 3,
-      "assists": 2
+      "assists": 3
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325442645",
-    "kickoff": "2026-12-12T15:00:00.000Z",
+    "match": "hl-1325449453",
+    "kickoff": "2026-12-19T12:30:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "fulham",
+    "side": "home",
+    "opponent": "newcastle-united",
     "startXI": [
       {
         "name": "C. Kelleher",
@@ -74,8 +74,8 @@
         "grid": "2:2"
       },
       {
-        "name": "M. Sangaré",
-        "number": 18,
+        "name": "K. Ajer",
+        "number": 20,
         "pos": "D",
         "grid": "2:3"
       },
@@ -92,8 +92,8 @@
         "grid": "3:1"
       },
       {
-        "name": "Y. Yarmolyuk",
-        "number": 6,
+        "name": "M. Sangaré",
+        "number": 18,
         "pos": "M",
         "grid": "3:2"
       },
@@ -148,21 +148,22 @@
         "grid": null
       },
       {
-        "name": "A. Milambo",
-        "number": 17,
+        "name": "Y. Yarmolyuk",
+        "number": 6,
         "pos": "M",
         "grid": null
+      },
+      {
+        "name": "Kim Ji-Soo",
+        "number": 36,
+        "pos": "D",
+        "grid": null,
+        "korean": "kim-ji-soo"
       },
       {
         "name": "E. Diouf",
         "number": 25,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Gustavo Gomes",
-        "number": 39,
-        "pos": "F",
         "grid": null
       },
       {
@@ -172,11 +173,10 @@
         "grid": null
       },
       {
-        "name": "Kim Ji-Soo",
-        "number": 36,
-        "pos": "D",
-        "grid": null,
-        "korean": "kim-ji-soo"
+        "name": "Gustavo Gomes",
+        "number": 39,
+        "pos": "F",
+        "grid": null
       }
     ]
   }

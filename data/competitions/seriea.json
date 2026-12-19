@@ -2,7 +2,7 @@
   "comp": "SERIEA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-18T22:15:13.215Z",
+  "updatedAt": "2026-12-19T22:16:01.000Z",
   "standings": [
     {
       "pos": 1,
@@ -48,18 +48,18 @@
       "pos": 3,
       "prevPos": 3,
       "team": "milan",
-      "played": 15,
+      "played": 16,
       "w": 10,
-      "d": 4,
+      "d": 5,
       "l": 1,
-      "gf": 31,
-      "ga": 15,
-      "pts": 34,
+      "gf": 32,
+      "ga": 16,
+      "pts": 35,
       "form": [
         "W",
         "W",
         "W",
-        "W",
+        "D",
         "D"
       ],
       "zone": "none"
@@ -68,17 +68,17 @@
       "pos": 4,
       "prevPos": 4,
       "team": "roma",
-      "played": 15,
+      "played": 16,
       "w": 10,
       "d": 3,
-      "l": 2,
+      "l": 3,
       "gf": 41,
-      "ga": 14,
+      "ga": 17,
       "pts": 33,
       "form": [
         "W",
         "W",
-        "W",
+        "L",
         "L",
         "L"
       ],
@@ -88,16 +88,36 @@
       "pos": 5,
       "prevPos": 5,
       "team": "como",
-      "played": 15,
+      "played": 16,
       "w": 10,
-      "d": 2,
+      "d": 3,
       "l": 3,
-      "gf": 25,
-      "ga": 13,
-      "pts": 32,
+      "gf": 26,
+      "ga": 14,
+      "pts": 33,
       "form": [
+        "W",
+        "W",
         "L",
         "W",
+        "D"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 6,
+      "prevPos": 7,
+      "team": "juventus",
+      "played": 16,
+      "w": 8,
+      "d": 3,
+      "l": 5,
+      "gf": 27,
+      "ga": 17,
+      "pts": 27,
+      "form": [
+        "W",
+        "L",
         "W",
         "L",
         "W"
@@ -105,7 +125,7 @@
       "zone": "none"
     },
     {
-      "pos": 6,
+      "pos": 7,
       "prevPos": 6,
       "team": "frosinone",
       "played": 16,
@@ -119,26 +139,6 @@
         "L",
         "W",
         "D",
-        "W",
-        "L"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 7,
-      "prevPos": 7,
-      "team": "juventus",
-      "played": 15,
-      "w": 7,
-      "d": 3,
-      "l": 5,
-      "gf": 24,
-      "ga": 17,
-      "pts": 24,
-      "form": [
-        "D",
-        "W",
-        "L",
         "W",
         "L"
       ],
@@ -286,6 +286,26 @@
     },
     {
       "pos": 15,
+      "prevPos": 17,
+      "team": "sassuolo",
+      "played": 16,
+      "w": 4,
+      "d": 3,
+      "l": 9,
+      "gf": 22,
+      "ga": 34,
+      "pts": 15,
+      "form": [
+        "L",
+        "D",
+        "L",
+        "W",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 16,
       "prevPos": 15,
       "team": "lecce",
       "played": 16,
@@ -305,7 +325,7 @@
       "zone": "none"
     },
     {
-      "pos": 16,
+      "pos": 17,
       "prevPos": 16,
       "team": "fiorentina",
       "played": 15,
@@ -325,47 +345,7 @@
       "zone": "none"
     },
     {
-      "pos": 17,
-      "prevPos": 17,
-      "team": "sassuolo",
-      "played": 15,
-      "w": 3,
-      "d": 3,
-      "l": 9,
-      "gf": 18,
-      "ga": 33,
-      "pts": 12,
-      "form": [
-        "L",
-        "L",
-        "D",
-        "L",
-        "W"
-      ],
-      "zone": "none"
-    },
-    {
       "pos": 18,
-      "prevPos": 18,
-      "team": "parma",
-      "played": 15,
-      "w": 3,
-      "d": 2,
-      "l": 10,
-      "gf": 11,
-      "ga": 26,
-      "pts": 11,
-      "form": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "W"
-      ],
-      "zone": "relegation"
-    },
-    {
-      "pos": 19,
       "prevPos": 19,
       "team": "venezia",
       "played": 15,
@@ -381,6 +361,26 @@
         "D",
         "W",
         "D"
+      ],
+      "zone": "relegation"
+    },
+    {
+      "pos": 19,
+      "prevPos": 18,
+      "team": "parma",
+      "played": 16,
+      "w": 3,
+      "d": 2,
+      "l": 11,
+      "gf": 12,
+      "ga": 30,
+      "pts": 11,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "W",
+        "L"
       ],
       "zone": "relegation"
     },
@@ -2389,8 +2389,11 @@
       "kickoff": "2026-12-19T14:00:00Z",
       "home": "sassuolo",
       "away": "parma",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 4,
+        "a": 1
+      },
+      "status": "finished"
     },
     {
       "id": "fd-558479",
@@ -2399,8 +2402,11 @@
       "kickoff": "2026-12-19T17:00:00Z",
       "home": "milan",
       "away": "como",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 1,
+        "a": 1
+      },
+      "status": "finished"
     },
     {
       "id": "fd-558481",
@@ -2409,8 +2415,11 @@
       "kickoff": "2026-12-19T19:45:00Z",
       "home": "roma",
       "away": "juventus",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 0,
+        "a": 3
+      },
+      "status": "finished"
     },
     {
       "id": "fd-558484",
@@ -4840,7 +4849,7 @@
       "goals": 14,
       "assists": 3,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Gustavo Varela",
@@ -4888,7 +4897,7 @@
       "goals": 7,
       "assists": 1,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Lautaro Martínez",
@@ -4907,12 +4916,20 @@
       "played": 16
     },
     {
+      "player": "Christian Pulisic",
+      "team": "milan",
+      "goals": 7,
+      "assists": 1,
+      "penalties": null,
+      "played": 16
+    },
+    {
       "player": "Alphadjo Cisse",
       "team": "milan",
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Adrien Rabiot",
@@ -4955,14 +4972,6 @@
       "played": 15
     },
     {
-      "player": "Christian Pulisic",
-      "team": "milan",
-      "goals": 6,
-      "assists": 1,
-      "penalties": null,
-      "played": 15
-    },
-    {
       "player": "Gustav Isaksen",
       "team": "lazio",
       "goals": 6,
@@ -4976,7 +4985,7 @@
       "goals": 5,
       "assists": 3,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Rodrigo Mora",
@@ -4984,7 +4993,15 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "played": 15
+      "played": 16
+    },
+    {
+      "player": "Nico Paz",
+      "team": "como",
+      "goals": 5,
+      "assists": 5,
+      "penalties": null,
+      "played": 16
     },
     {
       "player": "Daniel Maldini",
@@ -5011,20 +5028,20 @@
       "played": 16
     },
     {
+      "player": "Nick Woltemade",
+      "team": "juventus",
+      "goals": 5,
+      "assists": 1,
+      "penalties": 1,
+      "played": 14
+    },
+    {
       "player": "Kevin De Bruyne",
       "team": "napoli",
       "goals": 4,
       "assists": 2,
       "penalties": 1,
       "played": 13
-    },
-    {
-      "player": "Nico Paz",
-      "team": "como",
-      "goals": 4,
-      "assists": 5,
-      "penalties": null,
-      "played": 15
     },
     {
       "player": "Franco Mastantuono",
@@ -5040,7 +5057,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Jacobo Ramón",
@@ -5048,7 +5065,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Nicolò Barella",
@@ -5057,6 +5074,14 @@
       "assists": 3,
       "penalties": null,
       "played": 16
+    },
+    {
+      "player": "Kristian Thorstvedt",
+      "team": "sassuolo",
+      "goals": 4,
+      "assists": null,
+      "penalties": null,
+      "played": 15
     },
     {
       "player": "Scott McTominay",
@@ -5083,14 +5108,6 @@
       "played": 14
     },
     {
-      "player": "Nick Woltemade",
-      "team": "juventus",
-      "goals": 4,
-      "assists": 1,
-      "penalties": null,
-      "played": 13
-    },
-    {
       "player": "Tomáš Bobček",
       "team": "frosinone",
       "goals": 4,
@@ -5112,7 +5129,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Niccolo Pisilli",
@@ -5120,7 +5137,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Gonçalo Ramos",
@@ -5128,7 +5145,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": 1,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Jurgen Ekkelenkamp",
@@ -5144,7 +5161,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Rasmus Højlund",
@@ -5168,7 +5185,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Giorgi Kvernadze",
@@ -5185,6 +5202,14 @@
       "assists": 1,
       "penalties": null,
       "played": 11
+    },
+    {
+      "player": "Sebastiano Esposito",
+      "team": "sassuolo",
+      "goals": 3,
+      "assists": 2,
+      "penalties": 1,
+      "played": 14
     },
     {
       "player": "Ange-Yoan Bonny",
@@ -5219,20 +5244,20 @@
       "played": 16
     },
     {
+      "player": "Randal Kolo Muani",
+      "team": "juventus",
+      "goals": 3,
+      "assists": 2,
+      "penalties": 1,
+      "played": 14
+    },
+    {
       "player": "Franck Kessié",
       "team": "atalanta",
       "goals": 3,
       "assists": null,
       "penalties": 2,
       "played": 9
-    },
-    {
-      "player": "Kristian Thorstvedt",
-      "team": "sassuolo",
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "played": 14
     },
     {
       "player": "Tommaso Pobega",
@@ -5320,7 +5345,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Domenico Berardi",
@@ -5328,7 +5353,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Teun Koopmeiners",
@@ -5336,7 +5361,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Assane Diao",
@@ -5344,7 +5369,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 9
+      "played": 10
     },
     {
       "player": "Rolando Mandragora",
@@ -5376,7 +5401,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Akor Adams",
@@ -5419,28 +5444,20 @@
       "played": 15
     },
     {
-      "player": "Sebastiano Esposito",
-      "team": "sassuolo",
-      "goals": 2,
-      "assists": 2,
-      "penalties": null,
-      "played": 13
-    },
-    {
       "player": "Edon Zhegrova",
       "team": "juventus",
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Kieron Bowie",
       "team": "sassuolo",
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "José Romero",
@@ -5448,7 +5465,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "James Abankwah",
@@ -5480,7 +5497,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Álex Jiménez",
@@ -5489,6 +5506,14 @@
       "assists": 3,
       "penalties": null,
       "played": 15
+    },
+    {
+      "player": "Francisco Conceição",
+      "team": "juventus",
+      "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "played": 12
     },
     {
       "player": "Riccardo Orsolini",
@@ -5507,20 +5532,12 @@
       "played": 14
     },
     {
-      "player": "Randal Kolo Muani",
-      "team": "juventus",
-      "goals": 2,
-      "assists": 2,
-      "penalties": 1,
-      "played": 13
-    },
-    {
       "player": "Santiago Castro",
       "team": "roma",
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Emanuele Lulli",
@@ -5528,7 +5545,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Konan N'Dri",
@@ -5560,7 +5577,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Kenneth Taylor",
@@ -5608,7 +5625,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Kerim Alajbegović",
@@ -5616,7 +5633,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Jérémie Boga",
@@ -5624,15 +5641,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 12
-    },
-    {
-      "player": "Armand Lauriente",
-      "team": "sassuolo",
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "played": 15
+      "played": 13
     }
   ]
 }

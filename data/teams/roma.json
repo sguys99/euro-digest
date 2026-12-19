@@ -14,7 +14,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-13T11:30:00.000Z"
+    "updated": "2026-12-19T19:45:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1319248216",
-    "kickoff": "2026-12-13T11:30:00.000Z",
+    "match": "hl-1319253322",
+    "kickoff": "2026-12-19T19:45:00.000Z",
     "comp": "SERIEA",
-    "side": "away",
-    "opponent": "lazio",
+    "side": "home",
+    "opponent": "juventus",
     "startXI": [
       {
         "name": "M. Svilar",
@@ -80,20 +80,20 @@
         "grid": "2:3"
       },
       {
-        "name": "N. Molina",
-        "number": 20,
+        "name": "D. Rensch",
+        "number": 2,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "M. Koné",
-        "number": 17,
+        "name": "B. Cristante",
+        "number": 4,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "B. Cristante",
-        "number": 4,
+        "name": "M. de Roon",
+        "number": 15,
         "pos": "M",
         "grid": "3:3"
       },
@@ -124,12 +124,6 @@
     ],
     "substitutes": [
       {
-        "name": "N. Pisilli",
-        "number": 61,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "S. Castro",
         "number": 9,
         "pos": "F",
@@ -142,21 +136,15 @@
         "grid": null
       },
       {
-        "name": "M. de Roon",
-        "number": 15,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "D. Ghilardi",
         "number": 87,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "P. Gollini",
-        "number": 95,
-        "pos": "G",
+        "name": "M. Koné",
+        "number": 17,
+        "pos": "M",
         "grid": null
       },
       {
@@ -169,6 +157,18 @@
         "name": "Rodrigo Mora",
         "number": 86,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "N. Pisilli",
+        "number": 61,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "D. Vásquez",
+        "number": 32,
+        "pos": "G",
         "grid": null
       }
     ]

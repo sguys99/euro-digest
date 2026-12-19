@@ -12,12 +12,12 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-12T15:00:00.000Z"
+    "updated": "2026-12-19T15:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Dominic Calvert-Lewin",
-      "goals": 7,
+      "goals": 9,
       "assists": 2
     },
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1325445198",
-    "kickoff": "2026-12-12T15:00:00.000Z",
+    "match": "hl-1325452006",
+    "kickoff": "2026-12-19T15:00:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "liverpool",
+    "side": "home",
+    "opponent": "fulham",
     "startXI": [
       {
         "name": "J. Trafford",
@@ -122,21 +122,9 @@
     ],
     "substitutes": [
       {
-        "name": "D. James",
-        "number": 7,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "J. Bahoya",
         "number": 23,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Stach",
-        "number": 18,
-        "pos": "M",
         "grid": null
       },
       {
@@ -146,20 +134,26 @@
         "grid": null
       },
       {
-        "name": "M. Zetterer",
-        "number": 16,
-        "pos": "G",
+        "name": "D. James",
+        "number": 7,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "I. Gruev",
+        "number": 44,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Stach",
+        "number": 18,
+        "pos": "M",
         "grid": null
       },
       {
         "name": "M. Bard",
         "number": 26,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "J. Rodon",
-        "number": 6,
         "pos": "D",
         "grid": null
       },
@@ -170,9 +164,15 @@
         "grid": null
       },
       {
-        "name": "I. Gruev",
-        "number": 44,
-        "pos": "M",
+        "name": "J. Rodon",
+        "number": 6,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Zetterer",
+        "number": 16,
+        "pos": "G",
         "grid": null
       }
     ]

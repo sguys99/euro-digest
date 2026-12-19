@@ -12,13 +12,18 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-14T19:45:00.000Z"
+    "updated": "2026-12-19T19:45:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Nick Woltemade",
-      "goals": 4,
+      "goals": 5,
       "assists": 1
+    },
+    {
+      "name": "Randal Kolo Muani",
+      "goals": 3,
+      "assists": 2
     },
     {
       "name": "Bremer",
@@ -42,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1319247365",
-    "kickoff": "2026-12-14T19:45:00.000Z",
+    "match": "hl-1319253322",
+    "kickoff": "2026-12-19T19:45:00.000Z",
     "comp": "SERIEA",
-    "side": "home",
-    "opponent": "monza",
+    "side": "away",
+    "opponent": "roma",
     "startXI": [
       {
         "name": "G. Vicario",
@@ -97,14 +102,14 @@
         "grid": "3:4"
       },
       {
-        "name": "Kerim-Sam Alajbegović",
-        "number": 17,
+        "name": "R. Kolo Muani",
+        "number": 9,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "Francisco Conceição",
-        "number": 7,
+        "name": "N. González",
+        "number": 31,
         "pos": "M",
         "grid": "4:2"
       },
@@ -117,51 +122,15 @@
     ],
     "substitutes": [
       {
-        "name": "J. Ekhator",
-        "number": 18,
+        "name": "Francisco Conceição",
+        "number": 7,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "J. Boga",
-        "number": 13,
+        "name": "E. Zhegrova",
+        "number": 11,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "F. Gatti",
-        "number": 4,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "N. González",
-        "number": 31,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "L. Kelly",
-        "number": 6,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Neto",
-        "number": 33,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Riccardo Adrian Radu",
-        "number": 40,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "D. Rugani",
-        "number": 24,
-        "pos": "D",
         "grid": null
       },
       {
@@ -171,20 +140,56 @@
         "grid": null
       },
       {
+        "name": "D. Rugani",
+        "number": 24,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "C. Pinsoglio",
+        "number": 23,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Neto",
+        "number": 33,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "L. Kelly",
+        "number": 6,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "F. Gatti",
+        "number": 4,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "J. Ekhator",
+        "number": 18,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "Douglas Luiz",
         "number": 12,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "K. Yıldız",
-        "number": 10,
+        "name": "J. Boga",
+        "number": 13,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "E. Zhegrova",
-        "number": 11,
+        "name": "Kerim-Sam Alajbegović",
+        "number": 17,
         "pos": "F",
         "grid": null
       }

@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-12T19:45:00.000Z"
+    "updated": "2026-12-19T17:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "name": "Nico Paz",
-      "goals": 4,
+      "goals": 5,
       "assists": 5
     },
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1319245663",
-    "kickoff": "2026-12-12T19:45:00.000Z",
+    "match": "hl-1319252471",
+    "kickoff": "2026-12-19T17:00:00.000Z",
     "comp": "SERIEA",
-    "side": "home",
-    "opponent": "bologna",
+    "side": "away",
+    "opponent": "milan",
     "startXI": [
       {
         "name": "J. Butez",
@@ -62,20 +62,20 @@
         "grid": "1:1"
       },
       {
-        "name": "Kaiki",
-        "number": 16,
+        "name": "Álex Valle",
+        "number": 3,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "Jacobo Ramón Naveros",
-        "number": 4,
+        "name": "M. Kempf",
+        "number": 2,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "M. Kempf",
-        "number": 2,
+        "name": "Jacobo Ramón Naveros",
+        "number": 4,
         "pos": "D",
         "grid": "2:3"
       },
@@ -86,20 +86,20 @@
         "grid": "2:4"
       },
       {
-        "name": "S. Ricci",
-        "number": 21,
+        "name": "L. da Cunha",
+        "number": 7,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "L. da Cunha",
-        "number": 7,
+        "name": "M. Perrone",
+        "number": 5,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "M. Baturina",
-        "number": 20,
+        "name": "M. Caqueret",
+        "number": 8,
         "pos": "M",
         "grid": "4:1"
       },
@@ -110,8 +110,8 @@
         "grid": "4:2"
       },
       {
-        "name": "J. Addai",
-        "number": 42,
+        "name": "Assane Diao",
+        "number": 11,
         "pos": "M",
         "grid": "4:3"
       },
@@ -124,9 +124,9 @@
     ],
     "substitutes": [
       {
-        "name": "Willy Kambwala Ndengushi",
-        "number": 53,
-        "pos": "D",
+        "name": "R. Cassano",
+        "number": 49,
+        "pos": "M",
         "grid": null
       },
       {
@@ -136,26 +136,20 @@
         "grid": null
       },
       {
-        "name": "M. Caqueret",
-        "number": 8,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Assane Diao",
-        "number": 11,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "A. Dossena",
         "number": 13,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "E. Goldaniga",
-        "number": 18,
+        "name": "Kaiki",
+        "number": 16,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Willy Kambwala Ndengushi",
+        "number": 53,
         "pos": "D",
         "grid": null
       },
@@ -172,26 +166,14 @@
         "grid": null
       },
       {
-        "name": "Robert Sánchez",
-        "number": 97,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Matteo Papaccioli",
-        "number": 54,
+        "name": "S. Ricci",
+        "number": 21,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "M. Perrone",
-        "number": 5,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Álex Valle",
-        "number": 3,
+        "name": "I. Smolčić",
+        "number": 28,
         "pos": "D",
         "grid": null
       },
@@ -202,9 +184,15 @@
         "grid": null
       },
       {
-        "name": "I. Smolčić",
-        "number": 28,
-        "pos": "D",
+        "name": "M. Baturina",
+        "number": 20,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Luis Milla",
+        "number": 6,
+        "pos": "M",
         "grid": null
       }
     ]

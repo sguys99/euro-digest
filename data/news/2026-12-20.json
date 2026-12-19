@@ -1,0 +1,1301 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T22:13:10.991Z",
+  "runId": "collect-prod-20261219T221305Z-86a2",
+  "cards": [
+    {
+      "id": "c_c80bc451da",
+      "t": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool",
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 5,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T19:24:58.000Z",
+          "tier": 2
+        },
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7865754/2026/12/19/liverpool-tottenham-result-report-analysis-cody-gakpo/",
+          "at": "2026-12-19T19:23:59.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_d2a138093e",
+      "t": "[라리가 REVIEW] 이강인 아틀레티코와 승점 16점 차...'1명 퇴장' 바르셀로나, 소시에다드 3-0 압도! 파죽의 리그 8연승",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid",
+        "barcelona"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701061",
+          "at": "2026-12-19T22:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_6e35fd7952",
+      "t": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T21:58:13.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_968e08e934",
+      "t": "Watkins attracting Premier League interest - Sunday's gossip",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T20:47:37.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_f9dedd90c6",
+      "t": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur",
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T20:41:48.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_448c7a84e1",
+      "t": "Liverpool deserved win in 'high-level' game - Iraola",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool",
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T20:29:47.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T18:09:03.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_47f811808f",
+      "t": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool",
+        "tottenham-hotspur",
+        "manchester-city",
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T20:17:15.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T20:00:18.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_35019a7419",
+      "t": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL",
+        "UCL"
+      ],
+      "teams": [
+        "leeds-united",
+        "fulham"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T20:00:31.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cqvg2g31p0y4o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T18:04:52.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cmge3e04xle3o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T17:44:54.000Z",
+          "tier": 2
+        },
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7865721/2026/12/19/leeds-fulham-premier-league-result-analysis/",
+          "at": "2026-12-19T17:06:10.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_232c6a3438",
+      "t": "Donnarumma slips up again to leave questions over Man City keeper",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T18:46:10.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_0ca92043f5",
+      "t": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "chelsea",
+        "brighton"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T18:37:44.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_911e912a12",
+      "t": "Roma, fischi dopo la sconfitta contro la Juventus: cosa è successo",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "roma",
+        "juventus"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/roma-juventus-fischi-olimpico-serie-a-news-500945",
+          "at": "2026-12-19T21:38:26.000Z",
+          "tier": 2
+        },
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/dybala-fischi-roma-juventus-serie-a-news-500943",
+          "at": "2026-12-19T21:21:01.000Z",
+          "tier": 2
+        },
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/juventus-roma-rigore-cambiaso-serie-a-news-500941",
+          "at": "2026-12-19T20:25:30.000Z",
+          "tier": 2
+        },
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/juventus-kolo-muni-gol-roma-serie-a-news-500938",
+          "at": "2026-12-19T20:04:29.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_591e8f8662",
+      "t": "Milan, Amorim: \"Non parlo di arbitri. Gila è la nota dolente di oggi\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "milan"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/milan-amorim-dichiarazioni-post-milan-serie-a-500926",
+          "at": "2026-12-19T20:45:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_09bb02e1ea",
+      "t": "Milan, rottura del tendine rotuleo per GIla",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "milan"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/gila-infortunio-milan-condizioni-serie-a-500940",
+          "at": "2026-12-19T20:15:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_6b34f2f294",
+      "t": "Coventry earn late point to extend Bournemouth's winless run",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "coventry-city",
+        "bournemouth"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T20:00:40.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_542584b3e6",
+      "t": "Barnes scores twice as Newcastle come back to thrash Brentford",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "newcastle-united",
+        "brentford"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T20:00:34.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_7d87926a7c",
+      "t": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T19:06:55.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_86fc1f8d12",
+      "t": "Jaissle's improving Newcastle are Premier League's best away team",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "newcastle-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T17:35:14.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_07eacbbf68",
+      "t": "충격! 韓 에이스 이강인, 주전 경쟁 밀렸나...시메오네, 한 경기 4골 맹폭한 신예 오르티스 선발 낙점",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701052",
+          "at": "2026-12-19T15:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_be7516b274",
+      "t": "Door 'even more closed' on Endrick exit - Mourinho",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [
+        "endrick"
+      ],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T11:42:40.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_7298c6ee51",
+      "t": "日 최고 유망주? 제2의 이강인? 8경기 뛰고 떠난다...감독이 직접 “이적 임박했어, 성장을 위해선 최선이야”",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701040",
+          "at": "2026-12-19T08:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_2cb768ed0d",
+      "t": "이강인과 맞대결에 신났다! 스페인 3부리그 팀, ATM과 대진 확정→선수단 환호 폭발…“매일 일어나는 일 아니야”",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701039",
+          "at": "2026-12-19T08:15:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_77d69f875a",
+      "t": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T07:39:44.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_b786a70b5c",
+      "t": "Raphinha's ridiculous scoring form continues as Barcelona beat Real Sociedad with 10 men",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "barcelona",
+        "real-sociedad"
+      ],
+      "players": [
+        "raphinha"
+      ],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7875410/2026/12/19/barcelona-raphinha-la-liga-real-sociedad/",
+          "at": "2026-12-19T22:03:41.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_d7c0debd19",
+      "t": "[PL ISSUE] \"VAR 실에 아무도 없던 것 같다\" 토트넘이라 당했다...접촉 있었는데 NO PK→3분 후 실점! \"명백한 파울이야, 변명 기다리겠다\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701059",
+          "at": "2026-12-19T21:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_c5129843fb",
+      "t": "맨유는 1-4로 졌는데...아모림의 밀란, 코모 지배하고도 끝내 1-1 무승부 \"승리할 자격 있는 팀은 우리였다\"",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701058",
+          "at": "2026-12-19T21:20:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_d9524220b4",
+      "t": "Lecce, avanza Liverani per il post Di Francesco",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "lecce"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/lecce-liverani-avanza-situazione-di-francesco-serie-a-500942",
+          "at": "2026-12-19T21:15:36.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_9dd25aac46",
+      "t": "[오피셜] 토트넘 팬들 얼마나 아쉬울까...'지난여름 이적설' 각포, 멀티골로 토트넘전 POTM 선정! \"빠른 공격 전환이 잘 먹혔어\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701057",
+          "at": "2026-12-19T21:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_a319d97340",
+      "t": "Barcellona, omaggio speciale a Marc Marquez: entra in moto al Camp Nou",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/marquez-barcellona-camp-nou-moto-500944",
+          "at": "2026-12-19T21:00:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_0eef478c45",
+      "t": "McClaren takes interim charge of Rotherham after Bruce sacking",
+      "s": [],
+      "cat": "club",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T20:35:02.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_5d7c602001",
+      "t": "Capolista per una notte: il Modena e Galloppa continuano a sognare",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/interviste-e-storie/modena-ascoli-galloppa-vittoria-conferenza-stampa-500946",
+          "at": "2026-12-19T20:10:06.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_2d375488fc",
+      "t": "10 duels won, four successful take-ons: Liverpool star produces masterclass against Tottenham",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool",
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/10-duels-won-four-successful-take",
+          "at": "2026-12-19T20:07:02.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_a0ebbfafc8",
+      "t": "[PL ISSUE] '이제는 '리즈 시절'이 아니라 '맨유 시절'이라 부를 판!' 리즈는 챔스권 대반란, 라이벌 맨유는 19위 추락... 무려 승점 16점 차",
+      "s": [],
+      "cat": "ucl",
+      "comp": [
+        "EPL",
+        "UCL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701054",
+          "at": "2026-12-19T20:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_d91a303f30",
+      "t": "Maignan duro contro l'arbitraggio: \"Rischio la squalifica\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/maignan-milan-como-arbitro-gila-serie-a-500936",
+          "at": "2026-12-19T19:25:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_a2e4b37d6f",
+      "t": "Clement celebrates Norwich win on call with team",
+      "s": [],
+      "cat": "result",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T19:24:12.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_f4469f2418",
+      "t": "The Rangers 'revelation' who trains in his local park",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T18:49:48.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_33bc4836ca",
+      "t": "'I don't want to blame anyone' - Rose on late Bournemouth draw",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "bournemouth"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cm0jxj6j8zepo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T17:55:26.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_fb8b62a04b",
+      "t": "Lampard pleased with Coventry fightback",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "coventry-city"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cv36g6rd8jwpo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-19T17:38:21.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_041a5171ac",
+      "t": "\"왼쪽 윙어 영입? 구단주에게 물어봐!\" 아스널 아르테타 감독, 1월 이적시장 앞두고 수뇌부에 묵직한 메시지...‘노르웨이 초신성’ 안토니오 누사 원한다",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [
+        "antonio-nusa"
+      ],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "transfer": {
+        "player": "antonio-nusa",
+        "status": "rumor",
+        "tier": 3
+      },
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701050",
+          "at": "2026-12-19T14:30:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_e995df20a7",
+      "t": "🚨 HUGE doubt over Man Utd star’s future, Bayern Munich eyeing Arsenal & Liverpool stars, Maresca drops Man City transfer hint, & more",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "manchester-united",
+        "bayern-munchen",
+        "arsenal",
+        "liverpool",
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/huge-doubt-over-man-utd-stars-future",
+          "at": "2026-12-19T08:00:26.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_a7b220b696",
+      "t": "“맨유는 여전히 전 세계 구단의 90%보다 매력적이야”… ‘EPL 19위’ 사령탑 포체티노, 겨울 이적시장 자신감→ “토트넘 땐 18개월간 1파운드도 안 쓰고 UCL 결승전 갔다”",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "UCL"
+      ],
+      "teams": [
+        "manchester-united",
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=315025",
+          "at": "2026-12-18T22:46:12.000Z",
+          "tier": 3
+        },
+        {
+          "n": "풋볼리스트",
+          "u": "http://www.footballist.co.kr/news/articleView.html?idxno=218090",
+          "at": "2026-12-19T03:30:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_17f11590aa",
+      "t": "\"이제 김민재가 뮌헨 주전이다\"...더 카이저(황제) 지목→브레멘전 압도적 수비력 과시 이유! 오랜만에 '괴물 수비수' 모드 가동",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "bayern-munchen",
+        "werder-bremen"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701027",
+          "at": "2026-12-19T02:25:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_df48beefe9",
+      "t": "대충격! 前 맨유 출신 ‘인간 팽이’ 안토니, 전 여친 향해 ‘발차기+깨물기+박치기’ 폭행 혐의로 전격 기소...“선수는 무죄 주장”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701051",
+          "at": "2026-12-19T14:50:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_d5e42e1d30",
+      "t": "‘맨유 전설 박지성·에브라 왔다!’ 자선 경기 앞두고 테베즈 고향 방문한 맨유 삼총사, 순식간에 몰려든 인파→예정된 미니게임도 취소",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701048",
+          "at": "2026-12-19T14:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_c1ec1754f9",
+      "t": "‘이강인의 어깨는 무겁다’… 공격진 줄부상에 맞는 셀타 비고전→ 西 매체, “LEE에게 거는 기대가 크다”",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "celta-vigo"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 1,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=315027",
+          "at": "2026-12-19T00:08:07.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    },
+    {
+      "id": "c_d049528a50",
+      "t": "[분데스 STAR] '괴물이 돌아왔다'...클린스만에 지적 받은 김민재, 브레멘전 수비쇼 펼쳐! 공중 경합 승률 100%, 상대 역습 완벽 제어",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "werder-bremen"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 1,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701025",
+          "at": "2026-12-19T00:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-19T22:13:05.006Z"
+    }
+  ]
+}

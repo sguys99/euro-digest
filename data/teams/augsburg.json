@@ -12,12 +12,12 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-12T14:30:00.000Z"
+    "updated": "2026-12-19T14:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Michael Gregoritsch",
-      "goals": 7,
+      "goals": 8,
       "assists": null
     },
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1340538534",
-    "kickoff": "2026-12-12T14:30:00.000Z",
+    "match": "hl-1340547895",
+    "kickoff": "2026-12-19T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "borussia-dortmund",
+    "side": "home",
+    "opponent": "paderborn",
     "startXI": [
       {
         "name": "F. Dahmen",
@@ -68,8 +68,8 @@
         "grid": "2:1"
       },
       {
-        "name": "C. Matsima",
-        "number": 5,
+        "name": "Y. Keitel",
+        "number": 14,
         "pos": "D",
         "grid": "2:2"
       },
@@ -92,8 +92,8 @@
         "grid": "3:2"
       },
       {
-        "name": "R. Fellhauer",
-        "number": 19,
+        "name": "H. Massengo",
+        "number": 4,
         "pos": "M",
         "grid": "3:3"
       },
@@ -104,8 +104,8 @@
         "grid": "3:4"
       },
       {
-        "name": "M. Kömür",
-        "number": 10,
+        "name": "A. Claude-Maurice",
+        "number": 20,
         "pos": "M",
         "grid": "4:1"
       },
@@ -116,13 +116,25 @@
         "grid": "4:2"
       },
       {
-        "name": "Rodrigo Ribeiro",
-        "number": 9,
+        "name": "M. Gregoritsch",
+        "number": 11,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
+      {
+        "name": "R. Fellhauer",
+        "number": 19,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Gouweleeuw",
+        "number": 6,
+        "pos": "D",
+        "grid": null
+      },
       {
         "name": "A. Ibrahimović",
         "number": 21,
@@ -130,8 +142,8 @@
         "grid": null
       },
       {
-        "name": "Y. Keitel",
-        "number": 14,
+        "name": "M. Kömür",
+        "number": 10,
         "pos": "M",
         "grid": null
       },
@@ -142,14 +154,14 @@
         "grid": null
       },
       {
-        "name": "H. Massengo",
-        "number": 4,
-        "pos": "M",
+        "name": "U. Ogundu",
+        "number": 39,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "U. Ogundu",
-        "number": 39,
+        "name": "Rodrigo Ribeiro",
+        "number": 9,
         "pos": "F",
         "grid": null
       },
@@ -165,18 +177,6 @@
         "pos": "D",
         "grid": null,
         "korean": "seol-young-woo"
-      },
-      {
-        "name": "M. Gregoritsch",
-        "number": 11,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Claude-Maurice",
-        "number": 20,
-        "pos": "M",
-        "grid": null
       }
     ]
   }

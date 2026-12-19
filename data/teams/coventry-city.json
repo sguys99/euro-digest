@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-13T16:30:00.000Z"
+    "updated": "2026-12-19T15:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -21,14 +21,14 @@
       "assists": 3
     },
     {
+      "name": "Tatsuhiro Sakamoto",
+      "goals": 3,
+      "assists": null
+    },
+    {
       "name": "Brandon Thomas-Asante",
       "goals": 2,
       "assists": 2
-    },
-    {
-      "name": "Taiwo Awoniyi",
-      "goals": 2,
-      "assists": null
     }
   ],
   "profile": {

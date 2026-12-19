@@ -1,4 +1,14 @@
 {
-  "updatedAt": "2026-12-13T22:15:52.300Z",
-  "fixtures": []
+  "updatedAt": "2026-12-19T22:15:39.396Z",
+  "fixtures": [
+    {
+      "id": 1325453708,
+      "comp": "EPL",
+      "leagueId": 33973,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "status": "FT",
+      "firstSeen": "2026-12-19T22:15:39.384Z",
+      "requeries": 0
+    }
+  ]
 }

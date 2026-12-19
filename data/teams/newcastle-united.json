@@ -12,21 +12,21 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-12T15:00:00.000Z"
+    "updated": "2026-12-19T12:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Harvey Barnes",
-      "goals": 6,
-      "assists": 2
+      "goals": 8,
+      "assists": 3
+    },
+    {
+      "name": "Matias Fernandez-Pardo",
+      "goals": 3,
+      "assists": null
     },
     {
       "name": "Anthony Elanga",
-      "goals": 2,
-      "assists": 1
-    },
-    {
-      "name": "Joe Willock",
       "goals": 2,
       "assists": 1
     }
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325436688",
-    "kickoff": "2026-12-06T14:00:00.000Z",
+    "match": "hl-1325449453",
+    "kickoff": "2026-12-19T12:30:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "sunderland",
+    "side": "away",
+    "opponent": "brentford",
     "startXI": [
       {
         "name": "L. Horníček",
@@ -80,8 +80,8 @@
         "grid": "2:3"
       },
       {
-        "name": "T. Livramento",
-        "number": 2,
+        "name": "L. Miley",
+        "number": 67,
         "pos": "D",
         "grid": "2:4"
       },
@@ -92,8 +92,8 @@
         "grid": "3:1"
       },
       {
-        "name": "L. Miley",
-        "number": 67,
+        "name": "Nico González",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
@@ -104,65 +104,35 @@
         "grid": "4:1"
       },
       {
-        "name": "J. Willock",
-        "number": 28,
+        "name": "Joelinton",
+        "number": 7,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "A. Elanga",
-        "number": 19,
+        "name": "J. Murphy",
+        "number": 23,
         "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "W. Osula",
-        "number": 10,
+        "name": "M. Fernandez-Pardo",
+        "number": 20,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "N. Pope",
-        "number": 1,
-        "pos": "G",
+        "name": "A. Elanga",
+        "number": 19,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "S. Botman",
-        "number": 4,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "F. Schär",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Dedić",
-        "number": 37,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Nico González",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "J. Murphy",
-        "number": 23,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Joelinton",
-        "number": 7,
-        "pos": "M",
+        "name": "W. Osula",
+        "number": 10,
+        "pos": "F",
         "grid": null
       },
       {
@@ -172,9 +142,39 @@
         "grid": null
       },
       {
-        "name": "M. Fernandez-Pardo",
-        "number": 20,
+        "name": "J. Willock",
+        "number": 28,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "B. Touré",
+        "number": 17,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Bamba",
+        "number": 8,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "F. Schär",
+        "number": 5,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "S. Botman",
+        "number": 4,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "N. Pope",
+        "number": 1,
+        "pos": "G",
         "grid": null
       }
     ]

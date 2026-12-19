@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-12-13T17:00:00.000Z"
+    "updated": "2026-12-19T14:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -37,11 +37,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-5-2",
-    "match": "hl-1319235451",
-    "kickoff": "2026-12-06T19:45:00.000Z",
+    "match": "hl-1319258428",
+    "kickoff": "2026-12-19T14:00:00.000Z",
     "comp": "SERIEA",
     "side": "away",
-    "opponent": "milan",
+    "opponent": "sassuolo",
     "startXI": [
       {
         "name": "G. Daffara",
@@ -62,8 +62,8 @@
         "grid": "2:2"
       },
       {
-        "name": "Diego Carlos",
-        "number": 34,
+        "name": "E. Del Prato",
+        "number": 15,
         "pos": "D",
         "grid": "2:3"
       },
@@ -86,14 +86,14 @@
         "grid": "3:3"
       },
       {
-        "name": "C. Ordoñez",
-        "number": 32,
+        "name": "Adrián Bernabé",
+        "number": 10,
         "pos": "M",
         "grid": "3:4"
       },
       {
-        "name": "E. Del Prato",
-        "number": 15,
+        "name": "P. Almqvist",
+        "number": 11,
         "pos": "M",
         "grid": "3:5"
       },
@@ -112,15 +112,15 @@
     ],
     "substitutes": [
       {
-        "name": "F. Carboni",
-        "number": 29,
+        "name": "L. Varali",
+        "number": 73,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "E. Touré",
-        "number": 19,
-        "pos": "F",
+        "name": "F. Carboni",
+        "number": 29,
+        "pos": "D",
         "grid": null
       },
       {
@@ -136,38 +136,14 @@
         "grid": null
       },
       {
-        "name": "Ousmane Diallo",
-        "number": 7,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "D. Drobnic",
-        "number": 72,
+        "name": "D. Diallo",
+        "number": 70,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "M. Frigan",
-        "number": 20,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "S. Ghidotti",
-        "number": 22,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Abdou Konate",
-        "number": 47,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "D. Romero",
-        "number": 9,
+        "name": "E. Touré",
+        "number": 19,
         "pos": "F",
         "grid": null
       },
@@ -178,21 +154,45 @@
         "grid": null
       },
       {
-        "name": "Adrián Bernabé",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "P. Almqvist",
-        "number": 11,
+        "name": "D. Romero",
+        "number": 9,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "G. Fabbian",
-        "number": 80,
+        "name": "C. Ordoñez",
+        "number": 32,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Abdou Konate",
+        "number": 47,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "S. Ghidotti",
+        "number": 22,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "M. Frigan",
+        "number": 20,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "D. Drobnic",
+        "number": 72,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Ousmane Diallo",
+        "number": 7,
+        "pos": "F",
         "grid": null
       }
     ]

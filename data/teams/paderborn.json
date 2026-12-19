@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-12T14:30:00.000Z"
+    "updated": "2026-12-19T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "name": "Steffen Tigges",
-      "goals": 3,
+      "goals": 4,
       "assists": 2
     },
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1340529173",
-    "kickoff": "2026-12-04T19:30:00.000Z",
+    "match": "hl-1340547895",
+    "kickoff": "2026-12-19T14:30:00.000Z",
     "comp": "BUNDESLIGA",
     "side": "away",
-    "opponent": "bayern-munchen",
+    "opponent": "augsburg",
     "startXI": [
       {
         "name": "N. Noll",
@@ -60,26 +60,26 @@
         "grid": "1:1"
       },
       {
-        "name": "M. Hansen",
-        "number": 22,
+        "name": "Jonah Benedict Sticker",
+        "number": 3,
         "pos": "D",
         "grid": "2:1"
-      },
-      {
-        "name": "F. Götze",
-        "number": 20,
-        "pos": "D",
-        "grid": "2:2"
       },
       {
         "name": "T. Scheller",
         "number": 25,
         "pos": "D",
+        "grid": "2:2"
+      },
+      {
+        "name": "F. Götze",
+        "number": 20,
+        "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "C. Lippmann",
-        "number": 29,
+        "name": "R. Obermair",
+        "number": 23,
         "pos": "M",
         "grid": "3:1"
       },
@@ -96,8 +96,8 @@
         "grid": "3:3"
       },
       {
-        "name": "L. Curda",
-        "number": 17,
+        "name": "J. ter Horst",
+        "number": 21,
         "pos": "M",
         "grid": "3:4"
       },
@@ -108,25 +108,19 @@
         "grid": "4:1"
       },
       {
-        "name": "Ruben Müller",
-        "number": 2,
+        "name": "D. Zeitler",
+        "number": 38,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "D. Zeitler",
-        "number": 38,
+        "name": "S. Tigges",
+        "number": 27,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
-      {
-        "name": "L. Ulrich",
-        "number": 28,
-        "pos": "M",
-        "grid": null
-      },
       {
         "name": "O. Batista Meier",
         "number": 7,
@@ -140,9 +134,15 @@
         "grid": null
       },
       {
-        "name": "N. Mohr",
-        "number": 24,
-        "pos": "M",
+        "name": "C. Lippmann",
+        "number": 29,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Ruben Müller",
+        "number": 2,
+        "pos": "D",
         "grid": null
       },
       {
@@ -164,14 +164,14 @@
         "grid": null
       },
       {
-        "name": "Jonah Benedict Sticker",
-        "number": 3,
-        "pos": "D",
+        "name": "L. Ulrich",
+        "number": 28,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "S. Tigges",
-        "number": 27,
+        "name": "G. Vidović",
+        "number": 40,
         "pos": "F",
         "grid": null
       }

@@ -10,9 +10,9 @@
     "#E3000F"
   ],
   "formation": {
-    "shape": "3-4-2-1",
+    "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-12-11T19:30:00.000Z"
+    "updated": "2026-12-19T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -21,12 +21,12 @@
       "assists": 1
     },
     {
-      "name": "Nicolás Capaldo",
+      "name": "Albert Gronbaek Erlykke",
       "goals": 2,
-      "assists": null
+      "assists": 5
     },
     {
-      "name": "Terem Moffi",
+      "name": "Nicolás Capaldo",
       "goals": 2,
       "assists": null
     }
@@ -46,23 +46,23 @@
   "koreanPlayers": [],
   "reading": [],
   "lineup": {
-    "formation": "3-4-2-1",
-    "match": "hl-1340541087",
-    "kickoff": "2026-12-11T19:30:00.000Z",
+    "formation": "3-5-2",
+    "match": "hl-1340550448",
+    "kickoff": "2026-12-19T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "schalke",
+    "side": "away",
+    "opponent": "elversberg",
     "startXI": [
       {
-        "name": "Daniel Heuer Fernandes",
-        "number": 1,
+        "name": "N. Holm",
+        "number": 12,
         "pos": "G",
         "grid": "1:1"
       },
       {
-        "name": "N. Capaldo",
-        "number": 24,
-        "pos": "M",
+        "name": "J. Torunarigha",
+        "number": 23,
+        "pos": "D",
         "grid": "2:1"
       },
       {
@@ -80,7 +80,7 @@
       {
         "name": "D. Møller Wolfe",
         "number": 3,
-        "pos": "D",
+        "pos": "M",
         "grid": "3:1"
       },
       {
@@ -90,64 +90,52 @@
         "grid": "3:2"
       },
       {
-        "name": "M. Adeline",
-        "number": 5,
+        "name": "N. Capaldo",
+        "number": 24,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "Z. El Ouahdi",
-        "number": 7,
-        "pos": "D",
+        "name": "M. Adeline",
+        "number": 5,
+        "pos": "M",
         "grid": "3:4"
       },
       {
-        "name": "Fábio Vieira",
-        "number": 20,
+        "name": "Z. El Ouahdi",
+        "number": 7,
         "pos": "M",
-        "grid": "4:1"
+        "grid": "3:5"
       },
       {
         "name": "Alexander Røssing-Lelesiit",
         "number": 38,
-        "pos": "D",
+        "pos": "F",
+        "grid": "4:1"
+      },
+      {
+        "name": "P. Daka",
+        "number": 27,
+        "pos": "F",
         "grid": "4:2"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Fábio Vieira",
+        "number": 20,
+        "pos": "M",
+        "grid": null
       },
       {
         "name": "Otto Emerson Stange",
         "number": 19,
         "pos": "F",
-        "grid": "5:1"
-      }
-    ],
-    "substitutes": [
-      {
-        "name": "B. Jatta",
-        "number": 18,
-        "pos": "F",
         "grid": null
       },
       {
-        "name": "L. Lemke",
-        "number": 37,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Sambi Lokonga",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "T. Moffi",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "P. Daka",
-        "number": 27,
+        "name": "Y. Poulsen",
+        "number": 15,
         "pos": "F",
         "grid": null
       },
@@ -158,21 +146,33 @@
         "grid": null
       },
       {
-        "name": "N. Holm",
-        "number": 12,
-        "pos": "G",
+        "name": "T. Moffi",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "J. Torunarigha",
-        "number": 23,
+        "name": "A. Sambi Lokonga",
+        "number": 6,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "L. Lemke",
+        "number": 37,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "J. von Diczelski",
-        "number": 47,
-        "pos": "F",
+        "name": "B. Jatta",
+        "number": 18,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Fernando Dickes",
+        "number": 41,
+        "pos": "G",
         "grid": null
       }
     ]

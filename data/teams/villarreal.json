@@ -14,12 +14,12 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-12-12T15:15:00.000Z"
+    "updated": "2026-12-19T17:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Georges Mikautadze",
-      "goals": 6,
+      "goals": 8,
       "assists": 1
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Nicolas Pépé",
       "goals": 3,
-      "assists": 1
+      "assists": 2
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1336489476",
-    "kickoff": "2026-12-12T15:15:00.000Z",
+    "match": "hl-1336495433",
+    "kickoff": "2026-12-19T17:30:00.000Z",
     "comp": "LALIGA",
-    "side": "home",
-    "opponent": "rayo-vallecano",
+    "side": "away",
+    "opponent": "osasuna",
     "startXI": [
       {
         "name": "Luíz Júnior",
@@ -92,14 +92,14 @@
         "grid": "3:1"
       },
       {
-        "name": "Santi Comesaña",
-        "number": 14,
+        "name": "P. Gueye",
+        "number": 18,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "C. Macia",
-        "number": 16,
+        "name": "Santi Comesaña",
+        "number": 14,
         "pos": "M",
         "grid": "3:3"
       },
@@ -136,15 +136,9 @@
         "grid": null
       },
       {
-        "name": "Joselillo Gaitán",
-        "number": 28,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "P. Gueye",
-        "number": 18,
-        "pos": "M",
+        "name": "Rubén Gómez",
+        "number": 13,
+        "pos": "G",
         "grid": null
       },
       {
@@ -154,9 +148,9 @@
         "grid": null
       },
       {
-        "name": "Rubén Gómez",
-        "number": 13,
-        "pos": "G",
+        "name": "C. Macia",
+        "number": 16,
+        "pos": "M",
         "grid": null
       },
       {
@@ -172,6 +166,12 @@
         "grid": null
       },
       {
+        "name": "T. Oluwaseyi",
+        "number": 21,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "Ayoze Pérez",
         "number": 22,
         "pos": "F",
@@ -181,12 +181,6 @@
         "name": "C. Tidiane Thiam",
         "number": 30,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Ilias Akhomach",
-        "number": 11,
-        "pos": "F",
         "grid": null
       }
     ]
