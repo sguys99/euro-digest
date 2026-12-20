@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-13T14:00:00.000Z"
+    "updated": "2026-12-20T14:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325440092",
-    "kickoff": "2026-12-13T14:00:00.000Z",
+    "match": "hl-1325454559",
+    "kickoff": "2026-12-20T14:00:00.000Z",
     "comp": "EPL",
     "side": "away",
-    "opponent": "brighton",
+    "opponent": "nottingham-forest",
     "startXI": [
       {
         "name": "J. Pickford",
@@ -91,8 +91,8 @@
         "grid": "3:2"
       },
       {
-        "name": "J. Grealish",
-        "number": 10,
+        "name": "Tyrique George",
+        "number": 19,
         "pos": "M",
         "grid": "4:1"
       },
@@ -123,6 +123,12 @@
         "grid": null
       },
       {
+        "name": "J. O&apos;Brien",
+        "number": 15,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "A. Maitland-Niles",
         "number": 2,
         "pos": "M",
@@ -135,27 +141,15 @@
         "grid": null
       },
       {
-        "name": "J. O&apos;Brien",
-        "number": 15,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "C. Alcaraz",
-        "number": 24,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "H. Armstrong",
-        "number": 45,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Tyrique George",
-        "number": 19,
+        "name": "B. Johnson",
+        "number": 22,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Grealish",
+        "number": 10,
+        "pos": "M",
         "grid": null
       },
       {
@@ -165,9 +159,15 @@
         "grid": null
       },
       {
-        "name": "B. Johnson",
-        "number": 22,
-        "pos": "F",
+        "name": "H. Armstrong",
+        "number": 45,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "C. Alcaraz",
+        "number": 24,
+        "pos": "M",
         "grid": null
       }
     ]

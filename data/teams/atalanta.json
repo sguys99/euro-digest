@@ -12,12 +12,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-14T17:30:00.000Z"
+    "updated": "2026-12-20T19:45:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Nikola Krstović",
-      "goals": 10,
+      "goals": 11,
       "assists": 2
     },
     {
@@ -26,9 +26,9 @@
       "assists": 1
     },
     {
-      "name": "Charles De Ketelaere",
-      "goals": 3,
-      "assists": 3
+      "name": "Franck Kessié",
+      "goals": 4,
+      "assists": null
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1319243961",
-    "kickoff": "2026-12-14T17:30:00.000Z",
+    "match": "hl-1319254173",
+    "kickoff": "2026-12-20T19:45:00.000Z",
     "comp": "SERIEA",
     "side": "home",
-    "opponent": "genoa",
+    "opponent": "napoli",
     "startXI": [
       {
         "name": "M. Sportiello",
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "E. Elmas",
-        "number": 99,
+        "name": "N. Zalewski",
+        "number": 59,
         "pos": "M",
         "grid": "4:1"
       },
@@ -108,8 +108,8 @@
         "grid": "4:2"
       },
       {
-        "name": "N. Zalewski",
-        "number": 59,
+        "name": "E. Elmas",
+        "number": 99,
         "pos": "M",
         "grid": "4:3"
       },
@@ -122,20 +122,14 @@
     ],
     "substitutes": [
       {
-        "name": "L. Bernasconi",
-        "number": 47,
-        "pos": "D",
+        "name": "P. Pardel",
+        "number": 50,
+        "pos": "G",
         "grid": null
       },
       {
-        "name": "Éderson",
-        "number": 13,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "S. Kolašinac",
-        "number": 23,
+        "name": "R. ObriÄ",
+        "number": 40,
         "pos": "D",
         "grid": null
       },
@@ -146,21 +140,21 @@
         "grid": null
       },
       {
-        "name": "R. ObriÄ",
-        "number": 40,
+        "name": "S. Kolašinac",
+        "number": 23,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "P. Pardel",
-        "number": 60,
-        "pos": "G",
+        "name": "Éderson",
+        "number": 13,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "J. Rowe",
-        "number": 11,
-        "pos": "F",
+        "name": "L. Bernasconi",
+        "number": 47,
+        "pos": "D",
         "grid": null
       },
       {
@@ -170,14 +164,26 @@
         "grid": null
       },
       {
-        "name": "G. Scamacca",
-        "number": 9,
-        "pos": "F",
+        "name": "G. Gaetano",
+        "number": 70,
+        "pos": "M",
         "grid": null
       },
       {
         "name": "K. Sulemana",
         "number": 7,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Rowe",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "G. Scamacca",
+        "number": 9,
         "pos": "F",
         "grid": null
       },

@@ -12,17 +12,17 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-12-12T13:00:00.000Z"
+    "updated": "2026-12-20T17:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Lucas Boyé",
-      "goals": 7,
+      "goals": 8,
       "assists": 1
     },
     {
       "name": "Toni Martínez",
-      "goals": 5,
+      "goals": 6,
       "assists": null
     },
     {
@@ -47,39 +47,39 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1336486072",
-    "kickoff": "2026-12-12T13:00:00.000Z",
+    "match": "hl-1336490327",
+    "kickoff": "2026-12-20T17:30:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "levante",
+    "side": "home",
+    "opponent": "elche",
     "startXI": [
       {
-        "name": "Sivera",
-        "number": 1,
+        "name": "A. Giménez",
+        "number": 13,
         "pos": "G",
         "grid": "1:1"
       },
       {
-        "name": "Yusi",
-        "number": 3,
+        "name": "A. Rebbach",
+        "number": 21,
         "pos": "D",
         "grid": "2:1"
-      },
-      {
-        "name": "N. Valentini",
-        "number": 2,
-        "pos": "D",
-        "grid": "2:2"
       },
       {
         "name": "V. Koski",
         "number": 16,
         "pos": "D",
-        "grid": "2:3"
+        "grid": "2:2"
       },
       {
         "name": "N. Tenaglia",
         "number": 14,
+        "pos": "D",
+        "grid": "2:3"
+      },
+      {
+        "name": "Jonny",
+        "number": 17,
         "pos": "D",
         "grid": "2:4"
       },
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "Guevara",
-        "number": 6,
+        "name": "Pablo Ibáñez",
+        "number": 19,
         "pos": "M",
         "grid": "3:3"
       },
@@ -108,70 +108,28 @@
         "grid": "3:4"
       },
       {
-        "name": "Toni Martínez",
-        "number": 11,
+        "name": "L. Boyé",
+        "number": 15,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "M. Díaz",
-        "number": 9,
+        "name": "Toni Martínez",
+        "number": 11,
         "pos": "F",
         "grid": "4:2"
       }
     ],
     "substitutes": [
       {
-        "name": "Miguel Rodríguez",
-        "number": 22,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Giménez",
-        "number": 13,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "A. Rebbach",
-        "number": 21,
-        "pos": "F",
+        "name": "Carles Aleñá",
+        "number": 10,
+        "pos": "M",
         "grid": null
       },
       {
         "name": "C. Benavídez",
         "number": 23,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "X. Olaiz",
-        "number": 27,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Hugo Novoa",
-        "number": 12,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Aitor Mañas",
-        "number": 20,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Jonny",
-        "number": 17,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Pablo Ibáñez",
-        "number": 19,
         "pos": "M",
         "grid": null
       },
@@ -182,15 +140,51 @@
         "grid": null
       },
       {
-        "name": "Carles Aleñá",
-        "number": 10,
-        "pos": "M",
+        "name": "M. Díaz",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "L. Boyé",
-        "number": 15,
+        "name": "Yusi",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Aitor Mañas",
+        "number": 20,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Rubén Montero",
+        "number": 33,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "X. Olaiz",
+        "number": 27,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Miguel Rodríguez",
+        "number": 22,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "N. Valentini",
+        "number": 2,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "G. Swiderski",
+        "number": 31,
+        "pos": "G",
         "grid": null
       }
     ]

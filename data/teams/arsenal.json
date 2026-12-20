@@ -14,12 +14,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-13T14:00:00.000Z"
+    "updated": "2026-12-20T16:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Kai Havertz",
-      "goals": 5,
+      "goals": 6,
       "assists": 1
     },
     {
@@ -60,11 +60,11 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325439241",
-    "kickoff": "2026-12-13T14:00:00.000Z",
+    "match": "hl-1325447751",
+    "kickoff": "2026-12-20T16:30:00.000Z",
     "comp": "EPL",
     "side": "home",
-    "opponent": "bournemouth",
+    "opponent": "manchester-united",
     "startXI": [
       {
         "name": "David Raya",
@@ -73,8 +73,8 @@
         "grid": "1:1"
       },
       {
-        "name": "R. Calafiori",
-        "number": 33,
+        "name": "P. Hincapié",
+        "number": 5,
         "pos": "D",
         "grid": "2:1"
       },
@@ -85,8 +85,8 @@
         "grid": "2:2"
       },
       {
-        "name": "W. Saliba",
-        "number": 2,
+        "name": "E. Konsa",
+        "number": 15,
         "pos": "D",
         "grid": "2:3"
       },
@@ -135,18 +135,6 @@
     ],
     "substitutes": [
       {
-        "name": "E. Eze",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Mikel Merino",
-        "number": 23,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "V. Gyökeres",
         "number": 14,
         "pos": "F",
@@ -159,14 +147,26 @@
         "grid": null
       },
       {
-        "name": "Kepa",
-        "number": 13,
-        "pos": "G",
+        "name": "Martín Zubimendi",
+        "number": 36,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "P. Hincapié",
-        "number": 5,
+        "name": "Mikel Merino",
+        "number": 23,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "E. Eze",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "R. Calafiori",
+        "number": 33,
         "pos": "D",
         "grid": null
       },
@@ -177,15 +177,15 @@
         "grid": null
       },
       {
-        "name": "E. Konsa",
-        "number": 15,
+        "name": "W. Saliba",
+        "number": 2,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "M. Lewis-Skelly",
-        "number": 49,
-        "pos": "D",
+        "name": "Kepa",
+        "number": 13,
+        "pos": "G",
         "grid": null
       }
     ]

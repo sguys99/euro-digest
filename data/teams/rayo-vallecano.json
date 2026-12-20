@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-12-12T15:15:00.000Z"
+    "updated": "2026-12-20T13:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "name": "Jorge de Frutos",
-      "goals": 4,
+      "goals": 5,
       "assists": 2
     },
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1336419694",
-    "kickoff": "2026-12-09T19:00:00.000Z",
+    "match": "hl-1336496284",
+    "kickoff": "2026-12-20T13:00:00.000Z",
     "comp": "LALIGA",
     "side": "home",
-    "opponent": "athletic",
+    "opponent": "malaga",
     "startXI": [
       {
         "name": "E. Audero",
@@ -72,14 +72,14 @@
         "grid": "2:2"
       },
       {
-        "name": "F. Lejeune",
-        "number": 24,
+        "name": "P. Ciss",
+        "number": 6,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "I. Balliu",
-        "number": 20,
+        "name": "A. Rațiu",
+        "number": 2,
         "pos": "D",
         "grid": "2:4"
       },
@@ -90,14 +90,14 @@
         "grid": "3:1"
       },
       {
-        "name": "P. Ciss",
-        "number": 6,
+        "name": "Óscar Valentín",
+        "number": 23,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "Pedro Díaz",
-        "number": 4,
+        "name": "Isi Palazón",
+        "number": 7,
         "pos": "M",
         "grid": "3:3"
       },
@@ -128,6 +128,48 @@
         "grid": null
       },
       {
+        "name": "J. Vertrouwd",
+        "number": 33,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "G. Tsitaishvili",
+        "number": 14,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Fran Pérez",
+        "number": 21,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "R. Nteka",
+        "number": 11,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Kumbulla",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "I. Balliu",
+        "number": 20,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Rayane Belid",
+        "number": 37,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "G. Bouare",
         "number": 36,
         "pos": "M",
@@ -140,57 +182,9 @@
         "grid": null
       },
       {
-        "name": "M. Kumbulla",
-        "number": 3,
+        "name": "Pelayo Fernández",
+        "number": 22,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Luiz Felipe",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "R. Nteka",
-        "number": 11,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Isi Palazón",
-        "number": 7,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Fran Pérez",
-        "number": 21,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "G. Tsitaishvili",
-        "number": 14,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Óscar Valentín",
-        "number": 23,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "J. Vertrouwd",
-        "number": 33,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Iván Alonso Martín",
-        "number": 34,
-        "pos": "M",
         "grid": null
       }
     ]

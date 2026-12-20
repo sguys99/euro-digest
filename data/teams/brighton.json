@@ -12,23 +12,23 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-13T14:00:00.000Z"
+    "updated": "2026-12-20T14:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Pascal Groß",
-      "goals": 5,
+      "goals": 6,
+      "assists": 4
+    },
+    {
+      "name": "Diego Gómez",
+      "goals": 4,
       "assists": 4
     },
     {
       "name": "Charalampos Kostoulas",
       "goals": 4,
       "assists": 2
-    },
-    {
-      "name": "Yasin Ayari",
-      "goals": 3,
-      "assists": 1
     }
   ],
   "profile": {
@@ -53,11 +53,11 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325440092",
-    "kickoff": "2026-12-13T14:00:00.000Z",
+    "match": "hl-1325450304",
+    "kickoff": "2026-12-20T14:00:00.000Z",
     "comp": "EPL",
     "side": "home",
-    "opponent": "everton",
+    "opponent": "ipswich-town",
     "startXI": [
       {
         "name": "B. Verbruggen",
@@ -90,8 +90,8 @@
         "grid": "2:4"
       },
       {
-        "name": "M. Wieffer",
-        "number": 27,
+        "name": "José María Andrés Baixauli",
+        "number": 14,
         "pos": "M",
         "grid": "3:1"
       },
@@ -128,6 +128,30 @@
     ],
     "substitutes": [
       {
+        "name": "M. Wieffer",
+        "number": 27,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "M. Svoboda",
+        "number": 30,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "I. Osman",
+        "number": 15,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Y. Minteh",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "J. Steele",
         "number": 23,
         "pos": "G",
@@ -140,33 +164,9 @@
         "grid": null
       },
       {
-        "name": "M. Svoboda",
-        "number": 30,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "Costinha",
         "number": 20,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "M. O&apos;Riley",
-        "number": 33,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Y. Minteh",
-        "number": 11,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "O. Azeez",
-        "number": 39,
-        "pos": "F",
         "grid": null
       },
       {

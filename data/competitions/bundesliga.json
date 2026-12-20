@@ -2,11 +2,11 @@
   "comp": "BUNDESLIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-19T22:16:24.170Z",
+  "updatedAt": "2026-12-20T22:16:31.321Z",
   "standings": [
     {
       "pos": 1,
-      "prevPos": 3,
+      "prevPos": 1,
       "team": "leverkusen",
       "played": 14,
       "w": 10,
@@ -26,7 +26,27 @@
     },
     {
       "pos": 2,
-      "prevPos": 1,
+      "prevPos": 4,
+      "team": "freiburg",
+      "played": 14,
+      "w": 9,
+      "d": 3,
+      "l": 2,
+      "gf": 30,
+      "ga": 15,
+      "pts": 30,
+      "form": [
+        "W",
+        "D",
+        "D",
+        "W",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 3,
+      "prevPos": 2,
       "team": "borussia-dortmund",
       "played": 14,
       "w": 9,
@@ -45,8 +65,8 @@
       "zone": "none"
     },
     {
-      "pos": 3,
-      "prevPos": 2,
+      "pos": 4,
+      "prevPos": 3,
       "team": "bayern-munchen",
       "played": 14,
       "w": 8,
@@ -60,26 +80,6 @@
         "D",
         "W",
         "L",
-        "W"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 4,
-      "prevPos": 4,
-      "team": "freiburg",
-      "played": 13,
-      "w": 8,
-      "d": 3,
-      "l": 2,
-      "gf": 28,
-      "ga": 14,
-      "pts": 27,
-      "form": [
-        "W",
-        "W",
-        "D",
-        "D",
         "W"
       ],
       "zone": "none"
@@ -106,7 +106,7 @@
     },
     {
       "pos": 6,
-      "prevPos": 9,
+      "prevPos": 6,
       "team": "augsburg",
       "played": 14,
       "w": 6,
@@ -126,7 +126,7 @@
     },
     {
       "pos": 7,
-      "prevPos": 8,
+      "prevPos": 7,
       "team": "elversberg",
       "played": 14,
       "w": 6,
@@ -146,7 +146,7 @@
     },
     {
       "pos": 8,
-      "prevPos": 6,
+      "prevPos": 8,
       "team": "eintracht-frankfurt",
       "played": 14,
       "w": 5,
@@ -166,7 +166,27 @@
     },
     {
       "pos": 9,
-      "prevPos": 7,
+      "prevPos": 14,
+      "team": "hoffenheim",
+      "played": 14,
+      "w": 6,
+      "d": 1,
+      "l": 7,
+      "gf": 25,
+      "ga": 25,
+      "pts": 19,
+      "form": [
+        "L",
+        "L",
+        "D",
+        "W",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 9,
+      "prevPos": 9,
       "team": "werder-bremen",
       "played": 14,
       "w": 5,
@@ -185,8 +205,8 @@
       "zone": "none"
     },
     {
-      "pos": 10,
-      "prevPos": 11,
+      "pos": 11,
+      "prevPos": 10,
       "team": "koln",
       "played": 14,
       "w": 4,
@@ -201,26 +221,6 @@
         "L",
         "W",
         "D"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 11,
-      "prevPos": 10,
-      "team": "stuttgart",
-      "played": 13,
-      "w": 5,
-      "d": 2,
-      "l": 6,
-      "gf": 21,
-      "ga": 23,
-      "pts": 17,
-      "form": [
-        "W",
-        "D",
-        "D",
-        "L",
-        "W"
       ],
       "zone": "none"
     },
@@ -246,7 +246,27 @@
     },
     {
       "pos": 13,
-      "prevPos": 14,
+      "prevPos": 11,
+      "team": "stuttgart",
+      "played": 14,
+      "w": 5,
+      "d": 2,
+      "l": 7,
+      "gf": 22,
+      "ga": 25,
+      "pts": 17,
+      "form": [
+        "D",
+        "D",
+        "L",
+        "W",
+        "L"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 14,
+      "prevPos": 13,
       "team": "hamburg",
       "played": 14,
       "w": 5,
@@ -261,26 +281,6 @@
         "W",
         "L",
         "D"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 14,
-      "prevPos": 13,
-      "team": "hoffenheim",
-      "played": 13,
-      "w": 5,
-      "d": 1,
-      "l": 7,
-      "gf": 20,
-      "ga": 24,
-      "pts": 16,
-      "form": [
-        "W",
-        "L",
-        "L",
-        "D",
-        "W"
       ],
       "zone": "none"
     },
@@ -308,18 +308,18 @@
       "pos": 16,
       "prevPos": 16,
       "team": "schalke",
-      "played": 13,
-      "w": 2,
+      "played": 14,
+      "w": 3,
       "d": 4,
       "l": 7,
-      "gf": 9,
-      "ga": 21,
-      "pts": 10,
+      "gf": 11,
+      "ga": 22,
+      "pts": 13,
       "form": [
-        "L",
         "D",
         "L",
         "L",
+        "W",
         "W"
       ],
       "zone": "relegation"
@@ -328,12 +328,12 @@
       "pos": 17,
       "prevPos": 17,
       "team": "union-berlin",
-      "played": 13,
+      "played": 14,
       "w": 1,
       "d": 4,
-      "l": 8,
-      "gf": 11,
-      "ga": 32,
+      "l": 9,
+      "gf": 12,
+      "ga": 37,
       "pts": 7,
       "form": [
         "L",
@@ -348,19 +348,19 @@
       "pos": 18,
       "prevPos": 18,
       "team": "borussia-monchengladbach",
-      "played": 13,
+      "played": 14,
       "w": 1,
       "d": 3,
-      "l": 9,
-      "gf": 18,
-      "ga": 34,
+      "l": 10,
+      "gf": 19,
+      "ga": 36,
       "pts": 6,
       "form": [
         "L",
-        "L",
         "D",
         "L",
-        "D"
+        "D",
+        "L"
       ],
       "zone": "relegation"
     }
@@ -1972,8 +1972,11 @@
       "kickoff": "2026-12-20T14:30:00Z",
       "home": "freiburg",
       "away": "stuttgart",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 1
+      },
+      "status": "finished"
     },
     {
       "id": "fd-565900",
@@ -1982,8 +1985,11 @@
       "kickoff": "2026-12-20T16:30:00Z",
       "home": "union-berlin",
       "away": "hoffenheim",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 1,
+        "a": 5
+      },
+      "status": "finished"
     },
     {
       "id": "fd-565893",
@@ -1992,8 +1998,11 @@
       "kickoff": "2026-12-20T18:30:00Z",
       "home": "schalke",
       "away": "borussia-monchengladbach",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 1
+      },
+      "status": "finished"
     },
     {
       "id": "fd-565908",
@@ -3934,7 +3943,7 @@
       "goals": 8,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Michael Gregoritsch",
@@ -3969,20 +3978,20 @@
       "played": 13
     },
     {
-      "player": "Felix Kalu Nmecha",
-      "team": "borussia-dortmund",
+      "player": "Yuito Suzuki",
+      "team": "freiburg",
       "goals": 7,
       "assists": null,
       "penalties": null,
       "played": 13
     },
     {
-      "player": "Yuito Suzuki",
-      "team": "freiburg",
-      "goals": 6,
+      "player": "Felix Kalu Nmecha",
+      "team": "borussia-dortmund",
+      "goals": 7,
       "assists": null,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Jonathan Burkardt",
@@ -4017,6 +4026,14 @@
       "played": 14
     },
     {
+      "player": "Adam Daghim",
+      "team": "hoffenheim",
+      "goals": 5,
+      "assists": 2,
+      "penalties": null,
+      "played": 14
+    },
+    {
       "player": "Sehrou Guirassy",
       "team": "borussia-dortmund",
       "goals": 5,
@@ -4030,7 +4047,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Maurice Krattenmacher",
@@ -4038,6 +4055,14 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
+      "played": 14
+    },
+    {
+      "player": "Adam Hložek",
+      "team": "hoffenheim",
+      "goals": 5,
+      "assists": 1,
+      "penalties": 1,
       "played": 14
     },
     {
@@ -4094,7 +4119,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Maximilian Eggestein",
@@ -4102,7 +4127,7 @@
       "goals": 4,
       "assists": null,
       "penalties": 1,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Fabian Rieder",
@@ -4111,14 +4136,6 @@
       "assists": 6,
       "penalties": 1,
       "played": 14
-    },
-    {
-      "player": "Adam Hložek",
-      "team": "hoffenheim",
-      "goals": 4,
-      "assists": 1,
-      "penalties": 1,
-      "played": 13
     },
     {
       "player": "Harry Kane",
@@ -4150,7 +4167,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Christoph Baumgartner",
@@ -4201,14 +4218,6 @@
       "played": 9
     },
     {
-      "player": "Adam Daghim",
-      "team": "hoffenheim",
-      "goals": 3,
-      "assists": 2,
-      "penalties": null,
-      "played": 13
-    },
-    {
       "player": "Anton Kade",
       "team": "augsburg",
       "goals": 3,
@@ -4222,7 +4231,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Nicolás Ezequiel Fernández",
@@ -4257,6 +4266,14 @@
       "played": 14
     },
     {
+      "player": "Maximilian Mittelstädt",
+      "team": "stuttgart",
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "played": 12
+    },
+    {
       "player": "Tidiam Gomis",
       "team": "rb-leipzig",
       "goals": 3,
@@ -4286,7 +4303,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Mikey Moore",
@@ -4310,7 +4327,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 10
+      "played": 11
     },
     {
       "player": "Aleksandar Pavlović",
@@ -4321,12 +4338,20 @@
       "played": 12
     },
     {
+      "player": "Leopold Querfeld",
+      "team": "union-berlin",
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "played": 14
+    },
+    {
       "player": "Tim Skarke",
       "team": "union-berlin",
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Cole Campbell",
@@ -4366,7 +4391,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Marco Grüll",
@@ -4382,7 +4407,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Hugo Bolin",
@@ -4390,7 +4415,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 9
+      "played": 10
     },
     {
       "player": "Felix Keidel",
@@ -4420,17 +4445,9 @@
       "player": "Adil Aouchiche",
       "team": "schalke",
       "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "played": 13
-    },
-    {
-      "player": "Maximilian Mittelstädt",
-      "team": "stuttgart",
-      "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 14
     },
     {
       "player": "Can Uzun",
@@ -4444,9 +4461,9 @@
       "player": "Yannik Engelhardt",
       "team": "freiburg",
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Lennart Karl",
@@ -4494,7 +4511,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Shuto Machino",
@@ -4502,7 +4519,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": 1,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Derry Scherhant",
@@ -4540,9 +4557,9 @@
       "player": "Chris Führich",
       "team": "stuttgart",
       "goals": 2,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Bambase Conte",
@@ -4550,7 +4567,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Terem Moffi",
@@ -4565,6 +4582,14 @@
       "team": "rb-leipzig",
       "goals": 2,
       "assists": 2,
+      "penalties": null,
+      "played": 14
+    },
+    {
+      "player": "Keisuke Goto",
+      "team": "freiburg",
+      "goals": 2,
+      "assists": 1,
       "penalties": null,
       "played": 14
     },
@@ -4590,7 +4615,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 8
+      "played": 9
     },
     {
       "player": "Jae-sung Lee",
@@ -4620,9 +4645,9 @@
       "player": "Fisnik Asllani",
       "team": "hoffenheim",
       "goals": 2,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Abdulay Bah",
@@ -4646,7 +4671,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 9
+      "played": 10
     },
     {
       "player": "Deniz Zeitler",
@@ -4657,20 +4682,20 @@
       "played": 11
     },
     {
+      "player": "Hwang Heechan",
+      "team": "schalke",
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "played": 12
+    },
+    {
       "player": "Emmanuel Latte Lath",
       "team": "union-berlin",
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "played": 11
-    },
-    {
-      "player": "Leopold Querfeld",
-      "team": "union-berlin",
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "played": 13
+      "played": 12
     },
     {
       "player": "Ozan Kabak",
@@ -4679,22 +4704,6 @@
       "assists": null,
       "penalties": null,
       "played": 10
-    },
-    {
-      "player": "Ioannis Konstantelias",
-      "team": "borussia-dortmund",
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "played": 1
-    },
-    {
-      "player": "Dariusz Stalmach",
-      "team": "werder-bremen",
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "played": 14
     }
   ]
 }

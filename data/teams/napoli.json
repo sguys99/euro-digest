@@ -14,22 +14,22 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-12-13T19:45:00.000Z"
+    "updated": "2026-12-20T19:45:00.000Z"
   },
   "topPlayers": [
+    {
+      "name": "Scott McTominay",
+      "goals": 5,
+      "assists": null
+    },
     {
       "name": "Kevin De Bruyne",
       "goals": 4,
       "assists": 2
     },
     {
-      "name": "Scott McTominay",
-      "goals": 4,
-      "assists": null
-    },
-    {
       "name": "Rasmus Højlund",
-      "goals": 3,
+      "goals": 4,
       "assists": null
     }
   ],

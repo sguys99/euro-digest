@@ -14,12 +14,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-13T19:00:00.000Z"
+    "updated": "2026-12-20T16:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Bruno Fernandes",
-      "goals": 5,
+      "goals": 7,
       "assists": 4
     },
     {
@@ -55,11 +55,11 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325441794",
-    "kickoff": "2026-12-13T19:00:00.000Z",
+    "match": "hl-1325447751",
+    "kickoff": "2026-12-20T16:30:00.000Z",
     "comp": "EPL",
     "side": "away",
-    "opponent": "crystal-palace",
+    "opponent": "arsenal",
     "startXI": [
       {
         "name": "S. Lammens",
@@ -74,8 +74,8 @@
         "grid": "2:1"
       },
       {
-        "name": "A. Heaven",
-        "number": 26,
+        "name": "N. Mazraoui",
+        "number": 3,
         "pos": "D",
         "grid": "2:2"
       },
@@ -92,14 +92,14 @@
         "grid": "2:4"
       },
       {
-        "name": "Andrey Santos",
-        "number": 17,
+        "name": "K. Mainoo",
+        "number": 37,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Y. Tielemans",
-        "number": 18,
+        "name": "Andrey Santos",
+        "number": 17,
         "pos": "M",
         "grid": "3:2"
       },
@@ -122,46 +122,22 @@
         "grid": "4:3"
       },
       {
-        "name": "J. Zirkzee",
-        "number": 11,
+        "name": "M. Rashford",
+        "number": 9,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "K. Darlow",
-        "number": 12,
-        "pos": "G",
+        "name": "J. Zirkzee",
+        "number": 11,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "N. Mazraoui",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "H. Amass",
-        "number": 41,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "P. Dorgu",
-        "number": 13,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "K. Mainoo",
-        "number": 37,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Diallo",
-        "number": 16,
+        "name": "Matheus Cunha",
+        "number": 10,
         "pos": "F",
         "grid": null
       },
@@ -172,14 +148,38 @@
         "grid": null
       },
       {
-        "name": "M. Rashford",
-        "number": 9,
+        "name": "A. Diallo",
+        "number": 16,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Daniel Armer",
-        "number": 57,
+        "name": "Y. Tielemans",
+        "number": 18,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "P. Dorgu",
+        "number": 13,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Heaven",
+        "number": 26,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "K. Darlow",
+        "number": 12,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "R. Munro",
+        "number": 55,
         "pos": "D",
         "grid": null
       }

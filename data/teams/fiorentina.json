@@ -12,12 +12,12 @@
   "formation": {
     "shape": "4-3-3",
     "source": "api",
-    "updated": "2026-12-13T17:00:00.000Z"
+    "updated": "2026-12-20T11:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Mateo Pellegrino",
-      "goals": 6,
+      "goals": 7,
       "assists": null
     },
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-3-3",
-    "match": "hl-1319237153",
-    "kickoff": "2026-12-07T19:45:00.000Z",
+    "match": "hl-1319255024",
+    "kickoff": "2026-12-20T11:30:00.000Z",
     "comp": "SERIEA",
     "side": "home",
-    "opponent": "cagliari",
+    "opponent": "bologna",
     "startXI": [
       {
         "name": "David de Gea",
@@ -60,14 +60,14 @@
         "grid": "1:1"
       },
       {
-        "name": "Valde",
-        "number": 21,
+        "name": "Álex Jiménez",
+        "number": 20,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "L. Ranieri",
-        "number": 6,
+        "name": "Viery",
+        "number": 33,
         "pos": "D",
         "grid": "2:2"
       },
@@ -78,14 +78,14 @@
         "grid": "2:3"
       },
       {
-        "name": "Álex Jiménez",
-        "number": 20,
+        "name": "Dodô",
+        "number": 2,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "M. Brescianini",
-        "number": 4,
+        "name": "A. Atta",
+        "number": 14,
         "pos": "M",
         "grid": "3:1"
       },
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "C. Ndour",
-        "number": 27,
+        "name": "M. Brescianini",
+        "number": 4,
         "pos": "M",
         "grid": "3:3"
       },
@@ -114,22 +114,58 @@
         "grid": "4:2"
       },
       {
-        "name": "Franco Mastantuono",
-        "number": 30,
+        "name": "W. Gnonto",
+        "number": 29,
         "pos": "F",
         "grid": "4:3"
       }
     ],
     "substitutes": [
       {
-        "name": "R. Corduneanu",
-        "number": 78,
+        "name": "Beto",
+        "number": 23,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "L. Ranieri",
+        "number": 6,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Dodô",
-        "number": 2,
+        "name": "A. Njie",
+        "number": 25,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "C. Ndour",
+        "number": 27,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "B. Mazzeo",
+        "number": 72,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Franco Mastantuono",
+        "number": 30,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "L. Lezzerini",
+        "number": 19,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "João Mário",
+        "number": 17,
         "pos": "D",
         "grid": null
       },
@@ -140,51 +176,9 @@
         "grid": null
       },
       {
-        "name": "W. Gnonto",
-        "number": 29,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "João Mário",
-        "number": 17,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "L. Lezzerini",
-        "number": 19,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "B. Mazzeo",
-        "number": 72,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Njie",
-        "number": 25,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "O. Christensen",
         "number": 53,
         "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "Beto",
-        "number": 23,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "A. Atta",
-        "number": 14,
-        "pos": "M",
         "grid": null
       }
     ]

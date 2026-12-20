@@ -12,13 +12,18 @@
   "formation": {
     "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-12-12T14:30:00.000Z"
+    "updated": "2026-12-20T16:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Janik Haberer",
       "goals": 3,
       "assists": null
+    },
+    {
+      "name": "Leopold Querfeld",
+      "goals": 2,
+      "assists": 1
     },
     {
       "name": "Tim Skarke",
@@ -44,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-5-2",
-    "match": "hl-1340539385",
-    "kickoff": "2026-12-12T14:30:00.000Z",
+    "match": "hl-1340548746",
+    "kickoff": "2026-12-20T16:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "stuttgart",
+    "side": "home",
+    "opponent": "hoffenheim",
     "startXI": [
       {
         "name": "F. Rønnow",
@@ -57,8 +62,8 @@
         "grid": "1:1"
       },
       {
-        "name": "T. Rothe",
-        "number": 15,
+        "name": "Z. Van Den Bosch",
+        "number": 4,
         "pos": "D",
         "grid": "2:1"
       },
@@ -75,14 +80,14 @@
         "grid": "2:3"
       },
       {
-        "name": "D. Köhn",
-        "number": 17,
+        "name": "T. Rothe",
+        "number": 15,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "A. Schäfer",
-        "number": 13,
+        "name": "A. Kemlein",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
@@ -100,8 +105,8 @@
         "korean": "jeong-woo-yeong"
       },
       {
-        "name": "J. Haberer",
-        "number": 19,
+        "name": "C. Trimmel",
+        "number": 28,
         "pos": "M",
         "grid": "3:5"
       },
@@ -120,44 +125,32 @@
     ],
     "substitutes": [
       {
-        "name": "M. LjubiÄiÄ",
-        "number": 27,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "M. Raab",
         "number": 31,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "T. Skarke",
-        "number": 21,
-        "pos": "M",
+        "name": "M. LjubiÄiÄ",
+        "number": 27,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "C. Trimmel",
-        "number": 28,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Z. Van Den Bosch",
-        "number": 4,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "A. Kemlein",
-        "number": 6,
+        "name": "J. Haberer",
+        "number": 19,
         "pos": "M",
         "grid": null
       },
       {
         "name": "Linus Guther",
         "number": 49,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "M. Gray",
+        "number": 32,
         "pos": "F",
         "grid": null
       },
@@ -171,6 +164,18 @@
         "name": "Livan Burcu",
         "number": 9,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "A. Schäfer",
+        "number": 13,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "T. Skarke",
+        "number": 21,
+        "pos": "M",
         "grid": null
       }
     ]

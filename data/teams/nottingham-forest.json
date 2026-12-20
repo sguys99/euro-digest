@@ -12,23 +12,23 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-13T14:00:00.000Z"
+    "updated": "2026-12-20T14:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Liam Delap",
-      "goals": 4,
+      "goals": 5,
       "assists": null
+    },
+    {
+      "name": "Dan Ndoye",
+      "goals": 4,
+      "assists": 1
     },
     {
       "name": "Morgan Gibbs-White",
       "goals": 3,
       "assists": 4
-    },
-    {
-      "name": "Dan Ndoye",
-      "goals": 3,
-      "assists": 1
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1325446900",
-    "kickoff": "2026-12-13T14:00:00.000Z",
+    "match": "hl-1325454559",
+    "kickoff": "2026-12-20T14:00:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "sunderland",
+    "side": "home",
+    "opponent": "everton",
     "startXI": [
       {
         "name": "M. Sels",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "Murillo",
-        "number": 5,
+        "name": "N. Milenković",
+        "number": 31,
         "pos": "D",
         "grid": "2:1"
       },
@@ -78,8 +78,8 @@
         "grid": "2:3"
       },
       {
-        "name": "N. Williams",
-        "number": 3,
+        "name": "L. Netz",
+        "number": 25,
         "pos": "M",
         "grid": "3:1"
       },
@@ -90,8 +90,8 @@
         "grid": "3:2"
       },
       {
-        "name": "R. Yates",
-        "number": 22,
+        "name": "I. Sangaré",
+        "number": 6,
         "pos": "M",
         "grid": "3:3"
       },
@@ -122,15 +122,15 @@
     ],
     "substitutes": [
       {
-        "name": "A. Kalimuendo",
-        "number": 15,
-        "pos": "F",
+        "name": "R. Yates",
+        "number": 22,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "C. Wood",
-        "number": 9,
-        "pos": "F",
+        "name": "N. Williams",
+        "number": 3,
+        "pos": "D",
         "grid": null
       },
       {
@@ -140,39 +140,39 @@
         "grid": null
       },
       {
-        "name": "C. Hudson-Odoi",
-        "number": 7,
+        "name": "A. Kalimuendo",
+        "number": 15,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "I. Sangaré",
-        "number": 6,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "O. Aina",
-        "number": 34,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "N. Milenković",
-        "number": 31,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "L. Netz",
-        "number": 25,
-        "pos": "D",
         "grid": null
       },
       {
         "name": "John",
         "number": 12,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Igor Jesus",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "C. Hudson-Odoi",
+        "number": 7,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "S. Benda",
+        "number": 33,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "O. Aina",
+        "number": 34,
+        "pos": "D",
         "grid": null
       }
     ]

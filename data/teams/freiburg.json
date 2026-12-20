@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-13T14:30:00.000Z"
+    "updated": "2026-12-20T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "name": "Yuito Suzuki",
-      "goals": 6,
+      "goals": 7,
       "assists": null
     },
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340540236",
-    "kickoff": "2026-12-13T14:30:00.000Z",
+    "match": "hl-1340547044",
+    "kickoff": "2026-12-20T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "mainz",
+    "side": "home",
+    "opponent": "stuttgart",
     "startXI": [
       {
         "name": "M. Backhaus",
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "L. Höler",
-        "number": 9,
+        "name": "V. Grifo",
+        "number": 32,
         "pos": "M",
         "grid": "4:1"
       },
@@ -114,17 +114,17 @@
         "grid": "4:3"
       },
       {
-        "name": "I. Matanović",
-        "number": 31,
+        "name": "L. Höler",
+        "number": 9,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "V. Grifo",
-        "number": 32,
-        "pos": "M",
+        "name": "K. Goto",
+        "number": 42,
+        "pos": "F",
         "grid": null
       },
       {
@@ -134,9 +134,21 @@
         "grid": null
       },
       {
+        "name": "Cyriaque Kalou Irié",
+        "number": 22,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "J. Makengo",
         "number": 33,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "I. Matanović",
+        "number": 31,
+        "pos": "F",
         "grid": null
       },
       {
@@ -161,18 +173,6 @@
         "name": "Berkay Yilmaz",
         "number": 27,
         "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "K. Goto",
-        "number": 42,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Cyriaque Kalou Irié",
-        "number": 22,
-        "pos": "F",
         "grid": null
       }
     ]

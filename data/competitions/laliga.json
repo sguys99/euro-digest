@@ -2,7 +2,7 @@
   "comp": "LALIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-19T22:15:37.050Z",
+  "updatedAt": "2026-12-20T22:15:41.204Z",
   "standings": [
     {
       "pos": 1,
@@ -28,18 +28,18 @@
       "pos": 2,
       "prevPos": 2,
       "team": "real-madrid",
-      "played": 17,
-      "w": 13,
+      "played": 18,
+      "w": 14,
       "d": 1,
       "l": 3,
-      "gf": 44,
+      "gf": 47,
       "ga": 14,
-      "pts": 40,
+      "pts": 43,
       "form": [
-        "W",
         "L",
         "W",
         "D",
+        "W",
         "W"
       ],
       "zone": "none"
@@ -48,19 +48,19 @@
       "pos": 3,
       "prevPos": 3,
       "team": "atletico-madrid",
-      "played": 17,
-      "w": 11,
+      "played": 18,
+      "w": 12,
       "d": 2,
       "l": 4,
-      "gf": 37,
+      "gf": 39,
       "ga": 22,
-      "pts": 35,
+      "pts": 38,
       "form": [
         "W",
-        "W",
         "L",
         "L",
-        "D"
+        "D",
+        "W"
       ],
       "zone": "none"
     },
@@ -106,7 +106,7 @@
     },
     {
       "pos": 6,
-      "prevPos": 8,
+      "prevPos": 6,
       "team": "villarreal",
       "played": 17,
       "w": 8,
@@ -126,7 +126,7 @@
     },
     {
       "pos": 7,
-      "prevPos": 6,
+      "prevPos": 7,
       "team": "real-sociedad",
       "played": 18,
       "w": 8,
@@ -146,7 +146,7 @@
     },
     {
       "pos": 8,
-      "prevPos": 7,
+      "prevPos": 8,
       "team": "athletic",
       "played": 16,
       "w": 6,
@@ -166,7 +166,27 @@
     },
     {
       "pos": 9,
-      "prevPos": 13,
+      "prevPos": 10,
+      "team": "alaves",
+      "played": 17,
+      "w": 6,
+      "d": 6,
+      "l": 5,
+      "gf": 27,
+      "ga": 24,
+      "pts": 24,
+      "form": [
+        "W",
+        "W",
+        "D",
+        "D",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 10,
+      "prevPos": 9,
       "team": "espanyol",
       "played": 17,
       "w": 5,
@@ -185,28 +205,28 @@
       "zone": "none"
     },
     {
-      "pos": 10,
-      "prevPos": 9,
-      "team": "alaves",
-      "played": 16,
-      "w": 5,
-      "d": 6,
-      "l": 5,
-      "gf": 25,
-      "ga": 24,
+      "pos": 11,
+      "prevPos": 14,
+      "team": "rayo-vallecano",
+      "played": 17,
+      "w": 6,
+      "d": 3,
+      "l": 8,
+      "gf": 21,
+      "ga": 32,
       "pts": 21,
       "form": [
-        "D",
         "W",
         "W",
-        "D",
-        "D"
+        "L",
+        "L",
+        "W"
       ],
       "zone": "none"
     },
     {
-      "pos": 11,
-      "prevPos": 10,
+      "pos": 12,
+      "prevPos": 11,
       "team": "racing-santander",
       "played": 17,
       "w": 6,
@@ -225,28 +245,28 @@
       "zone": "none"
     },
     {
-      "pos": 12,
-      "prevPos": 11,
+      "pos": 13,
+      "prevPos": 12,
       "team": "deportivo-la-coruna",
-      "played": 16,
+      "played": 17,
       "w": 4,
       "d": 7,
-      "l": 5,
+      "l": 6,
       "gf": 20,
-      "ga": 24,
+      "ga": 27,
       "pts": 19,
       "form": [
-        "D",
         "L",
         "L",
         "W",
-        "D"
+        "D",
+        "L"
       ],
       "zone": "none"
     },
     {
-      "pos": 13,
-      "prevPos": 12,
+      "pos": 14,
+      "prevPos": 13,
       "team": "osasuna",
       "played": 17,
       "w": 5,
@@ -258,26 +278,6 @@
       "form": [
         "W",
         "D",
-        "W",
-        "L",
-        "L"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 14,
-      "prevPos": 14,
-      "team": "rayo-vallecano",
-      "played": 16,
-      "w": 5,
-      "d": 3,
-      "l": 8,
-      "gf": 18,
-      "ga": 30,
-      "pts": 18,
-      "form": [
-        "L",
-        "W",
         "W",
         "L",
         "L"
@@ -306,60 +306,60 @@
     },
     {
       "pos": 16,
-      "prevPos": 16,
-      "team": "celta-vigo",
-      "played": 16,
-      "w": 2,
-      "d": 8,
-      "l": 6,
-      "gf": 14,
-      "ga": 19,
-      "pts": 14,
+      "prevPos": 18,
+      "team": "getafe",
+      "played": 17,
+      "w": 4,
+      "d": 4,
+      "l": 9,
+      "gf": 9,
+      "ga": 26,
+      "pts": 16,
       "form": [
+        "L",
         "D",
         "L",
         "L",
-        "L",
-        "D"
+        "W"
       ],
       "zone": "none"
     },
     {
       "pos": 17,
-      "prevPos": 17,
-      "team": "levante",
-      "played": 16,
+      "prevPos": 16,
+      "team": "celta-vigo",
+      "played": 17,
       "w": 2,
-      "d": 7,
+      "d": 8,
       "l": 7,
-      "gf": 22,
-      "ga": 30,
-      "pts": 13,
+      "gf": 14,
+      "ga": 21,
+      "pts": 14,
       "form": [
-        "D",
-        "D",
         "L",
         "L",
-        "D"
+        "L",
+        "D",
+        "L"
       ],
       "zone": "none"
     },
     {
       "pos": 18,
-      "prevPos": 18,
-      "team": "getafe",
-      "played": 16,
-      "w": 3,
-      "d": 4,
-      "l": 9,
-      "gf": 8,
-      "ga": 26,
+      "prevPos": 17,
+      "team": "levante",
+      "played": 17,
+      "w": 2,
+      "d": 7,
+      "l": 8,
+      "gf": 22,
+      "ga": 31,
       "pts": 13,
       "form": [
+        "D",
         "L",
         "L",
         "D",
-        "L",
         "L"
       ],
       "zone": "relegation"
@@ -368,19 +368,19 @@
       "pos": 19,
       "prevPos": 19,
       "team": "elche",
-      "played": 16,
+      "played": 17,
       "w": 2,
       "d": 6,
-      "l": 8,
+      "l": 9,
       "gf": 17,
-      "ga": 26,
+      "ga": 28,
       "pts": 12,
       "form": [
-        "L",
         "D",
         "L",
         "L",
-        "D"
+        "D",
+        "L"
       ],
       "zone": "relegation"
     },
@@ -388,12 +388,12 @@
       "pos": 20,
       "prevPos": 20,
       "team": "malaga",
-      "played": 16,
+      "played": 17,
       "w": 0,
       "d": 5,
-      "l": 11,
-      "gf": 13,
-      "ga": 40,
+      "l": 12,
+      "gf": 15,
+      "ga": 43,
       "pts": 5,
       "form": [
         "L",
@@ -2571,8 +2571,11 @@
       "kickoff": "2026-12-20T13:00:00Z",
       "home": "rayo-vallecano",
       "away": "malaga",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 3,
+        "a": 2
+      },
+      "status": "finished"
     },
     {
       "id": "fd-564794",
@@ -2581,8 +2584,11 @@
       "kickoff": "2026-12-20T15:15:00Z",
       "home": "celta-vigo",
       "away": "atletico-madrid",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 0,
+        "a": 2
+      },
+      "status": "finished"
     },
     {
       "id": "fd-564789",
@@ -2591,8 +2597,11 @@
       "kickoff": "2026-12-20T17:30:00Z",
       "home": "getafe",
       "away": "levante",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 1,
+        "a": 0
+      },
+      "status": "finished"
     },
     {
       "id": "fd-564790",
@@ -2601,8 +2610,11 @@
       "kickoff": "2026-12-20T17:30:00Z",
       "home": "alaves",
       "away": "elche",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 0
+      },
+      "status": "finished"
     },
     {
       "id": "fd-564796",
@@ -2611,8 +2623,11 @@
       "kickoff": "2026-12-20T20:00:00Z",
       "home": "deportivo-la-coruna",
       "away": "real-madrid",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 0,
+        "a": 3
+      },
+      "status": "finished"
     },
     {
       "id": "fd-564788",
@@ -4905,10 +4920,10 @@
     {
       "player": "Kylian Mbappé",
       "team": "real-madrid",
-      "goals": 15,
-      "assists": 3,
-      "penalties": 4,
-      "played": 17
+      "goals": 17,
+      "assists": 4,
+      "penalties": 5,
+      "played": 18
     },
     {
       "player": "Yassir Zabiri",
@@ -4951,6 +4966,14 @@
       "played": 17
     },
     {
+      "player": "Adrián",
+      "team": "malaga",
+      "goals": 9,
+      "assists": 1,
+      "penalties": null,
+      "played": 13
+    },
+    {
       "player": "Georges Mikautadze",
       "team": "villarreal",
       "goals": 8,
@@ -4959,12 +4982,20 @@
       "played": 17
     },
     {
+      "player": "Lucas Boyé",
+      "team": "alaves",
+      "goals": 8,
+      "assists": 1,
+      "penalties": 2,
+      "played": 16
+    },
+    {
       "player": "Alejandro Grimaldo",
       "team": "atletico-madrid",
       "goals": 8,
       "assists": 2,
       "penalties": 5,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Pierre-Emerick Aubameyang",
@@ -4972,7 +5003,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Álex Baena",
@@ -4988,23 +5019,15 @@
       "goals": 7,
       "assists": 2,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
-      "player": "Lucas Boyé",
-      "team": "alaves",
-      "goals": 7,
-      "assists": 1,
-      "penalties": 2,
-      "played": 15
-    },
-    {
-      "player": "Adrián",
-      "team": "malaga",
-      "goals": 7,
-      "assists": 1,
+      "player": "Jude Bellingham",
+      "team": "real-madrid",
+      "goals": 6,
+      "assists": 6,
       "penalties": null,
-      "played": 12
+      "played": 17
     },
     {
       "player": "Luka Sučić",
@@ -5020,7 +5043,7 @@
       "goals": 6,
       "assists": null,
       "penalties": 1,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Álex Berenguer",
@@ -5028,6 +5051,14 @@
       "goals": 6,
       "assists": 6,
       "penalties": 2,
+      "played": 16
+    },
+    {
+      "player": "Toni Martínez",
+      "team": "alaves",
+      "goals": 6,
+      "assists": null,
+      "penalties": 3,
       "played": 16
     },
     {
@@ -5039,20 +5070,12 @@
       "played": 16
     },
     {
-      "player": "Jude Bellingham",
-      "team": "real-madrid",
-      "goals": 5,
-      "assists": 6,
-      "penalties": null,
-      "played": 16
-    },
-    {
       "player": "Giuliano Simeone",
       "team": "atletico-madrid",
       "goals": 5,
       "assists": 3,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Brugui",
@@ -5060,23 +5083,23 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Arda Guler",
       "team": "real-madrid",
       "goals": 5,
-      "assists": 7,
+      "assists": 8,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Jonathan David",
       "team": "atletico-madrid",
       "goals": 5,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Gabriel Jesus",
@@ -5095,11 +5118,11 @@
       "played": 13
     },
     {
-      "player": "Toni Martínez",
-      "team": "alaves",
+      "player": "Jorge de Frutos",
+      "team": "rayo-vallecano",
       "goals": 5,
-      "assists": null,
-      "penalties": 3,
+      "assists": 2,
+      "penalties": null,
       "played": 15
     },
     {
@@ -5108,7 +5131,7 @@
       "goals": 4,
       "assists": 5,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Álvaro García",
@@ -5116,7 +5139,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Pape Gueye",
@@ -5132,7 +5155,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Pablo García",
@@ -5156,7 +5179,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Isco",
@@ -5173,14 +5196,6 @@
       "assists": 5,
       "penalties": 1,
       "played": 17
-    },
-    {
-      "player": "Jorge de Frutos",
-      "team": "rayo-vallecano",
-      "goals": 4,
-      "assists": 2,
-      "penalties": null,
-      "played": 14
     },
     {
       "player": "Ruben Vargas",
@@ -5204,7 +5219,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Rodrigo Riquelme",
@@ -5212,6 +5227,14 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
+      "played": 16
+    },
+    {
+      "player": "Enes Ünal",
+      "team": "getafe",
+      "goals": 3,
+      "assists": 1,
+      "penalties": 1,
       "played": 16
     },
     {
@@ -5228,7 +5251,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Bartra",
@@ -5276,7 +5299,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Iñaki Williams",
@@ -5292,7 +5315,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Cucho Hernández",
@@ -5308,7 +5331,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Youssouf Fofana",
@@ -5332,7 +5355,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Gonçalo Guedes",
@@ -5356,7 +5379,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Carlos Romero",
@@ -5380,7 +5403,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Peque",
@@ -5404,7 +5427,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Gerard Moreno",
@@ -5415,20 +5438,12 @@
       "played": 15
     },
     {
-      "player": "Enes Ünal",
-      "team": "getafe",
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "played": 15
-    },
-    {
       "player": "Buba",
       "team": "elche",
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Adrián de la Fuente",
@@ -5436,7 +5451,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Ander Barrenetxea",
@@ -5465,6 +5480,14 @@
     {
       "player": "Troy Parrott",
       "team": "real-betis",
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "played": 15
+    },
+    {
+      "player": "Adrià Pedrosa",
+      "team": "rayo-vallecano",
       "goals": 2,
       "assists": 1,
       "penalties": null,
@@ -5500,7 +5523,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Ilaix Moriba",
@@ -5508,7 +5531,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Antonio Rüdiger",
@@ -5516,7 +5539,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Ayoze Pérez",
@@ -5540,7 +5563,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Robbie Ure",
@@ -5572,7 +5595,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Pepelu",
@@ -5610,9 +5633,9 @@
       "player": "Ángel Pérez",
       "team": "alaves",
       "goals": 2,
-      "assists": 5,
+      "assists": 6,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Aimar Oroz",
@@ -5636,7 +5659,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Mikel Rodríguez",
@@ -5684,15 +5707,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "played": 12
-    },
-    {
-      "player": "Oso",
-      "team": "sevilla",
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "played": 2
+      "played": 13
     }
   ]
 }

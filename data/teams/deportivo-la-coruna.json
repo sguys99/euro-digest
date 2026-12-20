@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-4-2",
     "source": "api",
-    "updated": "2026-12-13T15:15:00.000Z"
+    "updated": "2026-12-20T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-4-2",
-    "match": "hl-1336483519",
-    "kickoff": "2026-12-13T15:15:00.000Z",
+    "match": "hl-1336493731",
+    "kickoff": "2026-12-20T20:00:00.000Z",
     "comp": "LALIGA",
     "side": "home",
-    "opponent": "athletic",
+    "opponent": "real-madrid",
     "startXI": [
       {
         "name": "Leo Román",
@@ -72,8 +72,8 @@
         "grid": "2:2"
       },
       {
-        "name": "J. Giménez",
-        "number": 20,
+        "name": "L. Noubi",
+        "number": 4,
         "pos": "D",
         "grid": "2:3"
       },
@@ -90,8 +90,8 @@
         "grid": "3:1"
       },
       {
-        "name": "Marc Casadó",
-        "number": 6,
+        "name": "Diego Villares",
+        "number": 8,
         "pos": "M",
         "grid": "3:2"
       },
@@ -108,35 +108,23 @@
         "grid": "3:4"
       },
       {
-        "name": "P. Aubameyang",
-        "number": 7,
+        "name": "B. Nsongo",
+        "number": 32,
         "pos": "F",
         "grid": "4:1"
       },
       {
-        "name": "B. Nsongo",
-        "number": 32,
+        "name": "P. Aubameyang",
+        "number": 7,
         "pos": "F",
         "grid": "4:2"
       }
     ],
     "substitutes": [
       {
-        "name": "Jonathan Asp Jensen",
-        "number": 18,
+        "name": "Marc Casadó",
+        "number": 6,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Diego Villares",
-        "number": 8,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Angeliño",
-        "number": 17,
-        "pos": "D",
         "grid": null
       },
       {
@@ -146,9 +134,15 @@
         "grid": null
       },
       {
-        "name": "Z. Eddahchouri",
-        "number": 9,
+        "name": "Luismi Cruz",
+        "number": 19,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Angeliño",
+        "number": 17,
+        "pos": "D",
         "grid": null
       },
       {
@@ -164,9 +158,9 @@
         "grid": null
       },
       {
-        "name": "Luismi Cruz",
-        "number": 19,
-        "pos": "F",
+        "name": "Jonathan Asp Jensen",
+        "number": 18,
+        "pos": "M",
         "grid": null
       },
       {
@@ -176,9 +170,9 @@
         "grid": null
       },
       {
-        "name": "L. Noubi",
-        "number": 4,
-        "pos": "D",
+        "name": "Germán Parreño",
+        "number": 1,
+        "pos": "G",
         "grid": null
       },
       {
@@ -191,6 +185,12 @@
         "name": "Adama Traoré",
         "number": 24,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Dani Barcia",
+        "number": 5,
+        "pos": "D",
         "grid": null
       }
     ]

@@ -12,13 +12,18 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-11T19:30:00.000Z"
+    "updated": "2026-12-20T18:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Adil Aouchiche",
       "goals": 2,
-      "assists": null
+      "assists": 1
+    },
+    {
+      "name": "Hwang Heechan",
+      "goals": 2,
+      "assists": 1
     }
   ],
   "profile": {
@@ -39,11 +44,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1340541087",
-    "kickoff": "2026-12-11T19:30:00.000Z",
+    "match": "hl-1340549597",
+    "kickoff": "2026-12-20T18:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "away",
-    "opponent": "hamburg",
+    "side": "home",
+    "opponent": "borussia-monchengladbach",
     "startXI": [
       {
         "name": "L. Karius",
@@ -70,14 +75,14 @@
         "grid": "2:3"
       },
       {
-        "name": "R. Gosens",
-        "number": 8,
+        "name": "D. Ljubičić",
+        "number": 21,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "D. Ljubičić",
-        "number": 21,
+        "name": "S. Tanaka",
+        "number": 13,
         "pos": "M",
         "grid": "3:2"
       },
@@ -88,23 +93,23 @@
         "grid": "3:3"
       },
       {
-        "name": "Vitalie  Becker",
-        "number": 33,
-        "pos": "D",
+        "name": "A. Gantenbein",
+        "number": 17,
+        "pos": "M",
         "grid": "3:4"
-      },
-      {
-        "name": "K. Karaman",
-        "number": 19,
-        "pos": "F",
-        "grid": "4:1"
       },
       {
         "name": "Hwang Hee-Chan",
         "number": 7,
-        "pos": "F",
-        "grid": "4:2",
+        "pos": "M",
+        "grid": "4:1",
         "korean": "hwang-hee-chan"
+      },
+      {
+        "name": "K. Karaman",
+        "number": 19,
+        "pos": "M",
+        "grid": "4:2"
       },
       {
         "name": "M. Sylla",
@@ -114,6 +119,18 @@
       }
     ],
     "substitutes": [
+      {
+        "name": "R. Schallenberg",
+        "number": 6,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "L. Vozar",
+        "number": 38,
+        "pos": "M",
+        "grid": null
+      },
       {
         "name": "J. Adamu",
         "number": 20,
@@ -145,18 +162,6 @@
         "grid": null
       },
       {
-        "name": "A. Gantenbein",
-        "number": 17,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Mika Khadr",
-        "number": 45,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "K. Müller",
         "number": 22,
         "pos": "G",
@@ -165,7 +170,7 @@
       {
         "name": "F. Porath",
         "number": 27,
-        "pos": "F",
+        "pos": "M",
         "grid": null
       }
     ]

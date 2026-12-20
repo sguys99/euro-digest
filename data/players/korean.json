@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "since": "2026-10-19",
-  "generatedAt": "2026-12-19T22:17:13.519Z",
+  "generatedAt": "2026-12-20T22:17:17.576Z",
   "players": [
     {
       "slug": "kim-ji-soo",
@@ -257,8 +257,8 @@
       "season": [
         {
           "comp": "LALIGA",
-          "apps": 8,
-          "minutes": 508,
+          "apps": 9,
+          "minutes": 577,
           "goals": 1,
           "assists": 1
         },
@@ -279,6 +279,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-564794",
+          "comp": "LALIGA",
+          "kickoff": "2026-12-20T15:15:00.000Z",
+          "opponent": {
+            "slug": "celta-vigo",
+            "name": "Celta de Vigo"
+          },
+          "home": false,
+          "result": {
+            "for": 2,
+            "against": 0
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 69,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "hl-1407869654",
           "comp": "OTHER",
@@ -355,38 +374,19 @@
           "minutes": 56,
           "goals": 0,
           "assists": 1
-        },
-        {
-          "matchId": "fd-564857",
-          "comp": "LALIGA",
-          "kickoff": "2026-12-02T20:30:00.000Z",
-          "opponent": {
-            "slug": "barcelona",
-            "name": "Barcelona"
-          },
-          "home": false,
-          "result": {
-            "for": 1,
-            "against": 2
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 53,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-564794",
+        "matchId": "fd-564807",
         "comp": "LALIGA",
-        "kickoff": "2026-12-20T15:15:00Z",
+        "kickoff": "2027-01-02T13:00:00Z",
         "opponent": {
-          "slug": "celta-vigo",
-          "name": "RC Celta de Vigo"
+          "slug": "rayo-vallecano",
+          "name": "Rayo Vallecano de Madrid"
         },
         "home": false
       },
-      "updatedAt": "2026-12-16T22:15:13.805Z"
+      "updatedAt": "2026-12-20T22:17:17.576Z"
     },
     {
       "slug": "kim-min-jae",
@@ -535,8 +535,8 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 7,
-          "minutes": 407,
+          "apps": 8,
+          "minutes": 486,
           "goals": 0,
           "assists": 0
         },
@@ -550,6 +550,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565900",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-12-20T16:30:00.000Z",
+          "opponent": {
+            "slug": "hoffenheim",
+            "name": "1899 Hoffenheim"
+          },
+          "home": true,
+          "result": {
+            "for": 1,
+            "against": 5
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 79,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-565886",
           "comp": "BUNDESLIGA",
@@ -625,38 +644,19 @@
           "minutes": 29,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-565854",
-          "comp": "BUNDESLIGA",
-          "kickoff": "2026-11-08T16:30:00.000Z",
-          "opponent": {
-            "slug": "freiburg",
-            "name": "SC Freiburg"
-          },
-          "home": false,
-          "result": {
-            "for": 0,
-            "against": 2
-          },
-          "status": "sub",
-          "started": false,
-          "minutes": 45,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565900",
+        "matchId": "fd-565909",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-12-20T16:30:00Z",
+        "kickoff": "2027-01-10T14:30:00Z",
         "opponent": {
-          "slug": "hoffenheim",
-          "name": "TSG 1899 Hoffenheim"
+          "slug": "werder-bremen",
+          "name": "SV Werder Bremen"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-12-12T22:17:22.074Z"
+      "updatedAt": "2026-12-20T22:17:17.576Z"
     },
     {
       "slug": "lee-jae-sung",
@@ -797,8 +797,8 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 6,
-          "minutes": 351,
+          "apps": 7,
+          "minutes": 440,
           "goals": 0,
           "assists": 0
         },
@@ -812,6 +812,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565893",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-12-20T18:30:00.000Z",
+          "opponent": {
+            "slug": "schalke",
+            "name": "FC Schalke 04"
+          },
+          "home": false,
+          "result": {
+            "for": 1,
+            "against": 2
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 89,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-565892",
           "comp": "BUNDESLIGA",
@@ -888,38 +907,19 @@
           "minutes": 75,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-565862",
-          "comp": "BUNDESLIGA",
-          "kickoff": "2026-11-21T14:30:00.000Z",
-          "opponent": {
-            "slug": "borussia-dortmund",
-            "name": "Borussia Dortmund"
-          },
-          "home": true,
-          "result": {
-            "for": 0,
-            "against": 1
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 74,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565893",
+        "matchId": "fd-565907",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-12-20T18:30:00Z",
+        "kickoff": "2027-01-09T17:30:00Z",
         "opponent": {
-          "slug": "schalke",
-          "name": "FC Schalke 04"
+          "slug": "bayern-munchen",
+          "name": "FC Bayern München"
         },
-        "home": false
+        "home": true
       },
-      "updatedAt": "2026-12-12T22:17:22.074Z"
+      "updatedAt": "2026-12-20T22:17:17.576Z"
     },
     {
       "slug": "seol-young-woo",
@@ -1061,9 +1061,9 @@
       "season": [
         {
           "comp": "BUNDESLIGA",
-          "apps": 7,
-          "minutes": 460,
-          "goals": 1,
+          "apps": 8,
+          "minutes": 542,
+          "goals": 2,
           "assists": 0
         },
         {
@@ -1076,6 +1076,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-565893",
+          "comp": "BUNDESLIGA",
+          "kickoff": "2026-12-20T18:30:00.000Z",
+          "opponent": {
+            "slug": "borussia-monchengladbach",
+            "name": "Borussia Mönchengladbach"
+          },
+          "home": true,
+          "result": {
+            "for": 2,
+            "against": 1
+          },
+          "status": "start",
+          "started": true,
+          "minutes": 82,
+          "goals": 1,
+          "assists": 0
+        },
         {
           "matchId": "fd-565888",
           "comp": "BUNDESLIGA",
@@ -1151,38 +1170,19 @@
           "minutes": 66,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-565856",
-          "comp": "BUNDESLIGA",
-          "kickoff": "2026-11-08T18:30:00.000Z",
-          "opponent": {
-            "slug": "hoffenheim",
-            "name": "1899 Hoffenheim"
-          },
-          "home": false,
-          "result": {
-            "for": 1,
-            "against": 2
-          },
-          "status": "start",
-          "started": true,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-565893",
+        "matchId": "fd-565905",
         "comp": "BUNDESLIGA",
-        "kickoff": "2026-12-20T18:30:00Z",
+        "kickoff": "2027-01-09T14:30:00Z",
         "opponent": {
-          "slug": "borussia-monchengladbach",
-          "name": "Borussia Mönchengladbach"
+          "slug": "eintracht-frankfurt",
+          "name": "Eintracht Frankfurt"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-12-11T22:16:10.215Z"
+      "updatedAt": "2026-12-20T22:17:17.576Z"
     },
     {
       "slug": "hong-hyun-seok",

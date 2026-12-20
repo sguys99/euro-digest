@@ -12,9 +12,15 @@
   "formation": {
     "shape": "3-5-2",
     "source": "api",
-    "updated": "2026-12-12T14:00:00.000Z"
+    "updated": "2026-12-20T14:00:00.000Z"
   },
-  "topPlayers": [],
+  "topPlayers": [
+    {
+      "name": "Akor Adams",
+      "goals": 3,
+      "assists": null
+    }
+  ],
   "profile": {
     "oneLiner": "리그 19위로 강등권에 있고 승점 11이지만 현재 3경기 무패를 이어 가고 있다.",
     "strengths": [

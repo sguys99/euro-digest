@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-3",
     "source": "api",
-    "updated": "2026-12-14T20:00:00.000Z"
+    "updated": "2026-12-20T15:15:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-3",
-    "match": "hl-1336485221",
-    "kickoff": "2026-12-14T20:00:00.000Z",
+    "match": "hl-1336492880",
+    "kickoff": "2026-12-20T15:15:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "espanyol",
+    "side": "home",
+    "opponent": "atletico-madrid",
     "startXI": [
       {
         "name": "I. Radu",
@@ -60,14 +60,14 @@
         "grid": "1:1"
       },
       {
-        "name": "Marcos Alonso",
-        "number": 3,
+        "name": "Yoel Lago",
+        "number": 18,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "Yoel Lago",
-        "number": 18,
+        "name": "C. Starfelt",
+        "number": 2,
         "pos": "D",
         "grid": "2:2"
       },
@@ -78,14 +78,14 @@
         "grid": "2:3"
       },
       {
-        "name": "Javi Galán",
-        "number": 22,
+        "name": "Sergio Carreira",
+        "number": 5,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Aleix Febas",
-        "number": 14,
+        "name": "I. Moriba",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
@@ -102,8 +102,8 @@
         "grid": "3:4"
       },
       {
-        "name": "Hugo Álvarez",
-        "number": 23,
+        "name": "Ángel Arcos",
+        "number": 31,
         "pos": "F",
         "grid": "4:1"
       },
@@ -114,8 +114,8 @@
         "grid": "4:2"
       },
       {
-        "name": "Ferran Jutglà",
-        "number": 9,
+        "name": "Hugo Álvarez",
+        "number": 23,
         "pos": "F",
         "grid": "4:3"
       }
@@ -128,9 +128,9 @@
         "grid": null
       },
       {
-        "name": "Sergio Carreira",
-        "number": 5,
-        "pos": "D",
+        "name": "Andrés Antañón",
+        "number": 28,
+        "pos": "M",
         "grid": null
       },
       {
@@ -152,20 +152,26 @@
         "grid": null
       },
       {
+        "name": "Javi Galán",
+        "number": 22,
+        "pos": "D",
+        "grid": null
+      },
+      {
         "name": "Hugo González",
         "number": 16,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Borja Iglesias",
-        "number": 7,
+        "name": "Ferran Jutglà",
+        "number": 9,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "I. Moriba",
-        "number": 6,
+        "name": "A. Kibet",
+        "number": 41,
         "pos": "M",
         "grid": null
       },
@@ -176,21 +182,15 @@
         "grid": null
       },
       {
-        "name": "C. Starfelt",
-        "number": 2,
-        "pos": "D",
-        "grid": null
-      },
-      {
         "name": "W. Swedberg",
         "number": 19,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "Andrés Antañón",
-        "number": 28,
-        "pos": "M",
+        "name": "Marcos Alonso",
+        "number": 3,
+        "pos": "D",
         "grid": null
       }
     ]

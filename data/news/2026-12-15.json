@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "generatedAt": "2026-12-14T22:12:25.174Z",
-  "runId": "collect-prod-20261214T221219Z-9811",
+  "generatedAt": "2026-12-20T22:13:05.692Z",
+  "runId": "collect-prod-20261220T221305Z-110d",
   "cards": [
     {
       "id": "c_fafe64550e",
@@ -169,18 +169,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-14T12:46:18.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7859295/2026/12/14/manchester-city-appeal-when-sanctions-decision/",
-          "at": "2026-12-14T10:16:52.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7862572/2026/12/14/pochettino-manchester-united-man-city-appeal/",
-          "at": "2026-12-14T05:01:44.000Z",
           "tier": 2
         }
       ],
@@ -793,33 +781,6 @@
       "created": "2026-12-14T22:12:19.890Z"
     },
     {
-      "id": "c_50e5629a36",
-      "t": "Ebrima Tunkara: The latest Barcelona and Spain wunderkind who 'has it all'",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "LALIGA"
-      ],
-      "teams": [
-        "barcelona"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7862685/2026/12/14/ebrima-tunkara-barcelona-spain-world-cup/",
-          "at": "2026-12-14T13:27:27.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-14T22:12:19.890Z"
-    },
-    {
       "id": "c_e9e9d53bd3",
       "t": "HWG 기자 확인! '19위' 맨유, 이적시장도 답 없다...\"갈라타사라이는 시즌 중에 오시멘 내보낼 생각 없어\"",
       "s": [],
@@ -881,33 +842,6 @@
       "created": "2026-12-14T22:12:19.890Z"
     },
     {
-      "id": "c_0f55b7bbd6",
-      "t": "Our League: Arsenal and the lust for greatness",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "arsenal"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7858360/2026/12/14/our-league-arsenal-premier-league-title-race/",
-          "at": "2026-12-14T12:00:15.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-14T22:12:19.890Z"
-    },
-    {
       "id": "c_79673ef2f6",
       "t": "🚨 11 times in 15 games: The Man United habit Crystal Palace punished at Selhurst Park",
       "s": [],
@@ -928,34 +862,6 @@
           "n": "the Daily Briefing",
           "u": "https://thedailybriefing.io/p/11-times-in-15-games-the-man-united",
           "at": "2026-12-14T11:57:40.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-14T22:12:19.890Z"
-    },
-    {
-      "id": "c_072de791cf",
-      "t": "Premier League Briefing: Where will this end for Man Utd? Does another Arsenal title feel inevitable?",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united",
-        "arsenal"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7859485/2026/12/14/premier-league-briefing-man-united-arsenal/",
-          "at": "2026-12-14T11:00:05.000Z",
           "tier": 2
         }
       ],
@@ -1194,35 +1100,6 @@
           "n": "the Daily Briefing",
           "u": "https://thedailybriefing.io/p/arsenal-make-enquiry-for-versatile",
           "at": "2026-12-14T07:32:22.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-14T22:12:19.890Z"
-    },
-    {
-      "id": "c_4a376178ae",
-      "t": "When Arsenal needed him, Martin Odegaard stood up - he was not the only one",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "arsenal"
-      ],
-      "players": [
-        "martin-odegaard"
-      ],
-      "imp": 1,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7859453/2026/12/14/arsenal-martin-odegaard-ben-white/",
-          "at": "2026-12-14T05:12:25.000Z",
           "tier": 2
         }
       ],

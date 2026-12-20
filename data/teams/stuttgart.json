@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-12T14:30:00.000Z"
+    "updated": "2026-12-20T14:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -28,8 +28,8 @@
       "assists": 1
     },
     {
-      "name": "Chris Führich",
-      "goals": 2,
+      "name": "Maximilian Mittelstädt",
+      "goals": 3,
       "assists": 1
     }
   ],
@@ -49,27 +49,27 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1340539385",
-    "kickoff": "2026-12-12T14:30:00.000Z",
+    "match": "hl-1340547044",
+    "kickoff": "2026-12-20T14:30:00.000Z",
     "comp": "BUNDESLIGA",
-    "side": "home",
-    "opponent": "union-berlin",
+    "side": "away",
+    "opponent": "freiburg",
     "startXI": [
       {
-        "name": "F. Bredlow",
-        "number": 1,
+        "name": "D. Seimen",
+        "number": 41,
         "pos": "G",
         "grid": "1:1"
       },
       {
-        "name": "N. Nartey",
-        "number": 28,
+        "name": "M. Mittelstädt",
+        "number": 7,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "D. Zagadou",
-        "number": 23,
+        "name": "L. Jaquez",
+        "number": 14,
         "pos": "D",
         "grid": "2:2"
       },
@@ -116,47 +116,17 @@
         "grid": "4:3"
       },
       {
-        "name": "D. Pejčinović",
-        "number": 17,
+        "name": "E. Demirović",
+        "number": 9,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "E. Demirović",
-        "number": 9,
+        "name": "L. Sauer",
+        "number": 44,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "M. Funk",
-        "number": 33,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "L. Jaquez",
-        "number": 14,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "J. Leweling",
-        "number": 18,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "M. Mittelstädt",
-        "number": 7,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "G. Prömel",
-        "number": 21,
-        "pos": "M",
         "grid": null
       },
       {
@@ -175,6 +145,36 @@
         "name": "J. Vagnoman",
         "number": 4,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "D. Zagadou",
+        "number": 23,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "G. Prömel",
+        "number": 21,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "D. Pejčinović",
+        "number": 17,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Leweling",
+        "number": 18,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "F. Bredlow",
+        "number": 1,
+        "pos": "G",
         "grid": null
       }
     ]
