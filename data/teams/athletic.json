@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-13T15:15:00.000Z"
+    "updated": "2026-12-21T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -21,14 +21,14 @@
       "assists": 6
     },
     {
+      "name": "Nico Williams",
+      "goals": 4,
+      "assists": 2
+    },
+    {
       "name": "Iñaki Williams",
       "goals": 3,
       "assists": 4
-    },
-    {
-      "name": "Nico Williams",
-      "goals": 3,
-      "assists": 2
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1336483519",
-    "kickoff": "2026-12-13T15:15:00.000Z",
+    "match": "hl-1336491178",
+    "kickoff": "2026-12-21T20:00:00.000Z",
     "comp": "LALIGA",
-    "side": "away",
-    "opponent": "deportivo-la-coruna",
+    "side": "home",
+    "opponent": "real-betis",
     "startXI": [
       {
         "name": "Unai Simón",
@@ -72,20 +72,20 @@
         "grid": "2:2"
       },
       {
-        "name": "Aitor Paredes",
-        "number": 4,
+        "name": "Dani Vivian",
+        "number": 3,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "Jesús Areso",
-        "number": 12,
+        "name": "Hugo Rincón",
+        "number": 15,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "Beñat Prados",
-        "number": 6,
+        "name": "Beñat Gerenabarrena",
+        "number": 24,
         "pos": "M",
         "grid": "3:1"
       },
@@ -108,8 +108,8 @@
         "grid": "4:2"
       },
       {
-        "name": "Álex Berenguer",
-        "number": 7,
+        "name": "Robert Navarro",
+        "number": 23,
         "pos": "M",
         "grid": "4:3"
       },
@@ -122,45 +122,15 @@
     ],
     "substitutes": [
       {
-        "name": "Álvaro Djaló",
-        "number": 25,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Mikel Jauregizar",
-        "number": 18,
+        "name": "Beñat Prados",
+        "number": 6,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "J. Louis-Jean",
-        "number": 31,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Robert Navarro",
-        "number": 23,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Álex Padilla",
-        "number": 13,
-        "pos": "G",
         "grid": null
       },
       {
         "name": "Alejandro Rego",
         "number": 20,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Hugo Rincón",
-        "number": 15,
-        "pos": "D",
         "grid": null
       },
       {
@@ -176,21 +146,51 @@
         "grid": null
       },
       {
-        "name": "Dani Vivian",
-        "number": 3,
+        "name": "Aitor Paredes",
+        "number": 4,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Yeray",
-        "number": 5,
+        "name": "Álex Padilla",
+        "number": 13,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Jesús Areso",
+        "number": 12,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Álex Berenguer",
+        "number": 7,
+        "pos": "F",
         "grid": null
       },
       {
         "name": "Peio Canales",
         "number": 28,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "C. Mitogo",
+        "number": 33,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Mikel Jauregizar",
+        "number": 18,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Louis-Jean",
+        "number": 31,
+        "pos": "D",
         "grid": null
       }
     ]

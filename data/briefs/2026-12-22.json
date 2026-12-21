@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-21T22:14:00.137Z",
+  "runId": "collect-prod-20261221T221323Z-6fe5",
+  "mode": "llm",
+  "lines": [
+    {
+      "text": "애스턴 빌라가 첼시를 2-0으로 꺾었다.",
+      "ai": true,
+      "refs": [
+        "m560701"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    },
+    {
+      "text": "애스턴 빌라의 Alysson Edward Franco da Rocha가 멀티골을 기록했다.",
+      "ai": true,
+      "refs": [
+        "m560701"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    },
+    {
+      "text": "아틀레틱 빌바오가 레알 베티스에 2-1 역전승을 거뒀다.",
+      "ai": true,
+      "refs": [
+        "m564788"
+      ],
+      "comps": [
+        "LALIGA"
+      ]
+    },
+    {
+      "text": "아틀레틱 빌바오의 Nico Williams가 66분 결승골을 넣었다.",
+      "ai": true,
+      "refs": [
+        "m564788"
+      ],
+      "comps": [
+        "LALIGA"
+      ]
+    },
+    {
+      "text": "아스널은 승점 37로 프리미어리그 선두다.",
+      "ai": true,
+      "refs": [
+        "sPL"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    }
+  ]
+}

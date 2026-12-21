@@ -1,0 +1,1246 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-21T22:13:29.787Z",
+  "runId": "collect-prod-20261221T221323Z-6fe5",
+  "cards": [
+    {
+      "id": "c_48e8ddf5e3",
+      "t": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "manchester-united",
+        "espanyol"
+      ],
+      "players": [],
+      "imp": 5,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-21T20:47:06.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_89fb12142f",
+      "t": "'이제 내가 샬케 왕'...황희찬, 비난 딛고 2경기 연속골! 홈 첫 골 주인공까지→\"이제 적응 완료\" 평가, 감독은 \"팬들이 기다리던 득점 드디어 나와\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701187",
+          "at": "2026-12-21T21:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_acef57fe81",
+      "t": "Man City appeal hearing concludes with outcome expected in January",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-21T21:09:37.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_fc9e1592a7",
+      "t": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-21T14:14:15.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_b7d36b24a1",
+      "t": "Inter, la probabile formazione contro la Lazio: Zielinski pronto a tornare dal 1'",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "inter",
+        "lazio"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/inter-probabile-formazione-lazio-dubbi-centrocampo-chivu-501005",
+          "at": "2026-12-21T21:30:00.000Z",
+          "tier": 2
+        },
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/lazio-probabile-formazione-inter-supercoppa-italia-22-dicembre-501009",
+          "at": "2026-12-21T21:00:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_44c14c46ab",
+      "t": "Torino, sarà addio con Ricardo Rodriguez: il punto sul mercato",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "torino"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/calciomercato/torino-ricardo-rodriguez-calciomercato-punto-serie-a-501022",
+          "at": "2026-12-21T20:30:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_14ed55d301",
+      "t": "Inter, Chivu: \"Si parte 50/50\". Lautaro: \"A volte bisogna dare qualcosa di più\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "inter"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/chivu-conferenza-stampa-inter-lazio-supercoppa-italiana-22-dicembre-2026-501007",
+          "at": "2026-12-21T16:30:13.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_1c58d1d7d7",
+      "t": "반 다이크도 속았는데 日 국대라고 별 수 있나...황희찬, 환상 접기로 샬케 첫 홈 득점 주인공 등극! \"569분 만의 득점 가뭄 끝...뜨거운 환호 가득\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701173",
+          "at": "2026-12-21T14:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_61cefcfad1",
+      "t": "England assistant Barry on Ipswich job shortlist",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "ipswich-town"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-21T12:35:27.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_f01b71f745",
+      "t": "I block critics on social media - Kerkez",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-21T12:01:07.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_80ff28d340",
+      "t": "Tottenham agree to sell Richarlison to Trabzonspor",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-21T10:44:59.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_45be3c370c",
+      "t": "그리즈만 빈자리 채우기엔 역부족이었나...스페인 매체의 지적 \"이강인, 공 지나치게 오래 소유해...존재감 부족\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701162",
+          "at": "2026-12-21T10:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_1529626cf0",
+      "t": "한 경기에 71억! 김민재가 시즌 도중 아프리카 간다…“바이에른 뮌헨, 케냐 원정 앞두고 있어, 돈 때문이야”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "bayern-munchen"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701151",
+          "at": "2026-12-21T07:00:02.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_3e8f86eca4",
+      "t": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-20T23:17:20.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_7a7e4a4888",
+      "t": "[오피셜] 새로운 한국 축구 미래 탄생!...2009년생 MF 정하원, FC서울 떠나 조규성-홍현석 있는 미트윌란 이적! \"가장 중요한 선수 되겠다\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [],
+      "teams": [
+        "midtjylland"
+      ],
+      "players": [
+        "hong-hyun-seok"
+      ],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701161",
+          "at": "2026-12-21T09:35:00.000Z",
+          "tier": 3
+        },
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=315084",
+          "at": "2026-12-21T21:59:36.000Z",
+          "tier": 3
+        },
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701178",
+          "at": "2026-12-21T13:13:51.000Z",
+          "tier": 3
+        },
+        {
+          "n": "풋볼리스트",
+          "u": "http://www.footballist.co.kr/news/articleView.html?idxno=218133",
+          "at": "2026-12-21T08:30:06.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_2dadf6f245",
+      "t": "\"맨유는 강등되지 않는다\" 외친 브루노 \"자랑스럽지 않은 결과, 그러나 결국 위기 벗어날 수 있다! 홈 2연전서 반드시 결과로 보여주겠다\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701188",
+          "at": "2026-12-21T20:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_532afc8105",
+      "t": "맨시티 전설이 맨유 구세주로 온다?....꼴찌 추락→수비 보강 위해 32살 스톤스 영입 도전! \"인터밀란은 판매 가능\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "SERIEA"
+      ],
+      "teams": [
+        "manchester-city",
+        "manchester-united",
+        "inter"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701184",
+          "at": "2026-12-21T20:08:39.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_315187217a",
+      "t": "Uomo evade da una clinica psichiatrica e si presenta davanti alla casa di Kimmich: cos'è successo",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/kimmich-uomo-evade-clinica-psichiatrica-bayern-monaco-501021",
+          "at": "2026-12-21T19:45:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_ed25c97a17",
+      "t": "Burnley under transfer embargo for late accounts",
+      "s": [],
+      "cat": "transfer",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-21T19:03:41.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_392392af84",
+      "t": "Clamoroso in campo: giocatori e arbitro stesi a terra",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/giocatori-arbitro-api-benin-501020",
+          "at": "2026-12-21T18:45:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_456ea69ce7",
+      "t": "'꼴찌' 맨유, 꾸물대다가 또 놓친다...'바르셀로나 LB' 발데, 나폴리가 먼저 움직였다! \"257억 제안했지만, 기대에 못 미쳐→선수 본인도 PL 진출 선호\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL",
+        "LALIGA",
+        "SERIEA"
+      ],
+      "teams": [
+        "manchester-united",
+        "barcelona",
+        "napoli"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701183",
+          "at": "2026-12-21T18:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_937a3e43c4",
+      "t": "BBC Women's Football Weekly",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-21T18:34:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_8cc247f166",
+      "t": "Lecce, il ds Trinchera: \"Nuovo allenatore? Ci stiamo lavorando\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "lecce"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/lecce-nuovo-allenatore-trinchera-dichiarazioni-501019",
+          "at": "2026-12-21T18:15:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_314e835a96",
+      "t": "Swansea agree fee for winger Ronald's Mexico move",
+      "s": [],
+      "cat": "national",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-21T18:02:51.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_697fde45eb",
+      "t": "Lazio, Gattuso: \"Noi favoriti? Non rispondo a Chivu\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "lazio"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/gattuso-conferenza-stampa-inter-lazio-supercoppa-italiana-22-dicembre-2026-501013",
+          "at": "2026-12-21T17:00:48.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_c1886a1ca6",
+      "t": "포체티노는 맨유가 전 세계 90% 구단 보다 매력적이라는데...英 전설의 작심 발언! \"선수들이 강등권 팀에 왜 가나\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701181",
+          "at": "2026-12-21T16:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_f5a6c121fb",
+      "t": "Udinese, Inler: “Non molleremo. Zaniolo può crescere ancora tanto da leader”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "udinese"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/udinese-inler-zaniolo-leader-mercato-gennaio-genoa-501012",
+          "at": "2026-12-21T15:30:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_d575ef748b",
+      "t": "박지성 뛰었던 UCL 결승보다 중요하다...英 축구 전문가, '꼴찌' 맨유에 \"다음 두 경기가 20년 만에 가장 중요한 경기\"",
+      "s": [],
+      "cat": "ucl",
+      "comp": [
+        "EPL",
+        "UCL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701177",
+          "at": "2026-12-21T15:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_5026d4626f",
+      "t": "Roberto Martínez è il nuovo CT degli USA: \"Sono incredibilmente entusiasta\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/roberto-martinez-ct-usa-sono-incredibilmente-entusiasta-501011",
+          "at": "2026-12-21T14:52:36.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_be0223f5b8",
+      "t": "한국 4-0으로 무너뜨릴 땐 언제고...'1년 가까이 무득점' 디알로, 결국 방출 후보 전락! \"지르크지, 리산드로 등 7명 맨유 떠날 가능성\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701175",
+          "at": "2026-12-21T14:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_a91a59495a",
+      "t": "맨유 사전에 강등은 없다!...'주장' 브루노, 최하위 추락에도 자신감 여전 \"맨유는 다른 팀과 달라, 우리 팀 믿는다\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701172",
+          "at": "2026-12-21T13:35:00.000Z",
+          "tier": 3
+        },
+        {
+          "n": "풋볼리스트",
+          "u": "http://www.footballist.co.kr/news/articleView.html?idxno=218124",
+          "at": "2026-12-21T06:05:22.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_9832971450",
+      "t": "🚨 One flank, two solutions: How Arsenal used secret weapon to beat Man United",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal",
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/one-flank-two-solutions-how-arsenal",
+          "at": "2026-12-21T13:20:42.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_4e36d0dc3f",
+      "t": "Premier League Briefing: Man Utd and the unthinkable? Does Arteta need to twist? Are Newcastle good?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "newcastle-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7877161/2026/12/21/premier-league-briefing-man-utd-arteta-newcastle/",
+          "at": "2026-12-21T11:00:12.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_914c163c73",
+      "t": "[속보] '손흥민 절친에서 문제아로 전락' 히샬리송 드디어 떠난다...\"토트넘, 트라브존스포르와 170억 합의→선수 결정만 남았어\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701168",
+          "at": "2026-12-21T10:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_68a654da18",
+      "t": "🚨 EXCL: Arsenal and Man City face intense battle for attacking full-back worth €50m",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal",
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/excl-arsenal-and-man-city-face-intense",
+          "at": "2026-12-21T08:55:40.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_d538011c79",
+      "t": "“이강인의 라인 사이 플레이가 좋았다”… 데이비드는 벤치에, 이강인은 최전방에, 시메오네는 다 생각이 있었다",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=315083",
+          "at": "2026-12-21T08:37:53.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_0027205abc",
+      "t": "日 국대의 대형 실수! 황희찬 앞에서 ‘헛발질+태클 실패’ 굴욕→문책성 교체…독일 매체도 “이타쿠라 책임” 혹평",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701154",
+          "at": "2026-12-21T07:40:50.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_6df4ac92b5",
+      "t": "🚨 Liverpool target Real Madrid attacker, Chelsea making €100m move, Arsenal agree personal terms with winger, Man United’s January transfer budget & more.",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "liverpool",
+        "real-madrid",
+        "chelsea",
+        "arsenal",
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/liverpool-target-real-madrid-attacker",
+          "at": "2026-12-21T07:31:16.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_e59cf304c0",
+      "t": "'I felt I was representing all girls' - life as a female Premier League official",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-21T06:49:31.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_f3d2365b6e",
+      "t": "역시 대한민국 국대 공격수! 황희찬, 2경기 연속골 폭발→공식 최우수 선수 선정…“샬케에 구원과도 같은 득점”",
+      "s": [],
+      "cat": "national",
+      "comp": [],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701144",
+          "at": "2026-12-21T06:01:26.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_fc1a323940",
+      "t": "韓 국대 에이스인데…“그리즈만 축구화나 닦는 수준” 혹평에 이어 “이강인이 공 잡으면 모든 게 더 느려져” 분석 등장",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701134",
+          "at": "2026-12-21T03:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_f7c264710b",
+      "t": "“저 사람들 좌파네”… 셀타 팬들에게 욕설·야유 먹은 ‘이강인 동료’ 요렌테의 반응, “1분 만에 알아챘다”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=315069",
+          "at": "2026-12-21T03:31:07.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_ca0e8805b9",
+      "t": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-21T00:00:44.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_c8c22f8da6",
+      "t": "State of play as European football enters winter break",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-20T22:18:55.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    },
+    {
+      "id": "c_468b759bc1",
+      "t": "이강인과 정면충돌, 맨유 선수 물 건너와 주전 경쟁! 디알로 이적설 의미는",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 1,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "풋볼리스트",
+          "u": "http://www.footballist.co.kr/news/articleView.html?idxno=218141",
+          "at": "2026-12-21T09:34:11.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-21T22:13:23.663Z"
+    }
+  ]
+}

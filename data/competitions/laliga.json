@@ -2,7 +2,7 @@
   "comp": "LALIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-20T22:15:41.204Z",
+  "updatedAt": "2026-12-21T22:14:49.216Z",
   "standings": [
     {
       "pos": 1,
@@ -68,12 +68,12 @@
       "pos": 4,
       "prevPos": 4,
       "team": "real-betis",
-      "played": 16,
+      "played": 17,
       "w": 9,
       "d": 4,
-      "l": 3,
-      "gf": 28,
-      "ga": 23,
+      "l": 4,
+      "gf": 29,
+      "ga": 25,
       "pts": 31,
       "form": [
         "W",
@@ -106,6 +106,26 @@
     },
     {
       "pos": 6,
+      "prevPos": 8,
+      "team": "athletic",
+      "played": 17,
+      "w": 7,
+      "d": 6,
+      "l": 4,
+      "gf": 28,
+      "ga": 18,
+      "pts": 27,
+      "form": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 7,
       "prevPos": 6,
       "team": "villarreal",
       "played": 17,
@@ -125,7 +145,7 @@
       "zone": "none"
     },
     {
-      "pos": 7,
+      "pos": 8,
       "prevPos": 7,
       "team": "real-sociedad",
       "played": 18,
@@ -145,28 +165,8 @@
       "zone": "none"
     },
     {
-      "pos": 8,
-      "prevPos": 8,
-      "team": "athletic",
-      "played": 16,
-      "w": 6,
-      "d": 6,
-      "l": 4,
-      "gf": 26,
-      "ga": 17,
-      "pts": 24,
-      "form": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-      ],
-      "zone": "none"
-    },
-    {
       "pos": 9,
-      "prevPos": 10,
+      "prevPos": 9,
       "team": "alaves",
       "played": 17,
       "w": 6,
@@ -186,7 +186,7 @@
     },
     {
       "pos": 10,
-      "prevPos": 9,
+      "prevPos": 10,
       "team": "espanyol",
       "played": 17,
       "w": 5,
@@ -206,7 +206,7 @@
     },
     {
       "pos": 11,
-      "prevPos": 14,
+      "prevPos": 11,
       "team": "rayo-vallecano",
       "played": 17,
       "w": 6,
@@ -226,7 +226,7 @@
     },
     {
       "pos": 12,
-      "prevPos": 11,
+      "prevPos": 12,
       "team": "racing-santander",
       "played": 17,
       "w": 6,
@@ -246,7 +246,7 @@
     },
     {
       "pos": 13,
-      "prevPos": 12,
+      "prevPos": 13,
       "team": "deportivo-la-coruna",
       "played": 17,
       "w": 4,
@@ -266,7 +266,7 @@
     },
     {
       "pos": 14,
-      "prevPos": 13,
+      "prevPos": 14,
       "team": "osasuna",
       "played": 17,
       "w": 5,
@@ -306,7 +306,7 @@
     },
     {
       "pos": 16,
-      "prevPos": 18,
+      "prevPos": 16,
       "team": "getafe",
       "played": 17,
       "w": 4,
@@ -326,7 +326,7 @@
     },
     {
       "pos": 17,
-      "prevPos": 16,
+      "prevPos": 17,
       "team": "celta-vigo",
       "played": 17,
       "w": 2,
@@ -346,7 +346,7 @@
     },
     {
       "pos": 18,
-      "prevPos": 17,
+      "prevPos": 18,
       "team": "levante",
       "played": 17,
       "w": 2,
@@ -5051,7 +5051,7 @@
       "goals": 6,
       "assists": 6,
       "penalties": 2,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Toni Martínez",
@@ -5115,7 +5115,7 @@
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Jorge de Frutos",
@@ -5174,6 +5174,14 @@
       "played": 16
     },
     {
+      "player": "Nico Williams",
+      "team": "athletic",
+      "goals": 4,
+      "assists": 2,
+      "penalties": null,
+      "played": 16
+    },
+    {
       "player": "Iván Romero",
       "team": "levante",
       "goals": 4,
@@ -5187,7 +5195,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": 1,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Mikel Oyarzabal",
@@ -5227,7 +5235,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Enes Ünal",
@@ -5259,7 +5267,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Umar Sadiq",
@@ -5270,20 +5278,20 @@
       "played": 10
     },
     {
-      "player": "Nico Williams",
+      "player": "Roberto Navarro",
       "team": "athletic",
       "goals": 3,
-      "assists": 2,
+      "assists": null,
       "penalties": null,
-      "played": 15
+      "played": 17
     },
     {
       "player": "Oihan Sancet",
       "team": "athletic",
       "goals": 3,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Canales",
@@ -5307,7 +5315,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Ferran Jutglà",
@@ -5323,7 +5331,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "played": 13
+      "played": 14
     },
     {
       "player": "Pablo Duran",
@@ -5419,7 +5427,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Marc Pubill",
@@ -5470,20 +5478,12 @@
       "played": 8
     },
     {
-      "player": "Roberto Navarro",
-      "team": "athletic",
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "played": 16
-    },
-    {
       "player": "Troy Parrott",
       "team": "real-betis",
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Adrià Pedrosa",
@@ -5651,7 +5651,15 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 15
+      "played": 16
+    },
+    {
+      "player": "Nelson Deossa",
+      "team": "real-betis",
+      "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "played": 17
     },
     {
       "player": "Nahuel Tenaglia",
@@ -5700,14 +5708,6 @@
       "assists": 1,
       "penalties": null,
       "played": 17
-    },
-    {
-      "player": "Marc Aguado",
-      "team": "elche",
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "played": 13
     }
   ]
 }

@@ -2,7 +2,7 @@
   "comp": "BUNDESLIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-20T22:16:31.321Z",
+  "updatedAt": "2026-12-21T22:15:38.879Z",
   "standings": [
     {
       "pos": 1,
@@ -26,7 +26,7 @@
     },
     {
       "pos": 2,
-      "prevPos": 4,
+      "prevPos": 2,
       "team": "freiburg",
       "played": 14,
       "w": 9,
@@ -46,7 +46,7 @@
     },
     {
       "pos": 3,
-      "prevPos": 2,
+      "prevPos": 3,
       "team": "borussia-dortmund",
       "played": 14,
       "w": 9,
@@ -66,7 +66,7 @@
     },
     {
       "pos": 4,
-      "prevPos": 3,
+      "prevPos": 4,
       "team": "bayern-munchen",
       "played": 14,
       "w": 8,
@@ -166,7 +166,7 @@
     },
     {
       "pos": 9,
-      "prevPos": 14,
+      "prevPos": 9,
       "team": "hoffenheim",
       "played": 14,
       "w": 6,
@@ -206,7 +206,7 @@
     },
     {
       "pos": 11,
-      "prevPos": 10,
+      "prevPos": 11,
       "team": "koln",
       "played": 14,
       "w": 4,
@@ -246,7 +246,7 @@
     },
     {
       "pos": 13,
-      "prevPos": 11,
+      "prevPos": 13,
       "team": "stuttgart",
       "played": 14,
       "w": 5,
@@ -266,7 +266,7 @@
     },
     {
       "pos": 14,
-      "prevPos": 13,
+      "prevPos": 14,
       "team": "hamburg",
       "played": 14,
       "w": 5,

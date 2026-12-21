@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-13T16:30:00.000Z"
+    "updated": "2026-12-21T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -24,13 +24,13 @@
     },
     {
       "name": "Alysson",
-      "goals": 6,
+      "goals": 8,
       "assists": null
     },
     {
       "name": "Johan Manzambi",
       "goals": 3,
-      "assists": 5
+      "assists": 7
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325440943",
-    "kickoff": "2026-12-13T16:30:00.000Z",
+    "match": "hl-1325451155",
+    "kickoff": "2026-12-21T20:00:00.000Z",
     "comp": "EPL",
     "side": "away",
-    "opponent": "coventry-city",
+    "opponent": "chelsea",
     "startXI": [
       {
         "name": "Z. Suzuki",
@@ -68,26 +68,26 @@
         "grid": "2:1"
       },
       {
-        "name": "T. Mings",
-        "number": 5,
+        "name": "Pau Torres",
+        "number": 14,
         "pos": "D",
         "grid": "2:2"
-      },
-      {
-        "name": "V. Lindelöf",
-        "number": 3,
-        "pos": "D",
-        "grid": "2:3"
       },
       {
         "name": "T. Harwood-Bellis",
         "number": 4,
         "pos": "D",
+        "grid": "2:3"
+      },
+      {
+        "name": "M. Cash",
+        "number": 2,
+        "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "L. Goretzka",
-        "number": 27,
+        "name": "João Gomes",
+        "number": 35,
         "pos": "M",
         "grid": "3:1"
       },
@@ -98,20 +98,20 @@
         "grid": "3:2"
       },
       {
-        "name": "I. Mbaye",
-        "number": 19,
+        "name": "J. Manzambi",
+        "number": 44,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "J. Manzambi",
-        "number": 44,
+        "name": "J.  McGinn",
+        "number": 7,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "J.  McGinn",
-        "number": 7,
+        "name": "Alysson Edward",
+        "number": 47,
         "pos": "M",
         "grid": "4:3"
       },
@@ -124,14 +124,20 @@
     ],
     "substitutes": [
       {
-        "name": "M. Cash",
-        "number": 2,
+        "name": "T. Mings",
+        "number": 5,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Pau Torres",
-        "number": 14,
+        "name": "M. Cissé",
+        "number": 48,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "M. Ruggeri",
+        "number": 13,
         "pos": "D",
         "grid": null
       },
@@ -154,14 +160,8 @@
         "grid": null
       },
       {
-        "name": "João Gomes",
-        "number": 35,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Alysson Edward",
-        "number": 47,
+        "name": "Brian Madjo",
+        "number": 39,
         "pos": "F",
         "grid": null
       },
@@ -172,8 +172,8 @@
         "grid": null
       },
       {
-        "name": "Brian Madjo",
-        "number": 39,
+        "name": "I. Mbaye",
+        "number": 19,
         "pos": "F",
         "grid": null
       }
