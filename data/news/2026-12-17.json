@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-16T22:12:39.776Z",
-  "runId": "collect-prod-20261216T221234Z-9072",
+  "generatedAt": "2026-12-22T22:13:12.667Z",
+  "runId": "collect-prod-20261222T221312Z-c547",
   "cards": [
     {
       "id": "c_0cad717b69",
@@ -1053,33 +1053,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-12-16T22:12:34.369Z"
-    },
-    {
-      "id": "c_d203da02d4",
-      "t": "If Manchester City's appeal fails, what should their punishment be?",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-city"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7865516/2026/12/16/manchester-city-what-should-punishment-be/",
-          "at": "2026-12-16T10:30:05.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-12-16T22:12:34.369Z"
     },
