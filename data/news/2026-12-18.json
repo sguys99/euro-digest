@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-17T22:13:13.348Z",
-  "runId": "collect-prod-20261217T221307Z-7085",
+  "generatedAt": "2026-12-23T22:13:19.177Z",
+  "runId": "collect-prod-20261223T221319Z-9e83",
   "cards": [
     {
       "id": "c_95623c168a",
@@ -270,12 +270,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-17T15:31:35.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7870513/2026/12/17/paul-ince-england-police-officer-charge/",
-          "at": "2026-12-17T18:23:16.000Z",
           "tier": 2
         }
       ],

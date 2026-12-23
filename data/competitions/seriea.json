@@ -2,7 +2,7 @@
   "comp": "SERIEA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-22T22:14:34.599Z",
+  "updatedAt": "2026-12-23T22:14:42.744Z",
   "standings": [
     {
       "pos": 1,
@@ -2907,12 +2907,12 @@
       "status": "scheduled"
     },
     {
-      "id": "fd-558436",
+      "id": "fd-558432",
       "comp": "SERIEA",
       "round": "21",
       "kickoff": "2027-01-23T14:00:00Z",
-      "home": "genoa",
-      "away": "parma",
+      "home": "fiorentina",
+      "away": "sassuolo",
       "score": null,
       "status": "scheduled"
     },
@@ -2937,12 +2937,12 @@
       "status": "scheduled"
     },
     {
-      "id": "fd-558432",
+      "id": "fd-558436",
       "comp": "SERIEA",
       "round": "21",
       "kickoff": "2027-01-24T11:30:00Z",
-      "home": "fiorentina",
-      "away": "sassuolo",
+      "home": "genoa",
+      "away": "parma",
       "score": null,
       "status": "scheduled"
     },

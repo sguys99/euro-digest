@@ -2,7 +2,7 @@
   "comp": "EPL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-22T22:13:46.842Z",
+  "updatedAt": "2026-12-23T22:13:54.115Z",
   "standings": [
     {
       "pos": 1,
@@ -3187,15 +3187,24 @@
       "status": "scheduled"
     },
     {
-      "id": "fd-560772",
+      "id": "fd-560779",
       "comp": "EPL",
       "round": "24",
-      "kickoff": "2027-02-06T15:00:00Z",
-      "home": "arsenal",
-      "away": "liverpool",
+      "kickoff": "2027-02-05T20:00:00Z",
+      "home": "leeds-united",
+      "away": "bournemouth",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560776",
+      "comp": "EPL",
+      "round": "24",
+      "kickoff": "2027-02-06T12:30:00Z",
+      "home": "ipswich-town",
+      "away": "tottenham-hotspur",
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-560773",
@@ -3205,8 +3214,7 @@
       "home": "brighton",
       "away": "hull-city",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560774",
@@ -3216,8 +3224,7 @@
       "home": "sunderland",
       "away": "aston-villa",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560775",
@@ -3227,63 +3234,7 @@
       "home": "crystal-palace",
       "away": "coventry-city",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560776",
-      "comp": "EPL",
-      "round": "24",
-      "kickoff": "2027-02-06T15:00:00Z",
-      "home": "ipswich-town",
-      "away": "tottenham-hotspur",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560777",
-      "comp": "EPL",
-      "round": "24",
-      "kickoff": "2027-02-06T15:00:00Z",
-      "home": "everton",
-      "away": "newcastle-united",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560778",
-      "comp": "EPL",
-      "round": "24",
-      "kickoff": "2027-02-06T15:00:00Z",
-      "home": "fulham",
-      "away": "manchester-city",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560779",
-      "comp": "EPL",
-      "round": "24",
-      "kickoff": "2027-02-06T15:00:00Z",
-      "home": "leeds-united",
-      "away": "bournemouth",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560780",
-      "comp": "EPL",
-      "round": "24",
-      "kickoff": "2027-02-06T15:00:00Z",
-      "home": "manchester-united",
-      "away": "chelsea",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560781",
@@ -3293,129 +3244,157 @@
       "home": "nottingham-forest",
       "away": "brentford",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
-      "id": "fd-560782",
+      "id": "fd-560780",
       "comp": "EPL",
-      "round": "25",
-      "kickoff": "2027-02-10T20:00:00Z",
-      "home": "everton",
-      "away": "leeds-united",
+      "round": "24",
+      "kickoff": "2027-02-06T17:30:00Z",
+      "home": "manchester-united",
+      "away": "chelsea",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
-      "id": "fd-560783",
+      "id": "fd-560777",
       "comp": "EPL",
-      "round": "25",
-      "kickoff": "2027-02-10T20:00:00Z",
-      "home": "coventry-city",
+      "round": "24",
+      "kickoff": "2027-02-07T14:00:00Z",
+      "home": "everton",
+      "away": "newcastle-united",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560778",
+      "comp": "EPL",
+      "round": "24",
+      "kickoff": "2027-02-07T14:00:00Z",
+      "home": "fulham",
+      "away": "manchester-city",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560772",
+      "comp": "EPL",
+      "round": "24",
+      "kickoff": "2027-02-07T16:30:00Z",
+      "home": "arsenal",
       "away": "liverpool",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560784",
       "comp": "EPL",
       "round": "25",
-      "kickoff": "2027-02-10T20:00:00Z",
+      "kickoff": "2027-02-09T19:30:00Z",
       "home": "hull-city",
       "away": "sunderland",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560785",
       "comp": "EPL",
       "round": "25",
-      "kickoff": "2027-02-10T20:00:00Z",
+      "kickoff": "2027-02-09T19:30:00Z",
       "home": "aston-villa",
       "away": "bournemouth",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560786",
       "comp": "EPL",
       "round": "25",
-      "kickoff": "2027-02-10T20:00:00Z",
+      "kickoff": "2027-02-09T19:30:00Z",
       "home": "crystal-palace",
       "away": "brentford",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560787",
-      "comp": "EPL",
-      "round": "25",
-      "kickoff": "2027-02-10T20:00:00Z",
-      "home": "newcastle-united",
-      "away": "chelsea",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560788",
-      "comp": "EPL",
-      "round": "25",
-      "kickoff": "2027-02-10T20:00:00Z",
-      "home": "fulham",
-      "away": "nottingham-forest",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560789",
-      "comp": "EPL",
-      "round": "25",
-      "kickoff": "2027-02-10T20:00:00Z",
-      "home": "tottenham-hotspur",
-      "away": "manchester-city",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560790",
       "comp": "EPL",
       "round": "25",
-      "kickoff": "2027-02-10T20:00:00Z",
+      "kickoff": "2027-02-09T20:15:00Z",
       "home": "manchester-united",
       "away": "brighton",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560782",
+      "comp": "EPL",
+      "round": "25",
+      "kickoff": "2027-02-10T19:30:00Z",
+      "home": "everton",
+      "away": "leeds-united",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560783",
+      "comp": "EPL",
+      "round": "25",
+      "kickoff": "2027-02-10T19:30:00Z",
+      "home": "coventry-city",
+      "away": "liverpool",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560787",
+      "comp": "EPL",
+      "round": "25",
+      "kickoff": "2027-02-10T19:30:00Z",
+      "home": "newcastle-united",
+      "away": "chelsea",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560788",
+      "comp": "EPL",
+      "round": "25",
+      "kickoff": "2027-02-10T19:30:00Z",
+      "home": "fulham",
+      "away": "nottingham-forest",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560789",
+      "comp": "EPL",
+      "round": "25",
+      "kickoff": "2027-02-10T20:15:00Z",
+      "home": "tottenham-hotspur",
+      "away": "manchester-city",
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-560791",
       "comp": "EPL",
       "round": "25",
-      "kickoff": "2027-02-10T20:00:00Z",
+      "kickoff": "2027-02-11T20:00:00Z",
       "home": "ipswich-town",
       "away": "arsenal",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
-      "id": "fd-560792",
+      "id": "fd-560797",
       "comp": "EPL",
       "round": "26",
-      "kickoff": "2027-02-20T15:00:00Z",
-      "home": "manchester-city",
-      "away": "newcastle-united",
+      "kickoff": "2027-02-20T12:30:00Z",
+      "home": "arsenal",
+      "away": "fulham",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560793",
@@ -3425,8 +3404,7 @@
       "home": "bournemouth",
       "away": "crystal-palace",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560794",
@@ -3436,8 +3414,7 @@
       "home": "brentford",
       "away": "coventry-city",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560795",
@@ -3447,52 +3424,7 @@
       "home": "chelsea",
       "away": "ipswich-town",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560796",
-      "comp": "EPL",
-      "round": "26",
-      "kickoff": "2027-02-20T15:00:00Z",
-      "home": "liverpool",
-      "away": "hull-city",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560797",
-      "comp": "EPL",
-      "round": "26",
-      "kickoff": "2027-02-20T15:00:00Z",
-      "home": "arsenal",
-      "away": "fulham",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560798",
-      "comp": "EPL",
-      "round": "26",
-      "kickoff": "2027-02-20T15:00:00Z",
-      "home": "nottingham-forest",
-      "away": "manchester-united",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560799",
-      "comp": "EPL",
-      "round": "26",
-      "kickoff": "2027-02-20T15:00:00Z",
-      "home": "brighton",
-      "away": "tottenham-hotspur",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560800",
@@ -3502,8 +3434,7 @@
       "home": "sunderland",
       "away": "everton",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560801",
@@ -3513,8 +3444,67 @@
       "home": "leeds-united",
       "away": "aston-villa",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560792",
+      "comp": "EPL",
+      "round": "26",
+      "kickoff": "2027-02-20T17:30:00Z",
+      "home": "manchester-city",
+      "away": "newcastle-united",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560796",
+      "comp": "EPL",
+      "round": "26",
+      "kickoff": "2027-02-21T14:00:00Z",
+      "home": "liverpool",
+      "away": "hull-city",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560798",
+      "comp": "EPL",
+      "round": "26",
+      "kickoff": "2027-02-21T16:30:00Z",
+      "home": "nottingham-forest",
+      "away": "manchester-united",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560799",
+      "comp": "EPL",
+      "round": "26",
+      "kickoff": "2027-02-22T20:00:00Z",
+      "home": "brighton",
+      "away": "tottenham-hotspur",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560807",
+      "comp": "EPL",
+      "round": "27",
+      "kickoff": "2027-02-26T20:00:00Z",
+      "home": "fulham",
+      "away": "leeds-united",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560811",
+      "comp": "EPL",
+      "round": "27",
+      "kickoff": "2027-02-27T12:30:00Z",
+      "home": "hull-city",
+      "away": "manchester-city",
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-560802",
@@ -3524,19 +3514,7 @@
       "home": "crystal-palace",
       "away": "sunderland",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560803",
-      "comp": "EPL",
-      "round": "27",
-      "kickoff": "2027-02-27T15:00:00Z",
-      "home": "manchester-united",
-      "away": "arsenal",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560804",
@@ -3546,8 +3524,7 @@
       "home": "ipswich-town",
       "away": "brighton",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560805",
@@ -3557,8 +3534,7 @@
       "home": "coventry-city",
       "away": "bournemouth",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560806",
@@ -3568,41 +3544,7 @@
       "home": "everton",
       "away": "nottingham-forest",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560807",
-      "comp": "EPL",
-      "round": "27",
-      "kickoff": "2027-02-27T15:00:00Z",
-      "home": "fulham",
-      "away": "leeds-united",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560808",
-      "comp": "EPL",
-      "round": "27",
-      "kickoff": "2027-02-27T15:00:00Z",
-      "home": "aston-villa",
-      "away": "chelsea",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-560809",
-      "comp": "EPL",
-      "round": "27",
-      "kickoff": "2027-02-27T15:00:00Z",
-      "home": "tottenham-hotspur",
-      "away": "liverpool",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-560810",
@@ -3612,19 +3554,37 @@
       "home": "newcastle-united",
       "away": "brentford",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
-      "id": "fd-560811",
+      "id": "fd-560809",
       "comp": "EPL",
       "round": "27",
-      "kickoff": "2027-02-27T15:00:00Z",
-      "home": "hull-city",
-      "away": "manchester-city",
+      "kickoff": "2027-02-27T17:30:00Z",
+      "home": "tottenham-hotspur",
+      "away": "liverpool",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560808",
+      "comp": "EPL",
+      "round": "27",
+      "kickoff": "2027-02-28T14:00:00Z",
+      "home": "aston-villa",
+      "away": "chelsea",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-560803",
+      "comp": "EPL",
+      "round": "27",
+      "kickoff": "2027-02-28T16:30:00Z",
+      "home": "manchester-united",
+      "away": "arsenal",
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-560812",
