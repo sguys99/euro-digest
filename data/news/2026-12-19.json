@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-18T22:13:18.700Z",
-  "runId": "collect-prod-20261218T221313Z-0f18",
+  "generatedAt": "2026-12-24T22:12:57.194Z",
+  "runId": "collect-prod-20261224T221257Z-4680",
   "cards": [
     {
       "id": "c_88463fc5a8",
@@ -337,12 +337,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-18T10:22:59.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7871614/2026/12/18/jesus-de-miguel-death-andorra-tenerife-win-match-copa-del-rey/",
-          "at": "2026-12-18T07:55:11.000Z",
           "tier": 2
         }
       ],
@@ -1033,35 +1027,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-12-18T22:13:13.111Z"
-    },
-    {
-      "id": "c_b32b8eb5d4",
-      "t": "Real Madrid's new Endrick tensions: Exit talk annoys Mourinho, Milan's €80m interest",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "LALIGA"
-      ],
-      "teams": [
-        "real-madrid"
-      ],
-      "players": [
-        "endrick"
-      ],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7872501/2026/12/18/endrick-real-madrid-mourinho-transfer-milan/",
-          "at": "2026-12-18T11:48:07.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-12-18T22:13:13.111Z"
     },
