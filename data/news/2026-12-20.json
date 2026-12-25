@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-19T22:13:10.991Z",
-  "runId": "collect-prod-20261219T221305Z-86a2",
+  "generatedAt": "2026-12-25T22:17:52.178Z",
+  "runId": "collect-prod-20261225T221752Z-739e",
   "cards": [
     {
       "id": "c_c80bc451da",
@@ -24,12 +24,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-19T19:24:58.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7865754/2026/12/19/liverpool-tottenham-result-report-analysis-cody-gakpo/",
-          "at": "2026-12-19T19:23:59.000Z",
           "tier": 2
         }
       ],
@@ -251,12 +245,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/videos/cmge3e04xle3o?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-19T17:44:54.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7865721/2026/12/19/leeds-fulham-premier-league-result-analysis/",
-          "at": "2026-12-19T17:06:10.000Z",
           "tier": 2
         }
       ],
@@ -655,36 +643,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-19T07:39:44.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-19T22:13:05.006Z"
-    },
-    {
-      "id": "c_b786a70b5c",
-      "t": "Raphinha's ridiculous scoring form continues as Barcelona beat Real Sociedad with 10 men",
-      "s": [],
-      "cat": "result",
-      "comp": [
-        "LALIGA"
-      ],
-      "teams": [
-        "barcelona",
-        "real-sociedad"
-      ],
-      "players": [
-        "raphinha"
-      ],
-      "imp": 2,
-      "kr": false,
-      "spoiler": true,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7875410/2026/12/19/barcelona-raphinha-la-liga-real-sociedad/",
-          "at": "2026-12-19T22:03:41.000Z",
           "tier": 2
         }
       ],
