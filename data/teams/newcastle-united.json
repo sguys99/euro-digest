@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-19T12:30:00.000Z"
+    "updated": "2026-12-26T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -26,9 +26,9 @@
       "assists": null
     },
     {
-      "name": "Anthony Elanga",
+      "name": "Jacob Murphy",
       "goals": 2,
-      "assists": 1
+      "assists": 4
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325449453",
-    "kickoff": "2026-12-19T12:30:00.000Z",
+    "match": "hl-1325463069",
+    "kickoff": "2026-12-26T20:00:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "brentford",
+    "side": "home",
+    "opponent": "manchester-city",
     "startXI": [
       {
         "name": "L. Horníček",
@@ -136,12 +136,6 @@
         "grid": null
       },
       {
-        "name": "Y. Wissa",
-        "number": 9,
-        "pos": "F",
-        "grid": null
-      },
-      {
         "name": "J. Willock",
         "number": 28,
         "pos": "M",
@@ -157,6 +151,12 @@
         "name": "A. Bamba",
         "number": 8,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Dedić",
+        "number": 37,
+        "pos": "D",
         "grid": null
       },
       {

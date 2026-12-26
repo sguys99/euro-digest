@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-19T15:00:00.000Z"
+    "updated": "2026-12-26T12:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1325452006",
-    "kickoff": "2026-12-19T15:00:00.000Z",
+    "match": "hl-1325456261",
+    "kickoff": "2026-12-26T12:30:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "fulham",
+    "side": "away",
+    "opponent": "aston-villa",
     "startXI": [
       {
         "name": "J. Trafford",
@@ -78,8 +78,8 @@
         "grid": "2:3"
       },
       {
-        "name": "G. Gudmundsson",
-        "number": 3,
+        "name": "M. Bard",
+        "number": 26,
         "pos": "M",
         "grid": "3:1"
       },
@@ -90,8 +90,8 @@
         "grid": "3:2"
       },
       {
-        "name": "E. Ampadu",
-        "number": 4,
+        "name": "I. Gruev",
+        "number": 44,
         "pos": "M",
         "grid": "3:3"
       },
@@ -122,15 +122,27 @@
     ],
     "substitutes": [
       {
+        "name": "L. Nmecha",
+        "number": 14,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "J. Bahoya",
         "number": 23,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "L. Nmecha",
-        "number": 14,
+        "name": "N. Okafor",
+        "number": 19,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "C. Mills",
+        "number": 72,
+        "pos": "M",
         "grid": null
       },
       {
@@ -140,21 +152,9 @@
         "grid": null
       },
       {
-        "name": "I. Gruev",
-        "number": 44,
+        "name": "Alfie Cresswell",
+        "number": 50,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "A. Stach",
-        "number": 18,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Bard",
-        "number": 26,
-        "pos": "D",
         "grid": null
       },
       {

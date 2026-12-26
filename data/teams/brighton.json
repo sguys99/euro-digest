@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-20T14:00:00.000Z"
+    "updated": "2026-12-26T15:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -21,14 +21,14 @@
       "assists": 4
     },
     {
-      "name": "Diego Gómez",
-      "goals": 4,
-      "assists": 4
+      "name": "Charalampos Kostoulas",
+      "goals": 5,
+      "assists": 2
     },
     {
-      "name": "Charalampos Kostoulas",
-      "goals": 4,
-      "assists": 2
+      "name": "Jack Hinshelwood",
+      "goals": 5,
+      "assists": null
     }
   ],
   "profile": {
@@ -53,11 +53,11 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325450304",
-    "kickoff": "2026-12-20T14:00:00.000Z",
+    "match": "hl-1325459665",
+    "kickoff": "2026-12-26T15:00:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "ipswich-town",
+    "side": "away",
+    "opponent": "fulham",
     "startXI": [
       {
         "name": "B. Verbruggen",
@@ -128,15 +128,15 @@
     ],
     "substitutes": [
       {
-        "name": "M. Wieffer",
-        "number": 27,
-        "pos": "M",
+        "name": "G. Rutter",
+        "number": 10,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "M. Svoboda",
-        "number": 30,
-        "pos": "D",
+        "name": "Y. Ayari",
+        "number": 26,
+        "pos": "M",
         "grid": null
       },
       {
@@ -152,15 +152,15 @@
         "grid": null
       },
       {
-        "name": "J. Steele",
-        "number": 23,
-        "pos": "G",
+        "name": "M. Svoboda",
+        "number": 30,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "J. Hadjam",
-        "number": 3,
-        "pos": "D",
+        "name": "M. Wieffer",
+        "number": 27,
+        "pos": "M",
         "grid": null
       },
       {
@@ -170,15 +170,15 @@
         "grid": null
       },
       {
-        "name": "Y. Ayari",
-        "number": 26,
-        "pos": "M",
+        "name": "J. Hadjam",
+        "number": 3,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "G. Rutter",
-        "number": 10,
-        "pos": "F",
+        "name": "J. Steele",
+        "number": 23,
+        "pos": "G",
         "grid": null
       }
     ]

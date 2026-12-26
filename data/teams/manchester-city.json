@@ -14,13 +14,13 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-19T15:00:00.000Z"
+    "updated": "2026-12-26T20:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Erling Haaland",
-      "goals": 15,
-      "assists": null
+      "goals": 16,
+      "assists": 1
     },
     {
       "name": "Rayan Cherki",
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325453708",
-    "kickoff": "2026-12-19T15:00:00.000Z",
+    "match": "hl-1325463069",
+    "kickoff": "2026-12-26T20:00:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "hull-city",
+    "side": "away",
+    "opponent": "newcastle-united",
     "startXI": [
       {
         "name": "G. Donnarumma",
@@ -86,14 +86,14 @@
         "grid": "2:4"
       },
       {
-        "name": "E. Anderson",
-        "number": 5,
+        "name": "A. Bouaddi",
+        "number": 32,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "E. Fernández",
-        "number": 17,
+        "name": "E. Anderson",
+        "number": 5,
         "pos": "M",
         "grid": "3:2"
       },
@@ -104,14 +104,14 @@
         "grid": "4:1"
       },
       {
-        "name": "R. Cherki",
-        "number": 10,
+        "name": "E. Fernández",
+        "number": 17,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "I. Ndiaye",
-        "number": 7,
+        "name": "A. Semenyo",
+        "number": 42,
         "pos": "M",
         "grid": "4:3"
       },
@@ -124,15 +124,27 @@
     ],
     "substitutes": [
       {
-        "name": "Vitor Nunes",
-        "number": 22,
-        "pos": "D",
+        "name": "P. Foden",
+        "number": 47,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Allan",
+        "number": 37,
+        "pos": "F",
         "grid": null
       },
       {
         "name": "G. Rulli",
         "number": 28,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Vitor Nunes",
+        "number": 22,
+        "pos": "D",
         "grid": null
       },
       {
@@ -154,26 +166,14 @@
         "grid": null
       },
       {
-        "name": "A. Bouaddi",
-        "number": 32,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Allan",
-        "number": 37,
+        "name": "I. Ndiaye",
+        "number": 7,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "A. Semenyo",
-        "number": 42,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "P. Foden",
-        "number": 47,
+        "name": "R. Cherki",
+        "number": 10,
         "pos": "M",
         "grid": null
       }

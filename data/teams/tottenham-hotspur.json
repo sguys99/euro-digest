@@ -12,12 +12,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-19T17:30:00.000Z"
+    "updated": "2026-12-26T15:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "James Maddison",
-      "goals": 4,
+      "goals": 5,
       "assists": null
     },
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325452857",
-    "kickoff": "2026-12-19T17:30:00.000Z",
+    "match": "hl-1325463920",
+    "kickoff": "2026-12-26T15:00:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "liverpool",
+    "side": "home",
+    "opponent": "bournemouth",
     "startXI": [
       {
         "name": "A. Kinský",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "A. Robertson",
-        "number": 3,
+        "name": "D. Udogie",
+        "number": 13,
         "pos": "D",
         "grid": "2:1"
       },
@@ -96,8 +96,8 @@
         "grid": "3:2"
       },
       {
-        "name": "M. Tel",
-        "number": 11,
+        "name": "L. Williams-Barnett",
+        "number": 68,
         "pos": "M",
         "grid": "4:1"
       },
@@ -122,14 +122,14 @@
     ],
     "substitutes": [
       {
-        "name": "L. Bergvall",
-        "number": 15,
+        "name": "D. Kulusevski",
+        "number": 21,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "C. Gallagher",
-        "number": 8,
+        "name": "L. Bergvall",
+        "number": 15,
         "pos": "M",
         "grid": null
       },
@@ -140,26 +140,20 @@
         "grid": null
       },
       {
-        "name": "Luca Gunter",
-        "number": 46,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "D. Kulusevski",
-        "number": 21,
+        "name": "C. Gallagher",
+        "number": 8,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Omar Marmoush",
-        "number": 22,
-        "pos": "F",
         "grid": null
       },
       {
         "name": "M. Senesi",
         "number": 5,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "A. Robertson",
+        "number": 3,
         "pos": "D",
         "grid": null
       },
@@ -170,9 +164,15 @@
         "grid": null
       },
       {
-        "name": "D. Udogie",
-        "number": 13,
-        "pos": "D",
+        "name": "M. Tel",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Knightbridge",
+        "number": 51,
+        "pos": "G",
         "grid": null
       }
     ]

@@ -14,12 +14,12 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-21T20:00:00.000Z"
+    "updated": "2026-12-26T12:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Nicolas Jackson",
-      "goals": 9,
+      "goals": 10,
       "assists": 1
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Johan Manzambi",
       "goals": 3,
-      "assists": 7
+      "assists": 8
     }
   ],
   "profile": {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325451155",
-    "kickoff": "2026-12-21T20:00:00.000Z",
+    "match": "hl-1325456261",
+    "kickoff": "2026-12-26T12:30:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "chelsea",
+    "side": "home",
+    "opponent": "leeds-united",
     "startXI": [
       {
         "name": "Z. Suzuki",
@@ -68,8 +68,8 @@
         "grid": "2:1"
       },
       {
-        "name": "Pau Torres",
-        "number": 14,
+        "name": "T. Mings",
+        "number": 5,
         "pos": "D",
         "grid": "2:2"
       },
@@ -86,8 +86,8 @@
         "grid": "2:4"
       },
       {
-        "name": "João Gomes",
-        "number": 35,
+        "name": "R. Barkley",
+        "number": 6,
         "pos": "M",
         "grid": "3:1"
       },
@@ -104,14 +104,14 @@
         "grid": "4:1"
       },
       {
-        "name": "J.  McGinn",
-        "number": 7,
+        "name": "E. Buendía",
+        "number": 10,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "Alysson Edward",
-        "number": 47,
+        "name": "J.  McGinn",
+        "number": 7,
         "pos": "M",
         "grid": "4:3"
       },
@@ -124,20 +124,26 @@
     ],
     "substitutes": [
       {
-        "name": "T. Mings",
-        "number": 5,
-        "pos": "D",
+        "name": "Brian Madjo",
+        "number": 39,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "I. Mbaye",
+        "number": 19,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "L. Bogarde",
+        "number": 26,
+        "pos": "M",
         "grid": null
       },
       {
         "name": "M. Cissé",
         "number": 48,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "M. Ruggeri",
-        "number": 13,
         "pos": "D",
         "grid": null
       },
@@ -148,21 +154,15 @@
         "grid": null
       },
       {
-        "name": "R. Barkley",
-        "number": 6,
-        "pos": "M",
+        "name": "Pau Torres",
+        "number": 14,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "E. Buendía",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Brian Madjo",
-        "number": 39,
-        "pos": "F",
+        "name": "M. Ruggeri",
+        "number": 13,
+        "pos": "D",
         "grid": null
       },
       {
@@ -172,9 +172,9 @@
         "grid": null
       },
       {
-        "name": "I. Mbaye",
-        "number": 19,
-        "pos": "F",
+        "name": "George Hemmings",
+        "number": 53,
+        "pos": "M",
         "grid": null
       }
     ]
