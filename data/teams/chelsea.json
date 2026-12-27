@@ -12,23 +12,23 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-21T20:00:00.000Z"
+    "updated": "2026-12-27T14:00:00.000Z"
   },
   "topPlayers": [
     {
-      "name": "Morgan Rogers",
-      "goals": 6,
-      "assists": 2
+      "name": "João Pedro",
+      "goals": 8,
+      "assists": 3
     },
     {
-      "name": "João Pedro",
-      "goals": 5,
+      "name": "Morgan Rogers",
+      "goals": 6,
       "assists": 3
     },
     {
       "name": "Cole Palmer",
       "goals": 4,
-      "assists": 3
+      "assists": 4
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325451155",
-    "kickoff": "2026-12-21T20:00:00.000Z",
+    "match": "hl-1325457112",
+    "kickoff": "2026-12-27T14:00:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "aston-villa",
+    "side": "away",
+    "opponent": "coventry-city",
     "startXI": [
       {
         "name": "E. Martínez",
@@ -66,8 +66,8 @@
         "grid": "2:1"
       },
       {
-        "name": "L. Colwill",
-        "number": 6,
+        "name": "M. Lacroix",
+        "number": 5,
         "pos": "D",
         "grid": "2:2"
       },
@@ -90,8 +90,8 @@
         "grid": "3:1"
       },
       {
-        "name": "R. Lavia",
-        "number": 45,
+        "name": "J. Henderson",
+        "number": 14,
         "pos": "M",
         "grid": "3:2"
       },
@@ -108,35 +108,23 @@
         "grid": "4:2"
       },
       {
-        "name": "Estêvão",
-        "number": 41,
+        "name": "C. Palmer",
+        "number": 10,
         "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "D. Welbeck",
-        "number": 18,
+        "name": "João Pedro",
+        "number": 9,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "Geovany Tcherno Quenda",
-        "number": 23,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "J. Henderson",
-        "number": 14,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "João Pedro",
-        "number": 9,
-        "pos": "F",
+        "name": "W. Fofana",
+        "number": 3,
+        "pos": "D",
         "grid": null
       },
       {
@@ -146,33 +134,45 @@
         "grid": null
       },
       {
+        "name": "R. Lavia",
+        "number": 45,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Geovany Tcherno Quenda",
+        "number": 23,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "J. Bynoe-Gittens",
+        "number": 11,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Estêvão",
+        "number": 41,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "M. Penders",
         "number": 39,
         "pos": "G",
         "grid": null
       },
       {
-        "name": "W. Fofana",
-        "number": 3,
-        "pos": "D",
+        "name": "D. Welbeck",
+        "number": 18,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "M. Lacroix",
-        "number": 5,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "C. Palmer",
-        "number": 10,
+        "name": "R. Watson",
+        "number": 31,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Palestra",
-        "number": 2,
-        "pos": "D",
         "grid": null
       }
     ]

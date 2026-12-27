@@ -14,18 +14,18 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-20T16:30:00.000Z"
+    "updated": "2026-12-27T19:00:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Kai Havertz",
-      "goals": 6,
+      "goals": 7,
       "assists": 1
     },
     {
       "name": "Martin Ødegaard",
       "goals": 5,
-      "assists": 1
+      "assists": 2
     },
     {
       "name": "Bruno Guimarães",
@@ -60,11 +60,11 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325447751",
-    "kickoff": "2026-12-20T16:30:00.000Z",
+    "match": "hl-1325457963",
+    "kickoff": "2026-12-27T19:00:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "manchester-united",
+    "side": "away",
+    "opponent": "crystal-palace",
     "startXI": [
       {
         "name": "David Raya",
@@ -73,8 +73,8 @@
         "grid": "1:1"
       },
       {
-        "name": "P. Hincapié",
-        "number": 5,
+        "name": "R. Calafiori",
+        "number": 33,
         "pos": "D",
         "grid": "2:1"
       },
@@ -85,8 +85,8 @@
         "grid": "2:2"
       },
       {
-        "name": "E. Konsa",
-        "number": 15,
+        "name": "W. Saliba",
+        "number": 2,
         "pos": "D",
         "grid": "2:3"
       },
@@ -97,8 +97,8 @@
         "grid": "2:4"
       },
       {
-        "name": "Bruno Guimarães",
-        "number": 39,
+        "name": "Mikel Merino",
+        "number": 23,
         "pos": "M",
         "grid": "3:1"
       },
@@ -121,8 +121,8 @@
         "grid": "4:2"
       },
       {
-        "name": "N. Madueke",
-        "number": 20,
+        "name": "M. Dowman",
+        "number": 56,
         "pos": "M",
         "grid": "4:3"
       },
@@ -135,38 +135,8 @@
     ],
     "substitutes": [
       {
-        "name": "V. Gyökeres",
-        "number": 14,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "M. Dowman",
-        "number": 56,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Martín Zubimendi",
-        "number": 36,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Mikel Merino",
-        "number": 23,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "E. Eze",
-        "number": 10,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "R. Calafiori",
-        "number": 33,
+        "name": "P. Hincapié",
+        "number": 5,
         "pos": "D",
         "grid": null
       },
@@ -177,15 +147,45 @@
         "grid": null
       },
       {
-        "name": "W. Saliba",
-        "number": 2,
+        "name": "E. Konsa",
+        "number": 15,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "Kepa",
-        "number": 13,
+        "name": "Martín Zubimendi",
+        "number": 36,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "Bruno Guimarães",
+        "number": 39,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "E. Eze",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "N. Madueke",
+        "number": 20,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "I. Meslier",
+        "number": 30,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "V. Gyökeres",
+        "number": 14,
+        "pos": "F",
         "grid": null
       }
     ]

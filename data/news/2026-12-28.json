@@ -1,0 +1,1257 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T22:13:14.528Z",
+  "runId": "collect-prod-20261227T221308Z-bb2d",
+  "cards": [
+    {
+      "id": "c_d51bb24a62",
+      "t": "Rashford scores stunner as Man Utd beat Forest",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 5,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T21:32:23.000Z",
+          "tier": 2
+        },
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7889041/2026/12/27/manchester-united-nottingham-forest-result-rashford/",
+          "at": "2026-12-27T18:28:07.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_dee7e49f24",
+      "t": "Arsenal goal was handball - Frank",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T21:50:12.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_b1f8366a40",
+      "t": "Arteta unhappy with 'messy' Arsenal performance",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T21:50:09.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_41f43489b1",
+      "t": "Disasi header earns Palace deserved draw against Arsenal",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T21:32:28.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T21:09:17.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_ca20be5d94",
+      "t": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "chelsea",
+        "coventry-city"
+      ],
+      "players": [
+        "joao-pedro"
+      ],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T21:32:14.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cmqxxr95g9ggo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T16:45:56.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cr3wwp8v9nd0o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T16:45:54.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_1c1918653f",
+      "t": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T21:30:29.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_dd8427631a",
+      "t": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T21:30:23.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_88c1ab857e",
+      "t": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T21:11:37.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_929901e5ea",
+      "t": "Inter weigh up Donnarumma move  - Monday's gossip",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "inter"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T20:48:13.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_a0f5ca1b06",
+      "t": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T19:13:56.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_2e221f2ba8",
+      "t": "\"박승수 임대 떠난다\"...AG 금메달 후 국민적 비난→군 면제에도 뉴캐슬 1군 출전 아직! 기회 찾아 임대 예정",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [
+        "park-seung-soo"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701580",
+          "at": "2026-12-27T16:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_f8f36ef75b",
+      "t": "\"아시안컵 1년 연기, 시메오네 웃는다! 이강인 계속 쓸 수 있으니\"...변수가 된 AFC 공식발표→후반기에도 아틀레티코 주전 예고",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701576",
+          "at": "2026-12-27T13:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_bd1394d7f7",
+      "t": "'김민재 동료 된다고?'...못하는데 빅클럽이 또 원한다! 바르셀로나 깜짝 임대 이어 뮌헨 이적설 \"케인 백업으로 딱\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA",
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "barcelona",
+        "bayern-munchen"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701569",
+          "at": "2026-12-27T13:10:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_ee86c13fcd",
+      "t": "[PL REVIEW] 맨유 꼴찌 탈출! 17위로 껑충...틸레만스-래시포드 연속 환상골→노팅엄 2-0 격파! 시즌 첫 무실점 승리+포체티노 2승째",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701586",
+          "at": "2026-12-27T18:23:11.000Z",
+          "tier": 3
+        },
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=315250",
+          "at": "2026-12-27T21:53:55.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_e24a8c8ce6",
+      "t": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [
+        "joao-pedro"
+      ],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T21:32:06.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_b7b2b48500",
+      "t": "Sampdoria, D'Angelo: \"Mercato? Ho chiesto un giocatore alla società...\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/sampdoria-angelo-verona-mercato-intervista-conferenza-serie-b-501202",
+          "at": "2026-12-27T21:16:42.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_97d07f3e21",
+      "t": "Verona, Baroni: “Mulattieri è il giocatore che voglio. Mercato? Chi non vuol stare qui va via”",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/verona-baroni-sampdoria-mulattieri-mercato-501201",
+          "at": "2026-12-27T21:09:53.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_1b633bce72",
+      "t": "Napoli-Besiktas, previsto un nuovo contatto per Rrahmani: parti distanti",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/calciomercato/napoli-besiktas-rrahmani-nuovo-contato-501198",
+          "at": "2026-12-27T19:15:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_6e2d3a58b3",
+      "t": "Pochettino 'so happy' with win over Forest",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T19:14:52.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_5f81f621dd",
+      "t": "Tutto confermato: domani la firma di Cassa con il Mantova",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/calciomercato/cassa-mantova-firma-501194",
+          "at": "2026-12-27T18:02:59.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_0ee6e1d2f1",
+      "t": "Donnarumma needs to be taken out of Man City team - Rooney",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T00:10:52.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_fd5403903d",
+      "t": "'강등권 맨유·1위 아스널 모두 노린다!' 24살 초신성 스페인 ST, PL 이적설에 \"이 환상적인 리그에 안 갈 이유 있어?\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701597",
+          "at": "2026-12-27T22:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_c18bdc8bb3",
+      "t": "[PL STAR] '이게 호날두야 래시포드야' 환상 중거리 터뜨린 래시포드, '20위' 맨유 구했다... 이적해야 한다던 네빌도 \"래시포드의 능력을 보여주는 멋진 골\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701592",
+          "at": "2026-12-27T21:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_d45b23314e",
+      "t": "[PL REVIEW] '맨유만 꼴찌 탈출하나, 우리도 산다!' 팰리스, 선두 아스널과 1-1 무승부... '17위' 맨유 1점 차 맹추격!",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701594",
+          "at": "2026-12-27T21:03:28.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_b7ffa0362a",
+      "t": "Due volte Mulattieri e Sarr. Le mosse di Baroni ribaltano la Samp: il Verona vince 3-2 a Marassi",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/sampdoria-verona-serie-b-mulattieri-baroni-news-501200",
+          "at": "2026-12-27T20:41:02.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_a6a606aa98",
+      "t": "[PL POINT] 포체티노 전술, 7경기 만에 통했다...맨유 최악의 결정력→세트피스로 극복, 부상 악몽→포지션 재배치로 타파",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701587",
+          "at": "2026-12-27T20:10:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_021a005968",
+      "t": "[PL STAR] '아! 알론소 구세주인데...' 주앙 페드로, 복귀전 해트트릭 폭발→무릎 통증 아웃! \"정밀 검사 대기“",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "chelsea"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701589",
+          "at": "2026-12-27T19:55:00.000Z",
+          "tier": 3
+        },
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701584",
+          "at": "2026-12-27T16:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_b9cecd64a4",
+      "t": "'엄지성 커리어 하이인데 왜?'...스완지, 맨유 출신 제임스 영입 노려! 백승호의 버밍엄도 관심→승격 노리는 챔피언십 팀들 타깃",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701582",
+          "at": "2026-12-27T19:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_04d2460237",
+      "t": "Pisa, Comolli: \"Abbiamo le idee chiare su chi sarà il prossimo allenatore\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/pisa-comolli-allenatore-serie-b-news-27-dicembre-2026-501197",
+          "at": "2026-12-27T19:03:45.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_3a99bfe624",
+      "t": "Galliani: “Dobbiamo ribaltare la Nazionale. Mancini deve pensare dalla mattina alla sera che dobbiamo vincere l’Europeo”",
+      "s": [],
+      "cat": "national",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/galliani-nazionale-mancini-europeo-2028-donnarumma-501195",
+          "at": "2026-12-27T18:10:30.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_8867a51af5",
+      "t": "'이게 맨유 현실'...강등 위기 벗어나야 하는데, 수비 타깃이 유벤투스 벤치 CB! 430억도 필요",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL",
+        "SERIEA"
+      ],
+      "teams": [
+        "manchester-united",
+        "juventus"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701578",
+          "at": "2026-12-27T18:10:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_c2a95dcacf",
+      "t": "C'erano una volta i New York Cosmos: addio alla squadra che portò il calcio negli Stati Uniti",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/interviste-e-storie/new-york-cosmos-addio-squadra-porto-calcio-uniti-501179",
+          "at": "2026-12-27T17:45:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_4c3d1956ad",
+      "t": "Sampdoria-Verona, le formazioni ufficiali",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/sampdoria-verona-formazioni-ufficiali-serie-b-news-501191",
+          "at": "2026-12-27T17:30:01.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_efcacd7a4c",
+      "t": "Scaroni: \"Marotta? Importante dare spazio a una nuova generazione di dirigenti\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/scaroni-dichiarazioni-marotta-elezioni-501192",
+          "at": "2026-12-27T16:55:29.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_ebfb3da309",
+      "t": "🚨 EXCL: Arsenal and Liverpool scout \"one of the best\" Spaniards with a €60m release clause",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal",
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/excl-arsenal-and-liverpool-scout",
+          "at": "2026-12-27T10:06:39.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_a065441f5a",
+      "t": "🚨 Man City punishment timeline revealed, Man United eye four January exits, Arsenal consider blockbuster loan move, Liverpool targeting Barcelona superstar & more.",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "manchester-city",
+        "manchester-united",
+        "arsenal",
+        "liverpool",
+        "barcelona"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/man-city-punishment-timeline-revealed",
+          "at": "2026-12-27T08:21:33.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_ee85c9c980",
+      "t": "韓 국가대표로 이강인 안 보내도 된다…시메오네 감독, 아시안컵 1년 연기에 안도→“공격진에서 차이를 만들어낼 선수 지킬 수 있게 됐다”",
+      "s": [],
+      "cat": "national",
+      "comp": [],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701556",
+          "at": "2026-12-27T08:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_8c3d7d3973",
+      "t": "이강인도 예상 못 했을 소식…아틀레티코, ‘15년 집권’ 시메오네 시대 막 내리나→차기 사령탑 최우선 목표는 엔리케",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701554",
+          "at": "2026-12-27T06:10:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_4b88491ed7",
+      "t": "‘김민재, 겨울 휴식기에 아프리카로 떠난다’…뮌헨, 주축 선수 줄부상에도 ‘72억’ 친선경기 강행→“몸 상태 좋은 모든 선수 출전할 것”",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "bayern-munchen"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701550",
+          "at": "2026-12-27T04:20:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_a748339159",
+      "t": "황희찬, 2경기 연속골로 가까스로 자존심 지켰다…전반기 ‘승자’ 선정에도 “하마터면 패자 명단에 오를 뻔, 불평을 줄였다면 더 많은 성과 냈을 것”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701546",
+          "at": "2026-12-27T02:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_cbe9a695bb",
+      "t": "명색이 2년 연속 아시아 최고 선수인데…이강인, 프로 데뷔 후 한 시즌 최다 6골→“아틀레티코 공격을 이끌기에는 부족한 수치”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701544",
+          "at": "2026-12-27T02:10:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_fe16dbd8c4",
+      "t": "Is the injury time out law flawed?",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-27T00:10:58.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_0834d6bc57",
+      "t": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-26T23:41:23.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_c00cb640ae",
+      "t": "'You have to think to change something' - Maresca on Donnarumma error",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-26T23:02:03.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    },
+    {
+      "id": "c_4367e457dc",
+      "t": "Jaissle post-match interview - Newcastle United 1-2 Manchester City",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "newcastle-united",
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c6p99r3yx5r2o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-26T22:44:28.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-27T22:13:08.526Z"
+    }
+  ]
+}

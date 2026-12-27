@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-20T14:00:00.000Z"
+    "updated": "2026-12-27T16:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1325454559",
-    "kickoff": "2026-12-20T14:00:00.000Z",
+    "match": "hl-1325462218",
+    "kickoff": "2026-12-27T16:30:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "everton",
+    "side": "away",
+    "opponent": "manchester-united",
     "startXI": [
       {
         "name": "M. Sels",
@@ -60,14 +60,14 @@
         "grid": "1:1"
       },
       {
-        "name": "N. Milenković",
-        "number": 31,
+        "name": "O. Diomande",
+        "number": 2,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "O. Diomande",
-        "number": 2,
+        "name": "Murillo",
+        "number": 5,
         "pos": "D",
         "grid": "2:2"
       },
@@ -122,26 +122,14 @@
     ],
     "substitutes": [
       {
-        "name": "R. Yates",
-        "number": 22,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "N. Williams",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Grady Mcdonnell",
-        "number": 49,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "A. Kalimuendo",
         "number": 15,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "Igor Jesus",
+        "number": 11,
         "pos": "F",
         "grid": null
       },
@@ -152,9 +140,21 @@
         "grid": null
       },
       {
-        "name": "Igor Jesus",
-        "number": 11,
-        "pos": "F",
+        "name": "N. Milenković",
+        "number": 31,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "N. Williams",
+        "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "O. Aina",
+        "number": 34,
+        "pos": "D",
         "grid": null
       },
       {
@@ -164,15 +164,15 @@
         "grid": null
       },
       {
-        "name": "S. Benda",
-        "number": 33,
-        "pos": "G",
+        "name": "R. Yates",
+        "number": 22,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "O. Aina",
-        "number": 34,
-        "pos": "D",
+        "name": "J. McAtee",
+        "number": 24,
+        "pos": "M",
         "grid": null
       }
     ]

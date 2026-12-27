@@ -14,13 +14,13 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-20T16:30:00.000Z"
+    "updated": "2026-12-27T16:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Bruno Fernandes",
       "goals": 7,
-      "assists": 4
+      "assists": 5
     },
     {
       "name": "Bryan Mbeumo",
@@ -55,11 +55,11 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325447751",
-    "kickoff": "2026-12-20T16:30:00.000Z",
+    "match": "hl-1325462218",
+    "kickoff": "2026-12-27T16:30:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "arsenal",
+    "side": "home",
+    "opponent": "nottingham-forest",
     "startXI": [
       {
         "name": "S. Lammens",
@@ -68,14 +68,14 @@
         "grid": "1:1"
       },
       {
-        "name": "L. Shaw",
-        "number": 23,
+        "name": "P. Dorgu",
+        "number": 13,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "N. Mazraoui",
-        "number": 3,
+        "name": "L. Shaw",
+        "number": 23,
         "pos": "D",
         "grid": "2:2"
       },
@@ -86,20 +86,20 @@
         "grid": "2:3"
       },
       {
-        "name": "Diogo Dalot",
-        "number": 2,
+        "name": "N. Mazraoui",
+        "number": 3,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "K. Mainoo",
-        "number": 37,
+        "name": "Y. Tielemans",
+        "number": 18,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "Andrey Santos",
-        "number": 17,
+        "name": "K. Mainoo",
+        "number": 37,
         "pos": "M",
         "grid": "3:2"
       },
@@ -136,9 +136,9 @@
         "grid": null
       },
       {
-        "name": "Matheus Cunha",
-        "number": 10,
-        "pos": "F",
+        "name": "T. Fletcher",
+        "number": 39,
+        "pos": "M",
         "grid": null
       },
       {
@@ -154,14 +154,14 @@
         "grid": null
       },
       {
-        "name": "Y. Tielemans",
-        "number": 18,
+        "name": "Andrey Santos",
+        "number": 17,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "P. Dorgu",
-        "number": 13,
+        "name": "R. Munro",
+        "number": 55,
         "pos": "D",
         "grid": null
       },
@@ -172,15 +172,15 @@
         "grid": null
       },
       {
-        "name": "K. Darlow",
-        "number": 12,
-        "pos": "G",
+        "name": "Diogo Dalot",
+        "number": 2,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "R. Munro",
-        "number": 55,
-        "pos": "D",
+        "name": "K. Darlow",
+        "number": 12,
+        "pos": "G",
         "grid": null
       }
     ]

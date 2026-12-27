@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T22:13:55.589Z",
+  "runId": "collect-prod-20261227T221308Z-bb2d",
+  "mode": "llm",
+  "lines": [
+    {
+      "text": "첼시가 코번트리 시티 원정에서 주앙 페드루의 해트트릭을 앞세워 3-1로 이겼다.",
+      "ai": true,
+      "refs": [
+        "m560706"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    },
+    {
+      "text": "맨체스터 유나이티드가 Youri Tielemans의 47분 결승골로 노팅엄 포레스트를 2-0으로 꺾었다.",
+      "ai": true,
+      "refs": [
+        "m560703"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    },
+    {
+      "text": "크리스털 팰리스가 아스널과 1-1로 비겼다.",
+      "ai": true,
+      "refs": [
+        "m560704"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    },
+    {
+      "text": "크리스털 팰리스의 Axel Disasi가 80분 동점골을 넣었다.",
+      "ai": true,
+      "refs": [
+        "m560704"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    },
+    {
+      "text": "아스널이 승점 38로 선두다.",
+      "ai": true,
+      "refs": [
+        "sPL"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    }
+  ]
+}

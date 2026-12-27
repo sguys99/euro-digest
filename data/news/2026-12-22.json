@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-21T22:13:29.787Z",
-  "runId": "collect-prod-20261221T221323Z-6fe5",
+  "generatedAt": "2026-12-27T22:13:08.709Z",
+  "runId": "collect-prod-20261227T221308Z-bb2d",
   "cards": [
     {
       "id": "c_48e8ddf5e3",
@@ -884,34 +884,6 @@
           "n": "the Daily Briefing",
           "u": "https://thedailybriefing.io/p/one-flank-two-solutions-how-arsenal",
           "at": "2026-12-21T13:20:42.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-21T22:13:23.663Z"
-    },
-    {
-      "id": "c_4e36d0dc3f",
-      "t": "Premier League Briefing: Man Utd and the unthinkable? Does Arteta need to twist? Are Newcastle good?",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united",
-        "newcastle-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7877161/2026/12/21/premier-league-briefing-man-utd-arteta-newcastle/",
-          "at": "2026-12-21T11:00:12.000Z",
           "tier": 2
         }
       ],

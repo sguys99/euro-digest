@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-20T14:00:00.000Z"
+    "updated": "2026-12-27T19:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1325455410",
-    "kickoff": "2026-12-20T14:00:00.000Z",
+    "match": "hl-1325457963",
+    "kickoff": "2026-12-27T19:00:00.000Z",
     "comp": "EPL",
-    "side": "away",
-    "opponent": "sunderland",
+    "side": "home",
+    "opponent": "arsenal",
     "startXI": [
       {
         "name": "D. Henderson",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "C. Richards",
-        "number": 26,
+        "name": "J. Canvot",
+        "number": 6,
         "pos": "D",
         "grid": "2:1"
       },
@@ -72,14 +72,14 @@
         "grid": "2:2"
       },
       {
-        "name": "J. Lerma",
-        "number": 8,
+        "name": "C. Richards",
+        "number": 26,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "B. Chilwell",
-        "number": 33,
+        "name": "T. Mitchell",
+        "number": 3,
         "pos": "M",
         "grid": "3:1"
       },
@@ -96,8 +96,8 @@
         "grid": "3:3"
       },
       {
-        "name": "Óscar Mingueza",
-        "number": 30,
+        "name": "A. Khalaili",
+        "number": 25,
         "pos": "M",
         "grid": "3:4"
       },
@@ -114,23 +114,17 @@
         "grid": "4:2"
       },
       {
-        "name": "J. Mateta",
-        "number": 14,
+        "name": "E. Nketiah",
+        "number": 9,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "J. Strand Larsen",
-        "number": 22,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "E. Nketiah",
-        "number": 9,
-        "pos": "F",
+        "name": "J. Lerma",
+        "number": 8,
+        "pos": "M",
         "grid": null
       },
       {
@@ -140,9 +134,33 @@
         "grid": null
       },
       {
-        "name": "Z. Gozo",
-        "number": 12,
+        "name": "J. Strand Larsen",
+        "number": 22,
         "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "E. Guessand",
+        "number": 29,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "W. Benítez",
+        "number": 44,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "D. Benamar",
+        "number": 54,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Óscar Mingueza",
+        "number": 30,
+        "pos": "D",
         "grid": null
       },
       {
@@ -152,26 +170,8 @@
         "grid": null
       },
       {
-        "name": "A. Khalaili",
-        "number": 25,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "Lucca Benetton",
-        "number": 81,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "R. Matthews",
-        "number": 31,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "E. Guessand",
-        "number": 29,
+        "name": "Z. Gozo",
+        "number": 12,
         "pos": "F",
         "grid": null
       }
