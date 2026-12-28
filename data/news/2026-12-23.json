@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-22T22:13:18.241Z",
-  "runId": "collect-prod-20261222T221312Z-c547",
+  "generatedAt": "2026-12-28T22:12:26.871Z",
+  "runId": "collect-prod-20261228T221226Z-e8fb",
   "cards": [
     {
       "id": "c_8aa69c93eb",
@@ -979,12 +979,6 @@
           "u": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-22T17:58:06.000Z",
           "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7883668/2026/12/22/diego-maradona-death-trial-guilty-verdict/",
-          "at": "2026-12-22T16:55:48.000Z",
-          "tier": 2
         }
       ],
       "lang": "en",
@@ -1008,12 +1002,6 @@
           "u": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-22T16:41:08.000Z",
           "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7869969/2026/12/22/luis-rubiales-hermoso-supreme-court-rejects-appeal/",
-          "at": "2026-12-22T15:40:30.000Z",
-          "tier": 2
         }
       ],
       "lang": "en",
@@ -1036,40 +1024,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-22T16:23:49.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7883416/2026/12/22/southampton-middlesbrough-spygate-sanctions/",
-          "at": "2026-12-22T15:12:33.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-22T22:13:12.523Z"
-    },
-    {
-      "id": "c_5780d54bee",
-      "t": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White's future? Liverpool ownership?",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united",
-        "liverpool"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7883242/2026/12/22/ornstein-transfers-man-utd-gibbs-white/",
-          "at": "2026-12-22T16:00:31.000Z",
           "tier": 2
         }
       ],
@@ -1126,12 +1080,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-22T08:34:53.000Z",
-          "tier": 2
-        },
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7795642/2026/12/22/neymar-santos-contract-extension-2026-2027/",
-          "at": "2026-12-22T10:02:04.000Z",
           "tier": 2
         }
       ],
