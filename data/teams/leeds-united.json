@@ -12,12 +12,12 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-26T12:30:00.000Z"
+    "updated": "2026-12-29T19:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Dominic Calvert-Lewin",
-      "goals": 9,
+      "goals": 10,
       "assists": 2
     },
     {
@@ -26,9 +26,9 @@
       "assists": null
     },
     {
-      "name": "Sean Longstaff",
-      "goals": 2,
-      "assists": 1
+      "name": "Anton Stach",
+      "goals": 3,
+      "assists": null
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1325456261",
-    "kickoff": "2026-12-26T12:30:00.000Z",
+    "match": "hl-1325469026",
+    "kickoff": "2026-12-29T19:30:00.000Z",
     "comp": "EPL",
     "side": "away",
-    "opponent": "aston-villa",
+    "opponent": "hull-city",
     "startXI": [
       {
         "name": "J. Trafford",
@@ -72,14 +72,14 @@
         "grid": "2:2"
       },
       {
-        "name": "J. Justin",
-        "number": 24,
+        "name": "J. Rodon",
+        "number": 6,
         "pos": "D",
         "grid": "2:3"
       },
       {
-        "name": "M. Bard",
-        "number": 26,
+        "name": "J. Justin",
+        "number": 24,
         "pos": "M",
         "grid": "3:1"
       },
@@ -90,8 +90,8 @@
         "grid": "3:2"
       },
       {
-        "name": "I. Gruev",
-        "number": 44,
+        "name": "E. Ampadu",
+        "number": 4,
         "pos": "M",
         "grid": "3:3"
       },
@@ -102,8 +102,8 @@
         "grid": "3:4"
       },
       {
-        "name": "H. Wilson",
-        "number": 10,
+        "name": "N. Okafor",
+        "number": 19,
         "pos": "M",
         "grid": "4:1"
       },
@@ -122,39 +122,15 @@
     ],
     "substitutes": [
       {
-        "name": "L. Nmecha",
-        "number": 14,
-        "pos": "F",
+        "name": "M. Zetterer",
+        "number": 16,
+        "pos": "G",
         "grid": null
       },
       {
-        "name": "J. Bahoya",
-        "number": 23,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "N. Okafor",
-        "number": 19,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "C. Mills",
-        "number": 72,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "D. James",
-        "number": 7,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Alfie Cresswell",
-        "number": 50,
-        "pos": "M",
+        "name": "M. Bard",
+        "number": 26,
+        "pos": "D",
         "grid": null
       },
       {
@@ -164,15 +140,39 @@
         "grid": null
       },
       {
-        "name": "J. Rodon",
-        "number": 6,
+        "name": "G. Gudmundsson",
+        "number": 3,
         "pos": "D",
         "grid": null
       },
       {
-        "name": "M. Zetterer",
-        "number": 16,
-        "pos": "G",
+        "name": "I. Gruev",
+        "number": 44,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "A. Stach",
+        "number": 18,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "H. Wilson",
+        "number": 10,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "D. James",
+        "number": 7,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "L. Nmecha",
+        "number": 14,
+        "pos": "F",
         "grid": null
       }
     ]

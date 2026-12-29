@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-26T15:00:00.000Z"
+    "updated": "2026-12-29T19:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -26,9 +26,9 @@
       "assists": 1
     },
     {
-      "name": "Jan Paul van Hecke",
+      "name": "Omar Marmoush",
       "goals": 2,
-      "assists": null
+      "assists": 1
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325463920",
-    "kickoff": "2026-12-26T15:00:00.000Z",
+    "match": "hl-1325472430",
+    "kickoff": "2026-12-29T19:30:00.000Z",
     "comp": "EPL",
     "side": "home",
-    "opponent": "bournemouth",
+    "opponent": "brighton",
     "startXI": [
       {
         "name": "A. Kinský",
@@ -60,8 +60,8 @@
         "grid": "1:1"
       },
       {
-        "name": "D. Udogie",
-        "number": 13,
+        "name": "A. Robertson",
+        "number": 3,
         "pos": "D",
         "grid": "2:1"
       },
@@ -90,59 +90,53 @@
         "grid": "3:1"
       },
       {
-        "name": "S. Tonali",
-        "number": 16,
+        "name": "C. Gallagher",
+        "number": 8,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "L. Williams-Barnett",
-        "number": 68,
+        "name": "M. Tel",
+        "number": 11,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "J. Maddison",
-        "number": 10,
+        "name": "L. Bergvall",
+        "number": 15,
         "pos": "M",
         "grid": "4:2"
       },
       {
-        "name": "M. Kudus",
-        "number": 20,
+        "name": "A. Gray",
+        "number": 14,
         "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "D. Solanke",
-        "number": 19,
+        "name": "Omar Marmoush",
+        "number": 22,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "D. Kulusevski",
-        "number": 21,
+        "name": "L. Williams-Barnett",
+        "number": 68,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "L. Bergvall",
-        "number": 15,
-        "pos": "M",
+        "name": "D. Solanke",
+        "number": 19,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "A. Gray",
-        "number": 14,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "C. Gallagher",
-        "number": 8,
-        "pos": "M",
+        "name": "Luca Gunter",
+        "number": 46,
+        "pos": "G",
         "grid": null
       },
       {
@@ -152,27 +146,33 @@
         "grid": null
       },
       {
-        "name": "A. Robertson",
-        "number": 3,
+        "name": "D. Udogie",
+        "number": 13,
         "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "B. Davies",
+        "number": 33,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "J. Maddison",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "D. Kulusevski",
+        "number": 21,
+        "pos": "M",
         "grid": null
       },
       {
         "name": "R. Bentancur",
         "number": 30,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Tel",
-        "number": 11,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "J. Knightbridge",
-        "number": 51,
-        "pos": "G",
         "grid": null
       }
     ]

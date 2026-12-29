@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-23T22:13:24.605Z",
-  "runId": "collect-prod-20261223T221319Z-9e83",
+  "generatedAt": "2026-12-29T22:12:26.968Z",
+  "runId": "collect-prod-20261229T221226Z-fede",
   "cards": [
     {
       "id": "c_5f72b84309",
@@ -965,31 +965,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-12-23T22:13:19.066Z"
-    },
-    {
-      "id": "c_7c1219662c",
-      "t": "Premier League U.S. viewers up by almost a fifth, growth driven by young adults and females",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [],
-      "players": [],
-      "imp": 1,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7886043/2026/12/23/premier-league-united-states-tv/",
-          "at": "2026-12-23T16:49:12.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-12-23T22:13:19.066Z"
     },

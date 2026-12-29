@@ -2,7 +2,7 @@
   "comp": "LALIGA",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-28T22:13:23.548Z",
+  "updatedAt": "2026-12-29T22:13:47.847Z",
   "standings": [
     {
       "pos": 1,
@@ -2843,114 +2843,104 @@
       "status": "scheduled"
     },
     {
-      "id": "fd-564818",
+      "id": "fd-564822",
       "comp": "LALIGA",
       "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "malaga",
-      "away": "real-madrid",
+      "kickoff": "2027-01-15T20:00:00Z",
+      "home": "levante",
+      "away": "espanyol",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-564819",
-      "comp": "LALIGA",
-      "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "barcelona",
-      "away": "elche",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-564820",
       "comp": "LALIGA",
       "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
+      "kickoff": "2027-01-16T13:00:00Z",
       "home": "villarreal",
       "away": "alaves",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-564821",
-      "comp": "LALIGA",
-      "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "racing-santander",
-      "away": "osasuna",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-564822",
-      "comp": "LALIGA",
-      "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "levante",
-      "away": "espanyol",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-564823",
-      "comp": "LALIGA",
-      "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "celta-vigo",
-      "away": "valencia",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-564824",
-      "comp": "LALIGA",
-      "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "getafe",
-      "away": "athletic",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-564825",
-      "comp": "LALIGA",
-      "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "rayo-vallecano",
-      "away": "sevilla",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
-    },
-    {
-      "id": "fd-564826",
-      "comp": "LALIGA",
-      "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
-      "home": "real-betis",
-      "away": "deportivo-la-coruna",
-      "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
     },
     {
       "id": "fd-564827",
       "comp": "LALIGA",
       "round": "20",
-      "kickoff": "2027-01-17T00:00:00Z",
+      "kickoff": "2027-01-16T15:15:00Z",
       "home": "atletico-madrid",
       "away": "real-sociedad",
       "score": null,
-      "status": "scheduled",
-      "tbc": true
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-564826",
+      "comp": "LALIGA",
+      "round": "20",
+      "kickoff": "2027-01-16T17:30:00Z",
+      "home": "real-betis",
+      "away": "deportivo-la-coruna",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-564818",
+      "comp": "LALIGA",
+      "round": "20",
+      "kickoff": "2027-01-16T20:00:00Z",
+      "home": "malaga",
+      "away": "real-madrid",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-564824",
+      "comp": "LALIGA",
+      "round": "20",
+      "kickoff": "2027-01-17T13:00:00Z",
+      "home": "getafe",
+      "away": "athletic",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-564819",
+      "comp": "LALIGA",
+      "round": "20",
+      "kickoff": "2027-01-17T15:15:00Z",
+      "home": "barcelona",
+      "away": "elche",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-564825",
+      "comp": "LALIGA",
+      "round": "20",
+      "kickoff": "2027-01-17T17:30:00Z",
+      "home": "rayo-vallecano",
+      "away": "sevilla",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-564823",
+      "comp": "LALIGA",
+      "round": "20",
+      "kickoff": "2027-01-17T20:00:00Z",
+      "home": "celta-vigo",
+      "away": "valencia",
+      "score": null,
+      "status": "scheduled"
+    },
+    {
+      "id": "fd-564821",
+      "comp": "LALIGA",
+      "round": "20",
+      "kickoff": "2027-01-18T20:00:00Z",
+      "home": "racing-santander",
+      "away": "osasuna",
+      "score": null,
+      "status": "scheduled"
     },
     {
       "id": "fd-564828",

@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-26T20:00:00.000Z"
+    "updated": "2026-12-29T20:15:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,21 +49,21 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325463069",
-    "kickoff": "2026-12-26T20:00:00.000Z",
+    "match": "hl-1325467324",
+    "kickoff": "2026-12-29T20:15:00.000Z",
     "comp": "EPL",
     "side": "away",
-    "opponent": "newcastle-united",
+    "opponent": "everton",
     "startXI": [
       {
-        "name": "G. Donnarumma",
-        "number": 1,
+        "name": "G. Rulli",
+        "number": 28,
         "pos": "G",
         "grid": "1:1"
       },
       {
-        "name": "J. Gvardiol",
-        "number": 24,
+        "name": "N. O&apos;Reilly",
+        "number": 33,
         "pos": "D",
         "grid": "2:1"
       },
@@ -80,20 +80,20 @@
         "grid": "2:3"
       },
       {
-        "name": "A. Khusanov",
-        "number": 45,
+        "name": "Matheus Nunes",
+        "number": 27,
         "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "A. Bouaddi",
-        "number": 32,
+        "name": "E. Anderson",
+        "number": 5,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "E. Anderson",
-        "number": 5,
+        "name": "A. Bouaddi",
+        "number": 32,
         "pos": "M",
         "grid": "3:2"
       },
@@ -104,8 +104,8 @@
         "grid": "4:1"
       },
       {
-        "name": "E. Fernández",
-        "number": 17,
+        "name": "R. Cherki",
+        "number": 10,
         "pos": "M",
         "grid": "4:2"
       },
@@ -130,15 +130,21 @@
         "grid": null
       },
       {
-        "name": "Allan",
-        "number": 37,
-        "pos": "F",
+        "name": "E. Fernández",
+        "number": 17,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "G. Rulli",
-        "number": 28,
+        "name": "G. Donnarumma",
+        "number": 1,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "Allan",
+        "number": 37,
+        "pos": "F",
         "grid": null
       },
       {
@@ -148,14 +154,14 @@
         "grid": null
       },
       {
-        "name": "Matheus Nunes",
-        "number": 27,
-        "pos": "M",
+        "name": "J. Gvardiol",
+        "number": 24,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "N. O&apos;Reilly",
-        "number": 33,
+        "name": "A. Khusanov",
+        "number": 45,
         "pos": "D",
         "grid": null
       },
@@ -169,12 +175,6 @@
         "name": "I. Ndiaye",
         "number": 7,
         "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "R. Cherki",
-        "number": 10,
-        "pos": "M",
         "grid": null
       }
     ]
