@@ -12,7 +12,7 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-27T19:00:00.000Z"
+    "updated": "2026-12-30T19:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1325457963",
-    "kickoff": "2026-12-27T19:00:00.000Z",
+    "match": "hl-1325466473",
+    "kickoff": "2026-12-30T19:30:00.000Z",
     "comp": "EPL",
     "side": "home",
-    "opponent": "arsenal",
+    "opponent": "bournemouth",
     "startXI": [
       {
         "name": "D. Henderson",
@@ -78,8 +78,8 @@
         "grid": "2:3"
       },
       {
-        "name": "T. Mitchell",
-        "number": 3,
+        "name": "D. McNeil",
+        "number": 11,
         "pos": "M",
         "grid": "3:1"
       },
@@ -114,28 +114,28 @@
         "grid": "4:2"
       },
       {
-        "name": "E. Nketiah",
-        "number": 9,
+        "name": "J. Strand Larsen",
+        "number": 22,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "J. Lerma",
-        "number": 8,
-        "pos": "M",
+        "name": "D. Benamar",
+        "number": 54,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "D. McNeil",
-        "number": 11,
-        "pos": "F",
+        "name": "W. Benítez",
+        "number": 44,
+        "pos": "G",
         "grid": null
       },
       {
-        "name": "J. Strand Larsen",
-        "number": 22,
+        "name": "Z. Gozo",
+        "number": 12,
         "pos": "F",
         "grid": null
       },
@@ -146,15 +146,15 @@
         "grid": null
       },
       {
-        "name": "W. Benítez",
-        "number": 44,
-        "pos": "G",
+        "name": "W. Hughes",
+        "number": 19,
+        "pos": "M",
         "grid": null
       },
       {
-        "name": "D. Benamar",
-        "number": 54,
-        "pos": "D",
+        "name": "J. Lerma",
+        "number": 8,
+        "pos": "M",
         "grid": null
       },
       {
@@ -164,15 +164,15 @@
         "grid": null
       },
       {
-        "name": "W. Hughes",
-        "number": 19,
-        "pos": "M",
+        "name": "E. Nketiah",
+        "number": 9,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "Z. Gozo",
-        "number": 12,
-        "pos": "F",
+        "name": "T. Mitchell",
+        "number": 3,
+        "pos": "D",
         "grid": null
       }
     ]

@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "since": "2026-10-19",
-  "generatedAt": "2026-12-26T22:16:26.366Z",
+  "generatedAt": "2026-12-30T22:16:08.552Z",
   "players": [
     {
       "slug": "kim-ji-soo",
@@ -18,6 +18,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-560713",
+          "comp": "EPL",
+          "kickoff": "2026-12-30T19:30:00.000Z",
+          "opponent": {
+            "slug": "coventry-city",
+            "name": "Coventry"
+          },
+          "home": false,
+          "result": {
+            "for": 3,
+            "against": 1
+          },
+          "status": "bench",
+          "started": false,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-560711",
           "comp": "EPL",
@@ -93,38 +112,19 @@
           "minutes": 0,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-560667",
-          "comp": "EPL",
-          "kickoff": "2026-12-02T20:15:00.000Z",
-          "opponent": {
-            "slug": "arsenal",
-            "name": "Arsenal"
-          },
-          "home": true,
-          "result": {
-            "for": 1,
-            "against": 1
-          },
-          "status": "absent",
-          "started": false,
-          "minutes": 0,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-560713",
+        "matchId": "fd-560723",
         "comp": "EPL",
-        "kickoff": "2026-12-30T19:30:00Z",
+        "kickoff": "2027-01-02T15:00:00Z",
         "opponent": {
-          "slug": "coventry-city",
-          "name": "Coventry City FC"
+          "slug": "crystal-palace",
+          "name": "Crystal Palace FC"
         },
-        "home": false
+        "home": true
       },
-      "updatedAt": "2026-12-26T22:16:26.366Z"
+      "updatedAt": "2026-12-30T22:16:08.552Z"
     },
     {
       "slug": "park-seung-soo",
@@ -141,6 +141,25 @@
         }
       ],
       "recent": [
+        {
+          "matchId": "fd-560715",
+          "comp": "EPL",
+          "kickoff": "2026-12-30T19:30:00.000Z",
+          "opponent": {
+            "slug": "nottingham-forest",
+            "name": "Nottingham Forest"
+          },
+          "home": true,
+          "result": {
+            "for": 2,
+            "against": 2
+          },
+          "status": "absent",
+          "started": false,
+          "minutes": 0,
+          "goals": 0,
+          "assists": 0
+        },
         {
           "matchId": "fd-560707",
           "comp": "EPL",
@@ -216,38 +235,19 @@
           "minutes": 0,
           "goals": 0,
           "assists": 0
-        },
-        {
-          "matchId": "fd-560670",
-          "comp": "EPL",
-          "kickoff": "2026-12-02T20:15:00.000Z",
-          "opponent": {
-            "slug": "manchester-united",
-            "name": "Manchester United"
-          },
-          "home": true,
-          "result": {
-            "for": 2,
-            "against": 1
-          },
-          "status": "absent",
-          "started": false,
-          "minutes": 0,
-          "goals": 0,
-          "assists": 0
         }
       ],
       "next": {
-        "matchId": "fd-560715",
+        "matchId": "fd-560728",
         "comp": "EPL",
-        "kickoff": "2026-12-30T19:30:00Z",
+        "kickoff": "2027-01-03T14:00:00Z",
         "opponent": {
-          "slug": "nottingham-forest",
-          "name": "Nottingham Forest FC"
+          "slug": "chelsea",
+          "name": "Chelsea FC"
         },
-        "home": true
+        "home": false
       },
-      "updatedAt": "2026-12-26T22:16:26.366Z"
+      "updatedAt": "2026-12-30T22:16:08.552Z"
     },
     {
       "slug": "lee-kang-in",

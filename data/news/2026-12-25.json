@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-24T22:13:02.613Z",
-  "runId": "collect-prod-20261224T221257Z-4680",
+  "generatedAt": "2026-12-30T22:12:46.065Z",
+  "runId": "collect-prod-20261230T221245Z-b9a5",
   "cards": [
     {
       "id": "c_0d879e45ba",
@@ -677,33 +677,6 @@
       "created": "2026-12-24T22:12:57.100Z"
     },
     {
-      "id": "c_cd6b2e02aa",
-      "t": "Tottenham confirm Richarlison's Trabzonspor €12m transfer: How will his Spurs spell be remembered?",
-      "s": [],
-      "cat": "transfer",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "tottenham-hotspur"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7887408/2026/12/24/richarlison-trabzonspor-tottenham-transfer-news/",
-          "at": "2026-12-24T12:09:43.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-24T22:12:57.100Z"
-    },
-    {
       "id": "c_0a006d7607",
       "t": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
       "s": [],
@@ -776,34 +749,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-24T06:20:16.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-24T22:12:57.100Z"
-    },
-    {
-      "id": "c_1dc22a1f73",
-      "t": "The Expected Premier League Table: Aston Villa’s signings thrive. Man Utd's... not so much",
-      "s": [],
-      "cat": "transfer",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "aston-villa",
-        "manchester-united"
-      ],
-      "players": [],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7885258/2026/12/24/expected-premier-league-table-new-signings/",
-          "at": "2026-12-24T05:00:40.000Z",
           "tier": 2
         }
       ],
@@ -973,31 +918,6 @@
           "n": "BBC Sport",
           "u": "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo?at_medium=RSS&at_campaign=rss",
           "at": "2026-12-24T12:12:02.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
-      "ai": false,
-      "created": "2026-12-24T22:12:57.100Z"
-    },
-    {
-      "id": "c_1330836f88",
-      "t": "Introducing the 2026-27 Premier League Projections: Forecast, schedule and odds for every club",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [],
-      "players": [],
-      "imp": 1,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7886742/2026/12/24/premier-league-projections-26-27/",
-          "at": "2026-12-24T12:00:43.000Z",
           "tier": 2
         }
       ],

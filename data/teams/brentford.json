@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-26T15:00:00.000Z"
+    "updated": "2026-12-30T19:30:00.000Z"
   },
   "topPlayers": [
     {
@@ -21,14 +21,14 @@
       "assists": 1
     },
     {
+      "name": "Thiago",
+      "goals": 4,
+      "assists": 4
+    },
+    {
       "name": "Kevin Schade",
       "goals": 4,
       "assists": null
-    },
-    {
-      "name": "Dango Ouattara",
-      "goals": 3,
-      "assists": 3
     }
   ],
   "profile": {
@@ -49,15 +49,15 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325461367",
-    "kickoff": "2026-12-26T15:00:00.000Z",
+    "match": "hl-1325465622",
+    "kickoff": "2026-12-30T19:30:00.000Z",
     "comp": "EPL",
     "side": "away",
-    "opponent": "ipswich-town",
+    "opponent": "coventry-city",
     "startXI": [
       {
-        "name": "E. Balcombe",
-        "number": 31,
+        "name": "C. Kelleher",
+        "number": 1,
         "pos": "G",
         "grid": "1:1"
       },
@@ -68,14 +68,14 @@
         "grid": "2:1"
       },
       {
-        "name": "K. Ajer",
-        "number": 20,
+        "name": "S. van den Berg",
+        "number": 4,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "S. van den Berg",
-        "number": 4,
+        "name": "K. Ajer",
+        "number": 20,
         "pos": "D",
         "grid": "2:3"
       },
@@ -98,8 +98,8 @@
         "grid": "3:2"
       },
       {
-        "name": "J. Anthony",
-        "number": 19,
+        "name": "K. Schade",
+        "number": 7,
         "pos": "M",
         "grid": "4:1"
       },
@@ -110,8 +110,8 @@
         "grid": "4:2"
       },
       {
-        "name": "D. Ouattara",
-        "number": 11,
+        "name": "J. Anthony",
+        "number": 19,
         "pos": "M",
         "grid": "4:3"
       },
@@ -123,6 +123,18 @@
       }
     ],
     "substitutes": [
+      {
+        "name": "Kaye Iyowuna Furo",
+        "number": 47,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "E. Balcombe",
+        "number": 31,
+        "pos": "G",
+        "grid": null
+      },
       {
         "name": "E. Diouf",
         "number": 25,
@@ -137,21 +149,15 @@
         "korean": "kim-ji-soo"
       },
       {
-        "name": "K. Schade",
-        "number": 7,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "M. Jensen",
-        "number": 8,
-        "pos": "M",
-        "grid": null
-      },
-      {
         "name": "J. Dasilva",
         "number": 10,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "D. Ouattara",
+        "number": 11,
+        "pos": "F",
         "grid": null
       },
       {
@@ -164,12 +170,6 @@
         "name": "Fábio Carvalho",
         "number": 14,
         "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "H. Valdimarsson",
-        "number": 12,
-        "pos": "G",
         "grid": null
       },
       {

@@ -2,25 +2,25 @@
   "comp": "EPL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-29T22:13:23.674Z",
+  "updatedAt": "2026-12-30T22:14:08.569Z",
   "standings": [
     {
       "pos": 1,
       "prevPos": 1,
       "team": "arsenal",
-      "played": 17,
-      "w": 11,
+      "played": 18,
+      "w": 12,
       "d": 5,
       "l": 1,
-      "gf": 29,
-      "ga": 15,
-      "pts": 38,
+      "gf": 31,
+      "ga": 16,
+      "pts": 41,
       "form": [
         "D",
+        "W",
+        "W",
         "D",
-        "W",
-        "W",
-        "D"
+        "W"
       ],
       "zone": "none"
     },
@@ -36,11 +36,11 @@
       "ga": 22,
       "pts": 35,
       "form": [
-        "W",
         "D",
         "D",
         "W",
-        "W"
+        "W",
+        "D"
       ],
       "zone": "none"
     },
@@ -66,7 +66,27 @@
     },
     {
       "pos": 4,
-      "prevPos": 6,
+      "prevPos": 5,
+      "team": "liverpool",
+      "played": 18,
+      "w": 9,
+      "d": 6,
+      "l": 3,
+      "gf": 28,
+      "ga": 19,
+      "pts": 33,
+      "form": [
+        "W",
+        "L",
+        "D",
+        "W",
+        "D"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 5,
+      "prevPos": 4,
       "team": "leeds-united",
       "played": 18,
       "w": 8,
@@ -85,35 +105,55 @@
       "zone": "none"
     },
     {
-      "pos": 5,
-      "prevPos": 4,
-      "team": "liverpool",
-      "played": 17,
-      "w": 8,
-      "d": 6,
+      "pos": 6,
+      "prevPos": 7,
+      "team": "brentford",
+      "played": 18,
+      "w": 7,
+      "d": 8,
       "l": 3,
-      "gf": 24,
-      "ga": 17,
-      "pts": 30,
+      "gf": 32,
+      "ga": 18,
+      "pts": 29,
       "form": [
+        "D",
         "W",
         "L",
         "D",
-        "W",
-        "D"
+        "W"
       ],
       "zone": "none"
     },
     {
-      "pos": 6,
-      "prevPos": 5,
+      "pos": 7,
+      "prevPos": 8,
+      "team": "chelsea",
+      "played": 18,
+      "w": 9,
+      "d": 2,
+      "l": 7,
+      "gf": 37,
+      "ga": 30,
+      "pts": 29,
+      "form": [
+        "W",
+        "D",
+        "L",
+        "W",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 8,
+      "prevPos": 6,
       "team": "aston-villa",
-      "played": 17,
+      "played": 18,
       "w": 7,
       "d": 7,
-      "l": 3,
-      "gf": 31,
-      "ga": 23,
+      "l": 4,
+      "gf": 33,
+      "ga": 27,
       "pts": 28,
       "form": [
         "W",
@@ -125,19 +165,19 @@
       "zone": "none"
     },
     {
-      "pos": 7,
-      "prevPos": 7,
-      "team": "brentford",
-      "played": 17,
-      "w": 6,
-      "d": 8,
-      "l": 3,
-      "gf": 29,
-      "ga": 17,
+      "pos": 9,
+      "prevPos": 9,
+      "team": "newcastle-united",
+      "played": 18,
+      "w": 7,
+      "d": 5,
+      "l": 6,
+      "gf": 28,
+      "ga": 25,
       "pts": 26,
       "form": [
-        "D",
-        "D",
+        "L",
+        "W",
         "W",
         "L",
         "D"
@@ -145,19 +185,19 @@
       "zone": "none"
     },
     {
-      "pos": 8,
-      "prevPos": 8,
-      "team": "chelsea",
-      "played": 17,
-      "w": 8,
-      "d": 2,
-      "l": 7,
-      "gf": 33,
-      "ga": 30,
+      "pos": 10,
+      "prevPos": 12,
+      "team": "bournemouth",
+      "played": 18,
+      "w": 7,
+      "d": 5,
+      "l": 6,
+      "gf": 24,
+      "ga": 23,
       "pts": 26,
       "form": [
-        "W",
-        "W",
+        "L",
+        "L",
         "D",
         "L",
         "W"
@@ -165,28 +205,8 @@
       "zone": "none"
     },
     {
-      "pos": 9,
+      "pos": 11,
       "prevPos": 10,
-      "team": "newcastle-united",
-      "played": 17,
-      "w": 7,
-      "d": 4,
-      "l": 6,
-      "gf": 26,
-      "ga": 23,
-      "pts": 25,
-      "form": [
-        "W",
-        "L",
-        "W",
-        "W",
-        "L"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 10,
-      "prevPos": 9,
       "team": "hull-city",
       "played": 18,
       "w": 6,
@@ -205,7 +225,7 @@
       "zone": "none"
     },
     {
-      "pos": 11,
+      "pos": 12,
       "prevPos": 11,
       "team": "tottenham-hotspur",
       "played": 18,
@@ -225,28 +245,28 @@
       "zone": "none"
     },
     {
-      "pos": 12,
-      "prevPos": 12,
-      "team": "bournemouth",
-      "played": 17,
-      "w": 6,
-      "d": 5,
-      "l": 6,
-      "gf": 22,
-      "ga": 23,
-      "pts": 23,
+      "pos": 13,
+      "prevPos": 14,
+      "team": "nottingham-forest",
+      "played": 18,
+      "w": 4,
+      "d": 7,
+      "l": 7,
+      "gf": 19,
+      "ga": 25,
+      "pts": 19,
       "form": [
         "D",
-        "L",
-        "L",
         "D",
-        "L"
+        "W",
+        "L",
+        "D"
       ],
       "zone": "none"
     },
     {
-      "pos": 13,
-      "prevPos": 14,
+      "pos": 14,
+      "prevPos": 13,
       "team": "everton",
       "played": 18,
       "w": 4,
@@ -256,91 +276,71 @@
       "ga": 25,
       "pts": 19,
       "form": [
-        "L",
         "D",
         "L",
         "L",
-        "L"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 14,
-      "prevPos": 13,
-      "team": "nottingham-forest",
-      "played": 17,
-      "w": 4,
-      "d": 6,
-      "l": 7,
-      "gf": 17,
-      "ga": 23,
-      "pts": 18,
-      "form": [
-        "D",
-        "D",
-        "D",
-        "W",
-        "L"
+        "L",
+        "D"
       ],
       "zone": "none"
     },
     {
       "pos": 15,
-      "prevPos": 15,
-      "team": "sunderland",
-      "played": 17,
+      "prevPos": 17,
+      "team": "manchester-united",
+      "played": 18,
       "w": 4,
       "d": 5,
-      "l": 8,
-      "gf": 16,
-      "ga": 25,
+      "l": 9,
+      "gf": 25,
+      "ga": 35,
       "pts": 17,
       "form": [
+        "W",
+        "L",
         "L",
         "W",
-        "D",
-        "D",
         "W"
       ],
       "zone": "none"
     },
     {
       "pos": 16,
-      "prevPos": 16,
-      "team": "coventry-city",
-      "played": 17,
-      "w": 5,
-      "d": 1,
-      "l": 11,
-      "gf": 18,
-      "ga": 37,
-      "pts": 16,
+      "prevPos": 15,
+      "team": "sunderland",
+      "played": 18,
+      "w": 4,
+      "d": 5,
+      "l": 9,
+      "gf": 16,
+      "ga": 27,
+      "pts": 17,
       "form": [
         "W",
-        "L",
-        "L",
         "D",
+        "D",
+        "W",
         "L"
       ],
       "zone": "none"
     },
     {
       "pos": 17,
-      "prevPos": 17,
-      "team": "manchester-united",
-      "played": 17,
-      "w": 3,
-      "d": 5,
-      "l": 9,
-      "gf": 23,
-      "ga": 35,
-      "pts": 14,
+      "prevPos": 16,
+      "team": "coventry-city",
+      "played": 18,
+      "w": 5,
+      "d": 1,
+      "l": 12,
+      "gf": 19,
+      "ga": 40,
+      "pts": 16,
       "form": [
         "L",
-        "W",
         "L",
+        "D",
         "L",
-        "W"
+        "L"
       ],
       "zone": "none"
     },
@@ -348,16 +348,16 @@
       "pos": 18,
       "prevPos": 18,
       "team": "fulham",
-      "played": 17,
+      "played": 18,
       "w": 2,
       "d": 7,
-      "l": 8,
-      "gf": 15,
-      "ga": 27,
+      "l": 9,
+      "gf": 16,
+      "ga": 29,
       "pts": 13,
       "form": [
         "D",
-        "D",
+        "L",
         "L",
         "L",
         "L"
@@ -368,19 +368,19 @@
       "pos": 19,
       "prevPos": 19,
       "team": "crystal-palace",
-      "played": 17,
+      "played": 18,
       "w": 3,
       "d": 4,
-      "l": 10,
+      "l": 11,
       "gf": 23,
-      "ga": 39,
+      "ga": 41,
       "pts": 13,
       "form": [
-        "L",
         "D",
         "W",
         "D",
-        "D"
+        "D",
+        "L"
       ],
       "zone": "relegation"
     },
@@ -388,19 +388,19 @@
       "pos": 20,
       "prevPos": 20,
       "team": "ipswich-town",
-      "played": 17,
+      "played": 18,
       "w": 3,
       "d": 4,
-      "l": 10,
+      "l": 11,
       "gf": 18,
-      "ga": 35,
+      "ga": 39,
       "pts": 13,
       "form": [
         "L",
         "L",
         "L",
-        "L",
-        "D"
+        "D",
+        "L"
       ],
       "zone": "relegation"
     }
@@ -2649,8 +2649,11 @@
       "kickoff": "2026-12-29T20:15:00Z",
       "home": "everton",
       "away": "manchester-city",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 0,
+        "a": 0
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560712",
@@ -2659,8 +2662,11 @@
       "kickoff": "2026-12-30T19:30:00Z",
       "home": "fulham",
       "away": "arsenal",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 1,
+        "a": 2
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560713",
@@ -2669,8 +2675,11 @@
       "kickoff": "2026-12-30T19:30:00Z",
       "home": "coventry-city",
       "away": "brentford",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 1,
+        "a": 3
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560715",
@@ -2679,8 +2688,11 @@
       "kickoff": "2026-12-30T19:30:00Z",
       "home": "newcastle-united",
       "away": "nottingham-forest",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 2
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560717",
@@ -2689,8 +2701,11 @@
       "kickoff": "2026-12-30T19:30:00Z",
       "home": "manchester-united",
       "away": "sunderland",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 2,
+        "a": 0
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560721",
@@ -2699,8 +2714,11 @@
       "kickoff": "2026-12-30T19:30:00Z",
       "home": "crystal-palace",
       "away": "bournemouth",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 0,
+        "a": 2
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560714",
@@ -2719,8 +2737,11 @@
       "kickoff": "2026-12-30T20:15:00Z",
       "home": "ipswich-town",
       "away": "chelsea",
-      "score": null,
-      "status": "scheduled"
+      "score": {
+        "h": 0,
+        "a": 4
+      },
+      "status": "finished"
     },
     {
       "id": "fd-560724",
@@ -4841,28 +4862,36 @@
       "played": 18
     },
     {
+      "player": "Harvey Barnes",
+      "team": "newcastle-united",
+      "goals": 10,
+      "assists": 3,
+      "penalties": 1,
+      "played": 18
+    },
+    {
       "player": "Nicolas Jackson",
       "team": "aston-villa",
       "goals": 10,
       "assists": 1,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "João Pedro",
       "team": "chelsea",
-      "goals": 8,
+      "goals": 9,
       "assists": 3,
       "penalties": null,
-      "played": 8
+      "played": 9
     },
     {
-      "player": "Harvey Barnes",
-      "team": "newcastle-united",
+      "player": "Bruno Fernandes",
+      "team": "manchester-united",
       "goals": 8,
-      "assists": 3,
-      "penalties": 1,
-      "played": 17
+      "assists": 5,
+      "penalties": 3,
+      "played": 18
     },
     {
       "player": "Alysson",
@@ -4870,15 +4899,15 @@
       "goals": 8,
       "assists": null,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Kai Havertz",
       "team": "arsenal",
       "goals": 7,
-      "assists": 1,
+      "assists": 2,
       "penalties": 1,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Thierno Barry",
@@ -4889,19 +4918,19 @@
       "played": 18
     },
     {
+      "player": "Morgan Rogers",
+      "team": "chelsea",
+      "goals": 7,
+      "assists": 4,
+      "penalties": null,
+      "played": 18
+    },
+    {
       "player": "Alexander Isak",
       "team": "liverpool",
       "goals": 7,
       "assists": null,
       "penalties": null,
-      "played": 16
-    },
-    {
-      "player": "Bruno Fernandes",
-      "team": "manchester-united",
-      "goals": 7,
-      "assists": 5,
-      "penalties": 3,
       "played": 17
     },
     {
@@ -4918,15 +4947,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "played": 17
-    },
-    {
-      "player": "Morgan Rogers",
-      "team": "chelsea",
-      "goals": 6,
-      "assists": 3,
-      "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Pascal Groß",
@@ -4935,6 +4956,14 @@
       "assists": 5,
       "penalties": 2,
       "played": 18
+    },
+    {
+      "player": "Liam Delap",
+      "team": "nottingham-forest",
+      "goals": 6,
+      "assists": null,
+      "penalties": null,
+      "played": 16
     },
     {
       "player": "Charalampos Kostoulas",
@@ -4950,7 +4979,7 @@
       "goals": 6,
       "assists": 5,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Martin Ødegaard",
@@ -4958,7 +4987,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": 1,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Keane Lewis-Potter",
@@ -4966,7 +4995,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Jack Hinshelwood",
@@ -4988,17 +5017,17 @@
       "player": "Bryan Mbeumo",
       "team": "manchester-united",
       "goals": 5,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
-      "player": "Liam Delap",
-      "team": "nottingham-forest",
+      "player": "Jack Rudoni",
+      "team": "coventry-city",
       "goals": 5,
-      "assists": null,
-      "penalties": null,
-      "played": 15
+      "assists": 3,
+      "penalties": 2,
+      "played": 18
     },
     {
       "player": "James Maddison",
@@ -5030,7 +5059,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": 1,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Dan Ndoye",
@@ -5038,6 +5067,14 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
+      "played": 18
+    },
+    {
+      "player": "Morgan Gibbs-White",
+      "team": "nottingham-forest",
+      "goals": 4,
+      "assists": 4,
+      "penalties": 2,
       "played": 17
     },
     {
@@ -5046,7 +5083,15 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "played": 17
+      "played": 18
+    },
+    {
+      "player": "Justin Kluivert",
+      "team": "bournemouth",
+      "goals": 4,
+      "assists": 3,
+      "penalties": 1,
+      "played": 15
     },
     {
       "player": "Mohamed Belloumi",
@@ -5073,12 +5118,12 @@
       "played": 15
     },
     {
-      "player": "Jack Rudoni",
-      "team": "coventry-city",
+      "player": "Thiago",
+      "team": "brentford",
       "goals": 4,
-      "assists": 3,
-      "penalties": 2,
-      "played": 17
+      "assists": 4,
+      "penalties": 1,
+      "played": 15
     },
     {
       "player": "Diego Gómez",
@@ -5094,7 +5139,15 @@
       "goals": 4,
       "assists": 1,
       "penalties": 1,
-      "played": 17
+      "played": 18
+    },
+    {
+      "player": "Florian Wirtz",
+      "team": "liverpool",
+      "goals": 4,
+      "assists": 8,
+      "penalties": null,
+      "played": 18
     },
     {
       "player": "Emanuel Emegha",
@@ -5118,7 +5171,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Anton Stach",
@@ -5134,7 +5187,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Cody Gakpo",
@@ -5148,16 +5201,8 @@
       "player": "Dominik Szoboszlai",
       "team": "liverpool",
       "goals": 3,
-      "assists": 2,
-      "penalties": 1,
-      "played": 15
-    },
-    {
-      "player": "Morgan Gibbs-White",
-      "team": "nottingham-forest",
-      "goals": 3,
       "assists": 4,
-      "penalties": 2,
+      "penalties": 1,
       "played": 16
     },
     {
@@ -5174,7 +5219,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Pedro Neto",
@@ -5182,7 +5227,7 @@
       "goals": 3,
       "assists": 5,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Leif Davis",
@@ -5190,7 +5235,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Enzo Le Fée",
@@ -5198,7 +5243,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": 3,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Jørgen Strand Larsen",
@@ -5206,15 +5251,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "played": 15
-    },
-    {
-      "player": "Justin Kluivert",
-      "team": "bournemouth",
-      "goals": 3,
-      "assists": 3,
-      "penalties": null,
-      "played": 14
+      "played": 16
     },
     {
       "player": "Bruno Guimarães",
@@ -5222,13 +5259,21 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
-      "player": "Thiago",
+      "player": "Jaidon Anthony",
       "team": "brentford",
       "goals": 3,
-      "assists": 3,
+      "assists": 4,
+      "penalties": null,
+      "played": 18
+    },
+    {
+      "player": "Fabio Carvalho",
+      "team": "brentford",
+      "goals": 3,
+      "assists": 1,
       "penalties": null,
       "played": 14
     },
@@ -5238,7 +5283,7 @@
       "goals": 3,
       "assists": 8,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Enzo Fernández",
@@ -5265,12 +5310,20 @@
       "played": 15
     },
     {
+      "player": "John McGinn",
+      "team": "aston-villa",
+      "goals": 3,
+      "assists": 5,
+      "penalties": 2,
+      "played": 18
+    },
+    {
       "player": "Yeremi Pino",
       "team": "crystal-palace",
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Dango Ouattara",
@@ -5278,7 +5331,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Tatsuhiro Sakamoto",
@@ -5286,15 +5339,23 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
+      "played": 18
+    },
+    {
+      "player": "Alexis Mac Allister",
+      "team": "liverpool",
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
       "played": 17
     },
     {
-      "player": "Florian Wirtz",
-      "team": "liverpool",
+      "player": "Moisés Caicedo",
+      "team": "chelsea",
       "goals": 3,
-      "assists": 6,
+      "assists": 1,
       "penalties": null,
-      "played": 17
+      "played": 14
     },
     {
       "player": "Matias Fernandez-Pardo",
@@ -5302,7 +5363,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Nilson Angulo",
@@ -5318,7 +5379,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": 1,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Maxim De Cuyper",
@@ -5334,7 +5395,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 12
+      "played": 13
     },
     {
       "player": "Joe Willock",
@@ -5342,7 +5403,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Joshua King",
@@ -5374,7 +5435,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 14
+      "played": 15
     },
     {
       "player": "Zian Flemming",
@@ -5382,29 +5443,13 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Igor Jesus",
       "team": "nottingham-forest",
       "goals": 2,
       "assists": null,
-      "penalties": null,
-      "played": 12
-    },
-    {
-      "player": "Jaidon Anthony",
-      "team": "brentford",
-      "goals": 2,
-      "assists": 4,
-      "penalties": null,
-      "played": 17
-    },
-    {
-      "player": "Fabio Carvalho",
-      "team": "brentford",
-      "goals": 2,
-      "assists": 1,
       "penalties": null,
       "played": 13
     },
@@ -5438,15 +5483,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 12
-    },
-    {
-      "player": "John McGinn",
-      "team": "aston-villa",
-      "goals": 2,
-      "assists": 5,
-      "penalties": 1,
-      "played": 17
+      "played": 13
     },
     {
       "player": "Kristoffer Ajer",
@@ -5454,7 +5491,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Dominic Solanke",
@@ -5476,9 +5513,9 @@
       "player": "Noni Madueke",
       "team": "arsenal",
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Omar Marmoush",
@@ -5494,7 +5531,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Gabriel Magalhães",
@@ -5502,7 +5539,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Taiwo Awoniyi",
@@ -5518,7 +5555,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 15
+      "played": 16
     },
     {
       "player": "Jacob Murphy",
@@ -5526,15 +5563,7 @@
       "goals": 2,
       "assists": 4,
       "penalties": null,
-      "played": 17
-    },
-    {
-      "player": "Alexis Mac Allister",
-      "team": "liverpool",
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "played": 16
+      "played": 18
     },
     {
       "player": "Youri Tielemans",
@@ -5542,7 +5571,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Eberechi Eze",
@@ -5550,7 +5579,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Sean Longstaff",
@@ -5582,7 +5611,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Levi Colwill",
@@ -5590,7 +5619,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Estevao",
@@ -5606,7 +5635,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 11
+      "played": 12
     },
     {
       "player": "Darío Osorio",
@@ -5614,15 +5643,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "played": 13
-    },
-    {
-      "player": "Semi Ajayi",
-      "team": "hull-city",
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "played": 18
+      "played": 14
     }
   ]
 }

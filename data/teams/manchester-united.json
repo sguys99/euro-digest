@@ -14,18 +14,18 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-27T16:30:00.000Z"
+    "updated": "2026-12-30T19:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Bruno Fernandes",
-      "goals": 7,
+      "goals": 8,
       "assists": 5
     },
     {
       "name": "Bryan Mbeumo",
       "goals": 5,
-      "assists": 1
+      "assists": 2
     },
     {
       "name": "Matheus Cunha",
@@ -55,11 +55,11 @@
   ],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325462218",
-    "kickoff": "2026-12-27T16:30:00.000Z",
+    "match": "hl-1325470728",
+    "kickoff": "2026-12-30T19:30:00.000Z",
     "comp": "EPL",
     "side": "home",
-    "opponent": "nottingham-forest",
+    "opponent": "sunderland",
     "startXI": [
       {
         "name": "S. Lammens",
@@ -92,26 +92,26 @@
         "grid": "2:4"
       },
       {
-        "name": "Y. Tielemans",
-        "number": 18,
+        "name": "K. Mainoo",
+        "number": 37,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "K. Mainoo",
-        "number": 37,
+        "name": "Andrey Santos",
+        "number": 17,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "M. Mount",
-        "number": 7,
+        "name": "Bruno Fernandes",
+        "number": 8,
         "pos": "M",
         "grid": "4:1"
       },
       {
-        "name": "Bruno Fernandes",
-        "number": 8,
+        "name": "Y. Tielemans",
+        "number": 18,
         "pos": "M",
         "grid": "4:2"
       },
@@ -130,8 +130,8 @@
     ],
     "substitutes": [
       {
-        "name": "J. Zirkzee",
-        "number": 11,
+        "name": "A. Diallo",
+        "number": 16,
         "pos": "F",
         "grid": null
       },
@@ -142,26 +142,14 @@
         "grid": null
       },
       {
-        "name": "S. Lacey",
-        "number": 31,
-        "pos": "F",
+        "name": "H. Amass",
+        "number": 41,
+        "pos": "D",
         "grid": null
       },
       {
-        "name": "A. Diallo",
-        "number": 16,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "Andrey Santos",
-        "number": 17,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "R. Munro",
-        "number": 55,
+        "name": "Daniel Armer",
+        "number": 57,
         "pos": "D",
         "grid": null
       },
@@ -181,6 +169,18 @@
         "name": "K. Darlow",
         "number": 12,
         "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "S. Lacey",
+        "number": 31,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "J. Zirkzee",
+        "number": 11,
+        "pos": "F",
         "grid": null
       }
     ]

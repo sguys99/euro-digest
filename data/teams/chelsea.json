@@ -12,18 +12,18 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-27T14:00:00.000Z"
+    "updated": "2026-12-30T20:15:00.000Z"
   },
   "topPlayers": [
     {
       "name": "João Pedro",
-      "goals": 8,
+      "goals": 9,
       "assists": 3
     },
     {
       "name": "Morgan Rogers",
-      "goals": 6,
-      "assists": 3
+      "goals": 7,
+      "assists": 4
     },
     {
       "name": "Cole Palmer",
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325457112",
-    "kickoff": "2026-12-27T14:00:00.000Z",
+    "match": "hl-1325469877",
+    "kickoff": "2026-12-30T20:15:00.000Z",
     "comp": "EPL",
     "side": "away",
-    "opponent": "coventry-city",
+    "opponent": "ipswich-town",
     "startXI": [
       {
         "name": "E. Martínez",
@@ -66,14 +66,14 @@
         "grid": "2:1"
       },
       {
-        "name": "M. Lacroix",
-        "number": 5,
+        "name": "L. Colwill",
+        "number": 6,
         "pos": "D",
         "grid": "2:2"
       },
       {
-        "name": "Joshua Kofi Acheampong",
-        "number": 34,
+        "name": "M. Lacroix",
+        "number": 5,
         "pos": "D",
         "grid": "2:3"
       },
@@ -90,8 +90,8 @@
         "grid": "3:1"
       },
       {
-        "name": "J. Henderson",
-        "number": 14,
+        "name": "R. Lavia",
+        "number": 45,
         "pos": "M",
         "grid": "3:2"
       },
@@ -114,16 +114,28 @@
         "grid": "4:3"
       },
       {
-        "name": "João Pedro",
-        "number": 9,
+        "name": "C. Ezenwata",
+        "number": 62,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
+        "name": "M. Penders",
+        "number": 39,
+        "pos": "G",
+        "grid": null
+      },
+      {
         "name": "W. Fofana",
         "number": 3,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "Joshua Kofi Acheampong",
+        "number": 34,
         "pos": "D",
         "grid": null
       },
@@ -134,14 +146,14 @@
         "grid": null
       },
       {
-        "name": "R. Lavia",
-        "number": 45,
+        "name": "R. Watson",
+        "number": 31,
         "pos": "M",
         "grid": null
       },
       {
-        "name": "Geovany Tcherno Quenda",
-        "number": 23,
+        "name": "J. Henderson",
+        "number": 14,
         "pos": "M",
         "grid": null
       },
@@ -152,27 +164,15 @@
         "grid": null
       },
       {
-        "name": "Estêvão",
-        "number": 41,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "M. Penders",
-        "number": 39,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "D. Welbeck",
-        "number": 18,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "R. Watson",
-        "number": 31,
+        "name": "Geovany Tcherno Quenda",
+        "number": 23,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "João Pedro",
+        "number": 9,
+        "pos": "F",
         "grid": null
       }
     ]

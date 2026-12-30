@@ -2,7 +2,7 @@
   "comp": "UCL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-28T22:14:54.585Z",
+  "updatedAt": "2026-12-30T22:16:08.463Z",
   "standings": [
     {
       "pos": 1,
@@ -426,26 +426,6 @@
     },
     {
       "pos": 22,
-      "prevPos": 22,
-      "team": "lask",
-      "played": 6,
-      "w": 2,
-      "d": 1,
-      "l": 3,
-      "gf": 12,
-      "ga": 12,
-      "pts": 7,
-      "form": [
-        "L",
-        "W",
-        "W",
-        "L",
-        "D"
-      ],
-      "zone": "playoff"
-    },
-    {
-      "pos": 23,
       "prevPos": 23,
       "team": "stuttgart",
       "played": 6,
@@ -461,6 +441,26 @@
         "L",
         "L",
         "L"
+      ],
+      "zone": "playoff"
+    },
+    {
+      "pos": 22,
+      "prevPos": 22,
+      "team": "lask",
+      "played": 6,
+      "w": 2,
+      "d": 1,
+      "l": 3,
+      "gf": 12,
+      "ga": 12,
+      "pts": 7,
+      "form": [
+        "L",
+        "W",
+        "W",
+        "L",
+        "D"
       ],
       "zone": "playoff"
     },
@@ -486,26 +486,6 @@
     },
     {
       "pos": 25,
-      "prevPos": 25,
-      "team": "napoli",
-      "played": 6,
-      "w": 2,
-      "d": 1,
-      "l": 3,
-      "gf": 10,
-      "ga": 14,
-      "pts": 7,
-      "form": [
-        "L",
-        "W",
-        "L",
-        "D",
-        "W"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 26,
       "prevPos": 26,
       "team": "rb-leipzig",
       "played": 6,
@@ -525,7 +505,27 @@
       "zone": "none"
     },
     {
-      "pos": 27,
+      "pos": 25,
+      "prevPos": 25,
+      "team": "napoli",
+      "played": 6,
+      "w": 2,
+      "d": 1,
+      "l": 3,
+      "gf": 10,
+      "ga": 14,
+      "pts": 7,
+      "form": [
+        "L",
+        "W",
+        "L",
+        "D",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 25,
       "prevPos": 27,
       "team": "lille",
       "played": 6,

@@ -12,23 +12,23 @@
   "formation": {
     "shape": "3-4-2-1",
     "source": "api",
-    "updated": "2026-12-27T16:30:00.000Z"
+    "updated": "2026-12-30T19:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Liam Delap",
-      "goals": 5,
+      "goals": 6,
       "assists": null
+    },
+    {
+      "name": "Morgan Gibbs-White",
+      "goals": 4,
+      "assists": 4
     },
     {
       "name": "Dan Ndoye",
       "goals": 4,
       "assists": 1
-    },
-    {
-      "name": "Morgan Gibbs-White",
-      "goals": 3,
-      "assists": 4
     }
   ],
   "profile": {
@@ -47,11 +47,11 @@
   "reading": [],
   "lineup": {
     "formation": "3-4-2-1",
-    "match": "hl-1325462218",
-    "kickoff": "2026-12-27T16:30:00.000Z",
+    "match": "hl-1325471579",
+    "kickoff": "2026-12-30T19:30:00.000Z",
     "comp": "EPL",
     "side": "away",
-    "opponent": "manchester-united",
+    "opponent": "newcastle-united",
     "startXI": [
       {
         "name": "M. Sels",
@@ -60,14 +60,14 @@
         "grid": "1:1"
       },
       {
-        "name": "O. Diomande",
-        "number": 2,
+        "name": "Murillo",
+        "number": 5,
         "pos": "D",
         "grid": "2:1"
       },
       {
-        "name": "Murillo",
-        "number": 5,
+        "name": "N. Milenković",
+        "number": 31,
         "pos": "D",
         "grid": "2:2"
       },
@@ -84,20 +84,20 @@
         "grid": "3:1"
       },
       {
-        "name": "X. Schlager",
-        "number": 21,
+        "name": "I. Sangaré",
+        "number": 6,
         "pos": "M",
         "grid": "3:2"
       },
       {
-        "name": "I. Sangaré",
-        "number": 6,
+        "name": "J. McAtee",
+        "number": 24,
         "pos": "M",
         "grid": "3:3"
       },
       {
-        "name": "D. Muñoz",
-        "number": 27,
+        "name": "N. Williams",
+        "number": 3,
         "pos": "M",
         "grid": "3:4"
       },
@@ -134,32 +134,8 @@
         "grid": null
       },
       {
-        "name": "John",
-        "number": 12,
-        "pos": "G",
-        "grid": null
-      },
-      {
-        "name": "N. Milenković",
-        "number": 31,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "N. Williams",
-        "number": 3,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "O. Aina",
-        "number": 34,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "C. Hudson-Odoi",
-        "number": 7,
+        "name": "C. Wood",
+        "number": 9,
         "pos": "F",
         "grid": null
       },
@@ -170,9 +146,33 @@
         "grid": null
       },
       {
-        "name": "J. McAtee",
-        "number": 24,
+        "name": "X. Schlager",
+        "number": 21,
         "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "N. Domínguez",
+        "number": 8,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "C. Hudson-Odoi",
+        "number": 7,
+        "pos": "F",
+        "grid": null
+      },
+      {
+        "name": "O. Aina",
+        "number": 34,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "John",
+        "number": 12,
+        "pos": "G",
         "grid": null
       }
     ]

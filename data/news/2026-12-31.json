@@ -1,0 +1,1261 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-30T22:12:51.004Z",
+  "runId": "collect-prod-20261230T221245Z-b9a5",
+  "cards": [
+    {
+      "id": "c_b9f4ff528e",
+      "t": "[오피셜] 이강인 웃을 공식발표! \"강도 높은 훈련 소화\"...아틀레티코 핵심 바에나 조기 컴백",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 5,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701822",
+          "at": "2026-12-30T19:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_ca325d87c5",
+      "t": "“8개월 동안 뛸 수 없다는 사실 받아들이기 어려웠다”…이강인도 쾌유 기원했던 흐비차, 부상 2개월 만에 전한 희소식 “내 무릎은 괜찮다”",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701835",
+          "at": "2026-12-30T22:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_a5fe0db374",
+      "t": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "chelsea"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T20:08:01.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_b583e06788",
+      "t": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "manchester-united",
+        "bayern-munchen"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T19:11:08.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_610b1376cd",
+      "t": "[오피셜] 日 최고 유망주라고 평가했는데...'이강인 후배'→발렌시아 벤치 추락하자 메시 구단주 팀 엘덴세 임대 이적",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701816",
+          "at": "2026-12-30T12:17:10.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_c21dcf64ce",
+      "t": "[PL REVIEW] 포체티노의 맨유가 살아난다…‘래시포드 1골 1도움+브루노 쐐기골’ 선덜랜드 2-0 제압! 2연승 질주하며 15위 도약",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "sunderland"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701834",
+          "at": "2026-12-30T21:22:23.000Z",
+          "tier": 3
+        },
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=315352",
+          "at": "2026-12-30T22:02:38.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_df0c74178f",
+      "t": "Aston Villa-Liverpool, Chiesa torna al gol: non segnava da gennaio",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "aston-villa",
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/aston-villa-liverpool-chiesa-gol-501337",
+          "at": "2026-12-30T21:53:33.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_e2d7632afe",
+      "t": "Seconda vittoria consecutiva per il Manchester United: è la prima volta in questa stagione",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/manchester-united-sunderland-seconda-vittoria-consecutiva-premier-league-501336",
+          "at": "2026-12-30T21:10:06.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_e6a024c6ae",
+      "t": "Genoa-Lucca, il retroscena: l'attaccante ha rinunciato a una parte dello stipendio percepito a Napoli",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "genoa",
+        "napoli"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/calciomercato/genoa-lucca-retroscena-stipendio-napoli-501334",
+          "at": "2026-12-30T20:12:07.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_fce727240a",
+      "t": "Inter, la probabile formazione contro il Sassuolo: ballottaggio in attacco",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "inter",
+        "sassuolo",
+        "como",
+        "lecce",
+        "atalanta",
+        "udinese"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/inter-probabile-formazione-sassuolo-serie-a-2026-2027-501315",
+          "at": "2026-12-30T20:00:39.000Z",
+          "tier": 2
+        },
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/como-probabile-formazione-lecce-501326",
+          "at": "2026-12-30T19:50:00.000Z",
+          "tier": 2
+        },
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/atalanta-probabile-formazione-udinese-serie-a-2026-2027-501328",
+          "at": "2026-12-30T19:44:06.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_32bc99101e",
+      "t": "Freedman leaves role amid Premier League return links",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T11:47:56.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_b86ae3855f",
+      "t": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "barcelona",
+        "chelsea"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T07:43:30.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_3d74200ea5",
+      "t": "[오피셜] 하늘도 포체티노 감독을 외면하나…맨유, 모처럼 살아나던 마운트마저 부상으로 쓰러졌다 “몇 주 동안 결장할 것”",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701832",
+          "at": "2026-12-30T20:55:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_c47e3ff900",
+      "t": "Bologna su Gineitis: la richiesta del Torino è di almeno 18 milioni",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "bologna",
+        "torino"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/calciomercato/gineitis-bologna-torino-richiesta-501335",
+          "at": "2026-12-30T20:47:02.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_71edbe7e50",
+      "t": "Serie A, tutte le probabili formazioni della 17ª giornata",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/serie-a-probabili-formazioni-17-giornata-501333",
+          "at": "2026-12-30T19:30:56.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_1159e7d0d0",
+      "t": "Lucca è un nuovo giocatore del Genoa: \"Mi metto a disposizione con spirito di sacrificio\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "genoa"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/lucca-genoa-ufficiale-news-501332",
+          "at": "2026-12-30T18:48:20.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_44bf2f5fe0",
+      "t": "Nuova avventura in panchina per Aaron Ramsey: è il nuovo allenatore del Bristol City",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/aaron-ramsey-bristol-city-501331",
+          "at": "2026-12-30T18:34:39.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_061cd35616",
+      "t": "[PL ISSUE] \"심판이 세트피스 관여\" 토트넘 불만에, 브라이튼 감독은 \"전혀 문제 없어, 실점하니 불만 드러낸 것\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701814",
+          "at": "2026-12-30T11:55:00.000Z",
+          "tier": 3
+        },
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=315324",
+          "at": "2026-12-30T00:25:59.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_947f1c1efe",
+      "t": "Cardiff's Moylan living the dream amid transfer talk",
+      "s": [],
+      "cat": "transfer",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T11:15:08.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_bf8d6e7dee",
+      "t": "The Premier League's shock Champions League contender. Plus: The town divided by Adidas and Puma",
+      "s": [],
+      "cat": "ucl",
+      "comp": [
+        "EPL",
+        "UCL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7898147/2026/12/30/leeds-premier-league-adidas-puma/",
+          "at": "2026-12-30T11:00:06.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_f1c6624633",
+      "t": "Santos goalkeeper and baby son die in speedboat accident",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T08:23:09.000Z",
+          "tier": 2
+        },
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7897965/2026/12/30/diogenes-vinicius-santos-missing-speedboat/",
+          "at": "2026-12-30T08:55:32.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_1dd2cb8cc5",
+      "t": "대한민국 국가대표의 반전에 독일도 주목했다…황희찬, 벤치 신세에서 이달의 골 수상까지! “42억 완전 영입, 갈수록 매력적”",
+      "s": [],
+      "cat": "national",
+      "comp": [],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701786",
+          "at": "2026-12-30T06:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_c660e44fbe",
+      "t": "이런 수비수가 대한민국 국가대표라니…맨유도 데이터 분석 끝에 김민재에게 반했다! “유럽에서 가장 뛰어난 중앙 수비수 중 한 명”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL",
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701780",
+          "at": "2026-12-30T06:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_985b6f548e",
+      "t": "맨유는 김민재 영입하고 싶고, 뮌헨은 잡고 싶다… 콤파니 감독의 절대 신뢰 속 재계약 가능성 거론, 英 언론",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "manchester-united",
+        "bayern-munchen"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=315321",
+          "at": "2026-12-29T23:43:46.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_fe4a193df7",
+      "t": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-29T23:23:18.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_f9d867fe5d",
+      "t": "Five-star Leeds thrash Hull to move into top four",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "leeds-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-29T22:29:08.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-29T23:12:26.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_a6fb204032",
+      "t": "David Moyes post-match interview - Everton 0-0 Manchester City",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "everton",
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c6grry2y9x7go?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-29T23:10:25.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cqy778x833v4o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-29T23:02:12.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_3acd4438da",
+      "t": "Everton left to rue missed chances in goalless draw against Man City",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "everton",
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-29T22:58:30.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_10991411da",
+      "t": "Arsenal must use 'special talent' Dowman - Arteta",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-29T22:31:51.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_513f6caa96",
+      "t": "Marmoush scores but Tottenham held at home by Brighton",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur",
+        "brighton"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-29T22:29:05.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_6007a0ecb5",
+      "t": "Hurzeler post-match interview - Tottenham Hotspur 1-1 Brighton & Hove Albion",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur",
+        "brighton"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cqwyy9n94wgyo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-29T22:19:15.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c6pww5d8ednpo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-29T22:12:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_9ac035694b",
+      "t": "Bristol City appoint Oxford's Ramsey as head coach",
+      "s": [],
+      "cat": "club",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T17:00:58.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_f9ba82d47d",
+      "t": "Is Ramsey right for Bristol City & biggest moment of 2026",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sounds/play/p0pwp7q4?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T16:07:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_b02b713a9d",
+      "t": "[PL STAR] '돈나룸마보다 내가 낫지'...손흥민과 동갑 골키퍼, 괴력 선방쇼! 무실점에 맨시티 주전 GK 교체 가능성",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701828",
+          "at": "2026-12-30T15:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_0306ccd324",
+      "t": "[오피셜] 루크 쇼-매과이어 조합 버릴까? 포체티노 선택 주목...리산드로, 부상자 중 유일 복귀! 선덜랜드전 출전 여부 관심",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "sunderland"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701823",
+          "at": "2026-12-30T15:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_348a81fb46",
+      "t": "살라-히샬리송 이어 반 다이크까지...리버풀과 9년 만에 이별 직전! 트라브존스포르가 노린다!",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701819",
+          "at": "2026-12-30T13:25:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_62cef1f209",
+      "t": "\"미안합니다, 사과하고 싶었습니다\"...홈 팬들 야유 받자 결국 고개 숙였다! 포파나 \"난 첼시 사랑해! 무시할 생각 없었어\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "chelsea"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701818",
+          "at": "2026-12-30T12:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_56fc7fa8ae",
+      "t": "Quiz: How well do you remember the Championship in 2026?",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T12:18:13.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_70d4a0fd09",
+      "t": "Mackay leaves Hibs amid recruitment restructure",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T11:22:04.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_063898a984",
+      "t": "How a South African teenager ended up playing with England's 1966 winners",
+      "s": [],
+      "cat": "national",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T11:16:57.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_382a98ed58",
+      "t": "Fifa said NI players needed British passport in 2006",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T10:31:39.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_65689cb69d",
+      "t": "[오피셜] 하늘은 맨유 왜 안 도와주나...'No.7' 마운트 또 부상 OUT! 선덜랜드 출전 불투명→\"계속 확인하고 지켜봐야\"",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "sunderland"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701809",
+          "at": "2026-12-30T09:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_a4d009b5bc",
+      "t": "'아직 포기 안 했다'...18경기 19골→결정력 최악! 토트넘, 결국 각포 영입 다시 시도! 리버풀과 줄다리기 예고",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur",
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701806",
+          "at": "2026-12-30T09:20:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_5281fd99c8",
+      "t": "🚨 Man City star ‘exploring exit’, fresh doubt over Liverpool star’s future, Arsenal eye Premier League sensation, Man Utd star available for £50m, & more",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-city",
+        "liverpool",
+        "arsenal",
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/man-city-star-exploring-exit-fresh",
+          "at": "2026-12-30T08:01:16.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    },
+    {
+      "id": "c_0649c5226a",
+      "t": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "everton",
+        "manchester-city"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-29T22:12:39.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-30T22:12:45.975Z"
+    }
+  ]
+}

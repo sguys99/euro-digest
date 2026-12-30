@@ -12,23 +12,18 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-27T14:00:00.000Z"
+    "updated": "2026-12-30T19:30:00.000Z"
   },
   "topPlayers": [
     {
       "name": "Jack Rudoni",
-      "goals": 4,
+      "goals": 5,
       "assists": 3
     },
     {
       "name": "Tatsuhiro Sakamoto",
       "goals": 3,
       "assists": null
-    },
-    {
-      "name": "Brandon Thomas-Asante",
-      "goals": 2,
-      "assists": 3
     }
   ],
   "profile": {
