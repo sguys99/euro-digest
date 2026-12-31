@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-25T22:17:57.771Z",
-  "runId": "collect-prod-20261225T221752Z-739e",
+  "generatedAt": "2026-12-31T22:12:59.542Z",
+  "runId": "collect-prod-20261231T221259Z-3060",
   "cards": [
     {
       "id": "c_a88eea5f4b",
@@ -1046,34 +1046,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-12-25T22:17:52.050Z"
-    },
-    {
-      "id": "c_dc46f0279c",
-      "t": "Premier League predictions: Man United vs Forest, Palace vs Arsenal and rest of GW17",
-      "s": [],
-      "cat": "other",
-      "comp": [
-        "EPL"
-      ],
-      "teams": [
-        "manchester-united",
-        "arsenal"
-      ],
-      "players": [],
-      "imp": 1,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7873923/2026/12/25/premier-league-predictions-gw17/",
-          "at": "2026-12-25T05:13:03.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-12-25T22:17:52.050Z"
     },

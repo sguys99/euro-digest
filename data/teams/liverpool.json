@@ -14,7 +14,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-26T17:30:00.000Z"
+    "updated": "2026-12-30T20:15:00.000Z"
   },
   "topPlayers": [
     {
@@ -49,11 +49,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325452857",
-    "kickoff": "2026-12-19T17:30:00.000Z",
+    "match": "hl-1325464771",
+    "kickoff": "2026-12-30T20:15:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "tottenham-hotspur",
+    "side": "away",
+    "opponent": "aston-villa",
     "startXI": [
       {
         "name": "Alisson Becker",
@@ -62,38 +62,38 @@
         "grid": "1:1"
       },
       {
-        "name": "M. Kerkez",
-        "number": 6,
+        "name": "K. Tsimikas",
+        "number": 21,
         "pos": "D",
         "grid": "2:1"
-      },
-      {
-        "name": "A. Mac Allister",
-        "number": 10,
-        "pos": "D",
-        "grid": "2:2"
       },
       {
         "name": "J. Jacquet",
         "number": 5,
         "pos": "D",
-        "grid": "2:3"
+        "grid": "2:2"
       },
       {
         "name": "R. Araújo",
         "number": 33,
         "pos": "D",
+        "grid": "2:3"
+      },
+      {
+        "name": "J. Frimpong",
+        "number": 30,
+        "pos": "D",
         "grid": "2:4"
       },
       {
-        "name": "T. Nyoni",
-        "number": 42,
+        "name": "A. Mac Allister",
+        "number": 10,
         "pos": "M",
         "grid": "3:1"
       },
       {
-        "name": "D. Szoboszlai",
-        "number": 8,
+        "name": "T. Nyoni",
+        "number": 42,
         "pos": "M",
         "grid": "3:2"
       },
@@ -110,8 +110,8 @@
         "grid": "4:2"
       },
       {
-        "name": "C. Gakpo",
-        "number": 18,
+        "name": "D. Szoboszlai",
+        "number": 8,
         "pos": "M",
         "grid": "4:3"
       },
@@ -124,39 +124,15 @@
     ],
     "substitutes": [
       {
-        "name": "J. McConnell",
-        "number": 53,
-        "pos": "M",
-        "grid": null
-      },
-      {
-        "name": "Víctor Muñoz",
-        "number": 23,
+        "name": "W. Wright",
+        "number": 79,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "K. Tsimikas",
-        "number": 21,
-        "pos": "D",
-        "grid": null
-      },
-      {
-        "name": "R. Ngumoha",
-        "number": 73,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "F. Chiesa",
-        "number": 14,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "J. Frimpong",
-        "number": 30,
-        "pos": "D",
+        "name": "G. Mamardashvili",
+        "number": 25,
+        "pos": "G",
         "grid": null
       },
       {
@@ -166,15 +142,39 @@
         "grid": null
       },
       {
+        "name": "G. Leoni",
+        "number": 15,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "L. Chambers",
+        "number": 44,
+        "pos": "D",
+        "grid": null
+      },
+      {
+        "name": "J. McConnell",
+        "number": 53,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "F. Chiesa",
+        "number": 14,
+        "pos": "F",
+        "grid": null
+      },
+      {
         "name": "L. Koumas",
         "number": 67,
         "pos": "F",
         "grid": null
       },
       {
-        "name": "G. Mamardashvili",
-        "number": 25,
-        "pos": "G",
+        "name": "R. Ngumoha",
+        "number": 73,
+        "pos": "F",
         "grid": null
       }
     ]

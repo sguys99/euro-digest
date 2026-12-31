@@ -2,7 +2,7 @@
   "comp": "UCL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-30T22:16:08.463Z",
+  "updatedAt": "2026-12-31T22:15:33.184Z",
   "standings": [
     {
       "pos": 1,
@@ -426,7 +426,7 @@
     },
     {
       "pos": 22,
-      "prevPos": 23,
+      "prevPos": 22,
       "team": "stuttgart",
       "played": 6,
       "w": 2,
@@ -486,7 +486,7 @@
     },
     {
       "pos": 25,
-      "prevPos": 26,
+      "prevPos": 25,
       "team": "rb-leipzig",
       "played": 6,
       "w": 2,
@@ -526,7 +526,7 @@
     },
     {
       "pos": 25,
-      "prevPos": 27,
+      "prevPos": 25,
       "team": "lille",
       "played": 6,
       "w": 2,

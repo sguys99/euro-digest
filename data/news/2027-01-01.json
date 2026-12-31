@@ -1,0 +1,1283 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2026-12-31T22:13:04.839Z",
+  "runId": "collect-prod-20261231T221259Z-3060",
+  "cards": [
+    {
+      "id": "c_ecd10d7074",
+      "t": "설영우와 함께 뛰었던 오스트리아 국대의 황당 주장...\"데클란 라이스는 레알이나 바르셀로나로 이적해야\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA",
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "real-madrid",
+        "barcelona"
+      ],
+      "players": [
+        "seol-young-woo",
+        "declan-rice"
+      ],
+      "imp": 5,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701881",
+          "at": "2026-12-31T16:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_f5ad9cabcd",
+      "t": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal",
+        "chelsea"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-31T20:39:11.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_a53b0c0142",
+      "t": "[오피셜] 이강인과 ATM, 리그 2위 탈환할 절호의 기회!...'레알 수문장' 쿠르투아, 공개 훈련 중 발목 염좌 부상 \"최대 7경기 결장 가능성\"",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid",
+        "real-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701882",
+          "at": "2026-12-31T17:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_38cb09be8d",
+      "t": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "real-madrid",
+        "leeds-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-31T16:28:02.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-31T13:59:50.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_afe3cd5843",
+      "t": "Jersey sign homegrown ex-Bournemouth striker Pitman",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "bournemouth"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cm4gg2qyxv12o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-31T16:07:04.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_1695ac3a54",
+      "t": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-31T15:32:45.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_0c10636a9a",
+      "t": "Arsenal's Dowman signs first professional contract",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-31T12:01:21.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_0f9f1dacd7",
+      "t": "Everton to open talks with Espanyol striker Fernandez",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "everton",
+        "espanyol"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-31T20:03:49.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_4f15bf113f",
+      "t": "Infortunio Endrick, cambiano i piani del Milan: in lista Diallo e non solo",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "milan"
+      ],
+      "players": [
+        "endrick"
+      ],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/calciomercato/diallo-milan-calciomercato-manchester-united-31-dicembre-2027-501366",
+          "at": "2026-12-31T18:00:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_1a86eab3ed",
+      "t": "JJ Gabriel è un nuovo giocatore del Real Madrid: la nota",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "real-madrid"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/calciomercato/jj-gabriel-real-madrid-comunicato-ufficiale-31-dicembre-2026-501365",
+          "at": "2026-12-31T17:30:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_70a3904dbf",
+      "t": "Real Madrid, infortunio per Endrick: rischia 5 mesi di stop",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "real-madrid"
+      ],
+      "players": [
+        "endrick"
+      ],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/endrick-infortunio-real-madrid-calciomercato-501363",
+          "at": "2026-12-31T17:10:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_be31749877",
+      "t": "Everton aiming to have new owners by summer 2027",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "everton"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-31T17:01:59.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_54c54bdd85",
+      "t": "Bologna-Gineitis, procede la trattativa con il Torino: la situazione",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "bologna",
+        "torino"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/calciomercato/bologna-gineitis-torino-calciomercato-trattativa-501361",
+          "at": "2026-12-31T16:30:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_b798f4f05b",
+      "t": "Man Utd have clicked under Pochettino - Mainoo",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-31T12:00:37.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_06e4934834",
+      "t": "Maguire penalty award at Arsenal was incorrect - panel",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-31T10:02:13.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_518a232ef7",
+      "t": "Transfer sagas and wonder kids - young players to watch in 2027",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-31T08:05:56.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_e5878a90d7",
+      "t": "A sliding-doors moment - so will the real Liverpool now stand up?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-31T00:58:09.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_ea2186b00d",
+      "t": "Andoni Iraola post-match interview - Aston Villa 2-5 Liverpool",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "aston-villa",
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c6y88933j152o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T23:36:59.000Z",
+          "tier": 2
+        },
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/liverpools-attacking-performance",
+          "at": "2026-12-31T00:46:25.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_b565b6f001",
+      "t": "Why Man Utd's January agenda hangs on Rashford's future",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-31T00:08:49.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_dad025f36e",
+      "t": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T23:59:26.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_84a48ae771",
+      "t": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal",
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T23:56:42.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_0526ef50f7",
+      "t": "Man Utd starting to play like a Pochettino team - Hart",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T23:56:18.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_1cfda631f0",
+      "t": "How Arsenal keep finding different ways to win",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T23:55:58.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_96e06ad332",
+      "t": "Man Utd beat Sunderland for back-to-back wins",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "sunderland"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sounds/play/p0pwqjvv?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T23:23:00.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cwkggnz0k0kjo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T23:12:38.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T23:08:07.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T22:28:36.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_d233fc8576",
+      "t": "Liverpool score five as they fight back to beat 10-man Villa",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T23:10:31.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_1f09a4c800",
+      "t": "'래시포드의 부활은 새로운 영입과 같다' 맨유, 일주일 만에 리그 20위→15위 껑충... 그 중심엔 '4경기 공격포인트 5개' 래시포드",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701890",
+          "at": "2026-12-31T21:39:18.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_908ae75680",
+      "t": "[오피셜] '드디어 떴다' 맨유가 애지중지 키웠던 16세 초신성 JJ 가브리엘, 결국 레알 마드리드 간다... '새해 1호 영입' 확정!",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "manchester-united",
+        "real-madrid"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701888",
+          "at": "2026-12-31T20:36:35.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_85d3bd40a9",
+      "t": "'너, 맨유 와서 증명해라!' 벤치 밀린 비니시우스에 초대형 러브콜? \"레알 내부서 맨유행 거론\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "manchester-united",
+        "real-madrid"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701887",
+          "at": "2026-12-31T19:40:50.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_563d8e8c02",
+      "t": "Leeds hit five, Chelsea score four and Man United show bite. Who won the Premier League gameweek?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "leeds-united",
+        "chelsea",
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7900404/2026/12/31/premier-league-performance-table-rankings-leeds-chelsea-man-united/",
+          "at": "2026-12-31T18:00:09.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_5ca7920a84",
+      "t": "What are Real Madrid’s plans for JJ Gabriel after Manchester United exit?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "real-madrid",
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7815974/2026/12/31/real-madrid-manchester-united-jj-gabriel-transfer-future/",
+          "at": "2026-12-31T17:14:47.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_32f9a284c9",
+      "t": "Asse Bologna-Turchia: Fenerbahce su Cambiaghi, il Besiktas pensa a Orsolini",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "bologna",
+        "fenerbahce"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/calciomercato/bologna-cambiaghi-orsolini-turchia-calciomercato-31-dicembre-2026-501362",
+          "at": "2026-12-31T16:35:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_e3746af701",
+      "t": "Gli eventi sportivi del 2009 che nel 2027 diventano maggiorenni",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/eventi-sportivi-2009-18-anni-501206",
+          "at": "2026-12-31T16:30:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_76293e2d39",
+      "t": "Serie A, cambia l'arbitro di una partita: la nuova designazione",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/roma-frosinone-arbitro-cambio-designazione-501367",
+          "at": "2026-12-31T16:07:11.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_944d04dd6d",
+      "t": "[오피셜] 맨유 떠난 JJ 가브리엘과 너무 비교된다...'16살에 PL 우승' 다우먼, 17세 생일에 아스널과 장기 프로 계약 체결! \"함께 역사 만들어 나가고파\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701878",
+          "at": "2026-12-31T13:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_31f8276830",
+      "t": "韓 축구 대형 호재! '특급 조커' 오현규, 베식타스 주전 골잡이로 거듭나나...꼴찌 탈출한 맨유, 블라호비치에 관심! \"베식타스에 영입 가능성 문의\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701873",
+          "at": "2026-12-31T11:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_cccd705609",
+      "t": "3경기 연속 명단 제외여도 맨유에는 안 보낸다...아르테타, '아스널 성골' 루이스 스켈리 이적설 직접 일축! \"그를 정말 좋아한다, 구단도 높이 평가해\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701872",
+          "at": "2026-12-31T10:30:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_05e234d292",
+      "t": "세후 연봉 703억! 이강인 영입하고 사우디로 간다? 역대급 제안 등장…“역사상 최고 연봉 사령탑 될 수도”",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701862",
+          "at": "2026-12-31T07:23:50.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_251081e351",
+      "t": "대한민국 국가대표 에이스가 어쩌다…이강인, 새해부터 위태롭다 “적어도 한 명의 새로운 공격수 영입은 필수적”",
+      "s": [],
+      "cat": "national",
+      "comp": [],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701841",
+          "at": "2026-12-31T00:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_752f530500",
+      "t": "Arsenal extend lead at the top after fighting back to beat Fulham",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal",
+        "fulham"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T22:28:49.000Z",
+          "tier": 2
+        },
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cjwyyld39d6po?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T22:59:23.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_b4949be927",
+      "t": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "chelsea",
+        "ipswich-town"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
+          "at": "2026-12-30T22:36:52.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_6d47178eac",
+      "t": "[오피셜] '45년 만의 OT 원정 승리→PL 5위 돌풍' 파르케 감독, 리즈 2029년까지 지휘한다!...\"이렇게 크고 훌륭한 구단에서 일하는 것은 큰 영광\"",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701884",
+          "at": "2026-12-31T19:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_cabb0b6f45",
+      "t": "[오피셜] \"10번 돌려봤는데 PK 절대 아니다\" 아르테타 말이 맞았다...PL, 아스널전 PK 오심 인정 \"매과이어 넘어질 정도 아니었어\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "arsenal"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701880",
+          "at": "2026-12-31T15:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_5a82688670",
+      "t": "\"최고의 선수 될 자질 충분\"...'맨유 성골' 마이누, 탄탄한 활약으로 POTM 선정→포체티노 황태자 등극하나! \"이제야 모든 게 맞아떨어진다\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701879",
+          "at": "2026-12-31T14:20:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_b64d9b1fc9",
+      "t": "[오피셜] 하늘이 맨유를 돕는다...'日 손흥민' 미토마, 훈련 복귀에도 맨유전 출전 불가 전망! 휘르첼러 \"'주장' 덩크도 여전히 부상으로 이탈\"",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701877",
+          "at": "2026-12-31T13:10:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    },
+    {
+      "id": "c_1af61702d1",
+      "t": "맨유 강등권 만들고 경질됐는데, 다시 강등권 팀으로 돌아오나...'18위' 풀럼, 차기 감독 후보로 캐릭 거론! 정작 아르벨로아는 \"시즌 끝까지 남을 것\"",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united",
+        "fulham"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701875",
+          "at": "2026-12-31T12:10:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2026-12-31T22:12:59.423Z"
+    }
+  ]
+}
