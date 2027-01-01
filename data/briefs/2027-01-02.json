@@ -1,0 +1,48 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T22:13:45.022Z",
+  "runId": "collect-prod-20270101T221315Z-8b70",
+  "mode": "llm",
+  "lines": [
+    {
+      "text": "리즈 유나이티드가 홈에서 에버턴을 3-1로 꺾었다.",
+      "ai": true,
+      "refs": [
+        "m560724"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    },
+    {
+      "text": "리즈 유나이티드의 Noah Okafor가 9분 선제골을 넣었다.",
+      "ai": true,
+      "refs": [
+        "m560724"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    },
+    {
+      "text": "리즈 유나이티드의 도미닉 칼버트르윈이 45분 골을 넣었다.",
+      "ai": true,
+      "refs": [
+        "m560724"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    },
+    {
+      "text": "에버턴의 Charly Alcaraz가 80분 골을 넣었다.",
+      "ai": true,
+      "refs": [
+        "m560724"
+      ],
+      "comps": [
+        "EPL"
+      ]
+    }
+  ]
+}

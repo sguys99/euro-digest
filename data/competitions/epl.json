@@ -2,7 +2,7 @@
   "comp": "EPL",
   "season": 2026,
   "provider": "football-data",
-  "updatedAt": "2026-12-31T22:13:34.733Z",
+  "updatedAt": "2027-01-01T22:14:05.979Z",
   "standings": [
     {
       "pos": 1,
@@ -66,6 +66,26 @@
     },
     {
       "pos": 4,
+      "prevPos": 5,
+      "team": "leeds-united",
+      "played": 19,
+      "w": 9,
+      "d": 6,
+      "l": 4,
+      "gf": 30,
+      "ga": 15,
+      "pts": 33,
+      "form": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "zone": "none"
+    },
+    {
+      "pos": 5,
       "prevPos": 4,
       "team": "liverpool",
       "played": 18,
@@ -80,26 +100,6 @@
         "D",
         "W",
         "D",
-        "W"
-      ],
-      "zone": "none"
-    },
-    {
-      "pos": 5,
-      "prevPos": 5,
-      "team": "leeds-united",
-      "played": 18,
-      "w": 8,
-      "d": 6,
-      "l": 4,
-      "gf": 27,
-      "ga": 14,
-      "pts": 30,
-      "form": [
-        "W",
-        "D",
-        "W",
-        "L",
         "W"
       ],
       "zone": "none"
@@ -268,12 +268,12 @@
       "pos": 14,
       "prevPos": 14,
       "team": "everton",
-      "played": 18,
+      "played": 19,
       "w": 4,
       "d": 7,
-      "l": 7,
-      "gf": 18,
-      "ga": 25,
+      "l": 8,
+      "gf": 19,
+      "ga": 28,
       "pts": 19,
       "form": [
         "D",
@@ -4859,10 +4859,10 @@
     {
       "player": "Dominic Calvert-Lewin",
       "team": "leeds-united",
-      "goals": 10,
-      "assists": 2,
+      "goals": 11,
+      "assists": 3,
       "penalties": 2,
-      "played": 18
+      "played": 19
     },
     {
       "player": "Harvey Barnes",
@@ -4918,7 +4918,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": null,
-      "played": 18
+      "played": 19
     },
     {
       "player": "Morgan Rogers",
@@ -5025,6 +5025,14 @@
       "played": 18
     },
     {
+      "player": "Noah Okafor",
+      "team": "leeds-united",
+      "goals": 5,
+      "assists": null,
+      "penalties": null,
+      "played": 16
+    },
+    {
       "player": "Jack Rudoni",
       "team": "coventry-city",
       "goals": 5,
@@ -5054,7 +5062,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "played": 18
+      "played": 19
     },
     {
       "player": "Cole Palmer",
@@ -5111,14 +5119,6 @@
       "assists": 1,
       "penalties": null,
       "played": 17
-    },
-    {
-      "player": "Noah Okafor",
-      "team": "leeds-united",
-      "goals": 4,
-      "assists": null,
-      "penalties": null,
-      "played": 15
     },
     {
       "player": "Thiago",
@@ -5182,7 +5182,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "played": 16
+      "played": 17
     },
     {
       "player": "Vitaly Janelt",
@@ -5353,6 +5353,14 @@
       "played": 17
     },
     {
+      "player": "Sean Longstaff",
+      "team": "leeds-united",
+      "goals": 3,
+      "assists": 3,
+      "penalties": null,
+      "played": 19
+    },
+    {
       "player": "Moisés Caicedo",
       "team": "chelsea",
       "goals": 3,
@@ -5430,7 +5438,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 17
+      "played": 18
     },
     {
       "player": "Tyrick Mitchell",
@@ -5478,7 +5486,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "played": 18
+      "played": 19
     },
     {
       "player": "Jordan Henderson",
@@ -5581,14 +5589,6 @@
       "team": "arsenal",
       "goals": 2,
       "assists": null,
-      "penalties": null,
-      "played": 18
-    },
-    {
-      "player": "Sean Longstaff",
-      "team": "leeds-united",
-      "goals": 2,
-      "assists": 3,
       "penalties": null,
       "played": 18
     },

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-26T22:13:14.723Z",
-  "runId": "collect-prod-20261226T221309Z-7494",
+  "generatedAt": "2027-01-01T22:13:15.390Z",
+  "runId": "collect-prod-20270101T221315Z-8b70",
   "cards": [
     {
       "id": "c_57e863b243",
@@ -1101,35 +1101,6 @@
         }
       ],
       "lang": "ko",
-      "ai": false,
-      "created": "2026-12-26T22:13:09.092Z"
-    },
-    {
-      "id": "c_d1c93ff6c3",
-      "t": "Real Madrid January Transfer DealSheet: Are the Spanish giants still thinking about Nico Paz?",
-      "s": [],
-      "cat": "transfer",
-      "comp": [
-        "LALIGA"
-      ],
-      "teams": [
-        "real-madrid"
-      ],
-      "players": [
-        "nico-paz"
-      ],
-      "imp": 2,
-      "kr": false,
-      "spoiler": false,
-      "src": [
-        {
-          "n": "The Athletic",
-          "u": "https://www.nytimes.com/athletic/7875151/2026/12/26/real-madrid-transfer-january-window-mourinho/",
-          "at": "2026-12-26T07:40:05.000Z",
-          "tier": 2
-        }
-      ],
-      "lang": "en",
       "ai": false,
       "created": "2026-12-26T22:13:09.092Z"
     },

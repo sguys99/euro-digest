@@ -12,7 +12,7 @@
   "formation": {
     "shape": "4-2-3-1",
     "source": "api",
-    "updated": "2026-12-29T20:15:00.000Z"
+    "updated": "2027-01-01T20:00:00.000Z"
   },
   "topPlayers": [
     {
@@ -42,11 +42,11 @@
   "reading": [],
   "lineup": {
     "formation": "4-2-3-1",
-    "match": "hl-1325467324",
-    "kickoff": "2026-12-29T20:15:00.000Z",
+    "match": "hl-1325477536",
+    "kickoff": "2027-01-01T20:00:00.000Z",
     "comp": "EPL",
-    "side": "home",
-    "opponent": "manchester-city",
+    "side": "away",
+    "opponent": "leeds-united",
     "startXI": [
       {
         "name": "J. Pickford",
@@ -91,8 +91,8 @@
         "grid": "3:2"
       },
       {
-        "name": "Tyrique George",
-        "number": 19,
+        "name": "C. Alcaraz",
+        "number": 24,
         "pos": "M",
         "grid": "4:1"
       },
@@ -103,34 +103,22 @@
         "grid": "4:2"
       },
       {
-        "name": "B. Johnson",
-        "number": 22,
+        "name": "M. Röhl",
+        "number": 34,
         "pos": "M",
         "grid": "4:3"
       },
       {
-        "name": "C. Alcaraz",
-        "number": 24,
+        "name": "B. Johnson",
+        "number": 22,
         "pos": "F",
         "grid": "5:1"
       }
     ],
     "substitutes": [
       {
-        "name": "T. Dibling",
-        "number": 20,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "B. Graham",
-        "number": 58,
-        "pos": "F",
-        "grid": null
-      },
-      {
-        "name": "H. Hackney",
-        "number": 30,
+        "name": "A. Maitland-Niles",
+        "number": 2,
         "pos": "M",
         "grid": null
       },
@@ -141,9 +129,15 @@
         "grid": null
       },
       {
-        "name": "T. King",
-        "number": 31,
-        "pos": "G",
+        "name": "J. Grealish",
+        "number": 10,
+        "pos": "M",
+        "grid": null
+      },
+      {
+        "name": "T. Dibling",
+        "number": 20,
+        "pos": "F",
         "grid": null
       },
       {
@@ -153,20 +147,26 @@
         "grid": null
       },
       {
-        "name": "A. Maitland-Niles",
-        "number": 2,
-        "pos": "M",
+        "name": "Tyrique George",
+        "number": 19,
+        "pos": "F",
         "grid": null
       },
       {
-        "name": "M. Röhl",
-        "number": 34,
-        "pos": "M",
+        "name": "B. Graham",
+        "number": 58,
+        "pos": "F",
         "grid": null
       },
       {
         "name": "M. Travers",
         "number": 12,
+        "pos": "G",
+        "grid": null
+      },
+      {
+        "name": "T. King",
+        "number": 31,
         "pos": "G",
         "grid": null
       }

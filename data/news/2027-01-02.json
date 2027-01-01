@@ -1,0 +1,1217 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T22:13:21.189Z",
+  "runId": "collect-prod-20270101T221315Z-8b70",
+  "cards": [
+    {
+      "id": "c_70b75d3505",
+      "t": "이강인도 \"그리즈만 축구화 닦는 수준\" 혹평받았는데...함께 PSG 떠난 하무스, 이적료 1209억인데 고작 3골 \"감독과 팬 모두 만족시키지 못했어\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA",
+        "LIGUE1"
+      ],
+      "teams": [
+        "paris-saint-germain"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 5,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701954",
+          "at": "2027-01-01T21:15:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_81aa4d2f27",
+      "t": "[오피셜] '韓 국대인데 14경기 0골 0도움' 정우영 부진에 공격수 보강했다...리우 올림픽서 한국 울린 다비 젤케, 우니온 베를린 이적! \"함께 싸워야 할 때\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "union-berlin"
+      ],
+      "players": [
+        "jeong-woo-yeong"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701955",
+          "at": "2027-01-01T21:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_81450a9f88",
+      "t": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+          "at": "2027-01-01T20:17:58.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_6e88e535a7",
+      "t": "‘국가대표 공격수’ 황희찬 애지중지할 수밖에 없다…'11G 침묵→2G 연속골'로 감독까지 살렸다! “2연승 없었다면 실직했을 것”",
+      "s": [],
+      "cat": "result",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "hwang-hee-chan"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701948",
+          "at": "2027-01-01T19:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_57cecb7ac8",
+      "t": "Milan, avviata la trattativa con il Manchester United per Diallo: la situazione",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "SERIEA"
+      ],
+      "teams": [
+        "milan",
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/calciomercato/diallo-milan-manchester-united-calciomercato-trattativa-1-gennaio-2027-501388",
+          "at": "2027-01-01T18:05:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_c76f116b57",
+      "t": "Torino, trattativa con l'Auxerre per la cessione di Aboukhlal",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "SERIEA",
+        "LIGUE1"
+      ],
+      "teams": [
+        "torino",
+        "auxerre"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/calciomercato/torino-aboukhlal-auxerre-calciomercato-1-gennaio-2027-501389",
+          "at": "2027-01-01T18:00:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_9c3a93b571",
+      "t": "L'Ajax insiste per Lang e il giocatore spinge: il Napoli non apre al prestito con diritto",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "napoli"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/calciomercato/noa-lang-ajax-napoli-calciomercato-1-gennaio-2027-501387",
+          "at": "2027-01-01T17:25:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_44e4f22135",
+      "t": "I colpi più costosi di sempre del mercato di gennaio",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/interviste-e-storie/colpi-costosi-mercato-gennaio-501122",
+          "at": "2027-01-01T17:00:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_aad7b9c036",
+      "t": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+          "at": "2027-01-01T15:44:39.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_20c8fb19c5",
+      "t": "Charlton sign former Brighton winger March",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "brighton"
+      ],
+      "players": [],
+      "imp": 4,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
+          "at": "2027-01-01T13:16:30.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_162c2f9267",
+      "t": "“김민재는 없어서는 안 될 존재” 콤파니 감독의 입장 확고하다…맨유 영입 시도에도 이적 불가, 뮌헨은 재계약까지 추진",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "manchester-united",
+        "bayern-munchen"
+      ],
+      "players": [
+        "kim-min-jae"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701935",
+          "at": "2027-01-01T11:45:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_92bdba01aa",
+      "t": "설영우가 영입에 힘 보탠 ‘韓 축구 기대주’ 김예건, 세르비아도 기대감 폭발…“황인범과 설영우가 누렸던 것과 같은 위상 갖추길 기대”",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [],
+      "players": [
+        "seol-young-woo"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701934",
+          "at": "2027-01-01T10:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_ed1530bd63",
+      "t": "이강인 가치 드디어 인정받았다…아틀레티코가 수년간 공들인 이유 증명! 2026년 최고의 영입상 후보 10인 선정→“이미 경기를 빛내고 있다”",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "atletico-madrid"
+      ],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 4,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701932",
+          "at": "2027-01-01T09:35:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_977305d13f",
+      "t": "비피셜! '셰슈코 부상' 맨유, 스페인 국대 스트라이커 놓치게 생겼다...\"에스파뇰, 에버턴에 페르난데스와 개인 협상 허용\"",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "manchester-united",
+        "espanyol",
+        "everton"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701953",
+          "at": "2027-01-01T20:54:55.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_70971d288e",
+      "t": "Il Fenerbahce si inserisce per Rrahmani: contatti con il Napoli",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "fenerbahce",
+        "napoli"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/calciomercato/rrahmani-fenerbahce-calciomercato-501394",
+          "at": "2027-01-01T20:35:19.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_090af0d95f",
+      "t": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "s": [],
+      "cat": "injury",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+          "at": "2027-01-01T19:08:26.000Z",
+          "tier": 2
+        },
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7902496/2027/01/01/mamelodi-sundowns-arthur-sales-death/",
+          "at": "2027-01-01T17:57:20.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_c770d791c3",
+      "t": "We discussed following legends - Maresca on Moyes chat",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+          "at": "2027-01-01T12:50:54.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_7e09dd19ca",
+      "t": "포체티노는 2연승에도 배고프다…맨유, ‘튀르키예 폭격’ 블라호비치 영입 문의→“전력 보강이 필요하다는 걸 알고 있다”",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701938",
+          "at": "2027-01-01T12:40:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_89ce584482",
+      "t": "The surprise contenders in Europe's top leagues",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 3,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
+          "at": "2027-01-01T09:50:10.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_aec4597f28",
+      "t": "[오피셜] 정우영도 위기다...'감독 바뀌어도 강등권' 우니온 베를린, 과감한 결단! 구단 역대 이적료 2위 유라노비치와 시즌 중 결별",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "union-berlin"
+      ],
+      "players": [
+        "jeong-woo-yeong"
+      ],
+      "imp": 3,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701914",
+          "at": "2027-01-01T02:56:23.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_8db11901ca",
+      "t": "Alexis Sanchez lascia il Montreal: la nota",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/calciomercato/alexis-sanchez-risoluzione-comunicato-ufficiale-montreal-501391",
+          "at": "2027-01-01T18:40:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_1ac7a57317",
+      "t": "Parma, Zanotti è arrivato in città | FOTO & VIDEO",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "parma"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/zanotti-arrivo-parma-foto-video-1-gennaio-2027-501383",
+          "at": "2027-01-01T18:35:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_c9c77bc72d",
+      "t": "맨유 레전드들에게 쓴소리 날린 포그바, 포체티노도 고마움 전했다…\"최고의 선수에게 그런 이야기를 듣는 것은 언제나 좋다\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701947",
+          "at": "2027-01-01T18:20:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_1d36f2d956",
+      "t": "City, Maresca: \"Nessuno ha chiesto di lasciare il club\"",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/city-maresca-dichiarazioni-mercato-501386",
+          "at": "2027-01-01T16:47:08.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_616d4845ce",
+      "t": "Addio ad Arthur Sales: il giocatore del Mamelodi Sundowns aveva solo 24 anni",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/news-calcio/mamelodi-sundowns-morto-arthur-sales-501384",
+          "at": "2027-01-01T16:14:19.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_f6ad8556a3",
+      "t": "Parma, definito l'arrivo di Zanotti dal Lugano: operazione da tre milioni più bonus",
+      "s": [],
+      "cat": "injury",
+      "comp": [
+        "SERIEA"
+      ],
+      "teams": [
+        "parma"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Gianluca Di Marzio",
+          "u": "https://www.gianlucadimarzio.com/calciomercato/parma-zanotti-calciomercato-lugano-501382",
+          "at": "2027-01-01T15:10:00.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "it",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_892e584ef9",
+      "t": "[오피셜] 배준호, 스토크서 뜻깊은 기록 세웠다! 통산 150경기 출전 금자탑…'리옹 이적설' 속 선발 출격",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LIGUE1"
+      ],
+      "teams": [
+        "lyon"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701946",
+          "at": "2027-01-01T15:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_7dedc4f587",
+      "t": "우승 경쟁 중인데 핵심 수비수를 왜 파나… 분데스 선두 레버쿠젠, 맨유의 콴사 영입 재도전에 철벽 쳤다",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL",
+        "BUNDESLIGA"
+      ],
+      "teams": [
+        "leverkusen",
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=315413",
+          "at": "2027-01-01T13:53:38.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_8ae29b4d88",
+      "t": "All done deals from January 2027",
+      "s": [],
+      "cat": "transfer",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss",
+          "at": "2027-01-01T11:35:03.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_3b6d470688",
+      "t": "레알 마드리드 떠나고 싶었는데…엔드릭에게 닥친 최악의 소식, 중족골 골절로 최대 5개월 OUT→겨울 이적도 물거품 “선수로서의 성장에도 제동”",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "real-madrid"
+      ],
+      "players": [
+        "endrick"
+      ],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701933",
+          "at": "2027-01-01T10:05:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_efa23d2976",
+      "t": "El Real Madrid ficha a JJ Gabriel, un talento generacional, y cierra 2026 con dos lesionados",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [
+        "real-madrid"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Relevo",
+          "u": "https://www.relevo.com/futbol/el-real-madrid-ficha-a-jj-gabriel-un-talento-generacional-y-cierra-2026-con-dos-lesionados.html",
+          "at": "2027-01-01T09:28:23.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "es",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_75e630118d",
+      "t": "Which striker is top priority? FPL gameweek 19 dilemmas",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo?at_medium=RSS&at_campaign=rss",
+          "at": "2027-01-01T08:50:27.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_6c76d456cf",
+      "t": "🚨 TALKS held as Liverpool star could leave, Arsenal join race for £100m midfielder, major Man Utd ins and outs, Chelsea talks stall, & more",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "liverpool",
+        "arsenal",
+        "manchester-united",
+        "chelsea"
+      ],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "the Daily Briefing",
+          "u": "https://thedailybriefing.io/p/talks-held-as-liverpool-star-could",
+          "at": "2027-01-01T08:16:06.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_e6505417e2",
+      "t": "Re-ranking all 157 Premier League signings from the summer transfer window",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 2,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7885656/2027/01/01/premier-league-signings-ranked-summer-2026/",
+          "at": "2027-01-01T05:15:30.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_9a8bc47661",
+      "t": "김지수에 잔인한 희망고문...4경기 연속 명단 포함→0경기! 브렌트포드 감독은 \"KIM 잔류 가능\" 말했지만 출전 가능성 낮아 보여",
+      "s": [],
+      "cat": "club",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "brentford"
+      ],
+      "players": [
+        "kim-ji-soo"
+      ],
+      "imp": 2,
+      "kr": true,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701915",
+          "at": "2027-01-01T03:30:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_ccdeb5ae07",
+      "t": "[오피셜] 손흥민처럼 될 줄 알았는데…'칠레 축구의 전설' 산체스, MLS서 처참한 실패! 17경기 무득점 끝에 계약 해지",
+      "s": [],
+      "cat": "transfer",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701949",
+          "at": "2027-01-01T20:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_e443088004",
+      "t": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
+          "at": "2027-01-01T16:52:59.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_0058928500",
+      "t": "‘퍼거슨 떠난 맨유가 13년째 우승 못 하는 이유 알겠다’…마레스카의 고충 토로 “과르디올라보다 더 잘하는 건 매우 어렵다”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "manchester-united"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701942",
+          "at": "2027-01-01T14:30:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_cdcca0ca01",
+      "t": "맨유의 미래라 불렸는데…‘16세 특급 재능’ 가브리엘, 레알 마드리드 유니폼 입고 활짝 “오늘 나는 꿈을 이루게 됐다”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL",
+        "LALIGA"
+      ],
+      "teams": [
+        "manchester-united",
+        "real-madrid"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": true,
+      "src": [
+        {
+          "n": "인터풋볼",
+          "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701941",
+          "at": "2027-01-01T14:00:00.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_9427528887",
+      "t": "La FIFA cambia las reglas de los fichajes y algunos jugadores cobrarán por su traspaso",
+      "s": [],
+      "cat": "transfer",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "Relevo",
+          "u": "https://www.relevo.com/futbol/la-fifa-cambia-las-reglas-de-los-fichajes-y-algunos-jugadores-cobraran-por-su-traspaso.html",
+          "at": "2027-01-01T10:57:03.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "es",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_64f162e090",
+      "t": "USMNT and the January transfer window: What's in store for top American stars?",
+      "s": [],
+      "cat": "national",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7899246/2027/01/01/usmnt-transfer-window-january-martinez-balogun-pepi-americans-abroad/",
+          "at": "2027-01-01T10:02:02.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_7df3ee41bc",
+      "t": "The key player who never gets Wrexham headlines",
+      "s": [],
+      "cat": "other",
+      "comp": [],
+      "teams": [],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "BBC Sport",
+          "u": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss",
+          "at": "2027-01-01T08:25:39.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_1bfcb4ba16",
+      "t": "Why do Spurs rotate so much?",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7897356/2027/01/01/spurs-de-zerbi-rotation-why/",
+          "at": "2027-01-01T05:15:09.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_a808a684e5",
+      "t": "Premier League predictions: Spurs vs Man City, Chelsea vs Newcastle and the rest of GW19",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "EPL"
+      ],
+      "teams": [
+        "tottenham-hotspur",
+        "manchester-city",
+        "chelsea",
+        "newcastle-united"
+      ],
+      "players": [],
+      "imp": 1,
+      "kr": false,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "The Athletic",
+          "u": "https://www.nytimes.com/athletic/7900827/2027/01/01/premier-league-predictions-gw19/",
+          "at": "2027-01-01T05:05:07.000Z",
+          "tier": 2
+        }
+      ],
+      "lang": "en",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    },
+    {
+      "id": "c_da34009d07",
+      "t": "2027년 첫 경기부터 선발 제외되나… 이강인 대신 데이비드 출격 가능성 제기한 西 매체, “전술 훈련 내내 훌리안과 호흡”",
+      "s": [],
+      "cat": "other",
+      "comp": [
+        "LALIGA"
+      ],
+      "teams": [],
+      "players": [
+        "lee-kang-in"
+      ],
+      "imp": 1,
+      "kr": true,
+      "spoiler": false,
+      "src": [
+        {
+          "n": "베스트일레븐",
+          "u": "https://www.besteleven.com/news/articleView.html?idxno=315387",
+          "at": "2026-12-31T23:11:47.000Z",
+          "tier": 3
+        }
+      ],
+      "lang": "ko",
+      "ai": false,
+      "created": "2027-01-01T22:13:15.244Z"
+    }
+  ]
+}
